@@ -59,11 +59,21 @@ export async function repairCodexReferences(chatId: string, userId: string, fall
 
 /** Caller holds the Codex busy guard and has validated the user's file edit. */
 export async function saveCodexEdit(chatId: string, userId: string, file: CodexFileKey, value: CodexFileValue, relationsTable: boolean): Promise<CodexFileKey[]> {
+  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable });
   if (file !== "characters" && file !== "locations" && file !== "things") {
+    // Explicitly removed secrets and world facts must beat any surviving
+    // hand-edited mirror. A corrupt source still needs to be repairable.
+    if (!problems.length) {
+      const after = { ...bundle, [file]: value };
+      const surviving = new Set(renderCodexRecords(after, { includeRelations: true }).map(r => r.record));
+      if (renderCodexRecords(bundle, { includeRelations: true }).some(r => r.file === file && !surviving.has(r.record))) {
+        await saveChangedFiles(chatId, userId, bundle, after, [file], "delete record");
+        return [file];
+      }
+    }
     await saveCodexFile(chatId, file, value, userId);
     return [file];
   }
-  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable });
   const kept = new Set((value as CodexEntityFile).entities.map(entity => entity.id));
   const removed = new Set(bundle[file].entities.filter(entity => !kept.has(entity.id)).map(entity => entity.id));
   if (!removed.size) {

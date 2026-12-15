@@ -329,6 +329,12 @@ async function setHidden(chatId: string, ids: string[], hidden: boolean): Promis
     const slice = ids.slice(i, i + CHUNK);
     try {
       await spindle.chat.setMessagesHidden(chatId, slice, hidden);
+      // Verify the final id independently. A successful bulk call does not
+      // report which messages actually changed on the host.
+      const last = slice.at(-1)!;
+      if (typeof spindle.chat.isMessageHidden === "function" && await spindle.chat.isMessageHidden(chatId, last) !== hidden) {
+        await spindle.chat.setMessageHidden(chatId, last, hidden);
+      }
     } catch {
       for (const id of slice) {
         try { await spindle.chat.setMessageHidden(chatId, id, hidden); }

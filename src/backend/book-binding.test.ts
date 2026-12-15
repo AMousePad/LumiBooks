@@ -87,3 +87,29 @@ test("failed Codex rebinding and inherited-book detachment are not acknowledged 
   (globalThis as any).spindle.chats.get = async () => { throw new Error("chat unavailable"); };
   await expect(unbindBookFromChat(chatId, "codex", userId)).rejects.toThrow("chat unavailable");
 });
+
+test("attachment compare-and-set retries against concurrent metadata without losing other books", async () => {
+  let conflicts = 0;
+  (globalThis as any).spindle.chats.compareAndSetMetadata = async (_id: string, input: any) => {
+    if (!conflicts++) {
+      chat.metadata = { chat_world_book_ids: ["user-book"], unrelated: "kept" };
+      return null;
+    }
+    expect(input.expected_metadata).toEqual(chat.metadata);
+    chat.metadata = input.metadata;
+    return chat;
+  };
+  const summary = await ensureBookForChat(chatId, userId);
+  const codex = await ensureCodexBookForChat(chatId, userId);
+  expect(chat.metadata.chat_world_book_ids).toEqual(["user-book", summary.id, codex.id]);
+  expect(chat.metadata.unrelated).toBe("kept");
+});
+
+test("deleted cached books cannot be reattached before the TTL expires", async () => {
+  const { findBookForChat, findCodexBookForChat } = await import("./world-book");
+  await ensureBookForChat(chatId, userId);
+  await ensureCodexBookForChat(chatId, userId);
+  books.clear();
+  expect(await findBookForChat(chatId, userId)).toBeNull();
+  expect(await findCodexBookForChat(chatId, userId)).toBeNull();
+});

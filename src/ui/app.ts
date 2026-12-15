@@ -488,6 +488,7 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
       case "summary_transfer_status":
         transferPanel.deliver(msg.status);
         break;
+      case "migration_data":
       case "summary_export_data":
       case "diagnostics_export_data":
       case "codex_backup_data":

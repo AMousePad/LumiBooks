@@ -131,7 +131,9 @@ test("regex pages load on demand and both selectors preserve off-page selections
   reply();
   expect(button("Previous").disabled).toBe(true);
   expect(selectors().map((s) => s.children.length)).toEqual([50, 50]);
+  const originalList = selectors()[0];
   select(0, 0, true);
+  expect(selectors()[0]).toBe(originalList);
   button("Next").dispatch("click");
   expect(sent.at(-1).offset).toBe(50);
   expect(button("Next").disabled).toBe(true);
@@ -243,6 +245,7 @@ test("Compose identifies staged ghosts and keeps them selectable for manual comp
   renderBooksTab(host as any, data, {} as any, (msg) => sent.push(msg));
   const rows = walk(host).filter((node) => node.className.startsWith("lmb-message-row"));
   expect(rows).toHaveLength(2);
+  expect(rows[0]!.textContent).toContain("#" + data.messages[0]!.indexInChat);
   expect(rows[0]!.textContent).toContain("GHOST");
   expect(rows[1]!.textContent).not.toContain("GHOST");
   const box = rows[0]!.children.find((node) => node.tagName === "input")!;
@@ -409,7 +412,7 @@ test("search finds a compacted chapter and its summary can be opened", () => {
   const section = group(host, "Chapters (1 of 11)");
   walk(section).find((n) => n.className === "lmb-entry-row")!.dispatch("click");
   expect(walk(host).find((n) => n.className === "lmb-entry-preview")?.textContent).toBe("Summary own-1-0");
-  expect(walk(host).some((n) => n.textContent === "superseded")).toBe(true);
+  expect(walk(host).some((n) => n.textContent === "Superseded · retained for recovery, excluded from the prompt")).toBe(true);
   expect(walk(host).find((n) => n.tagName === "button" && n.textContent === "Regenerate")?.disabled).toBe(true);
 });
 
@@ -650,4 +653,32 @@ test("Codex rejects invalid numeric custom fields without sending a save", () =>
   save();
   expect(host.textContent).toContain("age must be a valid number");
   expect(sent.some(m => m.type === "codex_write_file")).toBe(false);
+});
+
+test("Tuning offers the same confirmed Codex lesson skip as the Codex tab", () => {
+  const host = new Element("host"), data = state(), sent: any[] = [];
+  data.lessons.codex.status = "todo";
+  data.lessons.codexSealSkipped = false;
+  setTuningSubtab("codex");
+  renderTuningTab(host as any, data, {} as any, m => sent.push(m));
+  for (const label of ["Skip for now", "Skip anyway"]) {
+    walk(host).find(n => n.tagName === "button" && n.textContent === label)!.dispatch("click");
+  }
+  expect(sent).toContainEqual({ type: "lesson_seal_skip", course: "codex" });
+});
+
+test("duplicating a Codex preset copies directives and detached template overrides", async () => {
+  const host = new Element("host"), modal = new Element("modal"), data = state(), sent: any[] = [];
+  const ctx = { ui: { showModal: () => ({ root: modal, dismiss() { modal.replaceChildren(); } }) } } as any;
+  const templates = { schema_timeline: "Keep my edits" };
+  data.activeProfile.codexPresetKey = "mine";
+  data.customPresets = [{ key: "mine", displayName: "Mine", category: "codex", prompt: "Custom directives", templates, createdAt: 1 }];
+  setPromptsCategory("codex");
+  renderPromptsPane(host as any, data, ctx, m => sent.push(m));
+  walk(host).find(n => n.tagName === "button" && n.textContent === "Duplicate to new")!.dispatch("click");
+  walk(modal).find(n => n.tagName === "button" && n.textContent === "OK")!.dispatch("click");
+  await Promise.resolve();
+  const copy = sent.find(m => m.type === "save_custom_preset").preset;
+  expect(copy).toMatchObject({ displayName: "Mine copy", prompt: "Custom directives", templates });
+  expect(copy.templates).not.toBe(templates);
 });

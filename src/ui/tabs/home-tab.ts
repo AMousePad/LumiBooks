@@ -4,9 +4,9 @@ import { requestPromptBreakdown, clearPromptRequests } from "../prompt-breakdown
 import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../../shared";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
 import type { ArcView, ChapterView, FrontendState, FrontendToBackend, PendingPreview } from "../../types";
-import { LESSON_CHAT_PREFIX, codexLessonGated } from "../../shared";
+import { memoryScope, LESSON_CHAT_PREFIX, codexLessonGated } from "../../shared";
 import {
-  checkbox,
+  checkbox, select, labelled,
   field,
   formatTokens,
   lessonMark,
@@ -52,16 +52,16 @@ export function deliverStreamText(msg: { chatId: string; kind: string; content: 
 
 function patchStreamPanel(): void {
   const els = streamEls;
-  if (!els || !els.panel.isConnected) return;
-  const pinned = els.body.scrollHeight - els.body.scrollTop - els.body.clientHeight < 48;
-  els.think.textContent = streamData.thinking;
-  els.think.style.display = streamData.thinking ? "" : "none";
-  els.text.textContent = streamData.content;
-  els.text.style.display = streamData.content ? "" : "none";
+  if (!els) return;
+  for (const [box, value] of [[els.think, streamData.thinking], [els.text, streamData.content]] as const) {
+    const pinned = box.scrollHeight - box.scrollTop - box.clientHeight < 48;
+    box.parentElement!.hidden = !value;
+    if (box.textContent !== value) box.textContent = value;
+    if (pinned) box.scrollTop = box.scrollHeight;
+  }
   els.empty.style.display = streamData.content || streamData.thinking ? "none" : "";
   els.status.textContent = tr("ui.tabs.homeTab.streamStatus", { running: streamData.running ? "yes" : "no" });
   els.panel.classList.toggle("done", !streamData.running);
-  if (pinned) els.body.scrollTop = els.body.scrollHeight;
 }
 
 function closeStreamWatch(send: (msg: FrontendToBackend) => void): void {
@@ -103,7 +103,14 @@ function buildStreamPanel(send: (msg: FrontendToBackend) => void): HTMLElement {
   const empty = document.createElement("div");
   empty.className = "lmb-stream-empty";
   empty.textContent = tr("ui.tabs.homeTab.buildStreamPanel.waitingForTheFirstTokensFromThe");
-  body.append(think, text, empty);
+  for (const [box, name] of [[think, tr("updates.thinking")], [text, tr("updates.output")]] as const) {
+    const group = document.createElement("div");
+    box.tabIndex = 0;
+    box.setAttribute("aria-label", name);
+    group.append(textNode(name, "lmb-stream-title"), box);
+    body.appendChild(group);
+  }
+  body.appendChild(empty);
 
   panel.append(head, body);
   streamEls = { panel, body, think, text, empty, status };
@@ -730,9 +737,9 @@ function renderOverview(host: HTMLElement, state: FrontendState, send: (m: Front
     locked.classList.add("lmb-codex-tile");
     locked.addEventListener("click", () => requestLesson({ course: "codex", mode: "lesson" }));
     tiles.appendChild(lessonMark(locked, "home.tile.codex"));
-  } else if (state.activeProfile.codexEnabled || state.codexExists) {
-    const value = state.codexBacklog > 0 ? String(state.codexBacklog) : "✓";
-    const subText = state.codexBacklog > 0
+  } else if (memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || state.codexExists) {
+    const value = state.codexStatusUnavailable ? "?" : state.codexBacklog > 0 ? String(state.codexBacklog) : "✓";
+    const subText = state.codexStatusUnavailable ? tr("updates.unavailable") : state.codexBacklog > 0
       ? state.activeProfile.codexManualOnly ? tr("ui.tabs.homeTab.subText.msgsUnindexedManualOnly") : tr("ui.tabs.homeTab.subText.msgsUnindexed")
       : state.codexLastRunAt
         ? tr("ui.tabs.homeTab.subText.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) })
@@ -743,6 +750,7 @@ function renderOverview(host: HTMLElement, state: FrontendState, send: (m: Front
     tiles.appendChild(statTile("—", tr("ui.tabs.homeTab.renderOverview.codex"), tr("ui.tabs.homeTab.renderOverview.offEnableInTuning")));
   }
   sec.body.appendChild(tiles);
+  if (state.codexReplayPaused) sec.body.appendChild(textNode(tr("updates.replay"), "lmb-help"));
 
   inflightBusyLabels.clear();
   if (streamWatch && streamWatch.chatId !== state.activeChatId) {
@@ -917,7 +925,28 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
   if (!state.activeChatId) return;
   const sec = section(tr("ui.tabs.homeTab.sec.actions"));
   const chatId = state.activeChatId;
-  const disabled = state.busy.length > 0 || !state.settings.enabled;
+  const scope = memoryScope(state.settings, chatId, state.activeCharacterId);
+  const disabled = state.busy.length > 0 || !scope.books;
+  const choices = [
+    { value: "", label: tr("updates.inherit") }, { value: "both", label: tr("updates.both") },
+    { value: "books", label: tr("updates.books") }, { value: "codex", label: tr("updates.codex") },
+    { value: "off", label: tr("updates.off") },
+  ];
+  const modes = document.createElement("details");
+  const title = document.createElement("summary");
+  title.textContent = tr("updates.scope");
+  modes.appendChild(title);
+  modes.appendChild(textNode(tr("updates.priority"), "lmb-help"));
+  for (const target of ["chat", "character"] as const) {
+    const id = target === "chat" ? chatId : state.activeCharacterId;
+    if (!id) continue;
+    modes.appendChild(labelled(target === "chat" ? tr("updates.chat") : tr("updates.character"), select({
+      value: state.settings.scopes?.[target + ":" + id] ?? "", options: choices,
+      onChange: mode => send({ type: "set_scope", chatId, target, mode }),
+    })));
+  }
+  sec.body.appendChild(modes);
+  if (state.settings.enabled && (!scope.books || (!scope.codex && state.activeProfile.codexEnabled))) sec.body.appendChild(textNode(tr("updates.paused"), "lmb-help"));
 
   const readiness = document.createElement("div");
   readiness.className = "lmb-actions";
@@ -968,10 +997,10 @@ function renderActions(host: HTMLElement, state: FrontendState, send: (m: Fronte
     });
     lockedBtn.classList.add("lmb-locked-btn");
     row.append(lessonMark(lockedBtn, "home.actions.updatecodex"));
-  } else if (state.activeProfile.codexEnabled) {
+  } else if (scope.codex) {
     row.append(
       lessonMark(makeButton(tr("ui.tabs.homeTab.renderActions.updateCodex"), () => requestCodexUpdate(state, chatId, send), {
-        disabled: disabled || state.busy.some((b) => b.kind === "codex" && b.chatId === chatId),
+        disabled: state.busy.length > 0,
         title: tr("ui.tabs.homeTab.renderActions.consumeEverythingUpToTheNewestMessage"),
       }), "home.actions.updatecodex"),
     );

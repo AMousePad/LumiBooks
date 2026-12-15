@@ -6,6 +6,7 @@ import type { ChatMessage } from "./coverage";
 import { approximateTokensFromChars } from "../shared";
 import { loadSettings } from "./storage";
 import { buildCoverage, computeCoverageStats, countCompressibleEligible, withLiveMessageRanges } from "./coverage";
+import { memoryScope } from "../shared";
 import { findBookForChat, listLmbEntries, listRootCandidates, reassertChatBinding } from "./world-book";
 import { listConnections, resolveConnection } from "./summarizer";
 import { extraContextActive, getBusy, getLastFailure, getPendingPreviews } from "./pipeline";
@@ -52,7 +53,6 @@ export async function buildState(userId: string, requestedChatId?: string | null
   const lessons = await ensureLessons(userId);
   // Codex-derived fields respect the Course 2 gate; the raw profile still
   // ships so Tuning shows the user's real values.
-  const codexProfile = effectiveProfile(activeProfile, lessons);
 
   let chat;
   if (requestedChatId) {
@@ -61,6 +61,8 @@ export async function buildState(userId: string, requestedChatId?: string | null
     chat = await spindle.chats.getActive(userId).catch(() => null);
   }
 
+  const scope = memoryScope(settings, chat?.id ?? "", chat?.character_id);
+  const codexProfile = effectiveProfile({ ...activeProfile, codexEnabled: scope.codex }, lessons);
   const [connectionsRaw, rootCandidatesRaw] = await Promise.all([
     listConnections(userId),
     listRootCandidates(userId).catch(() => []),
@@ -242,7 +244,7 @@ export async function buildState(userId: string, requestedChatId?: string | null
 
   const codexStatus = await getCodexStatus(chat.id, userId, codexProfile).catch((err) => {
     warn(`codex status failed: ${describeError(err)}`);
-    return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0 };
+    return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0, unavailable: true, replayPaused: false };
   });
   const codexPanel = await getCodexPanelState(chat.id, userId).catch(() => ({ fileStates: {}, staleFiles: [], refreshPending: [] }));
   const undo = await codexUndoInfo(chat.id, userId).catch(() => null);
@@ -298,6 +300,9 @@ export async function buildState(userId: string, requestedChatId?: string | null
     availableRoots: allRootCandidates.filter((c) => c.chatId !== chat.id),
     codexExists: codexStatus.exists,
     codexBacklog: codexStatus.backlog,
+    codexReplayPaused: codexStatus.replayPaused,
+    codexEditVersion: "editVersion" in codexStatus ? codexStatus.editVersion : undefined,
+    codexStatusUnavailable: codexStatus.unavailable,
     codexBacklogPasses: codexStatus.backlogPasses,
     codexLastRunAt: codexStatus.lastRunAt,
     codexUndoAt: undo?.savedAt ?? null,

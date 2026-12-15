@@ -459,6 +459,7 @@ function renderCategory(
           key,
           displayName: name,
           prompt: selectedText,
+          ...(isCodex && isUserPreset ? { templates: { ...customs.find(c => c.key === selectedKey)?.templates } } : {}),
           category,
           createdAt: Date.now(),
         },

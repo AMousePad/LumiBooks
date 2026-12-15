@@ -2815,6 +2815,57 @@ var IntlMessageFormat = class IntlMessageFormat {
 };
 // src/locales/en.json
 var en_default = {
+  updates: {
+    keep: "Keep current Codex",
+    keepConfirm: "Use this only for edits that leave the story unchanged. Mark edits to previously indexed messages as reviewed without rewriting the Codex? New messages stay unindexed. This replaces the Undo snapshot.",
+    changedAgain: "The indexed messages changed again. Review the current chat before confirming.",
+    visibility: "Chapter saved, but some messages may still be visible. Run Resync visibility under Books.",
+    stall: "The stream stopped sending tokens. Check the provider and retry when ready.",
+    arcInterrupted: "Arc stream interrupted after generation began. Check the provider before retrying. {error}",
+    arcLimit: "The model exhausted its output budget. Raise the Books output limit or bind fewer chapters before retrying.",
+    badArchive: "Choose a valid LumiBooks transfer file from this version.",
+    wrongHistory: "The original messages do not match this chat. Import the chat into Lumiverse first, then choose its matching entry.",
+    exists: "This chat already has all the saved memory types in the file. Existing data was left in place.",
+    transferred: "Imported {count} summaries and {codex} Codex files. Existing memory was left in place.",
+    prefsDone: "Restored profiles, preferences and lessons. Check the connection and RegEx selections on this device.",
+    transferBusy: "Transferring LumiBooks data\u2026",
+    transfer: "Move to another installation",
+    takeAll: "Export all chats",
+    takeChat: "Export this chat",
+    readArchive: "Open transfer file",
+    takePrefs: "Restore settings and lessons",
+    restoreChat: "Restore into this chat",
+    replacePrefs: "Replace this account\u2019s LumiBooks settings, profiles, custom prompts and lesson progress with the file\u2019s contents? Export your current settings first.",
+    fillChat: "Restore missing Books and Codex data into this chat? The original messages must match. Existing collections are skipped.",
+    transferHelp: "Export active summaries, Codex records, settings, prompts and lessons. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
+    oversize: "This section exceeds the host transfer limit. Use the separate Books or Codex export.",
+    source: "Source chat",
+    partial: "Transfer stopped. Some data may already have been saved. Check the shelf and Codex before retrying.",
+    noMemory: "There are no active summaries or Codex files for this chat.",
+    scope: "Memory for this chat and character",
+    inherit: "Use default",
+    both: "Books and Codex",
+    books: "Books only",
+    codex: "Codex only",
+    off: "Off",
+    priority: "Chat overrides character. Character overrides the profile. The main switch and lesson requirements still apply. Other chats update when opened.",
+    chat: "This chat",
+    character: "This character",
+    paused: "A memory feature is off here. Check the chat and character settings under Home \u2192 Actions.",
+    forkGone: "The fork is no longer available.",
+    bindingBusy: "Chat settings kept changing. Try again when other edits have finished.",
+    promote: "File ghost now",
+    promoteConfirm: "Use this draft as a Chapter now, even inside the lag window? It will replace its source messages in the prompt.",
+    unpromotable: "Could not file this ghost. Check for changed or already covered messages and refresh the shelf.",
+    superseded: "Superseded \xB7 retained for recovery, excluded from the prompt",
+    roundTimeout: "Codex timeout per round in seconds (0 for unlimited)",
+    afterMain: "Lorebook (after main)",
+    secrets: "Secrets can match many characters because the text includes who knows each secret. If too many appear, set Secrets to No inject in Codex.",
+    thinking: "Reasoning",
+    output: "Output",
+    replay: "Earlier messages changed. Automatic replay is paused. Review the edits and use Update Codex to reprocess them.",
+    unavailable: "Index status unavailable"
+  },
   codexLorebook: {
     agentBusy: "LumiAgent is editing the Codex\u2026",
     vectorOnly: "Vector only",
@@ -6650,6 +6701,20 @@ var PRESET_CATEGORIES = [...TIER_KINDS, "codex"];
 function promptRoleFor(profile, category) {
   return profile.promptRoles[category] ?? "system";
 }
+var SCOPE_MODES = ["both", "books", "codex", "off"];
+function normalizeScopes(raw) {
+  if (!raw || typeof raw !== "object")
+    return {};
+  return Object.fromEntries(Object.entries(raw).filter(([k, v]) => /^(chat|character):.+$/.test(k) && SCOPE_MODES.includes(v)));
+}
+function memoryScope(settings, chatId, characterId) {
+  const mode = settings.scopes?.["chat:" + chatId] ?? (characterId ? settings.scopes?.["character:" + characterId] : undefined);
+  const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+  return {
+    books: settings.enabled && mode !== "off" && mode !== "codex",
+    codex: settings.enabled && (mode ? mode === "both" || mode === "codex" : !!profile?.codexEnabled)
+  };
+}
 var DEFAULT_SAMPLERS = {
   temperature: null,
   top_p: null,
@@ -6719,6 +6784,7 @@ function makeDefaultProfile(id, name) {
     shortCommentRulesOverride: null,
     memoriaPersonaOverride: null,
     ttftTimeoutSecs: 60,
+    codexRoundTimeoutSecs: 0,
     codexEnabled: true,
     codexManualOnly: false,
     codexLagUnit: "messages",
@@ -6780,6 +6846,7 @@ function normalizeSettings(raw) {
   const customPresets = Array.isArray(v.customPresets) ? v.customPresets.map(normalizeCustomPreset).filter((p) => !!p) : [];
   return {
     version: STORAGE_VERSION,
+    ...v.scopes ? { scopes: normalizeScopes(v.scopes) } : {},
     enabled: typeof v.enabled === "boolean" ? v.enabled : fallback.enabled,
     profiles,
     activeProfileId,
@@ -6796,6 +6863,9 @@ function normalizeSettings(raw) {
   };
 }
 var CACHE_BREAKING_ACTIONS = new Set([
+  "set_scope",
+  "promote_ghost",
+  "migration_import",
   "create_chapter",
   "create_chapter_range",
   "create_all_chapters",
@@ -6959,6 +7029,7 @@ function normalizeProfile(raw) {
     retryCount: clampInt(v.retryCount, 0, 10, base.retryCount),
     shortCommentRulesOverride: typeof v.shortCommentRulesOverride === "string" && v.shortCommentRulesOverride.trim() !== "" ? v.shortCommentRulesOverride : null,
     memoriaPersonaOverride: typeof v.memoriaPersonaOverride === "string" && v.memoriaPersonaOverride.trim() !== "" ? v.memoriaPersonaOverride : null,
+    codexRoundTimeoutSecs: clampInt(v.codexRoundTimeoutSecs, 0, 3600, base.codexRoundTimeoutSecs),
     ttftTimeoutSecs: clampInt(v.ttftTimeoutSecs, 10, 600, base.ttftTimeoutSecs),
     codexEnabled: typeof v.codexEnabled === "boolean" ? v.codexEnabled : base.codexEnabled,
     codexManualOnly: typeof v.codexManualOnly === "boolean" ? v.codexManualOnly : base.codexManualOnly,
@@ -6972,7 +7043,7 @@ function normalizeProfile(raw) {
     codexLoreLimitTokens: clampInt(v.codexLoreLimitTokens, 0, 1e6, base.codexLoreLimitTokens),
     codexStorySoFarCount: clampInt(v.codexStorySoFarCount, 0, 50, base.codexStorySoFarCount),
     codexActivationMode: v.codexActivationMode === "vector_only" ? "vector_only" : normalizeActivationMode(v.codexActivationMode, v.codexForceConstant === true ? "always" : "keywords"),
-    codexInjectionPosition: v.codexInjectionPosition === "depth" || v.codexInjectionPosition === "after_history" ? v.codexInjectionPosition : "lorebook",
+    codexInjectionPosition: v.codexInjectionPosition === "lorebook_after" || v.codexInjectionPosition === "depth" || v.codexInjectionPosition === "after_history" ? v.codexInjectionPosition : "lorebook",
     codexInjectionDepth: clampInt(v.codexInjectionDepth, 0, 1e4, base.codexInjectionDepth),
     codexRelationsTable: typeof v.codexRelationsTable === "boolean" ? v.codexRelationsTable : base.codexRelationsTable,
     codexThorough: typeof v.codexThorough === "boolean" ? v.codexThorough : base.codexThorough,
@@ -7396,6 +7467,14 @@ async function loadSettingsUnlocked(userId) {
   cacheSettings(userId, normalized);
   return normalized;
 }
+async function saveSettings(userId, next) {
+  return withSettingsLock(userId, async () => {
+    const normalized = normalizeSettings(next);
+    await spindle.userStorage.setJson(SETTINGS_PATH, normalized, { indent: 2, userId });
+    cacheSettings(userId, normalized);
+    return normalized;
+  });
+}
 async function patchSettings(userId, patch) {
   return withSettingsLock(userId, async () => {
     const current = await loadSettingsUnlocked(userId);
@@ -7533,8 +7612,12 @@ async function listAllEntries(bookId, userId) {
 }
 async function findBookForChat(chatId, userId) {
   const cached = chatBookCache.get(cacheKey(userId, chatId));
-  if (cached && cached.expiresAt > Date.now())
-    return cached.bookId;
+  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
+    const live = await spindle.world_books.get(cached.bookId, userId);
+    if (live?.metadata?.["lumibooks_chat_id"] === chatId)
+      return cached.bookId;
+    invalidateBookCache(userId, chatId);
+  }
   const chat = await spindle.chats.get(chatId, userId).catch(() => null);
   const fromMeta = chat?.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
   const claimed = fromMeta && typeof fromMeta["lumibooks_book_id"] === "string" ? fromMeta["lumibooks_book_id"] : null;
@@ -7658,26 +7741,37 @@ function withChatMetaLock(userId, chatId, fn) {
   });
   return tail;
 }
-function bindBookToChat(chatId, bookId, userId) {
+function editChatMetadata(chatId, userId, missing, edit) {
   return withChatMetaLock(userId, chatId, async () => {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (!chat)
-      throw new Error(t("backend.worldBook.bindBookToChat.theChatIsNoLongerAvailableIts"));
-    const metadata = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : {};
-    const existing = Array.isArray(metadata["chat_world_book_ids"]) ? metadata["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-    const alreadyBound = existing.includes(bookId);
-    const alreadyClaimed = metadata["lumibooks_book_id"] === bookId;
-    if (alreadyBound && alreadyClaimed)
-      return;
-    const nextChatBookIds = alreadyBound ? existing : [...existing, bookId];
-    await spindle.chats.update(chatId, {
-      metadata: {
-        ...metadata,
-        chat_world_book_ids: nextChatBookIds,
-        lumibooks_book_id: bookId
+    for (let attempt = 0;attempt < 5; attempt++) {
+      const chat = await spindle.chats.get(chatId, userId);
+      if (!chat)
+        throw new Error(missing);
+      const expected = chat.metadata ?? {};
+      const metadata = { ...expected };
+      edit(metadata);
+      if (JSON.stringify(expected) === JSON.stringify(metadata))
+        return;
+      if (typeof spindle.chats.compareAndSetMetadata !== "function") {
+        await spindle.chats.update(chatId, { metadata }, userId);
+        return;
       }
-    }, userId);
+      if (await spindle.chats.compareAndSetMetadata(chatId, { expected_metadata: expected, metadata }, userId))
+        return;
+    }
+    throw new Error(t("updates.bindingBusy"));
   });
+}
+function bindManaged(chatId, bookId, userId, claim, missing) {
+  return editChatMetadata(chatId, userId, missing, (md) => {
+    const ids = Array.isArray(md.chat_world_book_ids) ? md.chat_world_book_ids : [];
+    if (!ids.includes(bookId))
+      md.chat_world_book_ids = [...ids, bookId];
+    md[claim] = bookId;
+  });
+}
+function bindBookToChat(chatId, bookId, userId) {
+  return bindManaged(chatId, bookId, userId, "lumibooks_book_id", t("backend.worldBook.bindBookToChat.theChatIsNoLongerAvailableIts"));
 }
 async function getChatAttachedBookIds(chatId, userId) {
   const chat = await spindle.chats.get(chatId, userId).catch(() => null);
@@ -7915,8 +8009,12 @@ function codexBookChatTag(book) {
 }
 async function findCodexBookForChat(chatId, userId) {
   const cached = codexBookCache.get(cacheKey(userId, chatId));
-  if (cached && cached.expiresAt > Date.now())
-    return cached.bookId;
+  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
+    const live = await spindle.world_books.get(cached.bookId, userId);
+    if (live?.metadata?.["lumibooks_codex_chat_id"] === chatId)
+      return cached.bookId;
+    invalidateBookCache(userId, chatId);
+  }
   const chat = await spindle.chats.get(chatId, userId).catch(() => null);
   const md = chat?.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
   const claimed = md && typeof md[CODEX_BOOK_CLAIM_KEY] === "string" ? md[CODEX_BOOK_CLAIM_KEY] : null;
@@ -7936,27 +8034,11 @@ async function findCodexBookForChat(chatId, userId) {
   }
   return null;
 }
-function bindCodexBookToChat(chatId, bookId, userId) {
-  return withChatMetaLock(userId, chatId, async () => {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (!chat)
-      throw new Error(t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"));
-    const metadata = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : {};
-    const md = metadata;
-    const existing = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-    const alreadyBound = existing.includes(bookId);
-    const alreadyClaimed = md[CODEX_BOOK_CLAIM_KEY] === bookId;
-    await syncManagedBookName(chatId, bookId, await managedBookName(chatId, chat.name, userId, true), userId).catch((err) => warn(`Codex book name sync failed: ${describeError(err)}`));
-    if (alreadyBound && alreadyClaimed)
-      return;
-    await spindle.chats.update(chatId, {
-      metadata: {
-        ...md,
-        chat_world_book_ids: alreadyBound ? existing : [...existing, bookId],
-        [CODEX_BOOK_CLAIM_KEY]: bookId
-      }
-    }, userId);
-  });
+async function bindCodexBookToChat(chatId, bookId, userId) {
+  await bindManaged(chatId, bookId, userId, CODEX_BOOK_CLAIM_KEY, t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"));
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  if (chat)
+    await syncManagedBookName(chatId, bookId, await managedBookName(chatId, chat.name, userId, true), userId).catch((err) => warn("Codex book name sync failed " + describeError(err)));
 }
 async function ensureCodexBookForChat(chatId, userId) {
   const key = cacheKey(userId, chatId);
@@ -7994,11 +8076,7 @@ async function doEnsureCodexBookForChat(chatId, userId) {
   return book;
 }
 function unbindBookFromChat(chatId, bookId, userId) {
-  return withChatMetaLock(userId, chatId, async () => {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (!chat)
-      return;
-    const md = chat.metadata && typeof chat.metadata === "object" ? { ...chat.metadata } : {};
+  return editChatMetadata(chatId, userId, t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"), (md) => {
     const existing = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
     const filtered = existing.filter((id) => id !== bookId);
     const claimHeld = md[CODEX_BOOK_CLAIM_KEY] === bookId;
@@ -8007,7 +8085,6 @@ function unbindBookFromChat(chatId, bookId, userId) {
     md["chat_world_book_ids"] = filtered;
     if (claimHeld)
       delete md[CODEX_BOOK_CLAIM_KEY];
-    await spindle.chats.update(chatId, { metadata: md }, userId);
   });
 }
 async function reassertCodexBinding(chatId, userId) {
@@ -8322,6 +8399,10 @@ async function setHidden(chatId, ids, hidden) {
     const slice = ids.slice(i, i + CHUNK);
     try {
       await spindle.chat.setMessagesHidden(chatId, slice, hidden);
+      const last = slice.at(-1);
+      if (typeof spindle.chat.isMessageHidden === "function" && await spindle.chat.isMessageHidden(chatId, last) !== hidden) {
+        await spindle.chat.setMessageHidden(chatId, last, hidden);
+      }
     } catch {
       for (const id of slice) {
         try {
@@ -9690,8 +9771,12 @@ async function setCodexOrphaned(chatId, userId, orphaned) {
   else if (!orphaned && exists)
     await spindle.userStorage.delete(path, userId);
 }
-async function listCodexChatIds(userId, includeOrphaned = false) {
-  const paths = await spindle.userStorage.list(CODEX_DIR, userId).catch(() => []);
+async function listCodexChatIds(userId, includeOrphaned = false, strict = false) {
+  const paths = await spindle.userStorage.list(CODEX_DIR, userId).catch((err) => {
+    if (strict)
+      throw err;
+    return [];
+  });
   const ids = new Set;
   const orphaned = new Set;
   for (const raw of paths) {
@@ -10357,6 +10442,9 @@ var cachedScripts = new Map;
 var SEARCH_TTL_MS = 60000;
 var SEARCH_PAGE_LIMIT = 200;
 var searchIndexes = new Map;
+function scriptOption({ id, name, folder }) {
+  return { id, name: folder?.trim() ? [folder.trim(), name].join(" / ") : name };
+}
 async function listRegexScriptsPage(userId, requestedOffset, query = "", onProgress, refresh = false) {
   const offset = Number.isSafeInteger(requestedOffset) && requestedOffset >= 0 ? Math.floor(requestedOffset / PAGE_LIMIT2) * PAGE_LIMIT2 : 0;
   const needle = typeof query === "string" ? query.trim().toLowerCase() : "";
@@ -10368,7 +10456,7 @@ async function listRegexScriptsPage(userId, requestedOffset, query = "", onProgr
     return { scripts: matches.slice(offset, offset + PAGE_LIMIT2), total: matches.length, offset, limit: PAGE_LIMIT2 };
   }
   const page = await spindle.regex_scripts.list({ userId, limit: PAGE_LIMIT2, offset });
-  return { scripts: page.data.map(({ id, name }) => ({ id, name })), total: page.total, offset, limit: PAGE_LIMIT2 };
+  return { scripts: page.data.map(scriptOption), total: page.total, offset, limit: PAGE_LIMIT2 };
 }
 async function searchIndex(userId, onProgress) {
   let index = searchIndexes.get(userId);
@@ -10386,7 +10474,7 @@ async function searchIndex(userId, onProgress) {
           const page = await spindle.regex_scripts.list({ userId, limit: SEARCH_PAGE_LIMIT, offset });
           if (current.invalidated)
             throw new Error(t("backend.regex.searchChanged"));
-          current.rows.push(...page.data.map(({ id, name }) => ({ id, name })));
+          current.rows.push(...page.data.map(scriptOption));
           offset += page.data.length;
           current.progress = { scanned: offset, total: page.total };
           for (const listener of current.listeners) {
@@ -10437,6 +10525,17 @@ function invalidateRegexCache(userId) {
       index.invalidated = true;
     searchIndexes.delete(userId);
   }
+}
+async function missingScriptIds(userId, selected) {
+  const ids = [...new Set(selected)];
+  const missing = new Set;
+  for (let i = 0;i < ids.length; i += 8) {
+    await Promise.all(ids.slice(i, i + 8).map(async (id) => {
+      if (await getScript(userId, id) === null)
+        missing.add(id);
+    }));
+  }
+  return missing;
 }
 async function getScript(userId, id) {
   const key = JSON.stringify([userId, id]);
@@ -11033,6 +11132,8 @@ async function consumeGenerationStream(makeStream, options) {
   if (options.externalSignal.aborted)
     throw new AbortedSummarizerError;
   const controller = new AbortController;
+  let idleTimer;
+  let idleFired = false;
   let firstTokenSeen = false;
   let ttftFired = false;
   let deadlineFired = false;
@@ -11062,6 +11163,8 @@ async function consumeGenerationStream(makeStream, options) {
   const assertRunning = () => {
     if (externalAborted)
       throw new AbortedSummarizerError;
+    if (idleFired)
+      throw new FatalSummarizerError(t("updates.stall"));
     if (ttftFired && options.firstTokenTimeoutMs !== null) {
       throw new Error(t("backend.summarizer.assertRunning.noTokenWithinSTheProviderMay", { firstTokenTimeoutMs1000: Math.round(options.firstTokenTimeoutMs / 1000) }));
     }
@@ -11070,9 +11173,16 @@ async function consumeGenerationStream(makeStream, options) {
     }
   };
   try {
-    for await (const chunk of makeStream(controller.signal)) {
+    for await (const chunk of interruptible(makeStream(controller.signal), controller.signal)) {
       assertRunning();
       if (chunk.type === "token" || chunk.type === "reasoning") {
+        if (options.idleTimeoutMs && chunk.token) {
+          clearTimeout(idleTimer);
+          idleTimer = setTimeout(() => {
+            idleFired = true;
+            controller.abort();
+          }, options.idleTimeoutMs);
+        }
         if (!firstTokenSeen) {
           firstTokenSeen = true;
           if (ttftTimer)
@@ -11118,7 +11228,28 @@ async function consumeGenerationStream(makeStream, options) {
       clearTimeout(ttftTimer);
     if (deadlineTimer)
       clearTimeout(deadlineTimer);
+    clearTimeout(idleTimer);
     options.externalSignal.removeEventListener("abort", onExternalAbort);
+  }
+}
+async function* interruptible(source, signal) {
+  let stop;
+  try {
+    while (!signal.aborted) {
+      const next = await new Promise((resolve, reject) => {
+        stop = () => resolve({ done: true, value: undefined });
+        signal.addEventListener("abort", stop, { once: true });
+        source.next().then(resolve, reject);
+      });
+      signal.removeEventListener("abort", stop);
+      if (next.done)
+        break;
+      yield next.value;
+    }
+  } finally {
+    if (stop)
+      signal.removeEventListener("abort", stop);
+    source.return().catch(() => {});
   }
 }
 async function runStreamingGeneration(conn, messages, profile, userId, options) {
@@ -11127,6 +11258,7 @@ async function runStreamingGeneration(conn, messages, profile, userId, options) 
     onProgress: options.onProgress,
     onDelta: options.onDelta,
     firstTokenTimeoutMs: Math.max(1, profile.ttftTimeoutSecs) * 1000,
+    idleTimeoutMs: Math.max(60, profile.ttftTimeoutSecs) * 1000,
     overallDeadlineMs: null,
     salvagePartial: true
   });
@@ -11514,12 +11646,37 @@ ${c.raw.content}`).join(`
     maxOutputTokens: profile.samplers.max_tokens ?? SAMPLER_DEFAULTS.max_tokens,
     temperature: profile.samplers.temperature ?? SAMPLER_DEFAULTS.temperature
   } });
-  const result = await runStreamingGeneration(conn, llmMessages, profile, userId, streamOptions);
+  let started = false;
+  const result = await runStreamingGeneration(conn, llmMessages, profile, userId, {
+    ...streamOptions,
+    onDelta(kind, text) {
+      if (text)
+        started = true;
+      streamOptions.onDelta?.(kind, text);
+    }
+  }).catch((err) => {
+    if (!started || err instanceof AbortedSummarizerError || err instanceof FatalSummarizerError)
+      throw err;
+    throw new FatalSummarizerError(t("updates.arcInterrupted", { error: describeError(err) }));
+  });
+  if ((result.finishReason === "length" || result.finishReason === "max_tokens") && !result.content.trim()) {
+    throw new FatalSummarizerError(t("updates.arcLimit"));
+  }
   const rawText = (result.content || "").trim();
   if (!rawText)
-    throw new Error(t("backend.summarizer.summarizeArc.emptyModelOutput"));
+    throw new FatalSummarizerError(t("backend.summarizer.summarizeArc.emptyModelOutput"));
   const processed = await applySelectedRegex(rawText, profile.regexIncomingScriptIds, userId);
-  const parsed = parseSummaryReply("arc", processed, result, profile);
+  const parsed = (() => {
+    try {
+      return parseSummaryReply("arc", processed, result, profile);
+    } catch (err) {
+      if (result.finishReason === "length" || result.finishReason === "max_tokens")
+        throw new FatalSummarizerError(t("updates.arcLimit"));
+      if (result.finishReason === null)
+        throw new FatalSummarizerError(t("updates.arcInterrupted", { error: describeError(err) }));
+      throw err;
+    }
+  })();
   if (!parsed.content.trim())
     throw new Error(t("backend.summarizer.summarizeArc.theArcSummaryCameBackEmpty"));
   return {
@@ -12566,6 +12723,7 @@ function readEntryMeta(entry) {
     chatId: v.chatId,
     record: v.record,
     file,
+    ...v.retired === true ? { retired: true } : {},
     applied: v.applied,
     overrides: v.overrides,
     ...typeof v.updates === "number" ? { updates: v.updates } : {},
@@ -12644,6 +12802,7 @@ function syncCodexEntries(chatId, userId, relationsTableFallback = true) {
 function codexSettingsStamp(settings) {
   const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
   return JSON.stringify([
+    "retire-stale-v2",
     settings.cacheFriendly,
     profile?.codexActivationMode,
     profile?.codexInjectionPosition,
@@ -12776,10 +12935,13 @@ async function doSync(chatId, userId, relationsTableFallback) {
       const constrained = mergeLorebookEdits(e.raw, {
         ...e.meta.applied,
         ...codexEntryPlacement(profile, e.raw.constant)
-      }, e.meta, { disabled: disabledFor(e.meta.file), vectorOnly: profile.codexActivationMode === "vector_only" });
+      }, e.meta, { disabled: true, vectorOnly: profile.codexActivationMode === "vector_only" });
+      if (e.meta.retired && e.raw.disabled && Object.entries(constrained.fields).every(([key, value]) => JSON.stringify(e.raw[key]) === JSON.stringify(value)) && JSON.stringify(e.meta.overrides) === JSON.stringify(constrained.state.overrides))
+        continue;
+      wrote = true;
       await spindle.world_books.entries.update(e.raw.id, {
         ...constrained.fields,
-        extensions: { ...e.raw.extensions, [CODEX_ENTRY_EXTENSION_KEY]: { ...e.meta, ...constrained.state } }
+        extensions: { ...e.raw.extensions, [CODEX_ENTRY_EXTENSION_KEY]: { ...e.meta, ...constrained.state, retired: true } }
       }, userId);
       continue;
     }
@@ -12839,6 +13001,8 @@ async function readCodexLorebookEdits(chatId, userId) {
     return "";
   const edits = [];
   for (const { raw, meta } of await listSyncedEntries(bookId, chatId, userId)) {
+    if (meta.retired)
+      continue;
     const manual = typeof meta.overrides?.content === "string" || meta.applied?.content !== undefined && raw.content !== meta.applied.content;
     if (manual)
       edits.push(`[${meta.record}]
@@ -12871,7 +13035,7 @@ function codexActivationCuts(entries, messages, scanDepth, profile) {
 function codexEntryPlacement(profile, constant) {
   return {
     ...profile.codexActivationMode === "vector_only" ? { constant: false, vectorized: true } : activationFlags(profile.codexActivationMode, constant),
-    position: profile.codexInjectionPosition === "lorebook" ? 0 : 4,
+    position: profile.codexInjectionPosition === "lorebook" ? 0 : profile.codexInjectionPosition === "lorebook_after" ? 1 : 4,
     depth: profile.codexInjectionPosition === "depth" ? profile.codexInjectionDepth : 0,
     role: "assistant"
   };
@@ -12981,6 +13145,26 @@ function countBindingBacklog(entries, tier, rule) {
     remaining = remaining.filter((e) => !used.has(e.raw.id));
     count++;
   }
+}
+
+// src/backend/scope.ts
+async function chatScope(userId, chatId, settings) {
+  const scopes = settings.scopes;
+  const lookup = scopes && !scopes["chat:" + chatId] && Object.keys(scopes).some((k) => k.startsWith("character:"));
+  const characterId = lookup ? (await spindle.chats.get(chatId, userId))?.character_id : null;
+  return memoryScope(settings, chatId, characterId);
+}
+async function syncScopeVisibility(userId, chatId) {
+  await withCommitMutex(userId, chatId, async () => {
+    const settings = await loadSettings(userId);
+    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+    const scope = await chatScope(userId, chatId, settings);
+    const coverage = await buildCoverage(chatId, userId);
+    if (!coverage.coveredBy.size)
+      return;
+    const messages = await spindle.chat.getMessages(chatId);
+    await syncHiddenForCoveredMessages(chatId, messages, coverage, userId, scope.books && !!profile?.hideCoveredMessages);
+  });
 }
 
 // src/backend/lessons.ts
@@ -13104,6 +13288,9 @@ async function mutateLessons(userId, fn, delivery) {
     cache.set(userId, next);
     return next;
   });
+}
+function restoreLessons(userId, raw) {
+  return mutateLessons(userId, () => normalizeLessons(raw));
 }
 function patchLessonCourse(userId, course, patch, deliveryId) {
   return mutateLessons(userId, (cur) => {
@@ -13847,6 +14034,7 @@ ${result.content}`;
           chapters: []
         }, userId, true);
       } catch (err) {
+        cb?.onToast(userId, "warn", t("updates.visibility"));
         warn(`setMessagesHidden failed: ${describeError(err)}`);
       }
     }
@@ -14438,10 +14626,12 @@ function ghostSourcesChanged(ghost, messages) {
     return !message || isExcluded(message) || haveSigs && messageSource(message) !== sigs[i];
   });
 }
-async function promoteGhostChapters(chatId, profile, userId, automation = false) {
+async function promoteGhostChapters(chatId, profile, userId, automation = false, onlyEntryId) {
+  if (onlyEntryId !== undefined)
+    await requireForkShelf(chatId, userId);
   return withCommitMutex(userId, chatId, async () => {
     const entries = await listLmbEntries(chatId, userId, true);
-    const ghosts = entries.filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+    const ghosts = entries.filter((e) => (onlyEntryId === undefined || e.raw.id === onlyEntryId) && e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
     if (ghosts.length === 0)
       return 0;
     const messages = await spindle.chat.getMessages(chatId);
@@ -14456,6 +14646,8 @@ async function promoteGhostChapters(chatId, profile, userId, automation = false)
         continue;
       const stale = ghostSourcesChanged(g, byId);
       if (stale || g.meta.msgIds.some((id) => realCoverage.coveredBy.has(id))) {
+        if (onlyEntryId !== undefined)
+          return 0;
         try {
           await deleteEntry(g.raw.id, userId);
           recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "removed", reason: stale ? "stale" : "coverage_changed" });
@@ -14472,7 +14664,7 @@ async function promoteGhostChapters(chatId, profile, userId, automation = false)
         const p = posById.get(id);
         return typeof p === "number" && p < pastLagBoundary;
       });
-      if (!pastLag)
+      if (!pastLag && (onlyEntryId === undefined || !g.meta.msgIds.every((id) => posById.has(id))))
         continue;
       try {
         await promoteGhostEntry(g, userId);
@@ -14686,7 +14878,7 @@ function resumeSummaryBinding(chatId, userId) {
     return running;
   const run = (async () => {
     const settings = await loadSettings(userId);
-    if (!settings.enabled)
+    if (!(await chatScope(userId, chatId, settings)).books)
       return;
     const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId);
     if (!rawProfile)
@@ -14960,27 +15152,13 @@ async function adoptForkCodex(forkChatId, branchedFrom, userId) {
   }
 }
 async function markShelfAdopted(forkChatId, userId) {
-  await withChatMetaLock(userId, forkChatId, async () => {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat)
-      return;
-    const md = chat.metadata && typeof chat.metadata === "object" ? { ...chat.metadata } : {};
-    if (md[FORK_ADOPTED_FLAG] === forkChatId)
-      return;
+  await editChatMetadata(forkChatId, userId, t("updates.forkGone"), (md) => {
     md[FORK_ADOPTED_FLAG] = forkChatId;
-    await spindle.chats.update(forkChatId, { metadata: md }, userId);
   });
 }
 async function markCodexAdopted(forkChatId, userId) {
-  await withChatMetaLock(userId, forkChatId, async () => {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat)
-      throw new Error(t("backend.fork.markCodexAdopted.forkChatVanishedWhileRecordingCodexAdoption"));
-    const md = chat.metadata && typeof chat.metadata === "object" ? { ...chat.metadata } : {};
-    if (md[CODEX_ADOPTED_FLAG] === forkChatId)
-      return;
+  await editChatMetadata(forkChatId, userId, t("backend.fork.markCodexAdopted.forkChatVanishedWhileRecordingCodexAdoption"), (md) => {
     md[CODEX_ADOPTED_FLAG] = forkChatId;
-    await spindle.chats.update(forkChatId, { metadata: md }, userId);
   });
 }
 async function findAncestorBook(startChatId, userId) {
@@ -15129,11 +15307,7 @@ async function cloneShelfForFork(forkChatId, forkChatName, parentChatId, userId)
   info(`adopted fork ${forkChatId.slice(0, 8)} from ${parentChatId.slice(0, 8)} (${cloned} entries cloned)`);
 }
 async function rebindForkShelf(forkChatId, newBookId, userId) {
-  await withChatMetaLock(userId, forkChatId, async () => {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat)
-      return;
-    const metadata = chat.metadata && typeof chat.metadata === "object" ? { ...chat.metadata } : {};
+  await editChatMetadata(forkChatId, userId, t("updates.forkGone"), (metadata) => {
     const inheritedBookId = typeof metadata["lumibooks_book_id"] === "string" ? metadata["lumibooks_book_id"] : null;
     const existing = Array.isArray(metadata["chat_world_book_ids"]) ? metadata["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
     const nextBookIds = existing.filter((id) => id !== inheritedBookId && id !== newBookId);
@@ -15141,7 +15315,6 @@ async function rebindForkShelf(forkChatId, newBookId, userId) {
     metadata["chat_world_book_ids"] = nextBookIds;
     metadata["lumibooks_book_id"] = newBookId;
     metadata[FORK_ADOPTED_FLAG] = forkChatId;
-    await spindle.chats.update(forkChatId, { metadata }, userId);
   });
 }
 
@@ -15689,7 +15862,7 @@ async function runQuietRound(conn, messages, profile, userId, tools, externalSig
     onProgress,
     onDelta,
     firstTokenTimeoutMs: null,
-    overallDeadlineMs: null,
+    overallDeadlineMs: profile.codexRoundTimeoutSecs > 0 ? profile.codexRoundTimeoutSecs * 1000 : null,
     salvagePartial: false,
     progressBase
   });
@@ -16764,12 +16937,43 @@ async function storySoFarText(chatId, userId, profile, chunkFirstIdx, posById) {
 
 `);
 }
+function needsReplayReview(plan, profile) {
+  if (!plan.rewound || !plan.cursor.reconcileUntilMsgId)
+    return false;
+  const end = plan.messages.findIndex((m) => m.id === plan.cursor.reconcileUntilMsgId);
+  const replay = plan.messages.slice(plan.startPos, end + 1).filter(nonEmpty);
+  return replay.length > takeWindow(replay, profile.codexWindowUnit, profile.codexWindowValue, profile.codexTokenBreakpoint).length;
+}
+function editedHistory(cursor, messages) {
+  if (cursor.pendingReconcile || !cursor.lastMsgId || !cursor.consumedSigs.length)
+    return null;
+  const end = messages.findIndex((m) => m.id === cursor.lastMsgId);
+  const start = end + 1 - cursor.consumedSigs.length;
+  if (start < 0)
+    return null;
+  const sigs = messages.slice(start, end + 1).map((m) => ({ id: m.id, sig: msgSig(m.role, m.content || ""), excluded: isExcluded(m) }));
+  if (sigs.some((s, i) => s.id !== cursor.consumedSigs[i].id))
+    return null;
+  if (!sigs.some((s, i) => s.sig !== cursor.consumedSigs[i].sig))
+    return null;
+  return { sigs, version: msgSig(cursor.lastMsgId, JSON.stringify(sigs)) };
+}
+async function acceptHistoryEdits(chatId, userId, version) {
+  await withCursorLock(chatId, userId, async () => {
+    const cursor = await loadCursor(chatId, userId);
+    const edit = editedHistory(cursor, await spindle.chat.getMessages(chatId));
+    if (!edit || edit.version !== version)
+      throw new Error(t("updates.changedAgain"));
+    await snapshotCodexForUndo(chatId, userId, "accept history edits", true);
+    await saveCursor(chatId, { ...cursor, consumedSigs: edit.sigs }, userId);
+  });
+}
 async function getCodexStatus(chatId, userId, profile) {
   const exists = await codexPresence(chatId, userId) === "present";
   if (!profile.codexEnabled && !exists)
     return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0 };
   try {
-    const plan = await planRun(chatId, userId, profile.codexLagUnit, profile.codexLagValue);
+    const plan = await planRun(chatId, userId, profile.codexLagUnit, 0);
     let backlogPasses = 0;
     let rest = plan.compressible;
     while (rest.length > 0 && backlogPasses < 99) {
@@ -16779,10 +16983,12 @@ async function getCodexStatus(chatId, userId, profile) {
       rest = rest.slice(w.length);
       backlogPasses++;
     }
-    return { exists, backlog: plan.compressible.length, lastRunAt: plan.cursor.lastRunAt, backlogPasses };
+    const replayPaused = needsReplayReview(plan, profile);
+    const editVersion = replayPaused ? editedHistory(await loadCursor(chatId, userId), plan.messages)?.version : undefined;
+    return { exists, replayPaused, editVersion, backlog: plan.compressible.length, lastRunAt: plan.cursor.lastRunAt, backlogPasses };
   } catch (err) {
     warn(`codex status failed: ${describeError(err)}`);
-    return { exists, backlog: 0, lastRunAt: null, backlogPasses: 0 };
+    return { exists, unavailable: true, backlog: 0, lastRunAt: null, backlogPasses: 0 };
   }
 }
 function previewTail(messages, profile) {
@@ -17035,13 +17241,15 @@ async function drain(chatId, userId, profile, lagValue, requireWindow, automatio
         break;
       if (requireWindow && !windowReached(plan.compressible, profile))
         break;
-      if (plan.rewound) {
-        prevStartPos = plan.startPos - 1;
-      } else if (plan.startPos <= prevStartPos) {
+      if (automation && needsReplayReview(plan, profile))
+        break;
+      if (plan.startPos <= prevStartPos) {
         warn(`codex drain stalled at message ${plan.startPos + 1} for ${chatId.slice(0, 8)} after ${runs} pass${runs === 1 ? "" : "es"}, stopping`);
         break;
       }
       prevStartPos = plan.startPos;
+      if (automation && runs === 0)
+        await snapshotCodexForUndo(chatId, userId, t("backend.codex.index.maybeRunCodex.automaticUpdate"));
       const chunk = takeWindow(plan.compressible, profile.codexWindowUnit, profile.codexWindowValue, profile.codexTokenBreakpoint);
       await runChunk(chatId, userId, profile, plan, chunk, automation, controller.signal, progress);
       runs++;
@@ -17055,7 +17263,6 @@ async function drainCodexForCacheWindow(chatId, userId, profile) {
   const key = `${userId}::${chatId}`;
   heldSyncs.add(key);
   try {
-    await snapshotCodexForUndo(chatId, userId, t("backend.codex.index.maybeRunCodex.automaticUpdate"));
     await drain(chatId, userId, profile, profile.codexLagValue, false, true);
   } finally {
     heldSyncs.delete(key);
@@ -17077,7 +17284,6 @@ async function maybeRunCodex(chatId, profile, settings, userId) {
   if (profile.codexManualOnly)
     return;
   try {
-    await snapshotCodexForUndo(chatId, userId, t("backend.codex.index.maybeRunCodex.automaticUpdate"));
     await drain(chatId, userId, profile, profile.codexLagValue, true, true);
   } catch (err) {
     if (err instanceof AbortedSummarizerError) {
@@ -17276,7 +17482,7 @@ async function catchupCodex(chatId, profile, settings, userId, mode) {
           break;
         if (CODEX_FILE_KEYS.every((k) => plan.cursor.fileStates[k] === "frozen"))
           break;
-        if (!plan.rewound && plan.startPos <= prevStart) {
+        if (plan.startPos <= prevStart) {
           warn(`codex fast catch-up stalled at message ${plan.startPos + 1} for ${chatId.slice(0, 8)}, stopping`);
           break;
         }
@@ -18393,11 +18599,19 @@ async function repairCodexReferences(chatId, userId, fallbackMode) {
   return changed;
 }
 async function saveCodexEdit(chatId, userId, file, value, relationsTable) {
+  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable });
   if (file !== "characters" && file !== "locations" && file !== "things") {
+    if (!problems.length) {
+      const after = { ...bundle, [file]: value };
+      const surviving = new Set(renderCodexRecords(after, { includeRelations: true }).map((r) => r.record));
+      if (renderCodexRecords(bundle, { includeRelations: true }).some((r) => r.file === file && !surviving.has(r.record))) {
+        await saveChangedFiles(chatId, userId, bundle, after, [file], "delete record");
+        return [file];
+      }
+    }
     await saveCodexFile(chatId, file, value, userId);
     return [file];
   }
-  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable });
   const kept = new Set(value.entities.map((entity) => entity.id));
   const removed = new Set(bundle[file].entities.filter((entity) => !kept.has(entity.id)).map((entity) => entity.id));
   if (!removed.size) {
@@ -18417,33 +18631,34 @@ async function saveCodexEdit(chatId, userId, file, value, relationsTable) {
 var DOCS_SURFACE = "lumibooks_docs";
 var DOCS_HINT = 'LumiBooks guide: list_external({surface_id:"lumibooks_docs"}), then read_external({surface_id:"lumibooks_docs",item_id:<topic>}). Fetch the relevant topic before advising or editing. Codex records: lumi_books.codex; inspect the target chat first; edited lorebook fields stay authoritative.';
 var AGENT_DOCS = [
-  { id: "overview", label: "Setup, navigation, lessons and scope", text: `LumiBooks preserves long chats with chronological summaries (Books) and structured story facts (Codex). Each chat has managed lorebooks; settings/profiles and lesson progress are per user. Enable the extension, open a chat, choose a writing connection in Tuning > Connection, then configure Books/Codex. Summaries and Codex updates make additional model calls and consume tokens.
+  { id: "overview", label: "Setup, navigation, lessons and scope", text: `LumiBooks preserves long chats with chronological summaries (Books) and structured story facts (Codex). Each chat has managed lorebooks; settings/profiles and lesson progress are per user. Home > Actions lets you select Books, Codex, both or off per chat or character. Chat overrides character, then profile. Global off and lesson gates still apply. Enable the extension, open a chat, choose a writing connection in Tuning > Connection, then configure Books/Codex. Summaries and Codex updates make additional model calls and consume tokens.
 Home: coverage/spine and token breakdown, last actual prompt or Simulate next prompt, readiness, manual filing, pending previews, failures, live output Watch/Hide and Abort. Click spine entries to inspect the shelf. Books: Shelf, manual compression, continuity/transfers and maintenance. Codex: records, relationship views and Manage. Tuning: profiles, Connection, Settings (Books/Codex), Prompts. About/Academy: guides, diagnostics and Memoria's interactive Books/Codex lessons, quizzes, replay/section reset and diploma. Lessons use practice data; the offered skip opens the gated feature but leaves a reminder. Codex runs remain gated until its course is completed or skipped.
 Guide topics are read-only and need no focused character/chat. Only Codex lorebook records are editable via this bridge; other actions below are UI workflows, not LumiAgent tools. Read agent for exact external calls. Never edit coverage IDs, managed metadata or storage paths to simulate a UI action.` },
   { id: "summaries", label: "Automatic/manual filing, tiers and previews", text: `Books compresses oldest eligible raw history into Chapter; Chapters into Arc; then Volume, Series, Saga, Library, Universe. Higher tiers supersede their source summaries. Lag protects the newest messages/tokens; Window is one filing batch of older eligible content. Both readiness conditions must hold. Summary targets are a percentage of input or fixed output tokens, not guaranteed exact model output.
 Home File chapter files one eligible window; File all drains ready chapters; Bind arc/Bind all consolidate ready Chapters. Books manual picker selects source messages and Compress; arc/volume/higher pickers bind selected active lower-tier entries or ready batches. Automatic Books, Chapter, Arc and higher-tier switches/cadences are in Tuning > Settings > Books. Arcs trigger by chapter count, tokens or manual; higher tiers use entries/tokens, batch, lag and target. Excluded messages are skipped; source gaps/changes are validated at save.
 With memory previews enabled, generated summaries wait on Home: edit title/content then Save, or Discard. Until saved they do not replace history. Retry on a failure retries its original work; inspect whether generation or saving failed. Abort cancels current work; Watch shows output/thinking, not proof it was saved.
-Extra Codex context can prepare staged/ghost Chapters ahead of normal lag. They feed Codex but do not yet cover/hide history; promotion waits for eligibility. Stale ghosts are rebuilt/dropped. Turning that mode off cleans up staging. Manual compression is still allowed with staging off.` },
+Extra Codex context can prepare staged/ghost Chapters ahead of normal lag. They feed Codex but do not yet cover/hide history; automatic promotion waits for eligibility. File ghost now promotes just that draft early after checking its sources. Stale ghosts are rebuilt/dropped. Turning that mode off cleans up staging. Manual compression is still allowed with staging off.` },
   { id: "shelf", label: "Injection, edit, regenerate, release and repair", text: `Saved active summaries replace their covered raw messages at their history position in the assembled prompt. Original messages are retained. Higher tiers replace lower tiers; superseded entries remain on the shelf. Root memories precede this chat's own history. The managed summary world-book entries are host-disabled intentionally: LumiBooks injects them itself; enabling them manually can duplicate content.
 Shelf: inspect tier, source range, title/comment, prose and token counts; edit title/content, regenerate from sources, delete, or Release. Release detaches an entry from LumiBooks and preserves it as an ordinary lorebook entry; it no longer counts as managed coverage. Deleting/releasing adjusts parent/source links and unhides newly uncovered messages. A ghost must be shelved before release. Do not delete lower tiers merely because they are superseded; they support hierarchy/recovery.
 Hide covered messages controls native context visibility; summary recall decides which filed memories enter the prompt. Turning recall to keyword/vector does not unfile or unhide source history, so a non-recalled summary can leave those facts absent. Exclude/include messages through the Books picker for material that should not be summarized.
 Maintenance: Re-hide covered reapplies exclusion flags; Resync visibility releases messages no longer covered. Wipe Books removes the managed shelf and restores uncovered history. Rebuild Books wipes then re-summarizes, costing model calls. Preserve an export before replacement operations. Disable LumiBooks through its own switch for normal visibility cleanup.` },
   { id: "transfer", label: "Summary import/export, continuity and forks", text: `Books > summary export/import: export active summaries with source-message fingerprints as lorebook JSON; import into the intended chat. Matching raw history can restore coverage. On mismatch, Attempt matching or Let me specify; manual coverage asks how many messages from the start are covered (1-based count; 0 means inherited context only). Inspect source history and exported summary scope before choosing; a wrong endpoint hides unrelated messages. Hide collapses the progress panel, not the operation; reopen it to resolve prompts. Cancel import stops an unresolved import. Import does not invent missing raw history.
+Books > Advanced > Move to another installation exports settings, lessons, active summaries and Codex data for one or all chats. Import chats in Lumiverse first. Restore preferences separately, then select the matching source in each destination chat. Exact message content is required. Existing collections are skipped. Check connections and RegEx selections on the new device.
 Continuity: Rebase seeds an empty target shelf from another chat's active memories as inherited roots. Rebuild from replaces existing target memories with that source. Detach root removes inherited memories, not local summaries. These are copies, not continuously linked books; source changes do not update the target automatically.
 Native chat forks remap copied message identities and adopt compatible summary/Codex state; avoid editing managed IDs to force compatibility. Check coverage after changed/deleted/swiped history or importing unrelated chats. Codex uses separate Adopt/backup/restore controls (codex_manage), not summary import.
 Exports and diagnostics may contain story text. Summaries are lossy; exporting them is not a raw-chat backup.` },
   { id: "codex", label: "Records, editing, file states and update modes", text: `Codex files: characters, locations, things (entities); relations; timeline; threads; world (lore); knowledge (secrets/who knows what). It records story developments; character/lore material is reference, not automatically an event that happened. UI provides entity cards, searchable records, relationship graph/table and editable structured files. Preserve entity IDs and typed links; deleting an entity removes structural references/invalid relations while retaining timeline events and knowledge facts. Lorebook text/activation edits stay authoritative across model updates; structured records still drive graph/indexing.
 Each category cycles On (update+inject), No inject (update only), Frozen (neither). Frozen files can become stale. Re-enable and Refresh to catch up missed context; merely clearing a stale marker acknowledges the gap. Entity cards can add/edit/delete records, exclude injection, lock an entire entity or individual fields, and edit typed extra fields (text/number/list/boolean); locks preserve values against model updates. Relations Table is optional; without it relations live on entity sheets.
-Automatic updates obey Codex lag/window (messages/tokens); message windows also trigger at the token breakpoint. Manual-only disables scheduled runs. Update now consumes backlog up to the newest available message. Slow processes regular windows; Fast/Ultra process larger catch-up batches with different context strategies; inspect the mode chooser and budget, since faster reading may lose detail. Tidy compresses existing records; it is not missed-story catch-up.
+Automatic updates obey Codex lag/window (messages/tokens); message windows also trigger at the token breakpoint. Manual-only disables scheduled runs. The Home backlog includes lagged turns. Edits spanning multiple indexed windows pause automatic replay. Update to review changed story facts or choose Keep current Codex for cosmetic edits only. Optional Codex timeout applies per round, with zero for unlimited. Update now consumes backlog up to the newest available message. Slow processes regular windows; Fast/Ultra process larger catch-up batches with different context strategies; inspect the mode chooser and budget, since faster reading may lose detail. Tidy compresses existing records; it is not missed-story catch-up.
 Extra context supplies relevant character/lore and story-so-far summaries, with its own lore budget and summary count. Thorough mode requests extra verification. Structured tool calls are opt-in; strict JSON works without them. Batch/sequential changes requested delivery, not which records must be handled.` },
   { id: "codex_manage", label: "Tidy, rebuild, repair, backup, restore and Undo", text: `Codex > Manage: Update now catches up; Refresh catches up re-enabled stale files; rebuild selected files re-reads story for those categories. Full Rebuild starts the Codex over from available history, while Wipe removes it. Clear stale flags acknowledges missed updates without recovering them. Choose slow/fast/ultra when offered; all model-backed actions cost calls.
 Tidy works on all or selected categories and targets a percentage reduction or fixed tokens; review the resolved target. It rewrites existing records, not the chat. Repair dangling references is deterministic: prune links to missing entities and invalid relationships without rebuilding facts or resetting the reading cursor; deleted entities are not recreated.
-Edit structured JSON through Codex's editor with schema validation; failed saves leave an error. Deleting/excluding entities has reference and injection effects. If the graph and lorebook disagree, check user-owned lorebook overrides before rebuilding.
+Edit structured JSON through Codex's editor with schema validation; failed saves leave an error. Explicit deletion removes the mirror. Pruned hand-edited rows stay disabled for recovery while absent from Codex. If the graph and lorebook disagree, check user-owned lorebook overrides before rebuilding.
 Backup exports files and cursor/state; Restore validates and replaces the target Codex. Undo restores the single preceding saved Codex snapshot (check its reason/time), not an unlimited history or raw chat rollback. Adopt copies another chat's Codex into the target as inherited context; inspect target/source before replacing. Keep an external backup before destructive changes, as later actions replace the Undo slot.
 These operations do not repair a Books shelf or raw chat. Busy work is serialized per chat; wait or Abort before editing/rebuilding. A completed model response alone does not prove validation/save succeeded.` },
   { id: "recall", label: "Summary/Codex recall, placement and token limits", text: `Summary recall is account-wide under Tuning > Settings > Books > Everywhere: Constant (default), Keywords, Vector + keywords. It selects active unsuperseded summaries for in-place injection; filing/coverage stays unchanged. Codex recall is per profile: Always, Keywords (default), Vector + keywords, Vector only. In ordinary Codex modes timeline/threads are constant; Vector only makes every enabled entry semantic-only, clearing constant and keyword paths.
 Vector recall needs a tested embedding connection and lorebook vectorization enabled in Lumiverse. Indexing is queued on mode changes/new edits; Vector + keywords retains keyword matching while vectors are unavailable. Vector only has no fallback. Disabled/no-inject/frozen records stay out. Lumiverse controls retrieval budgets; a token count on the Codex file is not the total activated prompt cost.
-Codex placement: normal lorebook-before, at history depth (0=newest edge), or after history. Summary placement remains at source history positions. Prefer specific keywords/aliases; participant names shared by many secrets over-activate them. User-edited content, keywords and activation fields survive sync; reset_overrides returns a record to generated fields.
+Codex placement: lorebook before or after main, at history depth (0=newest edge), or after history. Summary placement remains at source history positions. Prefer specific keywords/aliases; participant names shared by many secrets over-activate them. User-edited content, keywords and activation fields survive sync; reset_overrides returns a record to generated fields.
 Each Codex category defaults to a 10,000-token injection limit (0=unlimited). Above 85% the update prompt asks for compression; above 100% least-updated/oldest eligible records are omitted from activation until it fits, protecting the six largest. Those six can keep a category over limit; this is not a guarantee of fitting the model context. Inspect the cut warning and reduce content/targets as needed.` },
   { id: "profiles", label: "Connections, samplers, cadence and global settings", text: `Tuning profile picker: create, copy, rename, select or delete profiles; the active profile is user-wide, not a per-chat model preset. Connection pane has separate Books and Codex connections/sampler overrides. Default/blank connection choices follow the displayed resolved fallback; inspect it before starting expensive work. Controls cover temperature, top-p, top-k, output/input token budgets, frequency/presence penalties. Blank samplers use LumiBooks defaults, not necessarily connection defaults. Provider limits still apply.
 Books Settings: lag/window units+values, Chapter/Arc targets, arc trigger/batch/lag, Volume through Universe enable/batch/lag/targets; auto-filing switches; previous memories context; hide covered messages; preview-before-save; retries; first-token timeout; outgoing/incoming regex hooks. Automation needs a full eligible window outside lag; manual pickers are available for chosen ranges.
@@ -18699,6 +18914,147 @@ async function detachRoot(targetChatId, userId) {
   });
 }
 
+// src/backend/migration.ts
+async function historyHash(messages) {
+  const hashes = await hashRawMessages(messages);
+  return (await makeFingerprint(hashes.map((hash, index) => ({ hash, index })))).contentHash;
+}
+async function buildTransfer(userId, chatId, all) {
+  const settings = await loadSettings(userId);
+  const lessons = await ensureLessons(userId);
+  const ids = new Set([chatId]);
+  if (all) {
+    for (const id of await listCodexChatIds(userId, false, true))
+      ids.add(id);
+    for (const book of await listAllBooks(userId)) {
+      const id = book.metadata?.["lumibooks_chat_id"];
+      if (typeof id === "string")
+        ids.add(id);
+    }
+  }
+  const chats = [];
+  for (const id of ids) {
+    const chat = await spindle.chats.get(id, userId);
+    if (!chat)
+      continue;
+    const entries = await listLmbEntries(id, userId, true);
+    const hasBooks = (await buildCoverage(id, userId, entries)).activeEntries.length > 0;
+    const hasCodex = await codexHasAnyDataFile(id, userId);
+    if (!hasBooks && !hasCodex)
+      continue;
+    const messages = await spindle.chat.getMessages(id);
+    chats.push({
+      id,
+      name: chat.name || id,
+      ids: messages.map((m) => m.id),
+      hash: await historyHash(messages),
+      summaries: hasBooks ? await exportSummaryLorebook(id, userId) : undefined,
+      codex: hasCodex ? await buildCodexBackup(id, userId) : undefined
+    });
+  }
+  return { kind: "lumibooks.transfer", version: 1, settings, lessons, chats };
+}
+function relocateCursor(cursor, source, messages) {
+  const map = new Map(source.map((id, i) => [id, messages[i]?.id]));
+  const move = (id) => {
+    if (id === null)
+      return null;
+    const target = map.get(id);
+    if (!target)
+      throw new Error(t("updates.wrongHistory"));
+    return target;
+  };
+  return {
+    ...cursor,
+    lastMsgId: move(cursor.lastMsgId),
+    prefixMsgId: move(cursor.prefixMsgId),
+    reconcileUntilMsgId: move(cursor.reconcileUntilMsgId),
+    rootOrigin: null,
+    consumedSigs: cursor.consumedSigs.filter((s) => !s.excluded || map.has(s.id)).map((s) => ({ ...s, id: move(s.id) }))
+  };
+}
+async function importTransfer(userId, chatId, part, raw) {
+  const file = raw;
+  const invalid = () => new Error(t("updates.badArchive"));
+  if (file?.kind !== "lumibooks.transfer" || file.version !== 1)
+    throw invalid();
+  if (part === "settings") {
+    const { settings, lessons } = file;
+    if (!settings || settings.version !== STORAGE_VERSION || !Array.isArray(settings.profiles) || !settings.profiles.length || !Array.isArray(settings.customPresets) || !lessons?.books || !lessons.codex || lessons.version !== 1)
+      throw invalid();
+    if (!settings.profiles.every((p) => normalizeProfile(p)) || !settings.profiles.some((p) => p.id === settings.activeProfileId) || !["done", "todo", "in_progress"].includes(lessons.books.status) || !["done", "todo", "in_progress"].includes(lessons.codex.status))
+      throw invalid();
+    const normalized = normalizeSettings(settings);
+    if (normalized.profiles.length !== settings.profiles.length || normalized.customPresets.length !== settings.customPresets.length)
+      throw invalid();
+    const previous = await loadSettings(userId);
+    await saveSettings(userId, normalized);
+    try {
+      await restoreLessons(userId, lessons);
+    } catch (err) {
+      await saveSettings(userId, previous);
+      throw err;
+    }
+    await syncScopeVisibility(userId, chatId);
+    return t("updates.prefsDone");
+  }
+  const c = file.chats?.[0];
+  if (!c || !Array.isArray(c.ids) || c.ids.some((id) => typeof id !== "string") || new Set(c.ids).size !== c.ids.length)
+    throw invalid();
+  if (!c.summaries && !c.codex)
+    throw invalid();
+  if (!await spindle.chats.get(chatId, userId))
+    throw invalid();
+  const messages = await spindle.chat.getMessages(chatId);
+  if (messages.length !== c.ids.length || await historyHash(messages) !== c.hash)
+    throw new Error(t("updates.wrongHistory"));
+  await requireForkShelf(chatId, userId);
+  if (await forkCodexPending(chatId, userId))
+    throw new Error(t("backend.index.messages.waitForTheCurrentTaskToFinish"));
+  const settings = await loadSettings(userId);
+  const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+  const books = c.summaries && !(await listLmbEntries(chatId, userId, true)).length ? await readSummaryImport(c.summaries) : null;
+  const codex = c.codex && !await codexHasAnyDataFile(chatId, userId) && await codexPresence(chatId, userId) === "absent" ? parseCodexBackup(c.codex, profile.codexRelationsTable) : null;
+  if (codex && "error" in codex)
+    throw new Error(codex.error);
+  if (!books && !codex)
+    throw new Error(t("updates.exists"));
+  if (books && !books.fingerprint)
+    throw invalid();
+  const cursor = codex?.cursor && relocateCursor(codex.cursor, c.ids, messages);
+  if (codex && (!cursor || c.codex?.chatId !== c.id))
+    throw invalid();
+  const current = await spindle.chat.getMessages(chatId);
+  if (current.length !== messages.length || current.some((m, i) => m.id !== messages[i].id || m.role !== messages[i].role || m.content !== messages[i].content))
+    throw new Error(t("updates.wrongHistory"));
+  let count = 0;
+  try {
+    if (books) {
+      count = await saveImportedSummaries(chatId, userId, books.rows, { messages, indices: books.rows.map((r) => r.messageIndices ?? []) });
+      await syncScopeVisibility(userId, chatId);
+    }
+    if (codex && cursor) {
+      await withCursorLock(chatId, userId, async () => {
+        if (await codexHasAnyDataFile(chatId, userId) || await codexPresence(chatId, userId) !== "absent") {
+          throw new Error(t("updates.exists"));
+        }
+        try {
+          for (const { key, value } of codex.values)
+            await saveCodexFile(chatId, key, value, userId);
+          await saveCursor(chatId, { ...cursor, fileStates: codex.fileStates, relationsTableMode: codex.relationsTableMode }, userId);
+        } catch (err) {
+          await deleteCodex(chatId, userId);
+          throw err;
+        }
+      });
+      await syncCodexEntries(chatId, userId, codex.relationsTableMode ?? profile.codexRelationsTable);
+    }
+  } catch (err) {
+    throw new Error(t("updates.partial") + " " + (err instanceof Error ? err.message : String(err)));
+  }
+  return t("updates.transferred", { count, codex: codex?.values.length ?? 0 });
+}
+
 // src/backend/state.ts
 var CODEX_SOURCES_TTL_MS = 8000;
 var codexSourcesCache = new Map;
@@ -18725,13 +19081,14 @@ async function buildState(userId, requestedChatId) {
   const settings = await loadSettings(userId);
   const activeProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? settings.profiles[0];
   const lessons = await ensureLessons(userId);
-  const codexProfile = effectiveProfile(activeProfile, lessons);
   let chat;
   if (requestedChatId) {
     chat = await spindle.chats.get(requestedChatId, userId).catch(() => null);
   } else {
     chat = await spindle.chats.getActive(userId).catch(() => null);
   }
+  const scope = memoryScope(settings, chat?.id ?? "", chat?.character_id);
+  const codexProfile = effectiveProfile({ ...activeProfile, codexEnabled: scope.codex }, lessons);
   const [connectionsRaw, rootCandidatesRaw] = await Promise.all([
     listConnections(userId),
     listRootCandidates(userId).catch(() => [])
@@ -18897,7 +19254,7 @@ async function buildState(userId, requestedChatId) {
   }
   const codexStatus = await getCodexStatus(chat.id, userId, codexProfile).catch((err) => {
     warn(`codex status failed: ${describeError(err)}`);
-    return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0 };
+    return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0, unavailable: true, replayPaused: false };
   });
   const codexPanel = await getCodexPanelState(chat.id, userId).catch(() => ({ fileStates: {}, staleFiles: [], refreshPending: [] }));
   const undo = await codexUndoInfo(chat.id, userId).catch(() => null);
@@ -18940,6 +19297,9 @@ async function buildState(userId, requestedChatId) {
     availableRoots: allRootCandidates.filter((c) => c.chatId !== chat.id),
     codexExists: codexStatus.exists,
     codexBacklog: codexStatus.backlog,
+    codexReplayPaused: codexStatus.replayPaused,
+    codexEditVersion: "editVersion" in codexStatus ? codexStatus.editVersion : undefined,
+    codexStatusUnavailable: codexStatus.unavailable,
     codexBacklogPasses: codexStatus.backlogPasses,
     codexLastRunAt: codexStatus.lastRunAt,
     codexUndoAt: undo?.savedAt ?? null,
@@ -19032,8 +19392,12 @@ function pushState(userId, chatId) {
 }
 async function resumeActiveSummaryBinding(userId, chatId) {
   const chat = chatId ? await spindle.chats.get(chatId, userId) : await spindle.chats.getActive(userId);
-  if (chat)
+  if (chat) {
+    const settings = await loadSettings(userId);
+    if (settings.scopes)
+      await syncScopeVisibility(userId, chat.id);
     await resumeSummaryBinding(chat.id, userId);
+  }
 }
 registerPipelineCallbacks({
   onBusyChange(userId, entries) {
@@ -19088,8 +19452,12 @@ spindle.registerWorldInfoInterceptor(async (ctx) => {
     if (ext[EXTENSION_KEY]) {
       lmbIds.push(entry.id);
       disabledIds.push(entry.id);
-    } else if (ext[CODEX_ENTRY_EXTENSION_KEY])
-      codexIds.push(entry.id);
+    } else if (ext[CODEX_ENTRY_EXTENSION_KEY]) {
+      if (readEntryMeta(entry)?.retired)
+        disabledIds.push(entry.id);
+      else
+        codexIds.push(entry.id);
+    }
   }
   if (codexIds.length > 0) {
     const userId = ctx.userId ?? resolveUserId(ctx.chatId);
@@ -19098,7 +19466,8 @@ spindle.registerWorldInfoInterceptor(async (ctx) => {
       const gate = (async () => {
         const settings = await loadSettings(userId);
         const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? null;
-        const profile = rawProfile ? effectiveProfile(rawProfile, await ensureLessons(userId)) : null;
+        const scope = await chatScope(userId, ctx.chatId, settings);
+        const profile = rawProfile ? effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
         if (!settings.enabled || !profile || !profile.codexEnabled)
           return { off: true, cut: [] };
         return { off: false, cut: codexActivationCuts(ctx.entries, ctx.messages, ctx.activationSettings?.globalScanDepth ?? null, profile) };
@@ -19164,7 +19533,7 @@ spindle.registerInterceptor(async (messages, context) => {
     if (!userId)
       return messages;
     const settings = await loadSettings(userId);
-    if (!settings.enabled)
+    if (!(await chatScope(userId, chatId, settings)).books)
       return messages;
     const result = await buildInjection(chatId, messages, userId, {
       capturedWorldInfo,
@@ -19178,6 +19547,14 @@ spindle.registerInterceptor(async (messages, context) => {
     return messages;
   }
 }, 40);
+var statusTimers = new Map;
+function scheduleStatusRefresh(userId, chatId) {
+  clearTimeout(statusTimers.get(userId));
+  statusTimers.set(userId, setTimeout(() => {
+    statusTimers.delete(userId);
+    pushState(userId, chatId);
+  }, 750));
+}
 spindle.on("MESSAGE_SENT", async (payload, hostUserId) => {
   const p = payload;
   if (!p?.chatId)
@@ -19188,6 +19565,7 @@ spindle.on("MESSAGE_SENT", async (payload, hostUserId) => {
   rememberChatUser(p.chatId, userId);
   recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "created" });
   syncChatEntrySettings(userId, p.chatId);
+  scheduleStatusRefresh(userId, p.chatId);
 });
 var onHostEvent = spindle.on;
 onHostEvent("GENERATION_IN_PROGRESS", (payload) => {
@@ -19230,11 +19608,18 @@ spindle.on("GENERATION_ENDED", async (payload, hostUserId) => {
       notify(userId, "error", t("backend.contextRelief.failed", { error: shortErrorText(err) }));
     }
   }
+  scheduleStatusRefresh(userId, p.chatId);
   const activeSettings = settings;
   const rawProfile = activeSettings.profiles.find((x) => x.id === activeSettings.activeProfileId);
   if (!rawProfile)
     return;
-  const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+  const scope = await chatScope(userId, p.chatId, settings);
+  const profile = effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId));
+  if (!scope.books) {
+    if (profile.codexEnabled)
+      await maybeRunCodex(p.chatId, profile, settings, userId);
+    return;
+  }
   await reassertChatBinding(p.chatId, userId).catch(() => {});
   await syncChatEntrySettings(userId, p.chatId);
   if (settings.cacheFriendly) {
@@ -19300,6 +19685,7 @@ spindle.on("MESSAGE_EDITED", async (payload, hostUserId) => {
   const userId = hostUserId ?? resolveUserId(p.chatId);
   if (!userId)
     return;
+  scheduleStatusRefresh(userId, p.chatId);
   await warnIfFiledMessageChanged(p.chatId, p.message?.id, userId, false).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
 });
 spindle.on("WORLD_BOOK_ENTRY_DELETED", async (payload, hostUserId) => {
@@ -19322,9 +19708,24 @@ spindle.on("REGEX_SCRIPT_CHANGED", (_payload, hostUserId) => {
   if (hostUserId)
     invalidateRegexCache(hostUserId);
 });
-spindle.on("REGEX_SCRIPT_DELETED", (_payload, hostUserId) => {
-  if (hostUserId)
-    invalidateRegexCache(hostUserId);
+async function forgetRegexScripts(userId, ids) {
+  if (!ids.size)
+    return;
+  const keep = (id) => !ids.has(id);
+  await mutateSettings(userId, (cur) => ({ ...cur, profiles: cur.profiles.map((p) => ({
+    ...p,
+    regexOutgoingScriptIds: p.regexOutgoingScriptIds.filter(keep),
+    regexIncomingScriptIds: p.regexIncomingScriptIds.filter(keep)
+  })) }));
+  await pushState(userId);
+}
+spindle.on("REGEX_SCRIPT_DELETED", async (payload, hostUserId) => {
+  if (!hostUserId)
+    return;
+  invalidateRegexCache(hostUserId);
+  const id = payload?.id;
+  if (typeof id === "string")
+    await forgetRegexScripts(hostUserId, new Set([id])).catch((err) => warn("Regex cleanup failed " + describeError(err)));
 });
 spindle.on("CONNECTION_PROFILE_LOADED", (_payload, hostUserId) => {
   if (hostUserId) {
@@ -19340,16 +19741,16 @@ spindle.on("MAIN_API_CHANGED", (_payload, hostUserId) => {
 });
 async function handleExternalEntryDeletion(userId, bookId, isBookDeletion) {
   const chatId = isBookDeletion ? findCachedChatIdForBook(userId, bookId) : await findChatIdForBook(userId, bookId).catch(() => null);
-  if (!chatId)
-    return;
   if (isBookDeletion)
     invalidateAllBookCacheEntriesForBook(userId, bookId);
-  else
+  if (!chatId)
+    return;
+  if (!isBookDeletion)
     invalidateBookCache(userId, chatId);
   try {
     const settings = await loadSettings(userId);
     const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    const desiredHidden = profile ? profile.hideCoveredMessages : true;
+    const desiredHidden = (await chatScope(userId, chatId, settings)).books && (profile ? profile.hideCoveredMessages : true);
     const { unhidden } = await resyncVisibility(chatId, userId, desiredHidden);
     if (unhidden > 0) {
       await notify(userId, "info", t("backend.index.handleExternalEntryDeletion.memoriaUnhidMessageAfterAnExternalLorebook", { unhidden }));
@@ -19443,7 +19844,40 @@ spindle.onFrontendMessage(async (raw, userId) => {
   try {
     await ensureUserFolders(userId);
     recordFrontendAction(userId, msg, "started");
+    const booksAction = /^(create_(chapter|arc|all_|higher|volume)|promote_ghost|rebuild_books|regenerate_entry|accept_preview|resync_hidden|retry_last_failure)/.test(msg.type);
+    const codexAction = /^codex_(update_now|rebuild|tidy|refresh)/.test(msg.type);
+    if ((booksAction || codexAction) && "chatId" in msg && msg.chatId) {
+      const settings = await loadSettings(userId);
+      const scope = await chatScope(userId, msg.chatId, settings);
+      if (!(booksAction ? scope.books : scope.codex)) {
+        await notify(userId, "warn", t("updates.paused"));
+        return;
+      }
+    }
     switch (msg.type) {
+      case "set_scope": {
+        const chat = await spindle.chats.get(msg.chatId, userId);
+        const id = msg.target === "chat" ? chat?.id : chat?.character_id;
+        if (!id || msg.mode && !SCOPE_MODES.includes(msg.mode))
+          break;
+        if (getBusy(userId).some((b) => msg.target === "character" || b.chatId === msg.chatId)) {
+          await notify(userId, "warn", t("backend.index.messages.waitForTheCurrentTaskToFinish"));
+          await pushState(userId, msg.chatId);
+          break;
+        }
+        await mutateSettings(userId, (cur) => {
+          const scopes = { ...cur.scopes };
+          const key = msg.target + ":" + id;
+          if (msg.mode)
+            scopes[key] = msg.mode;
+          else
+            delete scopes[key];
+          return { ...cur, scopes };
+        });
+        await syncScopeVisibility(userId, msg.chatId);
+        await pushState(userId, msg.chatId);
+        break;
+      }
       case "lesson_delivery": {
         const lessons = await applyLessonDelivery(userId, msg);
         send({ type: "lesson_saved", id: msg.id, userId, lessons }, userId);
@@ -19455,6 +19889,11 @@ spindle.onFrontendMessage(async (raw, userId) => {
         try {
           const page = await listRegexScriptsPage(userId, msg.offset, msg.query, (progress) => send({ type: "regex_scripts_page", requestId: msg.requestId, progress }, userId), msg.refresh);
           send({ type: "regex_scripts_page", requestId: msg.requestId, page }, userId);
+          if (msg.refresh || !msg.offset && !msg.query) {
+            const settings = await loadSettings(userId);
+            const selected = settings.profiles.flatMap((p) => [...p.regexIncomingScriptIds, ...p.regexOutgoingScriptIds]);
+            await missingScriptIds(userId, selected).then((ids) => forgetRegexScripts(userId, ids)).catch((err) => warn("Regex verification failed " + describeError(err)));
+          }
         } catch (err) {
           send({ type: "regex_scripts_page", requestId: msg.requestId, error: describeError(err) }, userId);
         }
@@ -19514,6 +19953,8 @@ spindle.onFrontendMessage(async (raw, userId) => {
       }
       case "save_settings":
         await patchSettings(userId, msg.patch);
+        if ("enabled" in msg.patch && msg.chatId)
+          await syncScopeVisibility(userId, msg.chatId);
         if ("profiles" in msg.patch || "activeProfileId" in msg.patch || "summaryActivationMode" in msg.patch) {
           await syncChatEntrySettings(userId, msg.chatId);
         }
@@ -19570,9 +20011,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         }
         if (prevHide !== null && nextHide !== null && prevHide !== nextHide && id === activeBefore && msg.chatId) {
           try {
-            const messages = await spindle.chat.getMessages(msg.chatId);
-            const coverage = await buildCoverage(msg.chatId, userId);
-            await syncHiddenForCoveredMessages(msg.chatId, messages, coverage, userId, nextHide);
+            await syncScopeVisibility(userId, msg.chatId);
           } catch (err) {
             warn(`hideCoveredMessages re-sync failed: ${describeError(err)}`);
           }
@@ -19794,6 +20233,17 @@ spindle.onFrontendMessage(async (raw, userId) => {
         await pushState(userId, msg.chatId);
         break;
       }
+      case "promote_ghost": {
+        const cur = await loadSettings(userId);
+        const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+        if (!cur.enabled || !profile || !msg.entryId)
+          break;
+        if (!await promoteGhostChapters(msg.chatId, profile, userId, false, msg.entryId)) {
+          await notify(userId, "warn", t("updates.unpromotable"));
+        }
+        await pushState(userId, msg.chatId);
+        break;
+      }
       case "delete_entry":
       case "release_entry": {
         const release = msg.type === "release_entry";
@@ -19970,12 +20420,41 @@ spindle.onFrontendMessage(async (raw, userId) => {
       case "resync_visibility": {
         const settings = await loadSettings(userId);
         const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-        const desiredHidden = profile ? profile.hideCoveredMessages : true;
+        const desiredHidden = (await chatScope(userId, msg.chatId, settings)).books && (profile ? profile.hideCoveredMessages : true);
         const { unhidden, hidden } = await resyncVisibility(msg.chatId, userId, desiredHidden);
         const total = unhidden + hidden;
         const text = total === 0 ? t("backend.index.text.memoriaSShelfIsAlreadyAlignedNya") : t("backend.index.text.memoriaResyncedMessageHiddenUnhidden", { total, hidden, unhidden });
         await notify(userId, "info", text);
         await pushState(userId, msg.chatId);
+        break;
+      }
+      case "migration_export":
+      case "migration_import": {
+        if (getBusy(userId).length)
+          throw new Error(t("backend.index.messages.waitForTheCurrentTaskToFinish"));
+        const label = t("updates.transferBusy");
+        if (!setBusy(userId, msg.chatId, "chapter", label))
+          break;
+        try {
+          if (!setBusy(userId, msg.chatId, "codex", label))
+            break;
+          try {
+            if (msg.type === "migration_export") {
+              const file = await buildTransfer(userId, msg.chatId, msg.all);
+              send({ type: "migration_data", filename: "lumibooks-transfer-" + Date.now() + ".json", content: JSON.stringify(file) }, userId);
+            } else {
+              const result = await importTransfer(userId, msg.chatId, msg.part, msg.raw);
+              invalidateCodexInjectionCache(msg.chatId);
+              await syncChatEntrySettings(userId, msg.chatId);
+              await notify(userId, "success", result);
+            }
+          } finally {
+            clearBusy(userId, msg.chatId, "codex");
+          }
+        } finally {
+          clearBusy(userId, msg.chatId, "chapter");
+          await pushState(userId, msg.chatId);
+        }
         break;
       }
       case "summary_export": {
@@ -20000,7 +20479,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
             const settings = await loadSettings(userId);
             const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
             if (profile?.hideCoveredMessages)
-              await resyncVisibility(msg.chatId, userId, true);
+              await syncScopeVisibility(userId, msg.chatId);
           }
         } finally {
           clearBusy(userId, msg.chatId, "chapter");
@@ -20192,6 +20671,17 @@ spindle.onFrontendMessage(async (raw, userId) => {
         await pushState(userId, msg.chatId);
         break;
       }
+      case "codex_accept_edits": {
+        if (!setBusy(userId, msg.chatId, "codex", t("updates.keep")))
+          break;
+        try {
+          await acceptHistoryEdits(msg.chatId, userId, msg.version);
+        } finally {
+          clearBusy(userId, msg.chatId, "codex");
+          await pushState(userId, msg.chatId);
+        }
+        break;
+      }
       case "codex_update_now": {
         if (codexGated(await ensureLessons(userId))) {
           await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
@@ -20201,12 +20691,13 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile)
           break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }
         await snapshotCodexForUndo(msg.chatId, userId, "update");
-        await runCodexNow(msg.chatId, profile, userId, msg.mode ?? "slow", cur);
+        const scope = await chatScope(userId, msg.chatId, cur);
+        await runCodexNow(msg.chatId, { ...profile, codexEnabled: true, autoCreate: profile.autoCreate && scope.books }, userId, msg.mode ?? "slow", cur);
         await pushState(userId, msg.chatId);
         break;
       }
@@ -20451,7 +20942,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile)
           break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }
@@ -20499,7 +20990,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile)
           break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }
@@ -20517,7 +21008,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile)
           break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }

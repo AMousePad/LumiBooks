@@ -75,3 +75,15 @@ test("an unparseable summary logs its shape without its text", () => captureWarn
   expect(warnings).toEqual([`[lmb] chapter reply unparseable: stream ended early, ${reply.length} chars (${reply.length} after regex), 1 "{" vs 0 "}", 12 reasoning chars, 900 completion tokens, max_tokens 900`]);
   expect(warnings.join("")).not.toContain("SECRET");
 }));
+
+test("idle after reasoning aborts without waiting for an unresponsive provider", async () => {
+  let release!: () => void;
+  const stuck = new Promise<void>(resolve => { release = resolve; });
+  try {
+    await expect(consumeGenerationStream(async function* () {
+      yield { type: "reasoning", token: "working" };
+      await stuck;
+      yield { type: "token", token: "late" };
+    }, { ...options(), idleTimeoutMs: 5 })).rejects.toThrow("stopped sending tokens");
+  } finally { release(); }
+});

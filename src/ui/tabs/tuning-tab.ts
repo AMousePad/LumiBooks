@@ -106,7 +106,7 @@ export function renderTuningTab(
           renderGlobalSettings(body, state, send);
           renderResetSettings(body, state, send);
         } else if (codexLessonGated(state.lessons)) {
-          renderCodexPaneLock(body);
+          renderCodexPaneLock(body, send);
         } else {
           renderCodexSettings(body, state, profile, patch);
         }

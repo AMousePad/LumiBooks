@@ -156,6 +156,10 @@ async function mutateLessons(userId: string, fn: (cur: LessonsState) => LessonsS
   });
 }
 
+export function restoreLessons(userId: string, raw: unknown) {
+  return mutateLessons(userId, () => normalizeLessons(raw));
+}
+
 export function patchLessonCourse(
   userId: string,
   course: LessonCourseKey,

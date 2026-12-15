@@ -100,6 +100,58 @@ export async function runCodexFixScenarios(h: {
   const afterDelete = await action({ type: "refresh", chatId });
   assert.equal(afterDelete.codexBacklog, 0);
   pass("deleting two excluded messages keeps 200 later indexed turns current through real host deletion events");
+  const source = await api("/api/v1/chats", "POST", { character_id: characterId, name: "Transfer source" });
+  const target = await api("/api/v1/chats", "POST", { character_id: characterId, name: "Transfer target" });
+  const sourceIds: string[] = [];
+  for (const id of [source.id, target.id]) {
+    for (let i = 0; i < 5; i++) {
+      const msg = await api("/api/v1/chats/" + id + "/messages", "POST", { name: "User", is_user: true, content: "Transfer turn " + i });
+      if (id === source.id) sourceIds.push(msg.id);
+    }
+  }
+  await action({ type: "save_profile", chatId: source.id, profile: { id: "default", codexInjectionPosition: "lorebook_after",
+    codexLagValue: 80, codexWindowValue: 2, hideCoveredMessages: true } }, s => s.activeChatId === source.id && s.activeProfile.codexLagValue === 80);
+  const filed = await action({ type: "create_chapter_range", chatId: source.id, messageIds: sourceIds },
+    s => s.activeChatId === source.id && s.coverage.coveredMessages === 5);
+  assert(filed.messages.every((m: any) => m.hidden));
+  assert.equal(filed.codexBacklog, 5);
+  assert.equal(filed.codexBacklogPasses, 3);
+  pass("the full manual range hides through the final message and Codex counts lagged messages for catch-up");
+  await action({ type: "set_scope", chatId: source.id, target: "character", mode: "off" },
+    s => s.activeChatId === source.id && s.settings.scopes?.["character:" + characterId] === "off" && s.messages.every((m: any) => !m.hidden));
+  await action({ type: "set_scope", chatId: source.id, target: "chat", mode: "both" },
+    s => s.activeChatId === source.id && s.settings.scopes?.["chat:" + source.id] === "both" && s.messages.every((m: any) => m.hidden));
+  pass("character off restores covered history and a chat override re-enables filing visibility");
+  await response({ type: "codex_restore", chatId: source.id, raw: { kind: "lumibooks.codex.backup", version: 1, chatId: source.id,
+    cursor: { ...emptyCursor(), runs: 1, lastMsgId: sourceIds[4], consumedSigs: sourceIds.map((id, i) => ({ id, sig: msgSig("user", "Transfer turn " + i) })) },
+    files: { world: JSON.stringify({ entries: [{ topic: "Weather", facts: ["Blue sky"] }] }) } } }, "codex_files");
+  const archive = JSON.parse((await response({ type: "migration_export", chatId: source.id, all: true }, "migration_data")).content);
+  const selected = archive.chats.find((c: any) => c.id === source.id);
+  assert(selected?.codex && selected.summaries);
+  assert(archive.chats.length >= 2);
+  const restored = await action({ type: "migration_import", chatId: target.id, part: "chat", raw: { ...archive, chats: [selected] } },
+    s => s.activeChatId === target.id && !s.busy.length && s.codexExists && s.coverage.coveredMessages === 5);
+  assert.equal(restored.codexBacklog, 0);
+  assert(restored.messages.every((m: any) => !m.hidden && !sourceIds.includes(m.id)));
+  const targetBookId = (await api("/api/v1/chats/" + target.id)).metadata.lumibooks_codex_book_id;
+  const rows = (await api("/api/v1/world-books/" + targetBookId + "/entries")).data;
+  assert(rows.some((e: any) => e.position === 1 && e.content.includes("Blue sky")));
+  pass("all-chat export restores shelf, after-main Codex entries and reading position onto new host message IDs");
+  await action({ type: "set_scope", chatId: source.id, target: "character", mode: "" },
+    s => s.activeChatId === source.id && !s.settings.scopes?.["character:" + characterId]);
+  await api("/api/v1/chats/" + source.id + "/messages/" + sourceIds[0], "PUT", { content: "Transfer turn 0." });
+  const paused = await action({ type: "refresh", chatId: source.id }, s => s.activeChatId === source.id && s.codexReplayPaused);
+  assert(paused.codexEditVersion);
+  await api("/api/v1/chats/" + source.id + "/messages", "POST", { name: "User", is_user: true, content: "Unread message" });
+  await action({ type: "codex_accept_edits", chatId: source.id, version: paused.codexEditVersion },
+    s => s.activeChatId === source.id && !s.codexReplayPaused && s.codexBacklog === 1);
+  pass("accepting cosmetic changes leaves newer turns unread in the live host");
+  const secret = (await entries()).find((e: any) => e.content.includes("KEEP_KNOWLEDGE_FACT"));
+  assert(secret);
+  await api("/api/v1/world-books/" + bookId + "/entries/" + secret.id, "PUT", { content: "Edited secret" });
+  await response({ type: "codex_write_file", chatId, file: "knowledge", content: JSON.stringify({ items: [] }) }, "codex_files");
+  assert(!(await entries()).some((e: any) => e.id === secret.id));
+  pass("explicit Secrets deletion removes a manually edited lorebook mirror in the host");
   const standalone = await api("/api/v1/chats", "POST", { character_id: characterId, name: "Missing inheritance", metadata: { branched_from: crypto.randomUUID(), branch_at_message: "missing" } });
   await action({ type: "refresh", chatId: standalone.id });
   await until("standalone fork adoption", async () => (await api(`/api/v1/chats/${standalone.id}`)).metadata,

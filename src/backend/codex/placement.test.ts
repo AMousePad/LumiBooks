@@ -11,3 +11,11 @@ test("constant and depth settings survive profile normalization and repeated syn
  expect(codexEntryPlacement(p, false)).toEqual({ constant: true, vectorized: false, position: 4, depth: 6, role: "assistant" });
  expect(codexEntryPlacement({ ...p, codexInjectionPosition: "after_history" }, false).depth).toBe(0);
 });
+
+test("after main uses host position 1 and Codex timeout is independent of Books", () => {
+  const p = normalizeProfile({ ...makeDefaultProfile("p", "test"), codexInjectionPosition: "lorebook_after", codexRoundTimeoutSecs: 300 })!;
+  expect(codexEntryPlacement(p, false)).toMatchObject({ position: 1, depth: 0, role: "assistant" });
+  expect(p.codexRoundTimeoutSecs).toBe(300);
+  expect(p.ttftTimeoutSecs).toBe(60);
+  expect(makeDefaultProfile("p", "test").codexRoundTimeoutSecs).toBe(0);
+});

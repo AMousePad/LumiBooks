@@ -2814,6 +2814,57 @@ var IntlMessageFormat = class IntlMessageFormat {
 };
 // src/locales/en.json
 var en_default = {
+  updates: {
+    keep: "Keep current Codex",
+    keepConfirm: "Use this only for edits that leave the story unchanged. Mark edits to previously indexed messages as reviewed without rewriting the Codex? New messages stay unindexed. This replaces the Undo snapshot.",
+    changedAgain: "The indexed messages changed again. Review the current chat before confirming.",
+    visibility: "Chapter saved, but some messages may still be visible. Run Resync visibility under Books.",
+    stall: "The stream stopped sending tokens. Check the provider and retry when ready.",
+    arcInterrupted: "Arc stream interrupted after generation began. Check the provider before retrying. {error}",
+    arcLimit: "The model exhausted its output budget. Raise the Books output limit or bind fewer chapters before retrying.",
+    badArchive: "Choose a valid LumiBooks transfer file from this version.",
+    wrongHistory: "The original messages do not match this chat. Import the chat into Lumiverse first, then choose its matching entry.",
+    exists: "This chat already has all the saved memory types in the file. Existing data was left in place.",
+    transferred: "Imported {count} summaries and {codex} Codex files. Existing memory was left in place.",
+    prefsDone: "Restored profiles, preferences and lessons. Check the connection and RegEx selections on this device.",
+    transferBusy: "Transferring LumiBooks data…",
+    transfer: "Move to another installation",
+    takeAll: "Export all chats",
+    takeChat: "Export this chat",
+    readArchive: "Open transfer file",
+    takePrefs: "Restore settings and lessons",
+    restoreChat: "Restore into this chat",
+    replacePrefs: "Replace this account’s LumiBooks settings, profiles, custom prompts and lesson progress with the file’s contents? Export your current settings first.",
+    fillChat: "Restore missing Books and Codex data into this chat? The original messages must match. Existing collections are skipped.",
+    transferHelp: "Export active summaries, Codex records, settings, prompts and lessons. Transfer your chats separately in Lumiverse first. Open this file in each matching chat to restore it. The file contains private story text. Keep it safe.",
+    oversize: "This section exceeds the host transfer limit. Use the separate Books or Codex export.",
+    source: "Source chat",
+    partial: "Transfer stopped. Some data may already have been saved. Check the shelf and Codex before retrying.",
+    noMemory: "There are no active summaries or Codex files for this chat.",
+    scope: "Memory for this chat and character",
+    inherit: "Use default",
+    both: "Books and Codex",
+    books: "Books only",
+    codex: "Codex only",
+    off: "Off",
+    priority: "Chat overrides character. Character overrides the profile. The main switch and lesson requirements still apply. Other chats update when opened.",
+    chat: "This chat",
+    character: "This character",
+    paused: "A memory feature is off here. Check the chat and character settings under Home → Actions.",
+    forkGone: "The fork is no longer available.",
+    bindingBusy: "Chat settings kept changing. Try again when other edits have finished.",
+    promote: "File ghost now",
+    promoteConfirm: "Use this draft as a Chapter now, even inside the lag window? It will replace its source messages in the prompt.",
+    unpromotable: "Could not file this ghost. Check for changed or already covered messages and refresh the shelf.",
+    superseded: "Superseded · retained for recovery, excluded from the prompt",
+    roundTimeout: "Codex timeout per round in seconds (0 for unlimited)",
+    afterMain: "Lorebook (after main)",
+    secrets: "Secrets can match many characters because the text includes who knows each secret. If too many appear, set Secrets to No inject in Codex.",
+    thinking: "Reasoning",
+    output: "Output",
+    replay: "Earlier messages changed. Automatic replay is paused. Review the edits and use Update Codex to reprocess them.",
+    unavailable: "Index status unavailable"
+  },
   codexLorebook: {
     agentBusy: "LumiAgent is editing the Codex…",
     vectorOnly: "Vector only",
@@ -6736,6 +6787,14 @@ var PRESET_CATEGORIES = [...TIER_KINDS, "codex"];
 function promptRoleFor(profile, category) {
   return profile.promptRoles[category] ?? "system";
 }
+function memoryScope(settings, chatId, characterId) {
+  const mode = settings.scopes?.["chat:" + chatId] ?? (characterId ? settings.scopes?.["character:" + characterId] : undefined);
+  const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+  return {
+    books: settings.enabled && mode !== "off" && mode !== "codex",
+    codex: settings.enabled && (mode ? mode === "both" || mode === "codex" : !!profile?.codexEnabled)
+  };
+}
 var DEFAULT_SAMPLERS = {
   temperature: null,
   top_p: null,
@@ -6805,6 +6864,7 @@ function makeDefaultProfile(id, name) {
     shortCommentRulesOverride: null,
     memoriaPersonaOverride: null,
     ttftTimeoutSecs: 60,
+    codexRoundTimeoutSecs: 0,
     codexEnabled: true,
     codexManualOnly: false,
     codexLagUnit: "messages",
@@ -6849,6 +6909,9 @@ var DEFAULT_SETTINGS = {
   cacheFriendlySummaryMode: null
 };
 var CACHE_BREAKING_ACTIONS = new Set([
+  "set_scope",
+  "promote_ghost",
+  "migration_import",
   "create_chapter",
   "create_chapter_range",
   "create_all_chapters",
@@ -8611,9 +8674,15 @@ input.lmb-input[type="number"]::-webkit-inner-spin-button { opacity: 0.6; }
   border-radius: var(--lmb-r-sm);
 }
 .lmb-stream-close:hover { color: var(--lmb-ink); background: var(--lmb-frame); }
-.lmb-stream-body {
-  max-height: 280px;
+.lmb-stream-text, .lmb-stream-think {
+  max-height: min(220px, 30vh);
   overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  border: 1px solid var(--lmb-hairline);
+  border-radius: 6px;
+}
+.lmb-stream-body {
   padding: 8px 10px;
   display: flex;
   flex-direction: column;
@@ -10258,7 +10327,7 @@ function resolveTidyTarget(currentTokens, target) {
 // src/ui/modals.ts
 function codexCatchupWarnings(state) {
   const hasBooks = state.chapters.some((c) => !c.isRoot) || state.arcs.some((a) => !a.isRoot) || state.volumes.some((v) => !v.isRoot) || state.higherBooks.some((v) => !v.isRoot);
-  const autoBooks = state.activeProfile.autoCreate && !state.activeProfile.showMemoryPreviews;
+  const autoBooks = memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).books && state.activeProfile.autoCreate && !state.activeProfile.showMemoryPreviews;
   const bigTailNoAuto = state.coverage.approxUncoveredTokens > 150000 && !autoBooks;
   const booksWarning = !hasBooks ? t("ui.modals.booksWarning.thisChatHasNoFiledChaptersYet") : bigTailNoAuto ? t("ui.modals.booksWarning.theUnfiledTailOfThisChatIs") : null;
   return { booksWarning, autoBooks };
@@ -10652,13 +10721,13 @@ async function confirmCacheBreak(ctx) {
     return window.confirm(message);
   }
 }
-async function confirmDelete(ctx, title, message) {
+async function confirmDelete(ctx, title, message, confirmLabel = t("ui.modals.r.delete")) {
   try {
     const r = await ctx.ui.showConfirm({
       title,
       message,
       variant: "danger",
-      confirmLabel: t("ui.modals.r.delete"),
+      confirmLabel,
       cancelLabel: t("ui.modals.r.cancel")
     });
     return !!r.confirmed;
@@ -10998,8 +11067,8 @@ function renderCodexTabLock(host, send) {
   wrap.appendChild(codexSealCard(t("ui.lessons.seal.renderCodexTabLock.theKnowledgeCodex"), t("ui.lessons.seal.renderCodexTabLock.aCodexAnAgentKeepsFor"), send));
   host.appendChild(wrap);
 }
-function renderCodexPaneLock(host) {
-  host.appendChild(codexSealCard(t("ui.lessons.seal.renderCodexPaneLock.sealedUntilTheLesson"), t("ui.lessons.seal.renderCodexPaneLock.theCodexSettingsUnlockWhenYouFinish")));
+function renderCodexPaneLock(host, send) {
+  host.appendChild(codexSealCard(t("ui.lessons.seal.renderCodexPaneLock.sealedUntilTheLesson"), t("ui.lessons.seal.renderCodexPaneLock.theCodexSettingsUnlockWhenYouFinish"), send));
 }
 function codexSealCard(title, text, send) {
   const card = document.createElement("div");
@@ -11067,18 +11136,19 @@ function deliverStreamText(msg) {
 }
 function patchStreamPanel() {
   const els = streamEls;
-  if (!els || !els.panel.isConnected)
+  if (!els)
     return;
-  const pinned = els.body.scrollHeight - els.body.scrollTop - els.body.clientHeight < 48;
-  els.think.textContent = streamData.thinking;
-  els.think.style.display = streamData.thinking ? "" : "none";
-  els.text.textContent = streamData.content;
-  els.text.style.display = streamData.content ? "" : "none";
+  for (const [box, value] of [[els.think, streamData.thinking], [els.text, streamData.content]]) {
+    const pinned = box.scrollHeight - box.scrollTop - box.clientHeight < 48;
+    box.parentElement.hidden = !value;
+    if (box.textContent !== value)
+      box.textContent = value;
+    if (pinned)
+      box.scrollTop = box.scrollHeight;
+  }
   els.empty.style.display = streamData.content || streamData.thinking ? "none" : "";
   els.status.textContent = t("ui.tabs.homeTab.streamStatus", { running: streamData.running ? "yes" : "no" });
   els.panel.classList.toggle("done", !streamData.running);
-  if (pinned)
-    els.body.scrollTop = els.body.scrollHeight;
 }
 function closeStreamWatch(send) {
   if (streamWatch) {
@@ -11116,7 +11186,14 @@ function buildStreamPanel(send) {
   const empty = document.createElement("div");
   empty.className = "lmb-stream-empty";
   empty.textContent = t("ui.tabs.homeTab.buildStreamPanel.waitingForTheFirstTokensFromThe");
-  body.append(think, text, empty);
+  for (const [box, name] of [[think, t("updates.thinking")], [text, t("updates.output")]]) {
+    const group = document.createElement("div");
+    box.tabIndex = 0;
+    box.setAttribute("aria-label", name);
+    group.append(textNode(name, "lmb-stream-title"), box);
+    body.appendChild(group);
+  }
+  body.appendChild(empty);
   panel.append(head, body);
   streamEls = { panel, body, think, text, empty, status };
   patchStreamPanel();
@@ -11663,14 +11740,16 @@ function renderOverview(host, state, send) {
     locked.classList.add("lmb-codex-tile");
     locked.addEventListener("click", () => requestLesson({ course: "codex", mode: "lesson" }));
     tiles.appendChild(lessonMark(locked, "home.tile.codex"));
-  } else if (state.activeProfile.codexEnabled || state.codexExists) {
-    const value = state.codexBacklog > 0 ? String(state.codexBacklog) : "✓";
-    const subText = state.codexBacklog > 0 ? state.activeProfile.codexManualOnly ? t("ui.tabs.homeTab.subText.msgsUnindexedManualOnly") : t("ui.tabs.homeTab.subText.msgsUnindexed") : state.codexLastRunAt ? t("ui.tabs.homeTab.subText.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }) : t("ui.tabs.homeTab.subText.noCodexYet");
+  } else if (memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || state.codexExists) {
+    const value = state.codexStatusUnavailable ? "?" : state.codexBacklog > 0 ? String(state.codexBacklog) : "✓";
+    const subText = state.codexStatusUnavailable ? t("updates.unavailable") : state.codexBacklog > 0 ? state.activeProfile.codexManualOnly ? t("ui.tabs.homeTab.subText.msgsUnindexedManualOnly") : t("ui.tabs.homeTab.subText.msgsUnindexed") : state.codexLastRunAt ? t("ui.tabs.homeTab.subText.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }) : t("ui.tabs.homeTab.subText.noCodexYet");
     tiles.appendChild(statTile(value, t("ui.tabs.homeTab.renderOverview.codex"), subText, t("ui.tabs.homeTab.renderOverview.messagesTheCodexHasNotRead")));
   } else {
     tiles.appendChild(statTile("—", t("ui.tabs.homeTab.renderOverview.codex"), t("ui.tabs.homeTab.renderOverview.offEnableInTuning")));
   }
   sec.body.appendChild(tiles);
+  if (state.codexReplayPaused)
+    sec.body.appendChild(textNode(t("updates.replay"), "lmb-help"));
   inflightBusyLabels.clear();
   if (streamWatch && streamWatch.chatId !== state.activeChatId) {
     send({ type: "watch_stream", chatId: streamWatch.chatId, kind: streamWatch.kind, on: false });
@@ -11817,7 +11896,33 @@ function renderActions(host, state, send) {
     return;
   const sec = section(t("ui.tabs.homeTab.sec.actions"));
   const chatId = state.activeChatId;
-  const disabled = state.busy.length > 0 || !state.settings.enabled;
+  const scope = memoryScope(state.settings, chatId, state.activeCharacterId);
+  const disabled = state.busy.length > 0 || !scope.books;
+  const choices = [
+    { value: "", label: t("updates.inherit") },
+    { value: "both", label: t("updates.both") },
+    { value: "books", label: t("updates.books") },
+    { value: "codex", label: t("updates.codex") },
+    { value: "off", label: t("updates.off") }
+  ];
+  const modes = document.createElement("details");
+  const title = document.createElement("summary");
+  title.textContent = t("updates.scope");
+  modes.appendChild(title);
+  modes.appendChild(textNode(t("updates.priority"), "lmb-help"));
+  for (const target of ["chat", "character"]) {
+    const id = target === "chat" ? chatId : state.activeCharacterId;
+    if (!id)
+      continue;
+    modes.appendChild(labelled(target === "chat" ? t("updates.chat") : t("updates.character"), select({
+      value: state.settings.scopes?.[target + ":" + id] ?? "",
+      options: choices,
+      onChange: (mode) => send({ type: "set_scope", chatId, target, mode })
+    })));
+  }
+  sec.body.appendChild(modes);
+  if (state.settings.enabled && (!scope.books || !scope.codex && state.activeProfile.codexEnabled))
+    sec.body.appendChild(textNode(t("updates.paused"), "lmb-help"));
   const readiness = document.createElement("div");
   readiness.className = "lmb-actions";
   lessonMark(readiness, "home.pills");
@@ -11857,9 +11962,9 @@ function renderActions(host, state, send) {
     });
     lockedBtn.classList.add("lmb-locked-btn");
     row.append(lessonMark(lockedBtn, "home.actions.updatecodex"));
-  } else if (state.activeProfile.codexEnabled) {
+  } else if (scope.codex) {
     row.append(lessonMark(makeButton(t("ui.tabs.homeTab.renderActions.updateCodex"), () => requestCodexUpdate(state, chatId, send), {
-      disabled: disabled || state.busy.some((b) => b.kind === "codex" && b.chatId === chatId),
+      disabled: state.busy.length > 0,
       title: t("ui.tabs.homeTab.renderActions.consumeEverythingUpToTheNewestMessage")
     }), "home.actions.updatecodex"));
   }
@@ -12117,26 +12222,26 @@ function renderRegex(host, profile, patch, send) {
     const options = visiblePage.scripts.map((script) => ({ value: script.id, label: script.name }));
     const outgoing = field(t("ui.tabs.profileTab.outgoing.outgoing"));
     outgoing.wrap.firstElementChild.classList.add("lmb-regex-group-heading");
-    outgoing.wrap.firstElementChild.appendChild(textNode(t("ui.regexPicker.selected", { count: outgoingIds.length }), "lmb-help"));
+    const outgoingCount = outgoing.wrap.firstElementChild.appendChild(textNode(t("ui.regexPicker.selected", { count: outgoingIds.length }), "lmb-help"));
     outgoing.body.append(multiSelect({
       options,
       selected: outgoingIds,
       onChange: (ids) => {
         outgoingIds = ids;
         patch({ regexOutgoingScriptIds: ids });
-        draw();
+        outgoingCount.textContent = t("ui.regexPicker.selected", { count: ids.length });
       }
     }));
     const incoming = field(t("ui.tabs.profileTab.incoming.incoming"));
     incoming.wrap.firstElementChild.classList.add("lmb-regex-group-heading");
-    incoming.wrap.firstElementChild.appendChild(textNode(t("ui.regexPicker.selected", { count: incomingIds.length }), "lmb-help"));
+    const incomingCount = incoming.wrap.firstElementChild.appendChild(textNode(t("ui.regexPicker.selected", { count: incomingIds.length }), "lmb-help"));
     incoming.body.append(multiSelect({
       options,
       selected: incomingIds,
       onChange: (ids) => {
         incomingIds = ids;
         patch({ regexIncomingScriptIds: ids });
-        draw();
+        incomingCount.textContent = t("ui.regexPicker.selected", { count: ids.length });
       }
     }));
     results.append(outgoing.wrap, incoming.wrap);
@@ -12523,7 +12628,7 @@ function renderEntryRow(view, kind, state, ctx, send, redraw) {
   title.textContent = view.comment || view.meta.title || t("ui.tabs.booksTab.entryFallback", { kind, id: view.entryId.slice(0, 6) });
   const right = document.createElement("span");
   right.className = "lmb-entry-right";
-  const range = view.meta.firstMsgIdx !== undefined && view.meta.lastMsgIdx !== undefined ? `${view.meta.firstMsgIdx + 1}–${view.meta.lastMsgIdx + 1}` : t("ui.common.messageCount", { count: view.meta.msgIds.length });
+  const range = view.meta.firstMsgIdx !== undefined && view.meta.lastMsgIdx !== undefined ? `${view.meta.firstMsgIdx}–${view.meta.lastMsgIdx}` : t("ui.common.messageCount", { count: view.meta.msgIds.length });
   right.textContent = t("ui.tabs.booksTab.renderEntryRow.t", { range, contentTokens: formatTokens(view.contentTokens) });
   const chevron = document.createElement("span");
   chevron.className = `lmb-chevron${expanded ? " open" : ""}`;
@@ -12554,7 +12659,7 @@ function renderEntryDetail(view, kind, state, ctx, send) {
   if (view.isGhost)
     meta.append(span(t("ui.tabs.booksTab.renderEntryDetail.ghostNotYetInjected")));
   else if (!view.active)
-    meta.append(span("superseded"));
+    meta.append(span(t("updates.superseded")));
   detail.appendChild(meta);
   if (view.meta.shortComment) {
     const cm = document.createElement("div");
@@ -12589,6 +12694,13 @@ function renderEntryDetail(view, kind, state, ctx, send) {
       send({ type: "update_entry", chatId, entryId: view.entryId, patch });
     });
   }, { small: true, title: t("ui.tabs.booksTab.renderEntryDetail.editThisEntrySLabelAndContent") }));
+  if (view.isGhost) {
+    actions.append(makeButton(t("updates.promote"), async () => {
+      if (chatId && await confirmDelete(ctx, t("updates.promote"), t("updates.promoteConfirm"), t("updates.promote"))) {
+        send({ type: "promote_ghost", chatId, entryId: view.entryId });
+      }
+    }, { small: true }));
+  }
   const compacted = !view.active && !!view.meta.supersededByEntryId;
   if (!view.isGhost) {
     actions.append(makeButton(t("ui.tabs.booksTab.renderEntryDetail.regenerate"), async () => {
@@ -12840,7 +12952,7 @@ function buildMessageRow(m, state, onToggle, redraw) {
   });
   const idxSpan = document.createElement("span");
   idxSpan.className = "lmb-msg-role";
-  idxSpan.textContent = t("ui.tabs.booksTab.buildMessageRow.value", { indexInChat1: m.indexInChat + 1 });
+  idxSpan.textContent = t("ui.tabs.booksTab.buildMessageRow.value", { indexInChat1: m.indexInChat });
   const roleSpan = document.createElement("span");
   roleSpan.className = "lmb-msg-role";
   roleSpan.style.opacity = "0.5";
@@ -12933,7 +13045,7 @@ function renderArcPicker(host, state, send, redraw) {
       updateArcCounts();
     });
     const text = document.createElement("span");
-    const range = ch.meta.firstMsgIdx !== undefined && ch.meta.lastMsgIdx !== undefined ? t("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: ch.meta.firstMsgIdx + 1, lastMsgIdx1: ch.meta.lastMsgIdx + 1 }) : "";
+    const range = ch.meta.firstMsgIdx !== undefined && ch.meta.lastMsgIdx !== undefined ? t("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: ch.meta.firstMsgIdx, lastMsgIdx1: ch.meta.lastMsgIdx }) : "";
     const tokenStr = ch.sourceTokensInput > 0 ? t("ui.common.compactTokenChange", { before: formatTokens(ch.sourceTokensInput), after: formatTokens(ch.contentTokens) }) : t("ui.common.compactTokens", { tokens: formatTokens(ch.contentTokens) });
     text.textContent = t("ui.tabs.booksTab.renderArcPicker.value", { slice: ch.comment || ch.meta.title || ch.entryId.slice(0, 6), range, tokenStr });
     row.append(cb, text);
@@ -13002,7 +13114,7 @@ function renderVolumePicker(host, state, send, redraw) {
       updateCounts();
     });
     const text = document.createElement("span");
-    const range = arc.meta.firstMsgIdx !== undefined && arc.meta.lastMsgIdx !== undefined ? t("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: arc.meta.firstMsgIdx + 1, lastMsgIdx1: arc.meta.lastMsgIdx + 1 }) : "";
+    const range = arc.meta.firstMsgIdx !== undefined && arc.meta.lastMsgIdx !== undefined ? t("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: arc.meta.firstMsgIdx, lastMsgIdx1: arc.meta.lastMsgIdx }) : "";
     const tokenStr = arc.sourceTokensInput > 0 ? t("ui.common.compactTokenChange", { before: formatTokens(arc.sourceTokensInput), after: formatTokens(arc.contentTokens) }) : t("ui.common.compactTokens", { tokens: formatTokens(arc.contentTokens) });
     text.textContent = t("ui.tabs.booksTab.renderVolumePicker.value", { slice: arc.comment || arc.meta.title || arc.entryId.slice(0, 6), range, tokenStr });
     row.append(cb, text);
@@ -13192,6 +13304,57 @@ function renderSummaryTransfer(host, state, ctx, send) {
     }
   }, { disabled: state.busy.some((b) => b.chatId === chatId) }));
   sec.body.appendChild(actions);
+  host.appendChild(sec.wrap);
+  renderMigration(host, state, ctx, send);
+}
+function renderMigration(host, state, ctx, send) {
+  const chatId = state.activeChatId;
+  const sec = section(t("updates.transfer"));
+  const actions = document.createElement("div");
+  actions.className = "lmb-actions";
+  const preview = document.createElement("div");
+  const disabled = state.busy.length > 0;
+  const restore = (part, raw) => {
+    const msg = { type: "migration_import", chatId, part, raw };
+    if (new TextEncoder().encode(JSON.stringify(msg)).length > 3900000)
+      return showToast("error", t("updates.oversize"));
+    send(msg);
+  };
+  actions.append(makeButton(t("updates.takeChat"), () => send({ type: "migration_export", chatId, all: false }), { disabled }), makeButton(t("updates.takeAll"), () => send({ type: "migration_export", chatId, all: true }), { disabled }), makeButton(t("updates.readArchive"), async () => {
+    try {
+      const [file] = await ctx.uploads.pickFile({ accept: [".json", "application/json"], maxSizeBytes: 1e8 });
+      if (!file)
+        return;
+      const data = JSON.parse(new TextDecoder().decode(file.bytes));
+      if (data?.kind !== "lumibooks.transfer" || data.version !== 1 || !Array.isArray(data.chats))
+        throw new Error;
+      const { kind, version, settings, lessons, chats } = data;
+      preview.replaceChildren();
+      preview.appendChild(makeButton(t("updates.takePrefs"), async () => {
+        if (await confirmDelete(ctx, t("updates.takePrefs"), t("updates.replacePrefs"), t("updates.takePrefs")))
+          restore("settings", { kind, version, settings, lessons });
+      }));
+      if (!chats.length) {
+        preview.appendChild(textNode(t("updates.noMemory"), "lmb-help"));
+        return;
+      }
+      let selected = Math.max(0, chats.findIndex((c) => c.id === chatId));
+      preview.append(textNode(t("updates.source"), "lmb-help"), select({
+        value: String(selected),
+        options: chats.map((c, i) => ({ value: String(i), label: c.name + " · " + c.id.slice(0, 8) })),
+        onChange: (v) => {
+          selected = Number(v);
+        }
+      }), makeButton(t("updates.restoreChat"), async () => {
+        if (await confirmDelete(ctx, t("updates.restoreChat"), t("updates.fillChat"), t("updates.restoreChat")))
+          restore("chat", { kind, version, chats: [chats[selected]] });
+      }));
+    } catch {
+      preview.replaceChildren();
+      showToast("error", t("updates.badArchive"));
+    }
+  }, { disabled }));
+  sec.body.append(textNode(t("updates.transferHelp"), "lmb-help"), actions, preview);
   host.appendChild(sec.wrap);
 }
 // node_modules/d3-quadtree/src/add.js
@@ -14755,14 +14918,24 @@ var TILE_STATE_LABEL = {
 };
 function renderOverview2(host, state, ctx, send, parsed) {
   const chatId = state.activeChatId;
-  const profile = state.activeProfile;
+  const profile = { ...state.activeProfile, codexEnabled: memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex };
   const sec = section(t("ui.tabs.codexTab.sec.codex"));
   const bits = [];
   bits.push(state.codexExists ? t("ui.tabs.codexTab.renderOverview.codexOnFile") : t("ui.tabs.codexTab.renderOverview.noCodexYet"));
-  bits.push(t("ui.tabs.codexTab.renderOverview.messageUnindexed", { codexBacklog: state.codexBacklog }));
+  bits.push(state.codexStatusUnavailable ? t("updates.unavailable") : t("ui.tabs.codexTab.renderOverview.messageUnindexed", { codexBacklog: state.codexBacklog }));
+  if (state.codexReplayPaused)
+    bits.push(t("updates.replay"));
   if (state.codexLastRunAt)
     bits.push(t("ui.tabs.codexTab.renderOverview.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }));
   sec.body.appendChild(lessonMark(textNode(bits.join(" · "), "lmb-help"), "codex.status"));
+  if (state.codexEditVersion && profile.codexEnabled) {
+    const version = state.codexEditVersion;
+    sec.body.appendChild(makeButton(t("updates.keep"), async () => {
+      if (await confirmDelete(ctx, t("updates.keep"), t("updates.keepConfirm"), t("updates.keep"))) {
+        send({ type: "codex_accept_edits", chatId, version });
+      }
+    }, { small: true, disabled: state.busy.length > 0 }));
+  }
   if (!profile.codexEnabled) {
     sec.body.appendChild(textNode(t("ui.tabs.codexTab.renderOverview.theCodexAgentIsOffForThis"), "lmb-empty"));
   }
@@ -14846,7 +15019,7 @@ function renderOverview2(host, state, ctx, send, parsed) {
 }
 function renderManage(host, state, ctx, send) {
   const chatId = state.activeChatId;
-  const profile = state.activeProfile;
+  const profile = { ...state.activeProfile, codexEnabled: memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex };
   const busy = state.busy.some((b) => b.kind === "codex" && b.chatId === chatId);
   const sources = state.codexSources;
   const repair = section(t("codexRepair.title"));
@@ -14988,7 +15161,7 @@ function renderCodexTile(def, parsed, state, ctx, send, busy) {
       requestCodexTidy(state, chatId, send, def.files);
   }, {
     small: true,
-    disabled: !busy && (st === "frozen" || !state.settings.enabled || !state.activeProfile.codexEnabled || !state.codexExists),
+    disabled: !busy && (st === "frozen" || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || !state.codexExists),
     title: busy ? t("ui.tabs.codexTab.tidyBtn.abortTheCodexTaskInFlight") : t("ui.tabs.codexTab.tidyBtn.chooseATargetSizeForThisRecord")
   });
   tidyBtn.addEventListener("click", (e) => e.stopPropagation());
@@ -15001,7 +15174,7 @@ function renderCodexTile(def, parsed, state, ctx, send, busy) {
     })();
   }, {
     small: true,
-    disabled: busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !state.activeProfile.codexEnabled,
+    disabled: busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex,
     title: t("ui.tabs.codexTab.rebuildBtn.regenerateJustThisCategoryFromTheWhole")
   });
   rebuildBtn.addEventListener("click", (e) => e.stopPropagation());
@@ -15039,8 +15212,8 @@ function renderCodexTile(def, parsed, state, ctx, send, busy) {
     tile.classList.add(st);
     tile.title = t("ui.tabs.codexTab.renderCodexTile.clickToCycle2", { tileStateLabelSt: TILE_STATE_LABEL[st] });
     stateLine.textContent = `${TILE_STATE_LABEL[st]}${stale ? t("ui.tabs.codexTab.renderCodexTile.stale") : ""}${needsCatchup ? t("ui.tabs.codexTab.renderCodexTile.needsCatchUp") : ""}`;
-    tidyBtn.disabled = !busy && (st === "frozen" || !state.settings.enabled || !state.activeProfile.codexEnabled || !state.codexExists);
-    rebuildBtn.disabled = busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !state.activeProfile.codexEnabled;
+    tidyBtn.disabled = !busy && (st === "frozen" || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || !state.codexExists);
+    rebuildBtn.disabled = busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex;
     purgeBtn.disabled = busy || st === "frozen" || !state.codexExists || tileCount(parsed, def.id) === 0;
   });
   return tile;
@@ -16806,6 +16979,15 @@ function renderCodexSettings(host, state, profile, patch) {
     label: t("ui.tabs.profileTab.renderCodexSettings.enableCodex"),
     onChange: (codexEnabled) => patch({ codexEnabled })
   }), "tuning.codex.enabled"));
+  sec.body.appendChild(labelled(t("updates.roundTimeout"), numberInput({
+    value: profile.codexRoundTimeoutSecs,
+    min: 0,
+    max: 3600,
+    onBlur: (v) => {
+      if (v !== null)
+        patch({ codexRoundTimeoutSecs: v });
+    }
+  })));
   const updating = section(t("ui.tabs.profileTab.updating.codexUpdating"));
   cacheLocked(updating.body);
   const lag = document.createElement("div");
@@ -16890,9 +17072,12 @@ function renderCodexSettings(host, state, profile, patch) {
     fields.appendChild(vectorSetupHint());
   if (profile.codexActivationMode === "vector_only")
     fields.appendChild(textNode(t("codexLorebook.vectorHelp"), "lmb-field-hint"));
+  if (profile.codexActivationMode === "vector_only" || profile.codexActivationMode === "vector") {
+    fields.appendChild(textNode(t("updates.secrets"), "lmb-field-hint"));
+  }
   fields.appendChild(cacheLocked(labelled(t("ui.tabs.profileTab.renderCodexSettings.codexPlacement"), select({
     value: profile.codexInjectionPosition,
-    options: [{ value: "lorebook", label: t("ui.tabs.profileTab.renderCodexSettings.lorebookBefore") }, { value: "depth", label: t("ui.tabs.profileTab.renderCodexSettings.atHistoryDepth") }, { value: "after_history", label: t("ui.tabs.profileTab.renderCodexSettings.afterChatHistory") }],
+    options: [{ value: "lorebook", label: t("ui.tabs.profileTab.renderCodexSettings.lorebookBefore") }, { value: "lorebook_after", label: t("updates.afterMain") }, { value: "depth", label: t("ui.tabs.profileTab.renderCodexSettings.atHistoryDepth") }, { value: "after_history", label: t("ui.tabs.profileTab.renderCodexSettings.afterChatHistory") }],
     onChange: (v) => patch({ codexInjectionPosition: v })
   }))));
   if (profile.codexInjectionPosition === "depth")
@@ -17948,6 +18133,7 @@ function renderCategory(host, state, ctx, send, category, selectedKey, setKey) {
         key,
         displayName: name,
         prompt: selectedText,
+        ...isCodex && isUserPreset ? { templates: { ...customs.find((c) => c.key === selectedKey)?.templates } } : {},
         category,
         createdAt: Date.now()
       },
@@ -18186,7 +18372,7 @@ function renderTuningTab(host, state, ctx, send) {
           renderGlobalSettings(body, state, send);
           renderResetSettings(body, state, send);
         } else if (codexLessonGated(state.lessons)) {
-          renderCodexPaneLock(body);
+          renderCodexPaneLock(body, send);
         } else {
           renderCodexSettings(body, state, profile, patch);
         }
@@ -22436,6 +22622,7 @@ function setupApp(ctx, diagnostics, setContext) {
         case "summary_transfer_status":
           transferPanel.deliver(msg.status);
           break;
+        case "migration_data":
         case "summary_export_data":
         case "diagnostics_export_data":
         case "codex_backup_data":

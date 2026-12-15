@@ -335,7 +335,7 @@ export async function codexPresence(chatId: string, userId: string): Promise<"pr
   return exists ? "present" : "absent";
 }
 
-async function codexHasAnyDataFile(chatId: string, userId: string): Promise<boolean> {
+export async function codexHasAnyDataFile(chatId: string, userId: string): Promise<boolean> {
   for (const key of CODEX_FILE_KEYS) {
     if (await spindle.userStorage.exists(filePath(chatId, key), userId)) return true;
   }
@@ -512,8 +512,8 @@ export async function setCodexOrphaned(chatId: string, userId: string, orphaned:
 
 /** Chats that have a codex on disk, for the continuity picker. Profile sync
  * includes orphans so a restored chat can recover its binding automatically. */
-export async function listCodexChatIds(userId: string, includeOrphaned = false): Promise<string[]> {
-  const paths = await spindle.userStorage.list(CODEX_DIR, userId).catch(() => [] as string[]);
+export async function listCodexChatIds(userId: string, includeOrphaned = false, strict = false): Promise<string[]> {
+  const paths = await spindle.userStorage.list(CODEX_DIR, userId).catch(err => { if (strict) throw err; return [] as string[]; });
   const ids = new Set<string>();
   const orphaned = new Set<string>();
   for (const raw of paths) {

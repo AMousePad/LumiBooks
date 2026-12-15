@@ -40,6 +40,10 @@ export function renderCodexSettings(
     onChange: (codexEnabled) => patch({ codexEnabled }),
   }), "tuning.codex.enabled"));
 
+  sec.body.appendChild(labelled(tr("updates.roundTimeout"), numberInput({
+    value: profile.codexRoundTimeoutSecs, min: 0, max: 3600,
+    onBlur: v => { if (v !== null) patch({ codexRoundTimeoutSecs: v }); },
+  })));
   const updating = section(tr("ui.tabs.profileTab.updating.codexUpdating"));
   cacheLocked(updating.body);
   const lag = document.createElement("div");
@@ -126,9 +130,12 @@ export function renderCodexSettings(
   fields.appendChild(textNode(tr("ui.tabs.profileTab.renderCodexSettings.theActiveProfileSetsRecallForEnabled"), "lmb-field-hint"));
   if (profile.codexActivationMode === "vector") fields.appendChild(vectorSetupHint());
   if (profile.codexActivationMode === "vector_only") fields.appendChild(textNode(tr("codexLorebook.vectorHelp"), "lmb-field-hint"));
+  if (profile.codexActivationMode === "vector_only" || profile.codexActivationMode === "vector") {
+    fields.appendChild(textNode(tr("updates.secrets"), "lmb-field-hint"));
+  }
   fields.appendChild(cacheLocked(labelled(tr("ui.tabs.profileTab.renderCodexSettings.codexPlacement"), select({
     value: profile.codexInjectionPosition,
-    options: [{ value: "lorebook", label: tr("ui.tabs.profileTab.renderCodexSettings.lorebookBefore") }, { value: "depth", label: tr("ui.tabs.profileTab.renderCodexSettings.atHistoryDepth") }, { value: "after_history", label: tr("ui.tabs.profileTab.renderCodexSettings.afterChatHistory") }],
+    options: [{ value: "lorebook", label: tr("ui.tabs.profileTab.renderCodexSettings.lorebookBefore") }, { value: "lorebook_after", label: tr("updates.afterMain") }, { value: "depth", label: tr("ui.tabs.profileTab.renderCodexSettings.atHistoryDepth") }, { value: "after_history", label: tr("ui.tabs.profileTab.renderCodexSettings.afterChatHistory") }],
     onChange: (v) => patch({ codexInjectionPosition: v as LMBProfile["codexInjectionPosition"] }),
   }))));
   if (profile.codexInjectionPosition === "depth") fields.appendChild(labelled(tr("ui.tabs.profileTab.renderCodexSettings.depthFromNewestTurn"), numberInput({

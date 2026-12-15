@@ -164,6 +164,9 @@ export interface FrontendState {
   availableRoots: RootSourceOption[];
   codexExists: boolean;
   codexBacklog: number;
+  codexReplayPaused?: boolean;
+  codexEditVersion?: string;
+  codexStatusUnavailable?: boolean;
   /** Estimated slow-mode passes the backlog would take at the current window. */
   codexBacklogPasses: number;
   codexLastRunAt: number | null;
@@ -214,6 +217,7 @@ export type FrontendToBackend =
   | { type: "diagnostics_clear"; chatId?: string | null }
   | { type: "ready"; chatId?: string | null }
   | { type: "refresh"; chatId?: string | null }
+  | { type: "set_scope"; chatId: string; target: "chat" | "character"; mode: string }
   | { type: "save_settings"; patch: Partial<LMBSettings>; chatId?: string | null }
   | { type: "save_profile"; profile: ProfilePatch & { id: string }; chatId?: string | null; save?: { session: string; seq: number } }
   /** codex answers the prompt shown before the Codex course is done. */
@@ -233,6 +237,7 @@ export type FrontendToBackend =
   | { type: "create_volume_from"; chatId: string; arcEntryIds: string[] }
   | { type: "retry_last_failure"; chatId: string }
   | { type: "delete_entry"; chatId: string; entryId: string }
+  | { type: "promote_ghost"; chatId: string; entryId: string }
   | { type: "release_entry"; chatId: string; entryId: string }
   | { type: "regenerate_entry"; chatId: string; entryId: string }
   | { type: "update_entry"; chatId: string; entryId: string; patch: { content?: string; comment?: string } }
@@ -266,10 +271,13 @@ export type FrontendToBackend =
   | { type: "codex_clear_stale"; chatId: string }
   | { type: "codex_refresh"; chatId: string }
   | { type: "codex_set_file_state"; chatId: string; file: string; state: "on" | "noInject" | "frozen"; seq?: number }
+  | { type: "codex_accept_edits"; chatId: string; version: string }
   | { type: "codex_backup"; chatId: string }
   | { type: "codex_restore"; chatId: string; raw: unknown }
   | { type: "codex_undo"; chatId: string }
   | { type: "codex_adopt"; chatId: string; sourceChatId: string }
+  | { type: "migration_export"; chatId: string; all: boolean }
+  | { type: "migration_import"; chatId: string; part: "settings" | "chat"; raw: unknown }
   | { type: "summary_export"; chatId: string }
   | { type: "summary_import"; chatId: string; raw: unknown }
   | { type: "summary_import_resolve"; chatId: string; id: string; choice: import("./summary-transfer").SummaryImportChoice; through?: number }
@@ -327,6 +335,7 @@ export type BackendToFrontend =
   /** A codex run died because the model narrated instead of tool-calling:
    * the frontend offers the JSON fallback once (unless suppressed). */
   | { type: "codex_tools_hint"; chatId: string }
+  | { type: "migration_data"; filename: string; content: string }
   | { type: "summary_export_data"; chatId: string; filename: string; content: string }
   | { type: "summary_transfer_status"; status: import("./summary-transfer").SummaryTransferStatus }
   | { type: "codex_backup_data"; chatId: string; filename: string; content: string };

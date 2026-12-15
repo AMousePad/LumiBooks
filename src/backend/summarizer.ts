@@ -195,6 +195,8 @@ export interface ConsumeStreamOptions {
    * null for tool-call rounds: the host only streams text and reasoning
    * deltas, so a healthy tool-only response is silent until done. */
   firstTokenTimeoutMs: number | null;
+  /** Maximum silence after streamed reasoning or prose begins. */
+  idleTimeoutMs?: number;
   /** Whole-response deadline, the hang guard for silent tool-call rounds. */
   overallDeadlineMs: number | null;
   /** Return partial content when the stream ends without a done chunk
@@ -224,6 +226,8 @@ export async function consumeGenerationStream(
 ): Promise<ConsumedStream> {
   if (options.externalSignal.aborted) throw new AbortedSummarizerError();
   const controller = new AbortController();
+  let idleTimer: ReturnType<typeof setTimeout> | undefined;
+  let idleFired = false;
   let firstTokenSeen = false;
   let ttftFired = false;
   let deadlineFired = false;
@@ -256,6 +260,7 @@ export async function consumeGenerationStream(
 
   const assertRunning = (): void => {
     if (externalAborted) throw new AbortedSummarizerError();
+    if (idleFired) throw new FatalSummarizerError(tr("updates.stall"));
     if (ttftFired && options.firstTokenTimeoutMs !== null) {
       throw new Error(tr("backend.summarizer.assertRunning.noTokenWithinSTheProviderMay", { firstTokenTimeoutMs1000: Math.round(options.firstTokenTimeoutMs / 1000) }));
     }
@@ -265,11 +270,15 @@ export async function consumeGenerationStream(
   };
 
   try {
-    for await (const chunk of makeStream(controller.signal)) {
+    for await (const chunk of interruptible(makeStream(controller.signal), controller.signal)) {
       // Providers may finish normally or yield buffered chunks after abort.
       // Neither late output nor partial recovery can override cancellation.
       assertRunning();
       if (chunk.type === "token" || chunk.type === "reasoning") {
+        if (options.idleTimeoutMs && chunk.token) {
+          clearTimeout(idleTimer);
+          idleTimer = setTimeout(() => { idleFired = true; controller.abort(); }, options.idleTimeoutMs);
+        }
         if (!firstTokenSeen) {
           firstTokenSeen = true;
           if (ttftTimer) clearTimeout(ttftTimer);
@@ -311,7 +320,29 @@ export async function consumeGenerationStream(
   } finally {
     if (ttftTimer) clearTimeout(ttftTimer);
     if (deadlineTimer) clearTimeout(deadlineTimer);
+    clearTimeout(idleTimer);
     options.externalSignal.removeEventListener("abort", onExternalAbort);
+  }
+}
+
+// A stalled provider may ignore cancellation. Release the busy state even
+// in that case, without waiting for its pending next() or accepting late text.
+async function* interruptible<T>(source: AsyncGenerator<T, void, void>, signal: AbortSignal) {
+  let stop: (() => void) | undefined;
+  try {
+    while (!signal.aborted) {
+      const next = await new Promise<IteratorResult<T, void>>((resolve, reject) => {
+        stop = () => resolve({ done: true, value: undefined });
+        signal.addEventListener("abort", stop, { once: true });
+        source.next().then(resolve, reject);
+      });
+      signal.removeEventListener("abort", stop!);
+      if (next.done) break;
+      yield next.value;
+    }
+  } finally {
+    if (stop) signal.removeEventListener("abort", stop);
+    void source.return().catch(() => {});
   }
 }
 
@@ -329,6 +360,7 @@ async function runStreamingGeneration(
       onProgress: options.onProgress,
       onDelta: options.onDelta,
       firstTokenTimeoutMs: Math.max(1, profile.ttftTimeoutSecs) * 1000,
+      idleTimeoutMs: Math.max(60, profile.ttftTimeoutSecs) * 1000,
       overallDeadlineMs: null,
       salvagePartial: true,
     },
@@ -839,12 +871,33 @@ export async function summarizeArc(
 
   void recordDiagnostic(userId, { event: "request", chatId, mode: "arc", outcome: "started", numbers: { inputCharacters: built.user.length, outputCharacters: outgoingUser.length, changed: outgoingUser === built.user ? 0 : 1, targetTokens, targetPercent,
     regexOutgoing: profile.regexOutgoingScriptIds.length, regexIncoming: profile.regexIncomingScriptIds.length, maxInputTokens: profile.samplers.max_input_tokens ?? SAMPLER_DEFAULTS.max_input_tokens, maxOutputTokens: profile.samplers.max_tokens ?? SAMPLER_DEFAULTS.max_tokens, temperature: profile.samplers.temperature ?? SAMPLER_DEFAULTS.temperature } });
-  const result = await runStreamingGeneration(conn, llmMessages, profile, userId, streamOptions);
+  let started = false;
+  const result = await runStreamingGeneration(conn, llmMessages, profile, userId, {
+    ...streamOptions,
+    onDelta(kind, text) {
+      if (text) started = true;
+      streamOptions.onDelta?.(kind, text);
+    },
+  }).catch(err => {
+    // Repeating a costly partial arc can loop through the same reasoning.
+    if (!started || err instanceof AbortedSummarizerError || err instanceof FatalSummarizerError) throw err;
+    throw new FatalSummarizerError(tr("updates.arcInterrupted", { error: describeError(err) }));
+  });
+  if ((result.finishReason === "length" || result.finishReason === "max_tokens") && !result.content.trim()) {
+    throw new FatalSummarizerError(tr("updates.arcLimit"));
+  }
 
   const rawText = (result.content || "").trim();
-  if (!rawText) throw new Error(tr("backend.summarizer.summarizeArc.emptyModelOutput"));
+  if (!rawText) throw new FatalSummarizerError(tr("backend.summarizer.summarizeArc.emptyModelOutput"));
   const processed = await applySelectedRegex(rawText, profile.regexIncomingScriptIds, userId);
-  const parsed = parseSummaryReply("arc", processed, result, profile);
+  const parsed = (() => {
+    try { return parseSummaryReply("arc", processed, result, profile); }
+    catch (err) {
+      if (result.finishReason === "length" || result.finishReason === "max_tokens") throw new FatalSummarizerError(tr("updates.arcLimit"));
+      if (result.finishReason === null) throw new FatalSummarizerError(tr("updates.arcInterrupted", { error: describeError(err) }));
+      throw err;
+    }
+  })();
   if (!parsed.content.trim()) throw new Error(tr("backend.summarizer.summarizeArc.theArcSummaryCameBackEmpty"));
   return {
     rawOutput: rawText,

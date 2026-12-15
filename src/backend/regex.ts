@@ -22,6 +22,10 @@ interface SearchIndex {
 }
 const searchIndexes = new Map<string, SearchIndex>();
 
+function scriptOption({ id, name, folder }: RegexScriptDTO): RegexScriptOption {
+  return { id, name: folder?.trim() ? [folder.trim(), name].join(" / ") : name };
+}
+
 export async function listRegexScriptsPage(userId: string, requestedOffset: number,
   query = "", onProgress?: (progress: SearchProgress) => void, refresh = false): Promise<RegexScriptPage> {
   const offset = Number.isSafeInteger(requestedOffset) && requestedOffset >= 0
@@ -34,7 +38,7 @@ export async function listRegexScriptsPage(userId: string, requestedOffset: numb
     return { scripts: matches.slice(offset, offset + PAGE_LIMIT), total: matches.length, offset, limit: PAGE_LIMIT };
   }
   const page = await spindle.regex_scripts.list({ userId, limit: PAGE_LIMIT, offset });
-  return { scripts: page.data.map(({ id, name }) => ({ id, name })), total: page.total, offset, limit: PAGE_LIMIT };
+  return { scripts: page.data.map(scriptOption), total: page.total, offset, limit: PAGE_LIMIT };
 }
 
 /** The host has no search filter. Scan only on a search, sharing the scan
@@ -53,7 +57,7 @@ async function searchIndex(userId: string, onProgress?: (progress: SearchProgres
         while (true) {
           const page = await spindle.regex_scripts.list({ userId, limit: SEARCH_PAGE_LIMIT, offset });
           if (current.invalidated) throw new Error(tr("backend.regex.searchChanged"));
-          current.rows.push(...page.data.map(({ id, name }) => ({ id, name })));
+          current.rows.push(...page.data.map(scriptOption));
           offset += page.data.length;
           current.progress = { scanned: offset, total: page.total };
           for (const listener of current.listeners) {
@@ -92,6 +96,18 @@ export function invalidateRegexCache(userId?: string): void {
     if (index) index.invalidated = true;
     searchIndexes.delete(userId);
   }
+}
+
+/** Only prune confirmed misses. A failed host read is not a deletion. */
+export async function missingScriptIds(userId: string, selected: string[]): Promise<Set<string>> {
+  const ids = [...new Set(selected)];
+  const missing = new Set<string>();
+  for (let i = 0; i < ids.length; i += 8) {
+    await Promise.all(ids.slice(i, i + 8).map(async id => {
+      if (await getScript(userId, id) === null) missing.add(id);
+    }));
+  }
+  return missing;
 }
 
 async function getScript(userId: string, id: string): Promise<RegexScriptDTO | null> {

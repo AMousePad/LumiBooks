@@ -224,10 +224,10 @@ export function renderCodexTabLock(host: HTMLElement, send?: (m: FrontendToBacke
 }
 
 /** Compact lock for the Tuning → Codex pane and other small surfaces. */
-export function renderCodexPaneLock(host: HTMLElement): void {
+export function renderCodexPaneLock(host: HTMLElement, send: (m: FrontendToBackend) => void): void {
   host.appendChild(codexSealCard(
     tr("ui.lessons.seal.renderCodexPaneLock.sealedUntilTheLesson"),
-    tr("ui.lessons.seal.renderCodexPaneLock.theCodexSettingsUnlockWhenYouFinish"),
+    tr("ui.lessons.seal.renderCodexPaneLock.theCodexSettingsUnlockWhenYouFinish"), send,
   ));
 }
 

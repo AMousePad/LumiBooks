@@ -279,7 +279,7 @@ function renderEntryRow(
   right.className = "lmb-entry-right";
   const range =
     view.meta.firstMsgIdx !== undefined && view.meta.lastMsgIdx !== undefined
-      ? `${view.meta.firstMsgIdx + 1}–${view.meta.lastMsgIdx + 1}`
+      ? `${view.meta.firstMsgIdx}–${view.meta.lastMsgIdx}`
       : tr("ui.common.messageCount", { count: view.meta.msgIds.length });
   right.textContent = tr("ui.tabs.booksTab.renderEntryRow.t", { range: range, contentTokens: formatTokens(view.contentTokens) });
   const chevron = document.createElement("span");
@@ -317,7 +317,7 @@ function renderEntryDetail(
   meta.append(span(tokenStr));
   if (view.meta.model) meta.append(span(view.meta.model));
   if (view.isGhost) meta.append(span(tr("ui.tabs.booksTab.renderEntryDetail.ghostNotYetInjected")));
-  else if (!view.active) meta.append(span("superseded"));
+  else if (!view.active) meta.append(span(tr("updates.superseded")));
   detail.appendChild(meta);
 
   if (view.meta.shortComment) {
@@ -357,7 +357,13 @@ function renderEntryDetail(
   );
   // Regenerating a ghost would commit a real chapter (and hide its messages)
   // ahead of the injection lag, and releasing one orphans a disabled entry.
-  // Ghosts re-summarize on their own when their sources change: Edit + Delete only.
+  if (view.isGhost) {
+    actions.append(makeButton(tr("updates.promote"), async () => {
+      if (chatId && await confirmDelete(ctx, tr("updates.promote"), tr("updates.promoteConfirm"), tr("updates.promote"))) {
+        send({ type: "promote_ghost", chatId, entryId: view.entryId });
+      }
+    }, { small: true }));
+  }
   const compacted = !view.active && !!view.meta.supersededByEntryId;
   if (!view.isGhost) {
     actions.append(
@@ -639,7 +645,7 @@ function buildMessageRow(
   });
   const idxSpan = document.createElement("span");
   idxSpan.className = "lmb-msg-role";
-  idxSpan.textContent = tr("ui.tabs.booksTab.buildMessageRow.value", { indexInChat1: m.indexInChat + 1 });
+  idxSpan.textContent = tr("ui.tabs.booksTab.buildMessageRow.value", { indexInChat1: m.indexInChat });
   const roleSpan = document.createElement("span");
   roleSpan.className = "lmb-msg-role";
   roleSpan.style.opacity = "0.5";
@@ -743,7 +749,7 @@ function renderArcPicker(
     const text = document.createElement("span");
     const range =
       ch.meta.firstMsgIdx !== undefined && ch.meta.lastMsgIdx !== undefined
-        ? tr("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: ch.meta.firstMsgIdx + 1, lastMsgIdx1: ch.meta.lastMsgIdx + 1 })
+        ? tr("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: ch.meta.firstMsgIdx, lastMsgIdx1: ch.meta.lastMsgIdx })
         : "";
     const tokenStr = ch.sourceTokensInput > 0
       ? tr("ui.common.compactTokenChange", { before: formatTokens(ch.sourceTokensInput), after: formatTokens(ch.contentTokens) })
@@ -827,7 +833,7 @@ function renderVolumePicker(
     const text = document.createElement("span");
     const range =
       arc.meta.firstMsgIdx !== undefined && arc.meta.lastMsgIdx !== undefined
-        ? tr("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: arc.meta.firstMsgIdx + 1, lastMsgIdx1: arc.meta.lastMsgIdx + 1 })
+        ? tr("ui.tabs.booksTab.range.msgs", { firstMsgIdx1: arc.meta.firstMsgIdx, lastMsgIdx1: arc.meta.lastMsgIdx })
         : "";
     const tokenStr = arc.sourceTokensInput > 0
       ? tr("ui.common.compactTokenChange", { before: formatTokens(arc.sourceTokensInput), after: formatTokens(arc.contentTokens) })
@@ -1046,4 +1052,48 @@ function renderSummaryTransfer(host: HTMLElement, state: FrontendState, ctx: Spi
       } catch (err) { console.warn("[LumiBooks] summary import failed", err); reportLocalSummaryTransfer(chatId, tr("ui.tabs.booksTab.renderSummaryTransfer.couldNotReadThatLorebookJsonFile"), "error"); }
     }, { disabled: state.busy.some((b) => b.chatId === chatId) }));
   sec.body.appendChild(actions); host.appendChild(sec.wrap);
+  renderMigration(host, state, ctx, send);
+}
+
+function renderMigration(host: HTMLElement, state: FrontendState, ctx: SpindleFrontendContext, send: (msg: FrontendToBackend) => void): void {
+  const chatId = state.activeChatId!;
+  const sec = section(tr("updates.transfer"));
+  const actions = document.createElement("div");
+  actions.className = "lmb-actions";
+  const preview = document.createElement("div");
+  const disabled = state.busy.length > 0;
+  const restore = (part: "settings" | "chat", raw: unknown) => {
+    const msg = { type: "migration_import" as const, chatId, part, raw };
+    // The host accepts inbound WebSocket frames up to 4 MiB.
+    if (new TextEncoder().encode(JSON.stringify(msg)).length > 3_900_000) return showToast("error", tr("updates.oversize"));
+    send(msg);
+  };
+  actions.append(
+    makeButton(tr("updates.takeChat"), () => send({ type: "migration_export", chatId, all: false }), { disabled }),
+    makeButton(tr("updates.takeAll"), () => send({ type: "migration_export", chatId, all: true }), { disabled }),
+    makeButton(tr("updates.readArchive"), async () => {
+      try {
+        const [file] = await ctx.uploads.pickFile({ accept: [".json", "application/json"], maxSizeBytes: 100_000_000 });
+        if (!file) return;
+        const data = JSON.parse(new TextDecoder().decode(file.bytes));
+        if (data?.kind !== "lumibooks.transfer" || data.version !== 1 || !Array.isArray(data.chats)) throw new Error();
+        const { kind, version, settings, lessons, chats } = data;
+        preview.replaceChildren();
+        preview.appendChild(makeButton(tr("updates.takePrefs"), async () => {
+          if (await confirmDelete(ctx, tr("updates.takePrefs"), tr("updates.replacePrefs"), tr("updates.takePrefs"))) restore("settings", { kind, version, settings, lessons });
+        }));
+        if (!chats.length) { preview.appendChild(textNode(tr("updates.noMemory"), "lmb-help")); return; }
+        let selected = Math.max(0, chats.findIndex((c: { id: string }) => c.id === chatId));
+        preview.append(textNode(tr("updates.source"), "lmb-help"), select({
+          value: String(selected),
+          options: chats.map((c: { name: string; id: string }, i: number) => ({ value: String(i), label: c.name + " · " + c.id.slice(0, 8) })),
+          onChange: v => { selected = Number(v); },
+        }), makeButton(tr("updates.restoreChat"), async () => {
+          if (await confirmDelete(ctx, tr("updates.restoreChat"), tr("updates.fillChat"), tr("updates.restoreChat"))) restore("chat", { kind, version, chats: [chats[selected]] });
+        }));
+      } catch { preview.replaceChildren(); showToast("error", tr("updates.badArchive")); }
+    }, { disabled }),
+  );
+  sec.body.append(textNode(tr("updates.transferHelp"), "lmb-help"), actions, preview);
+  host.appendChild(sec.wrap);
 }

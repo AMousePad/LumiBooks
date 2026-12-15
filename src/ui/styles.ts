@@ -985,9 +985,15 @@ input.lmb-input[type="number"]::-webkit-inner-spin-button { opacity: 0.6; }
   border-radius: var(--lmb-r-sm);
 }
 .lmb-stream-close:hover { color: var(--lmb-ink); background: var(--lmb-frame); }
-.lmb-stream-body {
-  max-height: 280px;
+.lmb-stream-text, .lmb-stream-think {
+  max-height: min(220px, 30vh);
   overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  border: 1px solid var(--lmb-hairline);
+  border-radius: 6px;
+}
+.lmb-stream-body {
   padding: 8px 10px;
   display: flex;
   flex-direction: column;

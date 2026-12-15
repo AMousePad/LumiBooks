@@ -387,19 +387,55 @@ async function storySoFarText(
   return prior.map((c) => c.raw.content || "").filter(Boolean).join("\n\n");
 }
 
+// Avoid replaying multiple old windows into an already-current Codex
+// automatically. Count only the indexed span, excluding genuinely new turns.
+function needsReplayReview(plan: PlannedRun, profile: LMBProfile): boolean {
+  if (!plan.rewound || !plan.cursor.reconcileUntilMsgId) return false;
+  const end = plan.messages.findIndex(m => m.id === plan.cursor.reconcileUntilMsgId);
+  const replay = plan.messages.slice(plan.startPos, end + 1).filter(nonEmpty);
+  return replay.length > takeWindow(replay, profile.codexWindowUnit, profile.codexWindowValue, profile.codexTokenBreakpoint).length;
+}
+
+function editedHistory(cursor: CodexCursor, messages: ChatMessage[]) {
+  if (cursor.pendingReconcile || !cursor.lastMsgId || !cursor.consumedSigs.length) return null;
+  const end = messages.findIndex(m => m.id === cursor.lastMsgId);
+  const start = end + 1 - cursor.consumedSigs.length;
+  if (start < 0) return null;
+  const sigs = messages.slice(start, end + 1).map(m => ({ id: m.id, sig: msgSig(m.role, m.content || ""), excluded: isExcluded(m) }));
+  if (sigs.some((s, i) => s.id !== cursor.consumedSigs[i]!.id)) return null;
+  if (!sigs.some((s, i) => s.sig !== cursor.consumedSigs[i]!.sig)) return null;
+  return { sigs, version: msgSig(cursor.lastMsgId, JSON.stringify(sigs)) };
+}
+
+/** Explicitly accept cosmetic edits, keeping new turns pending. Never move the
+ * cursor forward, skip a missing message, or confirm a different revision. */
+export async function acceptHistoryEdits(chatId: string, userId: string, version: string): Promise<void> {
+  await withCursorLock(chatId, userId, async () => {
+    const cursor = await loadCursor(chatId, userId);
+    const edit = editedHistory(cursor, await spindle.chat.getMessages(chatId));
+    if (!edit || edit.version !== version) throw new Error(tr("updates.changedAgain"));
+    await snapshotCodexForUndo(chatId, userId, "accept history edits", true);
+    await saveCursor(chatId, { ...cursor, consumedSigs: edit.sigs }, userId);
+  });
+}
+
 export interface CodexStatus {
   exists: boolean;
   backlog: number;
   lastRunAt: number | null;
   /** Estimated slow-mode passes the current backlog would take. */
   backlogPasses: number;
+  replayPaused?: boolean;
+  editVersion?: string;
+  unavailable?: boolean;
 }
 
 export async function getCodexStatus(chatId: string, userId: string, profile: LMBProfile): Promise<CodexStatus> {
   const exists = (await codexPresence(chatId, userId)) === "present";
   if (!profile.codexEnabled && !exists) return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0 };
   try {
-    const plan = await planRun(chatId, userId, profile.codexLagUnit, profile.codexLagValue);
+    // The dashboard and catch-up picker describe a manual update, which ignores lag.
+    const plan = await planRun(chatId, userId, profile.codexLagUnit, 0);
     let backlogPasses = 0;
     let rest = plan.compressible;
     while (rest.length > 0 && backlogPasses < 99) {
@@ -408,10 +444,12 @@ export async function getCodexStatus(chatId: string, userId: string, profile: LM
       rest = rest.slice(w.length);
       backlogPasses++;
     }
-    return { exists, backlog: plan.compressible.length, lastRunAt: plan.cursor.lastRunAt, backlogPasses };
+    const replayPaused = needsReplayReview(plan, profile);
+    const editVersion = replayPaused ? editedHistory(await loadCursor(chatId, userId), plan.messages)?.version : undefined;
+    return { exists, replayPaused, editVersion, backlog: plan.compressible.length, lastRunAt: plan.cursor.lastRunAt, backlogPasses };
   } catch (err) {
     warn(`codex status failed: ${describeError(err)}`);
-    return { exists, backlog: 0, lastRunAt: null, backlogPasses: 0 };
+    return { exists, unavailable: true, backlog: 0, lastRunAt: null, backlogPasses: 0 };
   }
 }
 
@@ -723,7 +761,7 @@ async function drain(
     // stream buffer's lifetime: without it the busy label reset to zero at
     // every queued chunk and sat frozen through silent tool-only rounds.
     const progress = { chars: 0, thinking: 0 };
-    // Termination by progress: a rewound plan is a user edit, not a stall.
+    // A concurrent editor must not restart a paid drain indefinitely.
     const DRAIN_PASS_CAP = 500;
     let prevStartPos = -1;
     for (let pass = 0; pass < DRAIN_PASS_CAP; pass++) {
@@ -734,13 +772,14 @@ async function drain(
       // pass would burn a full-context call on a guaranteed no-op.
       if (CODEX_FILE_KEYS.every((k) => plan.cursor.fileStates[k] === "frozen")) break;
       if (requireWindow && !windowReached(plan.compressible, profile)) break;
-      if (plan.rewound) {
-        prevStartPos = plan.startPos - 1;
-      } else if (plan.startPos <= prevStartPos) {
+      if (automation && needsReplayReview(plan, profile)) break;
+      if (plan.startPos <= prevStartPos) {
         warn(`codex drain stalled at message ${plan.startPos + 1} for ${chatId.slice(0, 8)} after ${runs} pass${runs === 1 ? "" : "es"}, stopping`);
         break;
       }
       prevStartPos = plan.startPos;
+      // Idle and paused turns must not replace the user's last Undo.
+      if (automation && runs === 0) await snapshotCodexForUndo(chatId, userId, tr("backend.codex.index.maybeRunCodex.automaticUpdate"));
       const chunk = takeWindow(plan.compressible, profile.codexWindowUnit, profile.codexWindowValue, profile.codexTokenBreakpoint);
       await runChunk(chatId, userId, profile, plan, chunk, automation, controller.signal, progress);
       runs++;
@@ -756,7 +795,6 @@ export async function drainCodexForCacheWindow(chatId: string, userId: string, p
   const key = `${userId}::${chatId}`;
   heldSyncs.add(key);
   try {
-    await snapshotCodexForUndo(chatId, userId, tr("backend.codex.index.maybeRunCodex.automaticUpdate"));
     await drain(chatId, userId, profile, profile.codexLagValue, false, true);
   } finally {
     heldSyncs.delete(key);
@@ -786,7 +824,6 @@ export async function maybeRunCodex(
   await ensureCodexEntriesSynced(chatId, userId, profile);
   if (profile.codexManualOnly) return;
   try {
-    await snapshotCodexForUndo(chatId, userId, tr("backend.codex.index.maybeRunCodex.automaticUpdate"));
     await drain(chatId, userId, profile, profile.codexLagValue, true, true);
   } catch (err) {
     if (err instanceof AbortedSummarizerError) {
@@ -1027,7 +1064,7 @@ async function catchupCodex(
         const plan = await planRun(chatId, userId, profile.codexLagUnit, 0);
         if (plan.compressible.length === 0) break;
         if (CODEX_FILE_KEYS.every((k) => plan.cursor.fileStates[k] === "frozen")) break;
-        if (!plan.rewound && plan.startPos <= prevStart) {
+        if (plan.startPos <= prevStart) {
           warn(`codex fast catch-up stalled at message ${plan.startPos + 1} for ${chatId.slice(0, 8)}, stopping`);
           break;
         }

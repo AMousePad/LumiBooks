@@ -8,7 +8,7 @@ import {
   listLmbEntries,
   managedBookName,
   unbindBookFromChat,
-  withChatMetaLock,
+  editChatMetadata,
 } from "./world-book";
 import { copyLmbEntries, type CopyTransform } from "./book-copy";
 import { codexPresence, inheritCodex } from "./codex/store";
@@ -294,29 +294,12 @@ async function adoptForkCodex(forkChatId: string, branchedFrom: string, userId: 
 }
 
 async function markShelfAdopted(forkChatId: string, userId: string): Promise<void> {
-  await withChatMetaLock(userId, forkChatId, async () => {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat) return;
-    const md = chat.metadata && typeof chat.metadata === "object"
-      ? { ...(chat.metadata as Record<string, unknown>) }
-      : {};
-    if (md[FORK_ADOPTED_FLAG] === forkChatId) return;
-    md[FORK_ADOPTED_FLAG] = forkChatId;
-    await spindle.chats.update(forkChatId, { metadata: md }, userId);
-  });
+  await editChatMetadata(forkChatId, userId, tr("updates.forkGone"), md => { md[FORK_ADOPTED_FLAG] = forkChatId; });
 }
 
 async function markCodexAdopted(forkChatId: string, userId: string): Promise<void> {
-  await withChatMetaLock(userId, forkChatId, async () => {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat) throw new Error(tr("backend.fork.markCodexAdopted.forkChatVanishedWhileRecordingCodexAdoption"));
-    const md = chat.metadata && typeof chat.metadata === "object"
-      ? { ...(chat.metadata as Record<string, unknown>) }
-      : {};
-    if (md[CODEX_ADOPTED_FLAG] === forkChatId) return;
-    md[CODEX_ADOPTED_FLAG] = forkChatId;
-    await spindle.chats.update(forkChatId, { metadata: md }, userId);
-  });
+  await editChatMetadata(forkChatId, userId, tr("backend.fork.markCodexAdopted.forkChatVanishedWhileRecordingCodexAdoption"),
+    md => { md[CODEX_ADOPTED_FLAG] = forkChatId; });
 }
 
 /** "fault" means a hop failed and the answer is unknowable right now; the
@@ -478,12 +461,7 @@ async function cloneShelfForFork(
 }
 
 async function rebindForkShelf(forkChatId: string, newBookId: string, userId: string): Promise<void> {
-  await withChatMetaLock(userId, forkChatId, async () => {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat) return;
-    const metadata = chat.metadata && typeof chat.metadata === "object"
-      ? { ...(chat.metadata as Record<string, unknown>) }
-      : {};
+  await editChatMetadata(forkChatId, userId, tr("updates.forkGone"), metadata => {
     const inheritedBookId =
       typeof metadata["lumibooks_book_id"] === "string" ? (metadata["lumibooks_book_id"] as string) : null;
     const existing = Array.isArray(metadata["chat_world_book_ids"])
@@ -494,6 +472,5 @@ async function rebindForkShelf(forkChatId: string, newBookId: string, userId: st
     metadata["chat_world_book_ids"] = nextBookIds;
     metadata["lumibooks_book_id"] = newBookId;
     metadata[FORK_ADOPTED_FLAG] = forkChatId;
-    await spindle.chats.update(forkChatId, { metadata }, userId);
   });
 }

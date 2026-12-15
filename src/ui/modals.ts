@@ -1,5 +1,5 @@
 import { t as tr } from "../i18n";
-import { CODEX_FILE_KEYS } from "../shared";
+import { memoryScope, CODEX_FILE_KEYS } from "../shared";
 import { resolveTidyTarget, type CodexTidyTarget } from "../codex-tidy";
 import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../shared";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
@@ -13,7 +13,7 @@ function codexCatchupWarnings(state: FrontendState): { booksWarning: string | nu
     || state.volumes.some((v) => !v.isRoot)
     || state.higherBooks.some((v) => !v.isRoot);
   // Mirrors catchupCodex: preview-mode profiles skip the books phase.
-  const autoBooks = state.activeProfile.autoCreate && !state.activeProfile.showMemoryPreviews;
+  const autoBooks = memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).books && state.activeProfile.autoCreate && !state.activeProfile.showMemoryPreviews;
   const bigTailNoAuto = state.coverage.approxUncoveredTokens > 150000 && !autoBooks;
   const booksWarning = !hasBooks
     ? tr("ui.modals.booksWarning.thisChatHasNoFiledChaptersYet")
@@ -474,13 +474,14 @@ export async function confirmDelete(
   ctx: SpindleFrontendContext,
   title: string,
   message: string,
+  confirmLabel = tr("ui.modals.r.delete"),
 ): Promise<boolean> {
   try {
     const r = await ctx.ui.showConfirm({
       title,
       message,
       variant: "danger",
-      confirmLabel: tr("ui.modals.r.delete"),
+      confirmLabel,
       cancelLabel: tr("ui.modals.r.cancel"),
     });
     return !!r.confirmed;

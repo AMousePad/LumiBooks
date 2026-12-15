@@ -151,6 +151,7 @@ export interface LMBProfile {
   shortCommentRulesOverride: string | null;
   memoriaPersonaOverride: string | null;
   ttftTimeoutSecs: number;
+  codexRoundTimeoutSecs: number;
   codexEnabled: boolean;
   /** Codex only runs when you ask it to: no automatic pass after a generation. */
   codexManualOnly: boolean;
@@ -171,7 +172,7 @@ export interface LMBProfile {
   codexStorySoFarCount: number;
   codexRelationsTable: boolean;
   codexActivationMode: ActivationMode | "vector_only";
-  codexInjectionPosition: "lorebook" | "depth" | "after_history";
+  codexInjectionPosition: "lorebook" | "lorebook_after" | "depth" | "after_history";
   codexInjectionDepth: number;
   codexThorough: boolean;
   codexConnectionId: string | null;
@@ -221,7 +222,27 @@ export interface CustomPreset {
   templates?: Partial<Record<CodexTemplateKey, string>>;
 }
 
+export const SCOPE_MODES = ["both", "books", "codex", "off"] as const;
+export type ScopeMode = typeof SCOPE_MODES[number];
+
+function normalizeScopes(raw: unknown): Record<string, ScopeMode> {
+  if (!raw || typeof raw !== "object") return {};
+  return Object.fromEntries(Object.entries(raw).filter(([k, v]) =>
+    /^(chat|character):.+$/.test(k) && SCOPE_MODES.includes(v)));
+}
+
+/** Explicit chat choice, character default, then profile. Account off wins. */
+export function memoryScope(settings: LMBSettings, chatId: string, characterId?: string | null) {
+  const mode = settings.scopes?.["chat:" + chatId] ?? (characterId ? settings.scopes?.["character:" + characterId] : undefined);
+  const profile = settings.profiles.find(p => p.id === settings.activeProfileId);
+  return {
+    books: settings.enabled && mode !== "off" && mode !== "codex",
+    codex: settings.enabled && (mode ? mode === "both" || mode === "codex" : !!profile?.codexEnabled),
+  };
+}
+
 export interface LMBSettings {
+  scopes?: Record<string, ScopeMode>;
   version: number;
   enabled: boolean;
   profiles: LMBProfile[];
@@ -345,6 +366,7 @@ export function makeDefaultProfile(id: string, name: string): LMBProfile {
     shortCommentRulesOverride: null,
     memoriaPersonaOverride: null,
     ttftTimeoutSecs: 60,
+    codexRoundTimeoutSecs: 0,
     codexEnabled: true,
     codexManualOnly: false,
     codexLagUnit: "messages",
@@ -417,6 +439,7 @@ export function normalizeSettings(raw: Partial<LMBSettings> | null | undefined):
     : [];
   return {
     version: STORAGE_VERSION,
+    ...(v.scopes ? { scopes: normalizeScopes(v.scopes) } : {}),
     enabled: typeof v.enabled === "boolean" ? v.enabled : fallback.enabled,
     profiles,
     activeProfileId,
@@ -437,7 +460,7 @@ export function normalizeSettings(raw: Partial<LMBSettings> | null | undefined):
 
 /** Hand-run actions that can change the sent prompt, so the mode asks first. */
 export const CACHE_BREAKING_ACTIONS: ReadonlySet<string> = new Set([
-  "create_chapter", "create_chapter_range", "create_all_chapters", "create_arc", "create_arc_from", "create_all_arcs",
+  "set_scope", "promote_ghost", "migration_import", "create_chapter", "create_chapter_range", "create_all_chapters", "create_arc", "create_arc_from", "create_all_arcs",
   "create_higher_from", "create_higher_auto", "create_volume_from", "retry_last_failure", "delete_entry", "release_entry",
   "regenerate_entry", "update_entry", "rebase_root", "rebuild_root", "detach_root",
   "codex_update_now", "codex_reset", "codex_rebuild", "codex_tidy", "codex_repair_references", "codex_rebuild_files",
@@ -588,6 +611,7 @@ export function normalizeProfile(raw: unknown): LMBProfile | null {
       typeof v.memoriaPersonaOverride === "string" && v.memoriaPersonaOverride.trim() !== ""
         ? v.memoriaPersonaOverride
         : null,
+    codexRoundTimeoutSecs: clampInt(v.codexRoundTimeoutSecs, 0, 3600, base.codexRoundTimeoutSecs),
     ttftTimeoutSecs: clampInt(v.ttftTimeoutSecs, 10, 600, base.ttftTimeoutSecs),
     codexEnabled: typeof v.codexEnabled === "boolean" ? v.codexEnabled : base.codexEnabled,
     codexManualOnly: typeof v.codexManualOnly === "boolean" ? v.codexManualOnly : base.codexManualOnly,
@@ -602,7 +626,7 @@ export function normalizeProfile(raw: unknown): LMBProfile | null {
     codexStorySoFarCount: clampInt(v.codexStorySoFarCount, 0, 50, base.codexStorySoFarCount),
     codexActivationMode: v.codexActivationMode === "vector_only" ? "vector_only" : normalizeActivationMode(v.codexActivationMode,
       (v as { codexForceConstant?: boolean }).codexForceConstant === true ? "always" : "keywords"),
-    codexInjectionPosition: v.codexInjectionPosition === "depth" || v.codexInjectionPosition === "after_history" ? v.codexInjectionPosition : "lorebook",
+    codexInjectionPosition: v.codexInjectionPosition === "lorebook_after" || v.codexInjectionPosition === "depth" || v.codexInjectionPosition === "after_history" ? v.codexInjectionPosition : "lorebook",
     codexInjectionDepth: clampInt(v.codexInjectionDepth, 0, 10000, base.codexInjectionDepth),
     codexRelationsTable: typeof v.codexRelationsTable === "boolean" ? v.codexRelationsTable : base.codexRelationsTable,
     codexThorough: typeof v.codexThorough === "boolean" ? v.codexThorough : base.codexThorough,

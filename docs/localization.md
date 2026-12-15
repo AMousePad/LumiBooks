@@ -2,7 +2,7 @@
 
 Edit application copy in [`src/locales/en.json`](../src/locales/en.json). It is the source of truth for labels, tooltips, notices, backend errors, lessons, sample lesson content, and the Codex guide. Keys are grouped by feature and component; keep existing keys stable when rewording their values. `guides.codex.markdown` generates the readable `src/codex.md` during the build.
 
-The app still runs in English. There is no language picker, automatic language detection, or translated language pack. User chat content, model output, host-supplied names/errors, custom field names, and saved user-authored text are displayed as supplied. Model prompts and their protocol identifiers, diagnostic logs, and developer console messages are separate from the application catalog.
+The app still runs in English. Additional catalogs are validated at build time. Runtime language selection is not implemented. User chat content, model output, host-supplied names/errors, custom field names, and saved user-authored text are displayed as supplied. Model prompts and their protocol identifiers, diagnostic logs, and developer console messages are separate from the application catalog.
 
 ## Messages
 
@@ -46,3 +46,11 @@ Language-pack files are not loaded automatically. When language preferences are 
 - `bun run build` runs both catalog checks, exports the guide, and bundles the extension.
 
 The checker verifies explicit catalog calls; it cannot prove that arbitrary new strings are user-facing. Route new application copy through the catalog during review. Keep operational IDs, model protocols, user text, and diagnostic event data out of it.
+
+## Korean catalog
+
+The Korean translations come from [mallang0723’s contribution](https://github.com/AMousePad/LumiBooks/pull/7)
+at commit `5ccbec7e05663892c0f4f6baf119e6e6c4d075ce`. Entries whose English
+source changed or disappeared since the contribution were omitted. Missing
+translations fall back to English. Catalog validation checks ICU arguments
+and message keys. The app currently loads only English.

@@ -103,7 +103,13 @@ test("vector-only removes every keyword and constant path, including edited and 
   await saveSettings(user, { ...DEFAULT_SETTINGS, profiles: [profile], activeProfileId: profile.id });
   await syncCodexEntries(chat, user);
   expect(entries.every(e => !e.constant && e.vectorized && e.key.length === 0 && e.keysecondary.length === 0)).toBe(true);
-  expect(entries.some(e => e.content === "User-owned weather")).toBe(true);
+  expect(entries.find(e => e.content === "User-owned weather")?.disabled).toBe(true);
+  const { readCodexLorebookEdits } = await import("./sync");
+  expect(await readCodexLorebookEdits(chat, user)).not.toContain("User-owned weather");
+  data.set(`codex/${chat}/world.json`, world(150));
+  await syncCodexEntries(chat, user);
+  expect(entries.find(e => e.content === "User-owned weather")?.disabled).toBe(false);
+  expect(await readCodexLorebookEdits(chat, user)).toContain("User-owned weather");
 });
 
 test("deleting a synced lorebook record does not recreate it on subsequent updates", async () => {
@@ -258,4 +264,17 @@ test("category switches refresh injection counts without invalidating cached fil
   expect((await getCodexTokenCounts(chat, user, profile)).constant).toBe(0);
   expect(data.get(`codex/${chat}/world.json`)).toEqual(content);
   expect(entries.find((e) => e.content.includes("Weather"))?.disabled).toBe(true);
+});
+
+test("explicit deletion removes even an edited Secret and preserves an undo snapshot", async () => {
+  const { syncCodexEntries } = await import("./sync");
+  const { saveCodexEdit } = await import("./repair");
+  await syncCodexEntries(chat, user);
+  const secret = entries.find(e => e.extensions.lumibooks_codex.file === "knowledge");
+  secret.content = "A lorebook override";
+  await syncCodexEntries(chat, user);
+  await saveCodexEdit(chat, user, "knowledge", { items: [] }, true);
+  await syncCodexEntries(chat, user);
+  expect(entries.some(e => e.id === secret.id)).toBe(false);
+  expect(data.get("codex-undo/" + chat + ".json")?.files.knowledge).toContain("Keep this secret");
 });

@@ -655,3 +655,57 @@ test("failed regeneration update leaves the original chapter intact", async () =
   expect(await createChapterFromRange(chatId, entries[0].extensions.lumibooks.msgIds, profile, settings(), userId, { replacesEntryId: entries[0].id })).toBeNull();
   expect(entries).toEqual(before);
 });
+
+test("manual filing checks the final selected ID even when bulk visibility silently skips it", async () => {
+  profile.hideCoveredMessages = true;
+  const hidden = new Set<string>();
+  const host = (globalThis as any).spindle.chat;
+  host.setMessagesHidden = async (_chat: string, ids: string[]) => { ids.slice(0, -1).forEach(id => hidden.add(id)); };
+  host.isMessageHidden = async (_chat: string, id: string) => hidden.has(id);
+  host.setMessageHidden = async (_chat: string, id: string) => hidden.add(id);
+  const ids = messages.slice(-5).map(m => m.id);
+  await createChapterFromRange(chatId, ids, profile, settings(), userId);
+  expect([...hidden]).toEqual(ids);
+});
+
+test("targeted promotion bypasses lag only for the selected valid draft", async () => {
+  profile.lagValue = 90;
+  entries = [ghost(1, 0, 5), ghost(2, 90, 95), ghost(3, 95, 100)];
+  messages[99].content = "edited";
+  expect(await promoteGhostChapters(chatId, profile, userId, false, "chapter-3")).toBe(0);
+  expect(await promoteGhostChapters(chatId, profile, userId, false, "chapter-2")).toBe(1);
+  expect(entries.map(e => e.disabled)).toEqual([true, false, true]);
+  expect(requests).toHaveLength(0);
+});
+
+test("interrupted arc after reasoning stops repeated paid attempts and leaves chapters intact", async () => {
+  profile.retryCount = 3;
+  entries = [chapter(1, 0, 10), chapter(2, 10, 20)];
+  (globalThis as any).spindle.generate.rawStream = async function* () {
+    requests.push("arc");
+    yield { type: "reasoning", token: "working" };
+    throw new Error("provider disconnected");
+  };
+  await createArcFromChapters(chatId, entries.map(e => e.id), profile, settings(), userId);
+  expect(requests).toHaveLength(1);
+  expect((await buildCoverage(chatId, userId)).activeEntries).toHaveLength(2);
+});
+
+test("transfer restores coverage to new message IDs, rejects history changes and avoids duplication", async () => {
+  const { buildTransfer, importTransfer } = await import("./migration");
+  entries = [chapter(1, 0, 10)];
+  const file = await buildTransfer(userId, chatId, false);
+  expect(file.chats).toHaveLength(1);
+  entries = [];
+  invalidateBookCache(userId, chatId);
+  messages.forEach(m => { m.id = "new-" + m.id; });
+  const first = messages[0].content;
+  messages[0].content = "unrelated";
+  await expect(importTransfer(userId, chatId, "chat", file)).rejects.toThrow("do not match");
+  expect(entries).toHaveLength(0);
+  messages[0].content = first;
+  await importTransfer(userId, chatId, "chat", file);
+  expect(entries[0].extensions.lumibooks.msgIds).toEqual(messages.slice(0, 10).map(m => m.id));
+  await expect(importTransfer(userId, chatId, "chat", file)).rejects.toThrow("already has");
+  expect(entries).toHaveLength(1);
+});

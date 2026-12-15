@@ -60,3 +60,36 @@ test("excluded deletion does not suppress edits to later story messages", async 
   messages[190].content = "A different outcome";
   expect((await getCodexStatus("chat", "user", profile)).backlog).toBe(10);
 });
+
+test("manual catch-up estimates include the entire tail inside a large cache lag", async () => {
+  messages.push(...Array.from({ length: 31 }, (_, i) => ({ id: "extra" + i, role: "user", content: "next" })));
+  const status = await getCodexStatus("chat", "user", { ...profile, codexLagValue: 80, codexWindowValue: 20 });
+  expect(status).toMatchObject({ backlog: 31, backlogPasses: 2, replayPaused: false });
+});
+
+test("a historical edit needs manual review, a single recent edit does not", async () => {
+  messages[201].content = "new ending";
+  expect((await getCodexStatus("chat", "user", profile)).replayPaused).toBe(false);
+  messages[3].content = "changed history";
+  expect(await getCodexStatus("chat", "user", profile)).toMatchObject({ backlog: 199, replayPaused: true });
+  expect(disk.get("codex/chat/cursor.json").lastMsgId).toBe("m201");
+});
+
+test("failed chat reads cannot appear as a green checkmark", async () => {
+  (globalThis as any).spindle.chat.getMessages = async () => { throw new Error("offline"); };
+  expect((await getCodexStatus("chat", "user", profile)).unavailable).toBe(true);
+});
+
+test("accepting a cosmetic edit keeps new turns pending and refuses a changed revision", async () => {
+  const { acceptHistoryEdits } = await import("./index");
+  messages[3].content = "fixed typo";
+  messages.push({ id: "tail", role: "user", content: "New story" });
+  const before = await getCodexStatus("chat", "user", profile);
+  expect(before.editVersion).toBeTruthy();
+  messages[7].content = "another edit";
+  await expect(acceptHistoryEdits("chat", "user", before.editVersion!)).rejects.toThrow("changed again");
+  const current = await getCodexStatus("chat", "user", profile);
+  await acceptHistoryEdits("chat", "user", current.editVersion!);
+  expect(await getCodexStatus("chat", "user", profile)).toMatchObject({ backlog: 1, replayPaused: false });
+  expect(disk.get("codex-undo/chat.json").cursor.lastMsgId).toBe("m201");
+});

@@ -84,7 +84,11 @@ export async function listAllEntries(bookId: string, userId: string): Promise<Wo
 
 export async function findBookForChat(chatId: string, userId: string): Promise<string | null> {
   const cached = chatBookCache.get(cacheKey(userId, chatId));
-  if (cached && cached.expiresAt > Date.now()) return cached.bookId;
+  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
+    const live = await spindle.world_books.get(cached.bookId, userId);
+    if (live?.metadata?.["lumibooks_chat_id"] === chatId) return cached.bookId;
+    invalidateBookCache(userId, chatId);
+  }
 
   const chat = await spindle.chats.get(chatId, userId).catch(() => null);
   const fromMeta = chat?.metadata && typeof chat.metadata === "object" ? (chat.metadata as Record<string, unknown>) : null;
@@ -248,30 +252,38 @@ export function withChatMetaLock<T>(userId: string, chatId: string, fn: () => Pr
   return tail;
 }
 
-function bindBookToChat(chatId: string, bookId: string, userId: string): Promise<void> {
+/** Recompute the change on conflict. Older hosts lack compareAndSetMetadata.
+ * Keep the fallback read and write adjacent under the same extension lock. */
+export function editChatMetadata(chatId: string, userId: string, missing: string,
+  edit: (metadata: Record<string, unknown>) => void): Promise<void> {
   return withChatMetaLock(userId, chatId, async () => {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (!chat) throw new Error(tr("backend.worldBook.bindBookToChat.theChatIsNoLongerAvailableIts"));
-    const metadata = (chat.metadata && typeof chat.metadata === "object") ? chat.metadata : {};
-    const existing = Array.isArray((metadata as Record<string, unknown>)["chat_world_book_ids"])
-      ? ((metadata as Record<string, unknown>)["chat_world_book_ids"] as string[]).filter((x) => typeof x === "string")
-      : [];
-    const alreadyBound = existing.includes(bookId);
-    const alreadyClaimed = (metadata as Record<string, unknown>)["lumibooks_book_id"] === bookId;
-    if (alreadyBound && alreadyClaimed) return;
-    const nextChatBookIds = alreadyBound ? existing : [...existing, bookId];
-    await spindle.chats.update(
-      chatId,
-      {
-        metadata: {
-          ...(metadata as Record<string, unknown>),
-          chat_world_book_ids: nextChatBookIds,
-          lumibooks_book_id: bookId,
-        },
-      },
-      userId,
-    );
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const chat = await spindle.chats.get(chatId, userId);
+      if (!chat) throw new Error(missing);
+      const expected = chat.metadata ?? {};
+      const metadata = { ...expected };
+      edit(metadata);
+      if (JSON.stringify(expected) === JSON.stringify(metadata)) return;
+      if (typeof spindle.chats.compareAndSetMetadata !== "function") {
+        await spindle.chats.update(chatId, { metadata }, userId);
+        return;
+      }
+      if (await spindle.chats.compareAndSetMetadata(chatId, { expected_metadata: expected, metadata }, userId)) return;
+    }
+    throw new Error(tr("updates.bindingBusy"));
   });
+}
+
+function bindManaged(chatId: string, bookId: string, userId: string, claim: string, missing: string) {
+  return editChatMetadata(chatId, userId, missing, md => {
+    const ids = Array.isArray(md.chat_world_book_ids) ? md.chat_world_book_ids : [];
+    if (!ids.includes(bookId)) md.chat_world_book_ids = [...ids, bookId];
+    md[claim] = bookId;
+  });
+}
+
+function bindBookToChat(chatId: string, bookId: string, userId: string): Promise<void> {
+  return bindManaged(chatId, bookId, userId, "lumibooks_book_id", tr("backend.worldBook.bindBookToChat.theChatIsNoLongerAvailableIts"));
 }
 
 /** The world-book ids the chat has attached at chat scope (chat.metadata.chat_world_book_ids). */
@@ -569,7 +581,11 @@ export function codexBookChatTag(book: WorldBookDTO): string | null {
 
 export async function findCodexBookForChat(chatId: string, userId: string): Promise<string | null> {
   const cached = codexBookCache.get(cacheKey(userId, chatId));
-  if (cached && cached.expiresAt > Date.now()) return cached.bookId;
+  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
+    const live = await spindle.world_books.get(cached.bookId, userId);
+    if (live?.metadata?.["lumibooks_codex_chat_id"] === chatId) return cached.bookId;
+    invalidateBookCache(userId, chatId);
+  }
   const chat = await spindle.chats.get(chatId, userId).catch(() => null);
   const md = chat?.metadata && typeof chat.metadata === "object" ? (chat.metadata as Record<string, unknown>) : null;
   const claimed = md && typeof md[CODEX_BOOK_CLAIM_KEY] === "string" ? (md[CODEX_BOOK_CLAIM_KEY] as string) : null;
@@ -592,32 +608,11 @@ export async function findCodexBookForChat(chatId: string, userId: string): Prom
   return null;
 }
 
-function bindCodexBookToChat(chatId: string, bookId: string, userId: string): Promise<void> {
-  return withChatMetaLock(userId, chatId, async () => {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (!chat) throw new Error(tr("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"));
-    const metadata = (chat.metadata && typeof chat.metadata === "object") ? chat.metadata : {};
-    const md = metadata as Record<string, unknown>;
-    const existing = Array.isArray(md["chat_world_book_ids"])
-      ? (md["chat_world_book_ids"] as unknown[]).filter((x): x is string => typeof x === "string")
-      : [];
-    const alreadyBound = existing.includes(bookId);
-    const alreadyClaimed = md[CODEX_BOOK_CLAIM_KEY] === bookId;
-    await syncManagedBookName(chatId, bookId, await managedBookName(chatId, chat.name, userId, true), userId)
-      .catch((err) => warn(`Codex book name sync failed: ${describeError(err)}`));
-    if (alreadyBound && alreadyClaimed) return;
-    await spindle.chats.update(
-      chatId,
-      {
-        metadata: {
-          ...md,
-          chat_world_book_ids: alreadyBound ? existing : [...existing, bookId],
-          [CODEX_BOOK_CLAIM_KEY]: bookId,
-        },
-      },
-      userId,
-    );
-  });
+async function bindCodexBookToChat(chatId: string, bookId: string, userId: string): Promise<void> {
+  await bindManaged(chatId, bookId, userId, CODEX_BOOK_CLAIM_KEY, tr("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"));
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  if (chat) await syncManagedBookName(chatId, bookId, await managedBookName(chatId, chat.name, userId, true), userId)
+    .catch(err => warn("Codex book name sync failed " + describeError(err)));
 }
 
 export async function ensureCodexBookForChat(chatId: string, userId: string): Promise<WorldBookDTO> {
@@ -663,10 +658,7 @@ async function doEnsureCodexBookForChat(chatId: string, userId: string): Promise
 /** Remove one book from a chat's scanned set (and its codex claim if it held
  * it). Used on forks, where the branch copies the parent's attachments. */
 export function unbindBookFromChat(chatId: string, bookId: string, userId: string): Promise<void> {
-  return withChatMetaLock(userId, chatId, async () => {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (!chat) return;
-    const md = (chat.metadata && typeof chat.metadata === "object") ? { ...(chat.metadata as Record<string, unknown>) } : {};
+  return editChatMetadata(chatId, userId, tr("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"), md => {
     const existing = Array.isArray(md["chat_world_book_ids"])
       ? (md["chat_world_book_ids"] as unknown[]).filter((x): x is string => typeof x === "string")
       : [];
@@ -675,7 +667,6 @@ export function unbindBookFromChat(chatId: string, bookId: string, userId: strin
     if (filtered.length === existing.length && !claimHeld) return;
     md["chat_world_book_ids"] = filtered;
     if (claimHeld) delete md[CODEX_BOOK_CLAIM_KEY];
-    await spindle.chats.update(chatId, { metadata: md }, userId);
   });
 }
 

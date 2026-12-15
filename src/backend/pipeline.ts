@@ -19,6 +19,7 @@ import {
 } from "./coverage";
 import { createChapterEntry, deleteEntry, ensureBookForChat, invalidateBookCache, listLmbEntries, patchEntryMeta, promoteGhostEntry, type LMBEntry } from "./world-book";
 import { msgSig } from "./codex/store";
+import { chatScope } from "./scope";
 import { loadSettings } from "./storage";
 import {
   AbortedSummarizerError,
@@ -805,6 +806,7 @@ async function commitChapter(
         true,
       );
     } catch (err) {
+      cb?.onToast(userId, "warn", tr("updates.visibility"));
       warn(`setMessagesHidden failed: ${describeError(err)}`);
     }
   }
@@ -1561,14 +1563,16 @@ export async function promoteGhostChapters(
   profile: LMBProfile,
   userId: string,
   automation = false,
+  onlyEntryId?: string,
 ): Promise<number> {
+  if (onlyEntryId !== undefined) await requireForkShelf(chatId, userId);
   // The overlap check and the flip must not race a concurrent summary commit
   // (accept_preview, manual filing), or a ghost can promote over a span a
   // real chapter just took. The commit paths hold this same mutex.
   return withCommitMutex(userId, chatId, async () => {
   const entries = await listLmbEntries(chatId, userId, true);
   const ghosts = entries
-    .filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled)
+    .filter((e) => (onlyEntryId === undefined || e.raw.id === onlyEntryId) && e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled)
     .sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
   if (ghosts.length === 0) return 0;
   const messages = await spindle.chat.getMessages(chatId);
@@ -1588,6 +1592,7 @@ export async function promoteGhostChapters(
     // ghosts overlapped by real coverage, including one just promoted above.
     const stale = ghostSourcesChanged(g, byId);
     if (stale || g.meta.msgIds.some((id) => realCoverage.coveredBy.has(id))) {
+      if (onlyEntryId !== undefined) return 0;
       try {
         await deleteEntry(g.raw.id, userId);
         void recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "removed", reason: stale ? "stale" : "coverage_changed" });
@@ -1606,7 +1611,7 @@ export async function promoteGhostChapters(
       const p = posById.get(id);
       return typeof p === "number" && p < pastLagBoundary;
     });
-    if (!pastLag) continue;
+    if (!pastLag && (onlyEntryId === undefined || !g.meta.msgIds.every(id => posById.has(id)))) continue;
     try {
       await promoteGhostEntry(g, userId);
       for (const id of g.meta.msgIds) realCoverage.coveredBy.set(id, g.raw.id);
@@ -1888,7 +1893,7 @@ export function resumeSummaryBinding(chatId: string, userId: string): Promise<vo
   if (running) return running;
   const run = (async () => {
     const settings = await loadSettings(userId);
-    if (!settings.enabled) return;
+    if (!(await chatScope(userId, chatId, settings)).books) return;
     const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId);
     if (!rawProfile) return;
     const profile = effectiveProfile(rawProfile, await ensureLessons(userId));

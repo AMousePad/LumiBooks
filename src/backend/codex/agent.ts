@@ -259,13 +259,9 @@ async function runQuietRound(
       externalSignal,
       onProgress,
       onDelta,
-      // No first-token timeout and no whole-round deadline: the host streams
-      // only text and reasoning deltas, so a healthy tool-only round is
-      // silent until the terminal done chunk, and big passes on slow models
-      // can legitimately run past any fixed budget. Abort on the busy row is
-      // the brake for a round that truly hangs.
+      // Tool-only rounds may be silent until done. A total deadline is opt-in.
       firstTokenTimeoutMs: null,
-      overallDeadlineMs: null,
+      overallDeadlineMs: profile.codexRoundTimeoutSecs > 0 ? profile.codexRoundTimeoutSecs * 1000 : null,
       salvagePartial: false,
       progressBase,
     },

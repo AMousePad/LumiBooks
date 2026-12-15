@@ -25,6 +25,7 @@ import { bumpCacheEpoch } from "../hooks";
 interface CodexEntryMeta extends LorebookEditState {
   chatId: string;
   record: string;
+  retired?: boolean;
   file: CodexFileKey;
   /** Update history, read by the activation hook without extra storage calls. */
   updates?: number;
@@ -42,7 +43,7 @@ export function readEntryMeta(entry: Pick<WorldBookEntryDTO, "extensions">): Cod
     ? (v.file as CodexFileKey)
     : null;
   if (!file) return null;
-  return { chatId: v.chatId, record: v.record, file, applied: v.applied, overrides: v.overrides,
+  return { chatId: v.chatId, record: v.record, file, ...(v.retired === true ? { retired: true } : {}), applied: v.applied, overrides: v.overrides,
     ...(typeof v.updates === "number" ? { updates: v.updates } : {}), ...(typeof v.born === "number" ? { born: v.born } : {}) };
 }
 
@@ -131,7 +132,7 @@ export function syncCodexEntries(chatId: string, userId: string, relationsTableF
 
 export function codexSettingsStamp(settings: LMBSettings): string {
   const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-  return JSON.stringify([settings.cacheFriendly, profile?.codexActivationMode, profile?.codexInjectionPosition,
+  return JSON.stringify(["retire-stale-v2", settings.cacheFriendly, profile?.codexActivationMode, profile?.codexInjectionPosition,
     profile?.codexInjectionDepth, profile?.codexTokenLimits]);
 }
 
@@ -256,14 +257,19 @@ async function doSync(chatId: string, userId: string, relationsTableFallback: bo
 
   for (const [record, e] of byRecord) {
     if (seen.has(record)) continue;
-    // A model dropping or renaming a record must not delete a user's prose.
+    // Preserve hand edits for recovery, but never activate a retired record.
+    // Pin disabled only in applied so the original preference survives revival.
     const edited = mergeLorebookEdits(e.raw as unknown as Record<string, unknown>, e.meta.applied ?? {}, e.meta, { disabled: false, vectorOnly: false });
     if (!cursor.discardedRecords?.includes(record) && Object.keys(edited.state.overrides ?? {}).length) {
       const constrained = mergeLorebookEdits(e.raw as unknown as Record<string, unknown>, {
         ...e.meta.applied, ...codexEntryPlacement(profile, e.raw.constant),
-      }, e.meta, { disabled: disabledFor(e.meta.file), vectorOnly: profile.codexActivationMode === "vector_only" });
+      }, e.meta, { disabled: true, vectorOnly: profile.codexActivationMode === "vector_only" });
+      if (e.meta.retired && e.raw.disabled && Object.entries(constrained.fields).every(([key, value]) =>
+        JSON.stringify((e.raw as unknown as Record<string, unknown>)[key]) === JSON.stringify(value))
+        && JSON.stringify(e.meta.overrides) === JSON.stringify(constrained.state.overrides)) continue;
+      wrote = true;
       await spindle.world_books.entries.update(e.raw.id, { ...constrained.fields,
-        extensions: { ...e.raw.extensions, [CODEX_ENTRY_EXTENSION_KEY]: { ...e.meta, ...constrained.state } },
+        extensions: { ...e.raw.extensions, [CODEX_ENTRY_EXTENSION_KEY]: { ...e.meta, ...constrained.state, retired: true } },
       }, userId);
       continue;
     }
@@ -317,6 +323,7 @@ export async function readCodexLorebookEdits(chatId: string, userId: string): Pr
   if (!bookId) return "";
   const edits: string[] = [];
   for (const { raw, meta } of await listSyncedEntries(bookId, chatId, userId)) {
+    if (meta.retired) continue;
     const manual = typeof meta.overrides?.content === "string" || (meta.applied?.content !== undefined && raw.content !== meta.applied.content);
     if (manual) edits.push(`[${meta.record}]\n${raw.content}`);
   }
@@ -348,7 +355,7 @@ export function codexActivationCuts(
 /** Host lorebook position 4 uses history depth; zero follows the last turn. */
 export function codexEntryPlacement(profile: LMBProfile, constant: boolean) {
   return { ...(profile.codexActivationMode === "vector_only" ? { constant: false, vectorized: true } : activationFlags(profile.codexActivationMode, constant)),
-    position: profile.codexInjectionPosition === "lorebook" ? 0 : 4,
+    position: profile.codexInjectionPosition === "lorebook" ? 0 : profile.codexInjectionPosition === "lorebook_after" ? 1 : 4,
     depth: profile.codexInjectionPosition === "depth" ? profile.codexInjectionDepth : 0,
     role: "assistant" };
 }

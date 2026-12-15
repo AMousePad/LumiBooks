@@ -166,3 +166,13 @@ test("listing and selected-script fetch failures propagate so they can be retrie
   (globalThis as any).spindle.regex_scripts.get = async () => { throw new Error("get unavailable"); };
   await expect(applySelectedRegex("SOURCE_1", ["regex-1"], "user-a")).rejects.toThrow("get unavailable");
 });
+
+test("folder names are visible and searchable, stale selection checks respect other pages", async () => {
+  const { missingScriptIds } = await import("./regex");
+  scripts[5]!.folder = "Context cleanup";
+  expect((await listRegexScriptsPage("user", 0)).scripts[5]!.name).toBe("Context cleanup / Regex 5");
+  expect((await listRegexScriptsPage("user", 0, "cleanup")).total).toBe(1);
+  expect([...(await missingScriptIds("user", ["regex-9000", "gone", "gone"]))]).toEqual(["gone"]);
+  (globalThis as any).spindle.regex_scripts.get = async () => { throw new Error("offline"); };
+  await expect(missingScriptIds("user", ["other"])).rejects.toThrow("offline");
+});

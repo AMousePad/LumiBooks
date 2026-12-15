@@ -1,3 +1,4 @@
+import { memoryScope } from "../../shared";
 import { t as tr } from "../../i18n";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
 import {
@@ -603,15 +604,24 @@ function renderOverview(
   parsed: ParsedCodex | null,
 ): void {
   const chatId = state.activeChatId!;
-  const profile = state.activeProfile;
+  const profile = { ...state.activeProfile, codexEnabled: memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex };
   const sec = section(tr("ui.tabs.codexTab.sec.codex"));
 
   const bits: string[] = [];
   bits.push(state.codexExists ? tr("ui.tabs.codexTab.renderOverview.codexOnFile") : tr("ui.tabs.codexTab.renderOverview.noCodexYet"));
-  bits.push(tr("ui.tabs.codexTab.renderOverview.messageUnindexed", { codexBacklog: state.codexBacklog }));
+  bits.push(state.codexStatusUnavailable ? tr("updates.unavailable") : tr("ui.tabs.codexTab.renderOverview.messageUnindexed", { codexBacklog: state.codexBacklog }));
+  if (state.codexReplayPaused) bits.push(tr("updates.replay"));
   if (state.codexLastRunAt) bits.push(tr("ui.tabs.codexTab.renderOverview.updated", { codexLastRunAt: relativeTime(state.codexLastRunAt) }));
   sec.body.appendChild(lessonMark(textNode(bits.join(" · "), "lmb-help"), "codex.status"));
 
+  if (state.codexEditVersion && profile.codexEnabled) {
+    const version = state.codexEditVersion;
+    sec.body.appendChild(makeButton(tr("updates.keep"), async () => {
+      if (await confirmDelete(ctx, tr("updates.keep"), tr("updates.keepConfirm"), tr("updates.keep"))) {
+        send({ type: "codex_accept_edits", chatId, version });
+      }
+    }, { small: true, disabled: state.busy.length > 0 }));
+  }
   if (!profile.codexEnabled) {
     sec.body.appendChild(textNode(tr("ui.tabs.codexTab.renderOverview.theCodexAgentIsOffForThis"), "lmb-empty"));
   }
@@ -737,7 +747,7 @@ function renderManage(
   send: (msg: FrontendToBackend) => void,
 ): void {
   const chatId = state.activeChatId!;
-  const profile = state.activeProfile;
+  const profile = { ...state.activeProfile, codexEnabled: memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex };
   const busy = state.busy.some((b) => b.kind === "codex" && b.chatId === chatId);
   const sources = state.codexSources;
 
@@ -916,7 +926,7 @@ function renderCodexTile(
     else requestCodexTidy(state, chatId, send, def.files);
   }, {
     small: true,
-    disabled: !busy && (st === "frozen" || !state.settings.enabled || !state.activeProfile.codexEnabled || !state.codexExists),
+    disabled: !busy && (st === "frozen" || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || !state.codexExists),
     title: busy ? tr("ui.tabs.codexTab.tidyBtn.abortTheCodexTaskInFlight") : tr("ui.tabs.codexTab.tidyBtn.chooseATargetSizeForThisRecord"),
   });
   tidyBtn.addEventListener("click", (e) => e.stopPropagation());
@@ -932,7 +942,7 @@ function renderCodexTile(
     })();
   }, {
     small: true,
-    disabled: busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !state.activeProfile.codexEnabled,
+    disabled: busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex,
     title: tr("ui.tabs.codexTab.rebuildBtn.regenerateJustThisCategoryFromTheWhole"),
   });
   rebuildBtn.addEventListener("click", (e) => e.stopPropagation());
@@ -970,8 +980,8 @@ function renderCodexTile(
     tile.classList.add(st);
     tile.title = tr("ui.tabs.codexTab.renderCodexTile.clickToCycle2", { tileStateLabelSt: TILE_STATE_LABEL[st] });
     stateLine.textContent = `${TILE_STATE_LABEL[st]}${stale ? tr("ui.tabs.codexTab.renderCodexTile.stale") : ""}${needsCatchup ? tr("ui.tabs.codexTab.renderCodexTile.needsCatchUp") : ""}`;
-    tidyBtn.disabled = !busy && (st === "frozen" || !state.settings.enabled || !state.activeProfile.codexEnabled || !state.codexExists);
-    rebuildBtn.disabled = busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !state.activeProfile.codexEnabled;
+    tidyBtn.disabled = !busy && (st === "frozen" || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex || !state.codexExists);
+    rebuildBtn.disabled = busy || st === "frozen" || !state.codexExists || !state.settings.enabled || !memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).codex;
     purgeBtn.disabled = busy || st === "frozen" || !state.codexExists || tileCount(parsed, def.id) === 0;
   });
   return tile;

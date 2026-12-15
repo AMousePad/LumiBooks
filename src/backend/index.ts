@@ -29,6 +29,8 @@ import {
   setLastFrontendUserId,
   warn,
 } from "./runtime";
+import { chatScope, syncScopeVisibility } from "./scope";
+import { SCOPE_MODES, type ScopeMode } from "../shared";
 import { loadSettings, mutateSettings, patchSettings } from "./storage";
 import {
   codexGated,
@@ -56,7 +58,7 @@ import { buildInjection, registerInjectionAnomalyCallback } from "./injection";
 import {
   abortBusy,
   acceptPreview,
-  cleanupGhostsAfterModeOff,
+  cleanupGhostsAfterModeOff, promoteGhostChapters,
   createArcFromChapters,
   maybeRunArcCheck,
   createChapterAuto,
@@ -94,7 +96,7 @@ import {
   rebuildCodexFiles,
   refreshCodexFiles,
   registerCodexCallbacks,
-  runCodexNow,
+  runCodexNow, acceptHistoryEdits,
   runCodexTidy,
   setCodexFileState,
 } from "./codex/index";
@@ -113,8 +115,9 @@ import { registerForkAnomalyCallback } from "./fork";
 import { captureDiagnosticSnapshot, clearDiagnostics, exportDiagnostics, recordFrontendAction, recordDiagnostic, recordUiDiagnostics } from "./diagnostics";
 import { rebaseRoot, rebuildRoot, detachRoot } from "./rebase";
 import { invalidateConnectionsCache } from "./summarizer";
-import { invalidateRegexCache, listRegexScriptsPage } from "./regex";
+import { invalidateRegexCache, listRegexScriptsPage, missingScriptIds } from "./regex";
 import { publishCodexWiped, registerHookEndpoints } from "./hooks";
+import { buildTransfer, importTransfer } from "./migration";
 import { buildState } from "./state";
 import { summaryRuns } from "./binding";
 import { parseStmbPresetExport } from "./presets";
@@ -199,7 +202,11 @@ function pushState(userId: string, chatId?: string | null): Promise<void> {
 
 async function resumeActiveSummaryBinding(userId: string, chatId?: string | null): Promise<void> {
   const chat = chatId ? await spindle.chats.get(chatId, userId) : await spindle.chats.getActive(userId);
-  if (chat) await resumeSummaryBinding(chat.id, userId);
+  if (chat) {
+    const settings = await loadSettings(userId);
+    if (settings.scopes) await syncScopeVisibility(userId, chat.id);
+    await resumeSummaryBinding(chat.id, userId);
+  }
 }
 
 registerPipelineCallbacks({
@@ -259,7 +266,10 @@ spindle.registerWorldInfoInterceptor(async (ctx) => {
       lmbIds.push(entry.id);
       disabledIds.push(entry.id);
     }
-    else if (ext[CODEX_ENTRY_EXTENSION_KEY]) codexIds.push(entry.id);
+    else if (ext[CODEX_ENTRY_EXTENSION_KEY]) {
+      if (readEntryMeta(entry)?.retired) disabledIds.push(entry.id);
+      else codexIds.push(entry.id);
+    }
   }
   if (codexIds.length > 0) {
     const userId = ctx.userId ?? resolveUserId(ctx.chatId);
@@ -268,7 +278,8 @@ spindle.registerWorldInfoInterceptor(async (ctx) => {
       const gate = (async (): Promise<{ off: boolean; cut: string[] }> => {
         const settings = await loadSettings(userId);
         const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? null;
-        const profile = rawProfile ? effectiveProfile(rawProfile, await ensureLessons(userId)) : null;
+        const scope = await chatScope(userId, ctx.chatId, settings);
+        const profile = rawProfile ? effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
         if (!settings.enabled || !profile || !profile.codexEnabled) return { off: true, cut: [] };
         return { off: false, cut: codexActivationCuts(ctx.entries, ctx.messages, (ctx as { activationSettings?: { globalScanDepth: number | null } }).activationSettings?.globalScanDepth ?? null, profile) };
       })();
@@ -351,7 +362,7 @@ spindle.registerInterceptor(async (messages, context) => {
     }
     if (!userId) return messages;
     const settings = await loadSettings(userId);
-    if (!settings.enabled) return messages;
+    if (!(await chatScope(userId, chatId, settings)).books) return messages;
     const result = await buildInjection(
       chatId,
       messages as LlmMessageDTO[],
@@ -369,6 +380,17 @@ spindle.registerInterceptor(async (messages, context) => {
   }
 }, 40);
 
+// Coalesce edits from other extensions and bulk imports. Refresh even if
+// cache-friendly automation has no chapter to file and never pushes state.
+const statusTimers = new Map<string, ReturnType<typeof setTimeout>>();
+function scheduleStatusRefresh(userId: string, chatId: string) {
+  clearTimeout(statusTimers.get(userId));
+  statusTimers.set(userId, setTimeout(() => {
+    statusTimers.delete(userId);
+    void pushState(userId, chatId);
+  }, 750));
+}
+
 spindle.on("MESSAGE_SENT", async (payload: unknown, hostUserId?: string) => {
   const p = payload as { chatId?: string; messageId?: string };
   if (!p?.chatId) return;
@@ -377,6 +399,7 @@ spindle.on("MESSAGE_SENT", async (payload: unknown, hostUserId?: string) => {
   rememberChatUser(p.chatId, userId);
   void recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "created" });
   void syncChatEntrySettings(userId, p.chatId);
+  scheduleStatusRefresh(userId, p.chatId);
 });
 
 const onHostEvent = spindle.on as unknown as (event: string, handler: (payload: unknown) => void) => void;
@@ -415,10 +438,16 @@ spindle.on("GENERATION_ENDED", async (payload: unknown, hostUserId?: string) => 
       void notify(userId, "error", tr("backend.contextRelief.failed", { error: shortErrorText(err) }));
     }
   }
+  scheduleStatusRefresh(userId, p.chatId);
   const activeSettings = settings;
   const rawProfile = activeSettings.profiles.find((x) => x.id === activeSettings.activeProfileId);
   if (!rawProfile) return;
-  const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+  const scope = await chatScope(userId, p.chatId, settings);
+  const profile = effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId));
+  if (!scope.books) {
+    if (profile.codexEnabled) await maybeRunCodex(p.chatId, profile, settings, userId);
+    return;
+  }
   await reassertChatBinding(p.chatId, userId).catch(() => {});
   await syncChatEntrySettings(userId, p.chatId);
   if (settings.cacheFriendly) {
@@ -479,6 +508,7 @@ spindle.on("MESSAGE_EDITED", async (payload: unknown, hostUserId?: string) => {
   if (!p?.chatId) return;
   const userId = hostUserId ?? resolveUserId(p.chatId);
   if (!userId) return;
+  scheduleStatusRefresh(userId, p.chatId);
   await warnIfFiledMessageChanged(p.chatId, p.message?.id, userId, false).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
 });
 
@@ -499,8 +529,21 @@ spindle.on("WORLD_BOOK_DELETED", async (payload: unknown, hostUserId?: string) =
 spindle.on("REGEX_SCRIPT_CHANGED", (_payload: unknown, hostUserId?: string) => {
   if (hostUserId) invalidateRegexCache(hostUserId);
 });
-spindle.on("REGEX_SCRIPT_DELETED", (_payload: unknown, hostUserId?: string) => {
-  if (hostUserId) invalidateRegexCache(hostUserId);
+async function forgetRegexScripts(userId: string, ids: Set<string>): Promise<void> {
+  if (!ids.size) return;
+  const keep = (id: string) => !ids.has(id);
+  await mutateSettings(userId, cur => ({ ...cur, profiles: cur.profiles.map(p => ({
+    ...p, regexOutgoingScriptIds: p.regexOutgoingScriptIds.filter(keep),
+    regexIncomingScriptIds: p.regexIncomingScriptIds.filter(keep),
+  })) }));
+  await pushState(userId);
+}
+spindle.on("REGEX_SCRIPT_DELETED", async (payload: unknown, hostUserId?: string) => {
+  if (!hostUserId) return;
+  invalidateRegexCache(hostUserId);
+  const id = (payload as { id?: unknown })?.id;
+  if (typeof id === "string") await forgetRegexScripts(hostUserId, new Set([id]))
+    .catch(err => warn("Regex cleanup failed " + describeError(err)));
 });
 spindle.on("CONNECTION_PROFILE_LOADED", (_payload: unknown, hostUserId?: string) => {
   if (hostUserId) {
@@ -519,13 +562,13 @@ async function handleExternalEntryDeletion(userId: string, bookId: string, isBoo
   const chatId = isBookDeletion
     ? findCachedChatIdForBook(userId, bookId)
     : await findChatIdForBook(userId, bookId).catch(() => null);
-  if (!chatId) return;
   if (isBookDeletion) invalidateAllBookCacheEntriesForBook(userId, bookId);
-  else invalidateBookCache(userId, chatId);
+  if (!chatId) return;
+  if (!isBookDeletion) invalidateBookCache(userId, chatId);
   try {
     const settings = await loadSettings(userId);
     const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    const desiredHidden = profile ? profile.hideCoveredMessages : true;
+    const desiredHidden = (await chatScope(userId, chatId, settings)).books && (profile ? profile.hideCoveredMessages : true);
     const { unhidden } = await resyncVisibility(chatId, userId, desiredHidden);
     if (unhidden > 0) {
       await notify(userId, "info", tr("backend.index.handleExternalEntryDeletion.memoriaUnhidMessageAfterAnExternalLorebook", { unhidden: unhidden }));
@@ -643,7 +686,38 @@ spindle.onFrontendMessage(async (raw, userId) => {
   try {
     await ensureUserFolders(userId);
     recordFrontendAction(userId, msg, "started");
+    // A stale panel or another tab may still offer an action after a scope change.
+    const booksAction = /^(create_(chapter|arc|all_|higher|volume)|promote_ghost|rebuild_books|regenerate_entry|accept_preview|resync_hidden|retry_last_failure)/.test(msg.type);
+    const codexAction = /^codex_(update_now|rebuild|tidy|refresh)/.test(msg.type);
+    if ((booksAction || codexAction) && "chatId" in msg && msg.chatId) {
+      const settings = await loadSettings(userId);
+      const scope = await chatScope(userId, msg.chatId, settings);
+      if (!(booksAction ? scope.books : scope.codex)) {
+        await notify(userId, "warn", tr("updates.paused"));
+        return;
+      }
+    }
     switch (msg.type) {
+      case "set_scope": {
+        const chat = await spindle.chats.get(msg.chatId, userId);
+        const id = msg.target === "chat" ? chat?.id : chat?.character_id;
+        if (!id || (msg.mode && !SCOPE_MODES.includes(msg.mode as ScopeMode))) break;
+        if (getBusy(userId).some(b => msg.target === "character" || b.chatId === msg.chatId)) {
+          await notify(userId, "warn", tr("backend.index.messages.waitForTheCurrentTaskToFinish"));
+          await pushState(userId, msg.chatId);
+          break;
+        }
+        await mutateSettings(userId, cur => {
+          const scopes = { ...cur.scopes };
+          const key = msg.target + ":" + id;
+          if (msg.mode) scopes[key] = msg.mode as ScopeMode;
+          else delete scopes[key];
+          return { ...cur, scopes };
+        });
+        await syncScopeVisibility(userId, msg.chatId);
+        await pushState(userId, msg.chatId);
+        break;
+      }
       case "lesson_delivery": {
         const lessons = await applyLessonDelivery(userId, msg);
         send({ type: "lesson_saved", id: msg.id, userId, lessons }, userId);
@@ -655,6 +729,12 @@ spindle.onFrontendMessage(async (raw, userId) => {
           const page = await listRegexScriptsPage(userId, msg.offset, msg.query,
             (progress) => send({ type: "regex_scripts_page", requestId: msg.requestId, progress }, userId), msg.refresh);
           send({ type: "regex_scripts_page", requestId: msg.requestId, page }, userId);
+          if (msg.refresh || (!msg.offset && !msg.query)) {
+            const settings = await loadSettings(userId);
+            const selected = settings.profiles.flatMap(p => [...p.regexIncomingScriptIds, ...p.regexOutgoingScriptIds]);
+            await missingScriptIds(userId, selected).then(ids => forgetRegexScripts(userId, ids))
+              .catch(err => warn("Regex verification failed " + describeError(err)));
+          }
         } catch (err) {
           send({ type: "regex_scripts_page", requestId: msg.requestId, error: describeError(err) }, userId);
         }
@@ -716,6 +796,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
 
       case "save_settings":
         await patchSettings(userId, msg.patch);
+        if ("enabled" in msg.patch && msg.chatId) await syncScopeVisibility(userId, msg.chatId);
         if ("profiles" in msg.patch || "activeProfileId" in msg.patch || "summaryActivationMode" in msg.patch) {
           await syncChatEntrySettings(userId, msg.chatId);
         }
@@ -776,9 +857,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
           && msg.chatId
         ) {
           try {
-            const messages = await spindle.chat.getMessages(msg.chatId);
-            const coverage = await buildCoverage(msg.chatId, userId);
-            await syncHiddenForCoveredMessages(msg.chatId, messages, coverage, userId, nextHide);
+            await syncScopeVisibility(userId, msg.chatId);
           } catch (err) {
             warn(`hideCoveredMessages re-sync failed: ${describeError(err)}`);
           }
@@ -1006,6 +1085,16 @@ spindle.onFrontendMessage(async (raw, userId) => {
         break;
       }
 
+      case "promote_ghost": {
+        const cur = await loadSettings(userId);
+        const profile = cur.profiles.find(p => p.id === cur.activeProfileId);
+        if (!cur.enabled || !profile || !msg.entryId) break;
+        if (!await promoteGhostChapters(msg.chatId, profile, userId, false, msg.entryId)) {
+          await notify(userId, "warn", tr("updates.unpromotable"));
+        }
+        await pushState(userId, msg.chatId);
+        break;
+      }
       case "delete_entry":
       case "release_entry": {
         const release = msg.type === "release_entry";
@@ -1190,7 +1279,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
       case "resync_visibility": {
         const settings = await loadSettings(userId);
         const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-        const desiredHidden = profile ? profile.hideCoveredMessages : true;
+        const desiredHidden = (await chatScope(userId, msg.chatId, settings)).books && (profile ? profile.hideCoveredMessages : true);
         const { unhidden, hidden } = await resyncVisibility(msg.chatId, userId, desiredHidden);
         const total = unhidden + hidden;
         const text = total === 0
@@ -1201,6 +1290,30 @@ spindle.onFrontendMessage(async (raw, userId) => {
         break;
       }
 
+      case "migration_export":
+      case "migration_import": {
+        if (getBusy(userId).length) throw new Error(tr("backend.index.messages.waitForTheCurrentTaskToFinish"));
+        const label = tr("updates.transferBusy");
+        if (!setBusy(userId, msg.chatId, "chapter", label)) break;
+        try {
+          if (!setBusy(userId, msg.chatId, "codex", label)) break;
+          try {
+            if (msg.type === "migration_export") {
+              const file = await buildTransfer(userId, msg.chatId, msg.all);
+              send({ type: "migration_data", filename: "lumibooks-transfer-" + Date.now() + ".json", content: JSON.stringify(file) }, userId);
+            } else {
+              const result = await importTransfer(userId, msg.chatId, msg.part, msg.raw);
+              invalidateCodexInjectionCache(msg.chatId);
+              await syncChatEntrySettings(userId, msg.chatId);
+              await notify(userId, "success", result);
+            }
+          } finally { clearBusy(userId, msg.chatId, "codex"); }
+        } finally {
+          clearBusy(userId, msg.chatId, "chapter");
+          await pushState(userId, msg.chatId);
+        }
+        break;
+      }
       case "summary_export": {
         await runSummaryTransfer(userId, msg.chatId, { type: "export" });
         break;
@@ -1222,7 +1335,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
           if (imported) {
             const settings = await loadSettings(userId);
             const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-            if (profile?.hideCoveredMessages) await resyncVisibility(msg.chatId, userId, true);
+            if (profile?.hideCoveredMessages) await syncScopeVisibility(userId, msg.chatId);
           }
         } finally { clearBusy(userId, msg.chatId, "chapter"); }
         await pushState(userId, msg.chatId);
@@ -1423,6 +1536,12 @@ spindle.onFrontendMessage(async (raw, userId) => {
         break;
       }
 
+      case "codex_accept_edits": {
+        if (!setBusy(userId, msg.chatId, "codex", tr("updates.keep"))) break;
+        try { await acceptHistoryEdits(msg.chatId, userId, msg.version); }
+        finally { clearBusy(userId, msg.chatId, "codex"); await pushState(userId, msg.chatId); }
+        break;
+      }
       case "codex_update_now": {
         if (codexGated(await ensureLessons(userId))) {
           await notify(userId, "warn", tr("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
@@ -1431,12 +1550,13 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", tr("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }
         await snapshotCodexForUndo(msg.chatId, userId, "update");
-        await runCodexNow(msg.chatId, profile, userId, msg.mode ?? "slow", cur);
+        const scope = await chatScope(userId, msg.chatId, cur);
+        await runCodexNow(msg.chatId, { ...profile, codexEnabled: true, autoCreate: profile.autoCreate && scope.books }, userId, msg.mode ?? "slow", cur);
         await pushState(userId, msg.chatId);
         break;
       }
@@ -1698,7 +1818,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", tr("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }
@@ -1745,7 +1865,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", tr("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }
@@ -1763,7 +1883,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const cur = await loadSettings(userId);
         const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!profile) break;
-        if (!profile.codexEnabled) {
+        if (!(await chatScope(userId, msg.chatId, cur)).codex) {
           await notify(userId, "warn", tr("backend.index.messages.enableTheCodexInTuningFirst"));
           break;
         }

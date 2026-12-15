@@ -145,18 +145,18 @@ export function renderRegex(
     const options = visiblePage.scripts.map((script) => ({ value: script.id, label: script.name }));
     const outgoing = field(tr("ui.tabs.profileTab.outgoing.outgoing"));
     outgoing.wrap.firstElementChild!.classList.add("lmb-regex-group-heading");
-    outgoing.wrap.firstElementChild!.appendChild(textNode(tr("ui.regexPicker.selected", { count: outgoingIds.length }), "lmb-help"));
+    const outgoingCount = outgoing.wrap.firstElementChild!.appendChild(textNode(tr("ui.regexPicker.selected", { count: outgoingIds.length }), "lmb-help"));
     outgoing.body.append(multiSelect({
       options, selected: outgoingIds, onChange: (ids) => {
-        outgoingIds = ids; patch({ regexOutgoingScriptIds: ids }); draw();
+        outgoingIds = ids; patch({ regexOutgoingScriptIds: ids }); outgoingCount.textContent = tr("ui.regexPicker.selected", { count: ids.length });
       },
     }));
     const incoming = field(tr("ui.tabs.profileTab.incoming.incoming"));
     incoming.wrap.firstElementChild!.classList.add("lmb-regex-group-heading");
-    incoming.wrap.firstElementChild!.appendChild(textNode(tr("ui.regexPicker.selected", { count: incomingIds.length }), "lmb-help"));
+    const incomingCount = incoming.wrap.firstElementChild!.appendChild(textNode(tr("ui.regexPicker.selected", { count: incomingIds.length }), "lmb-help"));
     incoming.body.append(multiSelect({
       options, selected: incomingIds, onChange: (ids) => {
-        incomingIds = ids; patch({ regexIncomingScriptIds: ids }); draw();
+        incomingIds = ids; patch({ regexIncomingScriptIds: ids }); incomingCount.textContent = tr("ui.regexPicker.selected", { count: ids.length });
       },
     }));
     results.append(outgoing.wrap, incoming.wrap);
