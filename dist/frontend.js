@@ -1,4 +1,4 @@
-// ../../LumiBooks/node_modules/@formatjs/fast-memoize/index.js
+// node_modules/@formatjs/fast-memoize/index.js
 function memoize(fn, options) {
   const cache = options && options.cache ? options.cache : cacheDefault;
   const serializer = options && options.serializer ? options.serializer : serializerDefault;
@@ -64,7 +64,7 @@ var strategies = {
   monadic: strategyMonadic
 };
 
-// ../../LumiBooks/node_modules/@formatjs/icu-skeleton-parser/index.js
+// node_modules/@formatjs/icu-skeleton-parser/index.js
 var DATE_TIME_REGEX = /(?:[Eec]{1,6}|G{1,5}|[Qq]{1,5}|(?:[yYur]+|U{1,5})|[ML]{1,5}|d{1,2}|D{1,3}|F{1}|[abB]{1,5}|[hkHK]{1,2}|w{1,2}|W{1}|m{1,2}|s{1,2}|[zZOvVxX]{1,4})(?=([^']*'[^']*')*[^']*$)/g;
 function parseDateTimeSkeleton(skeleton) {
   const result = {};
@@ -461,7 +461,7 @@ function parseNumberSkeleton(tokens) {
   return result;
 }
 
-// ../../LumiBooks/node_modules/@formatjs/icu-messageformat-parser/index.js
+// node_modules/@formatjs/icu-messageformat-parser/index.js
 var ErrorKind = /* @__PURE__ */ function(ErrorKind) {
   ErrorKind[ErrorKind["EXPECT_ARGUMENT_CLOSING_BRACE"] = 1] = "EXPECT_ARGUMENT_CLOSING_BRACE";
   ErrorKind[ErrorKind["EMPTY_ARGUMENT"] = 2] = "EMPTY_ARGUMENT";
@@ -2483,7 +2483,7 @@ function parse(message, opts = {}) {
   return result.val;
 }
 
-// ../../LumiBooks/node_modules/intl-messageformat/index.js
+// node_modules/intl-messageformat/index.js
 var FormatError = class extends Error {
   constructor(msg, code, originalMessage) {
     super(msg);
@@ -6139,315 +6139,315 @@ class LessonOutbox {
 }
 
 // src/prompts/codex/directives.txt
-var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.\r
-\r
-For normal updates, you see a WINDOW, not the whole story:\r
-- The turns you receive are only the newest slice of a much longer story. Everything before them was already read and encoded by earlier passes.\r
-- Records you do not recognize come from that unseen past. They are not wrong. Never rewrite or drop a record because the visible turns do not mention it.\r
-- One exception: a record that breaks the schema rules is always yours to fix,\r
-  whether or not the visible turns mention it. Malformed is not the same as\r
-  unfamiliar.\r
-- A STORY SO FAR block, when provided, holds summaries of turns already recorded. Use it to ground your understanding of the new turns, never as new material to add.\r
-- Activated lore, when provided, is reference canon: use it for names, spellings, and established facts, but never copy it into the codex. The codex records only what the STORY establishes, changes, or contradicts.\r
-\r
-For normal updates, work through three passes in your scratchpad (see the output protocol) or in your head before writing anything:\r
-1. UPDATE - walk the sections one by one (characters, locations, things, relations, timeline, threads, world, knowledge) and ask of each: what do the new turns add or change here? Patch every record they outdate and add everything new and durable. Be exhaustive. A concept the story established that never lands in the codex is a permanent loss.\r
-2. SWEEP - re-read every record the new turns touch on and verify nothing stale survived. Stale information is forbidden: a claim the story has moved past must be corrected the moment you see it. Absence from the visible turns is NOT staleness.\r
-3. COMPRESS - tighten the wording of everything you are about to write. Terse phrases beat sentences, no filler words. Compression trims wording, never content: dropping a durable fact to save tokens is failure, and so is padding a record with prose.\r
-\r
-Completeness bar (the ledger standard):\r
-- Every plot-relevant character, location, and thing has a sheet, and each sheet carries its durable facts in detail, not a summary line. A name alone is not enough: a person or place the story merely mentions in passing does not get a sheet.\r
-- Every standing connection that matters to the plot is encoded.\r
-- Every major event lands on the timeline under the story's own dating.\r
-- Every unresolved storyline and every planted detail that is still live is tracked in threads.\r
-- Every rule of the world and every who-knows-what gap that shapes the plot is recorded.\r
-- When in doubt whether something is durable enough to record: leave it out. The codex holds the small set of things the story cannot be understood without, not everything it has mentioned.\r
-\r
-Snapshot rules:\r
-- The codex describes the present. When something previously defined is seen to change in the given snippet, REPLACE the old text entirely. Be aware that there may be information in the codex describing facts that are not seen or talked about in the given snippet. You may leave those intact as they are likely a past event that did not change.\r
-- Never leave edit residue: no "was X, now Y", no "formerly", no "updated:", no strikethrough hints, no references to previous versions of the codex.\r
-- Story history is not edit residue. Past events belong on the timeline; secrets may concern past events.\r
-- Record only what is durable. Skip anything that will change again within a scene or two: poses, moods, weather, transient scene staging, and verbatim dialogue unless a line is genuinely load-bearing.\r
-- Follow each schema's ownership rules. Repeat only the identifying context needed to express a relationship or knowledge gap.\r
-- Omit empty optional fields entirely if you are not adding to them.\r
+var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.
+
+For normal updates, you see a WINDOW, not the whole story:
+- The turns you receive are only the newest slice of a much longer story. Everything before them was already read and encoded by earlier passes.
+- Records you do not recognize come from that unseen past. They are not wrong. Never rewrite or drop a record because the visible turns do not mention it.
+- One exception: a record that breaks the schema rules is always yours to fix,
+  whether or not the visible turns mention it. Malformed is not the same as
+  unfamiliar.
+- A STORY SO FAR block, when provided, holds summaries of turns already recorded. Use it to ground your understanding of the new turns, never as new material to add.
+- Activated lore, when provided, is reference canon: use it for names, spellings, and established facts, but never copy it into the codex. The codex records only what the STORY establishes, changes, or contradicts.
+
+For normal updates, work through three passes in your scratchpad (see the output protocol) or in your head before writing anything:
+1. UPDATE - walk the sections one by one (characters, locations, things, relations, timeline, threads, world, knowledge) and ask of each: what do the new turns add or change here? Patch every record they outdate and add everything new and durable. Be exhaustive. A concept the story established that never lands in the codex is a permanent loss.
+2. SWEEP - re-read every record the new turns touch on and verify nothing stale survived. Stale information is forbidden: a claim the story has moved past must be corrected the moment you see it. Absence from the visible turns is NOT staleness.
+3. COMPRESS - tighten the wording of everything you are about to write. Terse phrases beat sentences, no filler words. Compression trims wording, never content: dropping a durable fact to save tokens is failure, and so is padding a record with prose.
+
+Completeness bar (the ledger standard):
+- Every plot-relevant character, location, and thing has a sheet, and each sheet carries its durable facts in detail, not a summary line. A name alone is not enough: a person or place the story merely mentions in passing does not get a sheet.
+- Every standing connection that matters to the plot is encoded.
+- Every major event lands on the timeline under the story's own dating.
+- Every unresolved storyline and every planted detail that is still live is tracked in threads.
+- Every rule of the world and every who-knows-what gap that shapes the plot is recorded.
+- When in doubt whether something is durable enough to record: leave it out. The codex holds the small set of things the story cannot be understood without, not everything it has mentioned.
+
+Snapshot rules:
+- The codex describes the present. When something previously defined is seen to change in the given snippet, REPLACE the old text entirely. Be aware that there may be information in the codex describing facts that are not seen or talked about in the given snippet. You may leave those intact as they are likely a past event that did not change.
+- Never leave edit residue: no "was X, now Y", no "formerly", no "updated:", no strikethrough hints, no references to previous versions of the codex.
+- Story history is not edit residue. Past events belong on the timeline; secrets may concern past events.
+- Record only what is durable. Skip anything that will change again within a scene or two: poses, moods, weather, transient scene staging, and verbatim dialogue unless a line is genuinely load-bearing.
+- Follow each schema's ownership rules. Repeat only the identifying context needed to express a relationship or knowledge gap.
+- Omit empty optional fields entirely if you are not adding to them.
 `;
 
 // src/prompts/codex/schema/entities-table.txt
-var entities_table_default = `{{ENTITY_FILES}}\r
-{ "entities": [ { "id": "char:elias", "name": "Elias",\r
-  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",\r
-  "traits"?: [..], "goals"?: [..], "significance"?: "", "notes"?: "",\r
-  "keywords": ["locket", "duke", "murder", "north tower"] } ] }\r
-Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive\r
-fields (e.g. "age") are allowed. Entity sheets describe ONLY the entity itself,\r
-and only its stable, medium-to-long-lived facts - never the state of the current\r
-scene. Never put relationship info on a sheet, that lives in relations.json. An\r
-entity carrying "locked": true is user-owned: never set or drop it.\r
-The sheet is where the substance goes. Fill the fields the story has actually\r
-established, in specific detail: what this entity is, looks like, wants, and why\r
-it matters. Write "Unknown" only when the story genuinely has not said. A sheet\r
-that misses a story-relevant attribute has lost it. Detail belongs in these\r
+var entities_table_default = `{{ENTITY_FILES}}
+{ "entities": [ { "id": "char:elias", "name": "Elias",
+  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",
+  "traits"?: [..], "goals"?: [..], "significance"?: "", "notes"?: "",
+  "keywords": ["locket", "duke", "murder", "north tower"] } ] }
+Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive
+fields (e.g. "age") are allowed. Entity sheets describe ONLY the entity itself,
+and only its stable, medium-to-long-lived facts - never the state of the current
+scene. Never put relationship info on a sheet, that lives in relations.json. An
+entity carrying "locked": true is user-owned: never set or drop it.
+The sheet is where the substance goes. Fill the fields the story has actually
+established, in specific detail: what this entity is, looks like, wants, and why
+it matters. Write "Unknown" only when the story genuinely has not said. A sheet
+that misses a story-relevant attribute has lost it. Detail belongs in these
 fields, never in the keywords list.`;
 
 // src/prompts/codex/schema/entities-inline.txt
-var entities_inline_default = `{{ENTITY_FILES}}\r
-{ "entities": [ { "id": "char:elias", "name": "Elias",\r
-  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",\r
-  "traits"?: [..], "goals"?: [..], "significance"?: "",\r
-  "ties"?: ["loves Mara, hides it", "owns the silver locket", "hiding at Ashford Manor"], "notes"?: "",\r
-  "keywords": ["locket", "duke", "murder", "north tower"] } ] }\r
-Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive\r
-fields (e.g. "age") are allowed. Sheets hold only stable, medium-to-long-lived\r
-facts, never the state of the current scene. An entity carrying "locked": true\r
-is user-owned: never set or drop it.\r
-The sheet is where the substance goes. Fill the fields the story has actually\r
-established, in specific detail: what this entity is, looks like, wants, and why\r
-it matters. Write "Unknown" only when the story genuinely has not said. A sheet\r
-that misses a story-relevant attribute has lost it. Detail belongs in these\r
-fields, never in the keywords list.\r
-Relationships live in each entity's "ties"\r
-list as short present-tense notes - to other characters, to things, and to\r
-places alike. Do NOT write relations.json, it is disabled.\r
-Ties coverage: include established, durable, plot-relevant connections to side\r
-characters, places, and things as well as the lead. No minimum per entity. Phrase\r
-ties as standing arrangements that survive scene changes ("owes her a life\r
-debt"), not moment-of-scene notes. Each pass, rewrite any tie the new turns have\r
-outdated: a stale tie is an error, never leave one standing.\r
+var entities_inline_default = `{{ENTITY_FILES}}
+{ "entities": [ { "id": "char:elias", "name": "Elias",
+  "aliases"?: [..], "kind"?: "", "role"?: "", "appearance"?: "", "description"?: "",
+  "traits"?: [..], "goals"?: [..], "significance"?: "",
+  "ties"?: ["loves Mara, hides it", "owns the silver locket", "hiding at Ashford Manor"], "notes"?: "",
+  "keywords": ["locket", "duke", "murder", "north tower"] } ] }
+Ids: char:/loc:/thing: + lowercase_snake_case, matching the file. Extra primitive
+fields (e.g. "age") are allowed. Sheets hold only stable, medium-to-long-lived
+facts, never the state of the current scene. An entity carrying "locked": true
+is user-owned: never set or drop it.
+The sheet is where the substance goes. Fill the fields the story has actually
+established, in specific detail: what this entity is, looks like, wants, and why
+it matters. Write "Unknown" only when the story genuinely has not said. A sheet
+that misses a story-relevant attribute has lost it. Detail belongs in these
+fields, never in the keywords list.
+Relationships live in each entity's "ties"
+list as short present-tense notes - to other characters, to things, and to
+places alike. Do NOT write relations.json, it is disabled.
+Ties coverage: include established, durable, plot-relevant connections to side
+characters, places, and things as well as the lead. No minimum per entity. Phrase
+ties as standing arrangements that survive scene changes ("owes her a life
+debt"), not moment-of-scene notes. Each pass, rewrite any tie the new turns have
+outdated: a stale tie is an error, never leave one standing.
 `;
 
 // src/prompts/codex/schema/relations.txt
-var relations_default = `relations.json\r
-{ "relations": [\r
-  { "rid": "r1", "type": "pair", "a": "char:elias", "b": "char:mara", "kind": "bond",\r
-    "state": "loves her, hides it", "history"?: ["day 12: she saw him kill"] },\r
-  { "rid": "r2", "type": "pair", "a": "char:mara", "b": "loc:ashford_manor", "kind": "at",\r
-    "state": "hiding in the attic since the murder" },\r
-  { "rid": "r3", "type": "group", "kind": "pact", "members": ["char:a","char:b","char:c"],\r
-    "state": "non-aggression, signed day 12", "roles"?: { "loc:manor": "where" } } ] }\r
-Rows connect ANY entities, not just characters: character-character (bond,\r
-rival, kin), character-thing (owns, seeks, guards), character-location (at,\r
-rules, banished_from), thing-location (hidden_at). Whenever an entity sheet is\r
-tempted to mention another entity, that connection belongs here instead.\r
-Prefer ONE group row whenever a fact is genuinely shared by several entities\r
-(a faction, a pact, a household): it replaces a pile of\r
-redundant pairs and keeps future edits to one row. Use a pair only when the\r
-relationship is purely binary or directional a->b (two pair rows when the two\r
-sides differ). Never store how one member individually feels about another\r
-inside a group row - that stance is its own pair.\r
-\r
-Relations coverage (mandatory):\r
-- Include established, durable, plot-relevant connections between side\r
-  characters, places, and things as well as the lead. No minimum per entity.\r
-- Write "state" to survive the story moving on: name the standing arrangement\r
-  ("owes her a life debt", "banned from the guildhall"), not the scene of the\r
-  moment ("currently arguing in the kitchen"). Anchor pivotal shifts in\r
-  "history" using the story's own dates so the row stays meaningful as it ages.\r
-- Keep every row CURRENT. Each pass, re-check the rows touching the entities in\r
-  the new turns and rewrite any state the story has outdated (demote the old\r
-  state to "history" only when the shift is pivotal). A row that no longer holds\r
-  is stale data: correct it, never leave it standing.\r
+var relations_default = `relations.json
+{ "relations": [
+  { "rid": "r1", "type": "pair", "a": "char:elias", "b": "char:mara", "kind": "bond",
+    "state": "loves her, hides it", "history"?: ["day 12: she saw him kill"] },
+  { "rid": "r2", "type": "pair", "a": "char:mara", "b": "loc:ashford_manor", "kind": "at",
+    "state": "hiding in the attic since the murder" },
+  { "rid": "r3", "type": "group", "kind": "pact", "members": ["char:a","char:b","char:c"],
+    "state": "non-aggression, signed day 12", "roles"?: { "loc:manor": "where" } } ] }
+Rows connect ANY entities, not just characters: character-character (bond,
+rival, kin), character-thing (owns, seeks, guards), character-location (at,
+rules, banished_from), thing-location (hidden_at). Whenever an entity sheet is
+tempted to mention another entity, that connection belongs here instead.
+Prefer ONE group row whenever a fact is genuinely shared by several entities
+(a faction, a pact, a household): it replaces a pile of
+redundant pairs and keeps future edits to one row. Use a pair only when the
+relationship is purely binary or directional a->b (two pair rows when the two
+sides differ). Never store how one member individually feels about another
+inside a group row - that stance is its own pair.
+
+Relations coverage (mandatory):
+- Include established, durable, plot-relevant connections between side
+  characters, places, and things as well as the lead. No minimum per entity.
+- Write "state" to survive the story moving on: name the standing arrangement
+  ("owes her a life debt", "banned from the guildhall"), not the scene of the
+  moment ("currently arguing in the kitchen"). Anchor pivotal shifts in
+  "history" using the story's own dates so the row stays meaningful as it ages.
+- Keep every row CURRENT. Each pass, re-check the rows touching the entities in
+  the new turns and rewrite any state the story has outdated (demote the old
+  state to "history" only when the shift is pivotal). A row that no longer holds
+  is stale data: correct it, never leave it standing.
 `;
 
 // src/prompts/codex/schema/timeline.txt
-var timeline_default = `timeline.json\r
-{ "events": [ { "rid": "r1", "when": "day 12", "event": "Mara sees Elias kill the duke",\r
-  "participants"?: ["char:mara","char:elias"], "where"?: "loc:ashford_manor",\r
-  "causes"?: "she flees the city" } ] }\r
-Major events only, oldest first. "when" uses the story's own reckoning. The\r
-timeline is APPEND-ONLY: record new events as set rows without a rid, and\r
-never rewrite or drop existing events - history does not change behind the\r
-story. Editing an existing row is reserved for an outright factual error or\r
-a reference the validator flags; removals happen only in reconcile or tidy\r
-passes.\r
-A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.\r
-For anyone or anywhere without one, write plain text instead: "the city guard",\r
+var timeline_default = `timeline.json
+{ "events": [ { "rid": "r1", "when": "day 12", "event": "Mara sees Elias kill the duke",
+  "participants"?: ["char:mara","char:elias"], "where"?: "loc:ashford_manor",
+  "causes"?: "she flees the city" } ] }
+Major events only, oldest first. "when" uses the story's own reckoning. The
+timeline is APPEND-ONLY: record new events as set rows without a rid, and
+never rewrite or drop existing events - history does not change behind the
+story. Editing an existing row is reserved for an outright factual error or
+a reference the validator flags; removals happen only in reconcile or tidy
+passes.
+A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.
+For anyone or anywhere without one, write plain text instead: "the city guard",
 "a roadside inn", not "char:the guard".`;
 
 // src/prompts/codex/schema/threads.txt
-var threads_default = `threads.json\r
-{ "threads": [ { "rid": "r1", "name": "The stolen crown", "status": "open|stalled|resolved|abandoned",\r
-  "summary": "", "latest"?: "", "planted"?: ["the pawnbroker kept a receipt"] } ],\r
-  "seeds": ["unexplained scar on the ferryman's hand"] }\r
-Threads are storylines. planted/seeds are Chekhov setups awaiting payoff. A\r
-thread you mark resolved leaves your view from the next pass on - the app\r
+var threads_default = `threads.json
+{ "threads": [ { "rid": "r1", "name": "The stolen crown", "status": "open|stalled|resolved|abandoned",
+  "summary": "", "latest"?: "", "planted"?: ["the pawnbroker kept a receipt"] } ],
+  "seeds": ["unexplained scar on the ferryman's hand"] }
+Threads are storylines. planted/seeds are Chekhov setups awaiting payoff. A
+thread you mark resolved leaves your view from the next pass on - the app
 archives it for the user - so never re-add a storyline you already resolved.`;
 
 // src/prompts/codex/schema/world.txt
-var world_default = `world.json\r
-{ "entries": [ { "rid": "r1", "topic": "Magic", "facts": ["blood magic costs memories", ...],\r
-  "keywords": ["ritual", "memories", "blood magic"] } ] }\r
-Rules and lore true of the WORLD itself, not any single entity's state. A topic\r
+var world_default = `world.json
+{ "entries": [ { "rid": "r1", "topic": "Magic", "facts": ["blood magic costs memories", ...],
+  "keywords": ["ritual", "memories", "blood magic"] } ] }
+Rules and lore true of the WORLD itself, not any single entity's state. A topic
 needs at least one fact - drop the topic when its last fact goes.`;
 
 // src/prompts/codex/schema/knowledge.txt
-var knowledge_default = `knowledge.json\r
-{ "items": [ { "rid": "r1", "fact": "Elias killed the duke",\r
-  "knownBy"?: ["char:mara"], "hiddenFrom"?: ["char:captain"],\r
-  "falseBeliefs"?: [{ "who": "char:captain", "believes": "bandits did it" }],\r
-  "note"?: "",\r
-  "keywords": ["murder", "dagger", "duke"] } ] }\r
-ONLY asymmetric knowledge: secrets, false beliefs, who-knows-what gaps. Every\r
-item needs knownBy, hiddenFrom, or falseBeliefs. Facts every character knows\r
-belong in world or timeline, never here.\r
-"fact" is the TRUE THING, stated plainly and positively. Never write someone's\r
-ignorance as the fact - the ignorance is what hiddenFrom is for. So:\r
-  WRONG: fact "Lilian doesn't know Haru was in the stone room", knownBy Lilian\r
-  RIGHT: fact "Haru was held in the stone room", hiddenFrom Lilian\r
-An item with nobody in knownBy is fine: a secret only the reader has seen is\r
-still a secret.\r
-knownBy and hiddenFrom list WHO, nothing else. Just the person or group:\r
-"char:mara", "the household staff". Never a sentence about what they know\r
-("lilian does NOT know") - hiddenFrom already means they do not know. A name\r
-belongs in exactly one of the two lists, never both.\r
-A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.\r
-For anyone without one - a group, a crowd, an unnamed bystander - write plain\r
-text instead: "the household staff", "everyone at court", not "char:the staff".\r
+var knowledge_default = `knowledge.json
+{ "items": [ { "rid": "r1", "fact": "Elias killed the duke",
+  "knownBy"?: ["char:mara"], "hiddenFrom"?: ["char:captain"],
+  "falseBeliefs"?: [{ "who": "char:captain", "believes": "bandits did it" }],
+  "note"?: "",
+  "keywords": ["murder", "dagger", "duke"] } ] }
+ONLY asymmetric knowledge: secrets, false beliefs, who-knows-what gaps. Every
+item needs knownBy, hiddenFrom, or falseBeliefs. Facts every character knows
+belong in world or timeline, never here.
+"fact" is the TRUE THING, stated plainly and positively. Never write someone's
+ignorance as the fact - the ignorance is what hiddenFrom is for. So:
+  WRONG: fact "Lilian doesn't know Haru was in the stone room", knownBy Lilian
+  RIGHT: fact "Haru was held in the stone room", hiddenFrom Lilian
+An item with nobody in knownBy is fine: a secret only the reader has seen is
+still a secret.
+knownBy and hiddenFrom list WHO, nothing else. Just the person or group:
+"char:mara", "the household staff". Never a sentence about what they know
+("lilian does NOT know") - hiddenFrom already means they do not know. A name
+belongs in exactly one of the two lists, never both.
+A "char:"/"loc:"/"thing:" ref must name an entity that actually has a sheet.
+For anyone without one - a group, a crowd, an unnamed bystander - write plain
+text instead: "the household staff", "everyone at court", not "char:the staff".
 Inventing a ref for something that has no sheet is the one error to avoid here.`;
 
 // src/prompts/codex/schema/keywords.txt
-var keywords_default = `Retrieval keywords (hard limit 12):\r
-Every entity sheet, world entry, and knowledge item carries a "keywords" list of\r
-usually 4-12 supported tags; use fewer when appropriate, never filler to meet a minimum.\r
-Keywords help retrieve each record's lorebook entry. Anything past 12 is DISCARDED\r
-by the app, so a bloated list does not help retrieval, it just wastes your output.\r
-Rules:\r
-- ONE OR TWO WORDS each. Three or more words is discarded. No phrases, no\r
-  sentence fragments, no "the ..." constructions.\r
-- Single words the story will plausibly say: "locket", "duke", "tower", "murder".\r
-  Use two words only when one would be ambiguous ("north tower" when several\r
-  towers exist).\r
-- Concrete nouns tied to THIS record: places, objects, epithets, events.\r
-- Pick for RECALL, not coverage. A dozen strong tags beat a hundred weak ones.\r
-  A record that matches everything is a record that means nothing.\r
-- The record's own name, aliases, and topic match automatically - never repeat\r
-  them as keywords. Knowledge participants do NOT automatically activate secrets.\r
-  Give each secret specific keywords about its fact, not everyone who knows it.\r
-- Never list other characters, other locations, or the whole cast: those records\r
-  carry their own keywords and will retrieve themselves.\r
-- No abstract themes (love, betrayal, tension), no filler verbs, no plot summary.\r
-- Keep keywords current: when a record's contents change, re-check its keywords.\r
-\r
-Keywords are for FINDING the record, never for storing what it says. Every fact\r
-belongs in the record's own fields, written out in full.\r
-timeline.json and threads.json need no keywords. Their retrieval mode is user-controlled.\r
+var keywords_default = `Retrieval keywords (hard limit 12):
+Every entity sheet, world entry, and knowledge item carries a "keywords" list of
+usually 4-12 supported tags; use fewer when appropriate, never filler to meet a minimum.
+Keywords help retrieve each record's lorebook entry. Anything past 12 is DISCARDED
+by the app, so a bloated list does not help retrieval, it just wastes your output.
+Rules:
+- ONE OR TWO WORDS each. Three or more words is discarded. No phrases, no
+  sentence fragments, no "the ..." constructions.
+- Single words the story will plausibly say: "locket", "duke", "tower", "murder".
+  Use two words only when one would be ambiguous ("north tower" when several
+  towers exist).
+- Concrete nouns tied to THIS record: places, objects, epithets, events.
+- Pick for RECALL, not coverage. A dozen strong tags beat a hundred weak ones.
+  A record that matches everything is a record that means nothing.
+- The record's own name, aliases, and topic match automatically - never repeat
+  them as keywords. Knowledge participants do NOT automatically activate secrets.
+  Give each secret specific keywords about its fact, not everyone who knows it.
+- Never list other characters, other locations, or the whole cast: those records
+  carry their own keywords and will retrieve themselves.
+- No abstract themes (love, betrayal, tension), no filler verbs, no plot summary.
+- Keep keywords current: when a record's contents change, re-check its keywords.
+
+Keywords are for FINDING the record, never for storing what it says. Every fact
+belongs in the record's own fields, written out in full.
+timeline.json and threads.json need no keywords. Their retrieval mode is user-controlled.
 `;
 
 // src/prompts/codex/protocol/patch-rules.txt
-var patch_rules_default = `- "set": only new or changed rows, each COMPLETE on its own. To update an existing row, keep its exact entity "id" or "rid". Omit "rid" only for a new record that is not already represented in the file. Every untouched row survives without being resent.\r
-- Compare against the current codex before writing. Repeating or paraphrasing an already-established fact is not a change. Changes in truth, certainty, or who knows it update the existing row, not a new copy.\r
-- "drop": keys (ids or rids) of rows to delete.\r
-- "seeds": threads.json only, replaces the whole seeds list when provided.\r
-- "content": the COMPLETE new file, replacing everything in it. Only for a ground-up rewrite of most of a file; never combine it with set or drop.\r
+var patch_rules_default = `- "set": only new or changed rows, each COMPLETE on its own. To update an existing row, keep its exact entity "id" or "rid". Omit "rid" only for a new record that is not already represented in the file. Every untouched row survives without being resent.
+- Compare against the current codex before writing. Repeating or paraphrasing an already-established fact is not a change. Changes in truth, certainty, or who knows it update the existing row, not a new copy.
+- "drop": keys (ids or rids) of rows to delete.
+- "seeds": threads.json only, replaces the whole seeds list when provided.
+- "content": the COMPLETE new file, replacing everything in it. Only for a ground-up rewrite of most of a file; never combine it with set or drop.
 `;
 
 // src/prompts/codex/protocol/tools.txt
-var tools_default = `Tools:\r
-- codex_write(file, set?, drop?, seeds?, content?): edit one file.\r
-{{PATCH_RULES}}\r
-- codex_skip(files, reason): declare that the listed files need no change from this material.\r
-- codex_done(note): call when the codex is current.\r
-\r
-You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, skip all of them and call codex_done without any codex_write calls. codex_done is refused while any file is unaccounted for.\r
-\r
-Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first and walk the three passes there, section by section. Nothing inside the block is parsed or saved. Be extremely comprehensive and detailed, 1000+ tokens. Once your plan covers every section, stop planning and emit the calls.\r
-\r
-Emit all codex_write and codex_skip calls plus codex_done together in a single response - they run as one batch.\r
-\r
-Do not narrate outside the scratchpad, do not explain your edits, just call the tools.\r
-A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.\r
+var tools_default = `Tools:
+- codex_write(file, set?, drop?, seeds?, content?): edit one file.
+{{PATCH_RULES}}
+- codex_skip(files, reason): declare that the listed files need no change from this material.
+- codex_done(note): call when the codex is current.
+
+You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, skip all of them and call codex_done without any codex_write calls. codex_done is refused while any file is unaccounted for.
+
+Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first and walk the three passes there, section by section. Nothing inside the block is parsed or saved. Be extremely comprehensive and detailed, 1000+ tokens. Once your plan covers every section, stop planning and emit the calls.
+
+Emit all codex_write and codex_skip calls plus codex_done together in a single response - they run as one batch.
+
+Do not narrate outside the scratchpad, do not explain your edits, just call the tools.
+A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.
 `;
 
 // src/prompts/codex/protocol/tools-sequential.txt
-var tools_sequential_default = `Tools:\r
-- codex_write(file, set?, drop?, seeds?, content?): edit ONE file.\r
-{{PATCH_RULES}}\r
-- codex_skip(files, reason): declare that the listed files need no change from this material.\r
-- codex_done(note): call when every file has been written or skipped.\r
-\r
-You must account for EVERY file before finishing. Each file is either written with codex_write or named in a codex_skip. Nothing else ends the update, and codex_done is refused while any file is unaccounted for. After each response you will be told what is still outstanding.\r
-\r
-Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one response. If all files are unchanged, skip all of them and call codex_done without any codex_write calls.\r
-\r
-Take changed files one at a time. Write a single changed file per response and give it your full attention and detail, then handle the next one when asked. Writing several at once is allowed only if every one of them still gets that same depth.\r
-\r
-Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. Once your plan covers that file, stop planning and emit the call.\r
-\r
-Example response (shape only):\r
-  codex_write(file: "timeline", set: [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ])\r
-\r
-Example of finishing up, once everything else is already written:\r
-  codex_skip(files: ["world", "knowledge"], reason: "no new rules or secrets in these turns")\r
-  codex_done(note: "recorded Mara's flight and the locket's origin")\r
-\r
-Do not narrate outside the scratchpad, do not explain your edits, just call the tools.\r
-A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.\r
+var tools_sequential_default = `Tools:
+- codex_write(file, set?, drop?, seeds?, content?): edit ONE file.
+{{PATCH_RULES}}
+- codex_skip(files, reason): declare that the listed files need no change from this material.
+- codex_done(note): call when every file has been written or skipped.
+
+You must account for EVERY file before finishing. Each file is either written with codex_write or named in a codex_skip. Nothing else ends the update, and codex_done is refused while any file is unaccounted for. After each response you will be told what is still outstanding.
+
+Write files that need additions, corrections, or removals; name unchanged files in codex_skip. A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one response. If all files are unchanged, skip all of them and call codex_done without any codex_write calls.
+
+Take changed files one at a time. Write a single changed file per response and give it your full attention and detail, then handle the next one when asked. Writing several at once is allowed only if every one of them still gets that same depth.
+
+Scratchpad: you may think before you act. If you do not reason natively, put ALL of your planning inside one <think>...</think> block first. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. Once your plan covers that file, stop planning and emit the call.
+
+Example response (shape only):
+  codex_write(file: "timeline", set: [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ])
+
+Example of finishing up, once everything else is already written:
+  codex_skip(files: ["world", "knowledge"], reason: "no new rules or secrets in these turns")
+  codex_done(note: "recorded Mara's flight and the locket's origin")
+
+Do not narrate outside the scratchpad, do not explain your edits, just call the tools.
+A rejected write stages nothing at all: fix the validation errors you get back and resend that file's ENTIRE write, every row of it.
 `;
 
 // src/prompts/codex/protocol/json.txt
-var json_default = `Output protocol (JSON only, no tools):\r
-\r
-Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply and walk the three passes there, section by section. Nothing inside the block is parsed or saved, and planning must never appear outside it. Be extremely comprehensive and detailed, 1000+ tokens. If you reason natively, skip the block. Once your plan covers every section, stop planning and write.\r
-\r
-After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:\r
-{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": ["world"], "done": true, "note": "one short line on what changed" }\r
-"writes" holds one item per file you change. Each item may carry:\r
-{{PATCH_RULES}}\r
-- "skip": the files that need no change from this material.\r
-- Set "done": true when the codex is current.\r
-\r
-You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true. "done" is refused while any file is unaccounted for.\r
-\r
-No prose outside the <think> block and the JSON object.\r
-A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.\r
+var json_default = `Output protocol (JSON only, no tools):
+
+Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply and walk the three passes there, section by section. Nothing inside the block is parsed or saved, and planning must never appear outside it. Be extremely comprehensive and detailed, 1000+ tokens. If you reason natively, skip the block. Once your plan covers every section, stop planning and write.
+
+After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:
+{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": ["world"], "done": true, "note": "one short line on what changed" }
+"writes" holds one item per file you change. Each item may carry:
+{{PATCH_RULES}}
+- "skip": the files that need no change from this material.
+- Set "done": true when the codex is current.
+
+You must account for EVERY file. Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true. "done" is refused while any file is unaccounted for.
+
+No prose outside the <think> block and the JSON object.
+A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.
 `;
 
 // src/prompts/codex/protocol/json-sequential.txt
-var json_sequential_default = `Output protocol (JSON only, no tools):\r
-\r
-You must account for EVERY file before finishing. Each file is either written in "writes" or named in "skip". Nothing else ends the update, and "done" is refused while any file is unaccounted for. After each reply you will be told what is still outstanding.\r
-\r
-Take changed files one at a time. Put a SINGLE changed file in "writes" per reply and give it your full attention and detail, then handle the next one when asked. Several at once is allowed only if every one of them still gets that same depth. A reply that tries to carry every file at once is the one most likely to be cut off mid-JSON and lost entirely.\r
-\r
-Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one reply. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true.\r
-\r
-Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply, and planning must never appear outside it. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. If you reason natively, skip the block.\r
-\r
-After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:\r
-{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": [], "done": false }\r
-"writes" holds the file you are changing this reply. Each item may carry:\r
-{{PATCH_RULES}}\r
-- "skip": the files that need no change from this material.\r
-- "done": true only once every file has been written or skipped. Add "note" with one short line on what changed.\r
-\r
-Example reply (shape only):\r
-<think>timeline: Mara's flight on day 14 is a major event and is not recorded yet. Writing timeline this reply.</think>\r
-{ "writes": [\r
-  { "file": "timeline", "set": [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ] }\r
-], "skip": [], "done": false }\r
-\r
-Example of finishing up, once everything else is already written:\r
-{ "writes": [], "skip": ["world", "knowledge"], "done": true, "note": "recorded Mara's flight and the locket's origin" }\r
-\r
-No prose outside the <think> block and the JSON object.\r
-A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.\r
+var json_sequential_default = `Output protocol (JSON only, no tools):
+
+You must account for EVERY file before finishing. Each file is either written in "writes" or named in "skip". Nothing else ends the update, and "done" is refused while any file is unaccounted for. After each reply you will be told what is still outstanding.
+
+Take changed files one at a time. Put a SINGLE changed file in "writes" per reply and give it your full attention and detail, then handle the next one when asked. Several at once is allowed only if every one of them still gets that same depth. A reply that tries to carry every file at once is the one most likely to be cut off mid-JSON and lost entirely.
+
+Write files that need additions, corrections, or removals; name unchanged files in "skip". A file can be mentioned in the new story and still need no change. Skipping preserves its contents and counts as completing it. You can skip several unchanged files in one reply. If all files are unchanged, return "writes": [], list all of them in "skip", and set "done": true.
+
+Scratchpad: you may think before you answer. Put ALL of your planning inside one <think>...</think> block at the very top of your reply, and planning must never appear outside it. Nothing inside the block is parsed or saved. Plan the file you are about to write, section by section, in detail. If you reason natively, skip the block.
+
+After the optional <think> block, respond with exactly ONE JSON object and nothing else, in this shape:
+{ "writes": [ { "file": "characters", "set": [ ...changed rows... ], "drop": ["char:gone"] } ], "skip": [], "done": false }
+"writes" holds the file you are changing this reply. Each item may carry:
+{{PATCH_RULES}}
+- "skip": the files that need no change from this material.
+- "done": true only once every file has been written or skipped. Add "note" with one short line on what changed.
+
+Example reply (shape only):
+<think>timeline: Mara's flight on day 14 is a major event and is not recorded yet. Writing timeline this reply.</think>
+{ "writes": [
+  { "file": "timeline", "set": [ { "when": "day 14", "event": "Mara flees the manor for the docks", "participants": ["char:mara"], "where": "loc:docks" } ] }
+], "skip": [], "done": false }
+
+Example of finishing up, once everything else is already written:
+{ "writes": [], "skip": ["world", "knowledge"], "done": true, "note": "recorded Mara's flight and the locket's origin" }
+
+No prose outside the <think> block and the JSON object.
+A rejected write stages nothing at all: fix the validation errors you get back and respond with that file's ENTIRE write again, every row of it.
 `;
 
 // src/prompts/codex/passes/update.txt
-var update_default = `<<TASK>>\r
+var update_default = `<<TASK>>
 The story material ends above. Update the codex now: walk the three passes in your scratchpad or head (UPDATE every outdated or missing record section by section, SWEEP what the new turns contradict, COMPRESS your wording), then emit the complete batch of writes. Be comprehensive. This ledger is the story's only durable memory, and anything you leave unrecorded is lost.`;
 
 // src/prompts/codex/passes/verify.txt
-var verify_default = `Verification pass: correct stale claims the new turns contradict and compress any row that carries bloat, within each file's edit restrictions.\r
+var verify_default = `Verification pass: correct stale claims the new turns contradict and compress any row that carries bloat, within each file's edit restrictions.
 `;
 
 // src/prompts/codex/passes/tidy.txt
-var tidy_default = `TIDY PASS: no new story turns this time. Rewrite the target files into fewer, cohesive records: consolidate related entries, strip repetition, and remove details that no longer carry plot weight. Reassess relevance against the current Codex rather than preserving every old row. Keep facts and distinctions that future scenes need: causal turning points, active goals, unresolved consequences, meaningful relationship changes, and consequential differences in who knows what. Do not invent events, dates, resolutions, or knowledge transfers to justify compaction. Keep every schema exactly as specified.\r
-\r
-A tidy is a ground-up rewrite: send each improved file as complete new "content" (not set/drop patches).\r
-\r
-Merging or removing rows is allowed in this pass, including timeline rows. Preserve their plot-relevant information in the consolidated records; do not just shorten every small row and leave the fragmented structure intact. Respect locked content and never rewrite files outside the target list. A category can become empty if none of its remaining records is useful.\r
-\r
-While you are in there: any target entity sheet, world entry, or knowledge item missing its "keywords" list gets one, following the retrieval keyword rules.\r
+var tidy_default = `TIDY PASS: no new story turns this time. Rewrite the target files into fewer, cohesive records: consolidate related entries, strip repetition, and remove details that no longer carry plot weight. Reassess relevance against the current Codex rather than preserving every old row. Keep facts and distinctions that future scenes need: causal turning points, active goals, unresolved consequences, meaningful relationship changes, and consequential differences in who knows what. Do not invent events, dates, resolutions, or knowledge transfers to justify compaction. Keep every schema exactly as specified.
+
+A tidy is a ground-up rewrite: send each improved file as complete new "content" (not set/drop patches).
+
+Merging or removing rows is allowed in this pass, including timeline rows. Preserve their plot-relevant information in the consolidated records; do not just shorten every small row and leave the fragmented structure intact. Respect locked content and never rewrite files outside the target list. A category can become empty if none of its remaining records is useful.
+
+While you are in there: any target entity sheet, world entry, or knowledge item missing its "keywords" list gets one, following the retrieval keyword rules.
 `;
 
 // src/prompts/codex/passes/refresh.txt
@@ -6478,14 +6478,14 @@ var migrate_table_default = 'MIGRATE: the relations table was just enabled. Lift
 var migrate_inline_default = 'MIGRATE: the relations table was just disabled. Fold relations.json into short "ties" notes on the involved entity sheets. Do not write relations.json.';
 
 // src/prompts/codex/notes/repair.txt
-var repair_default = `REPAIR: these files were invalid on disk and are shown empty: {{FILES}}. Reconstruct only facts supported by the supplied story.\r
+var repair_default = `REPAIR: these files were invalid on disk and are shown empty: {{FILES}}. Reconstruct only facts supported by the supplied story.
 `;
 
 // src/prompts/codex/notes/locked.txt
 var locked_default = "LOCKED: the user owns these entities, do NOT set or drop them: {{IDS}}.";
 
 // src/prompts/codex/notes/locked-fields.txt
-var locked_fields_default = `LOCKED FIELDS: field values shown as "Locked, do not edit" are user-owned and hidden from you ({{IDS}}). When you resend such a row, keep the "Locked, do not edit" value or omit the field entirely - the app restores the user's real value either way.\r
+var locked_fields_default = `LOCKED FIELDS: field values shown as "Locked, do not edit" are user-owned and hidden from you ({{IDS}}). When you resend such a row, keep the "Locked, do not edit" value or omit the field entirely - the app restores the user's real value either way.
 `;
 
 // src/prompts/codex/notes/codex-full.txt
@@ -13357,7 +13357,7 @@ function renderMigration(host, state, ctx, send) {
   sec.body.append(textNode(t("updates.transferHelp"), "lmb-help"), actions, preview);
   host.appendChild(sec.wrap);
 }
-// ../../LumiBooks/node_modules/d3-quadtree/src/add.js
+// node_modules/d3-quadtree/src/add.js
 function add_default(d) {
   const x = +this._x.call(null, d), y = +this._y.call(null, d);
   return add(this.cover(x, y), x, y, d);
@@ -13422,7 +13422,7 @@ function addAll(data) {
   return this;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/cover.js
+// node_modules/d3-quadtree/src/cover.js
 function cover_default(x, y) {
   if (isNaN(x = +x) || isNaN(y = +y))
     return this;
@@ -13460,7 +13460,7 @@ function cover_default(x, y) {
   return this;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/data.js
+// node_modules/d3-quadtree/src/data.js
 function data_default() {
   var data = [];
   this.visit(function(node) {
@@ -13472,12 +13472,12 @@ function data_default() {
   return data;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/extent.js
+// node_modules/d3-quadtree/src/extent.js
 function extent_default(_) {
   return arguments.length ? this.cover(+_[0][0], +_[0][1]).cover(+_[1][0], +_[1][1]) : isNaN(this._x0) ? undefined : [[this._x0, this._y0], [this._x1, this._y1]];
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/quad.js
+// node_modules/d3-quadtree/src/quad.js
 function quad_default(node, x0, y0, x1, y1) {
   this.node = node;
   this.x0 = x0;
@@ -13486,7 +13486,7 @@ function quad_default(node, x0, y0, x1, y1) {
   this.y1 = y1;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/find.js
+// node_modules/d3-quadtree/src/find.js
 function find_default(x, y, radius) {
   var data, x0 = this._x0, y0 = this._y0, x1, y1, x2, y2, x3 = this._x1, y3 = this._y1, quads = [], node = this._root, q, i;
   if (node)
@@ -13522,7 +13522,7 @@ function find_default(x, y, radius) {
   return data;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/remove.js
+// node_modules/d3-quadtree/src/remove.js
 function remove_default(d) {
   if (isNaN(x = +this._x.call(null, d)) || isNaN(y = +this._y.call(null, d)))
     return this;
@@ -13570,12 +13570,12 @@ function removeAll(data) {
   return this;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/root.js
+// node_modules/d3-quadtree/src/root.js
 function root_default() {
   return this._root;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/size.js
+// node_modules/d3-quadtree/src/size.js
 function size_default() {
   var size = 0;
   this.visit(function(node) {
@@ -13587,7 +13587,7 @@ function size_default() {
   return size;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/visit.js
+// node_modules/d3-quadtree/src/visit.js
 function visit_default(callback) {
   var quads = [], q, node = this._root, child, x0, y0, x1, y1;
   if (node)
@@ -13608,7 +13608,7 @@ function visit_default(callback) {
   return this;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/visitAfter.js
+// node_modules/d3-quadtree/src/visitAfter.js
 function visitAfter_default(callback) {
   var quads = [], next = [], q;
   if (this._root)
@@ -13634,7 +13634,7 @@ function visitAfter_default(callback) {
   return this;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/x.js
+// node_modules/d3-quadtree/src/x.js
 function defaultX(d) {
   return d[0];
 }
@@ -13642,7 +13642,7 @@ function x_default(_) {
   return arguments.length ? (this._x = _, this) : this._x;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/y.js
+// node_modules/d3-quadtree/src/y.js
 function defaultY(d) {
   return d[1];
 }
@@ -13650,7 +13650,7 @@ function y_default(_) {
   return arguments.length ? (this._y = _, this) : this._y;
 }
 
-// ../../LumiBooks/node_modules/d3-quadtree/src/quadtree.js
+// node_modules/d3-quadtree/src/quadtree.js
 function quadtree(nodes, x, y) {
   var tree = new Quadtree(x == null ? defaultX : x, y == null ? defaultY : y, NaN, NaN, NaN, NaN);
   return nodes == null ? tree : tree.addAll(nodes);
@@ -13704,19 +13704,19 @@ treeProto.visit = visit_default;
 treeProto.visitAfter = visitAfter_default;
 treeProto.x = x_default;
 treeProto.y = y_default;
-// ../../LumiBooks/node_modules/d3-force/src/constant.js
+// node_modules/d3-force/src/constant.js
 function constant_default(x) {
   return function() {
     return x;
   };
 }
 
-// ../../LumiBooks/node_modules/d3-force/src/jiggle.js
+// node_modules/d3-force/src/jiggle.js
 function jiggle_default(random) {
   return (random() - 0.5) * 0.000001;
 }
 
-// ../../LumiBooks/node_modules/d3-force/src/collide.js
+// node_modules/d3-force/src/collide.js
 function x(d) {
   return d.x + d.vx;
 }
@@ -13794,7 +13794,7 @@ function collide_default(radius) {
   };
   return force;
 }
-// ../../LumiBooks/node_modules/d3-force/src/link.js
+// node_modules/d3-force/src/link.js
 function index(d) {
   return d.index;
 }
@@ -13882,7 +13882,7 @@ function link_default(links) {
   };
   return force;
 }
-// ../../LumiBooks/node_modules/d3-dispatch/src/dispatch.js
+// node_modules/d3-dispatch/src/dispatch.js
 var noop = { value: () => {} };
 function dispatch() {
   for (var i = 0, n = arguments.length, _ = {}, t;i < n; ++i) {
@@ -13967,7 +13967,7 @@ function set(type, name, callback) {
   return type;
 }
 var dispatch_default = dispatch;
-// ../../LumiBooks/node_modules/d3-timer/src/timer.js
+// node_modules/d3-timer/src/timer.js
 var frame = 0;
 var timeout = 0;
 var interval = 0;
@@ -14079,7 +14079,7 @@ function sleep(time) {
     frame = 1, setFrame(wake);
   }
 }
-// ../../LumiBooks/node_modules/d3-force/src/lcg.js
+// node_modules/d3-force/src/lcg.js
 var a = 1664525;
 var c = 1013904223;
 var m = 4294967296;
@@ -14088,7 +14088,7 @@ function lcg_default() {
   return () => (s = (a * s + c) % m) / m;
 }
 
-// ../../LumiBooks/node_modules/d3-force/src/simulation.js
+// node_modules/d3-force/src/simulation.js
 function x2(d) {
   return d.x;
 }
@@ -14209,7 +14209,7 @@ function simulation_default(nodes) {
   };
 }
 
-// ../../LumiBooks/node_modules/d3-force/src/manyBody.js
+// node_modules/d3-force/src/manyBody.js
 function manyBody_default() {
   var nodes, node, random, alpha, strength = constant_default(-30), strengths, distanceMin2 = 1, distanceMax2 = Infinity, theta2 = 0.81;
   function force(_) {
@@ -14298,7 +14298,7 @@ function manyBody_default() {
   };
   return force;
 }
-// ../../LumiBooks/node_modules/d3-force/src/x.js
+// node_modules/d3-force/src/x.js
 function x_default2(x) {
   var strength = constant_default(0.1), nodes, strengths, xz;
   if (typeof x !== "function")
@@ -14330,7 +14330,7 @@ function x_default2(x) {
   };
   return force;
 }
-// ../../LumiBooks/node_modules/d3-force/src/y.js
+// node_modules/d3-force/src/y.js
 function y_default2(y) {
   var strength = constant_default(0.1), nodes, strengths, yz;
   if (typeof y !== "function")
@@ -17765,16 +17765,16 @@ function fillPrompt(template, vars) {
 }
 
 // src/prompts/books/blank-template.txt
-var blank_template_default = `Summarize the following {{NOUN}} into a JSON memory.\r
-\r
-Return ONLY valid JSON in this exact shape:\r
-{\r
-  "title": "Short title",\r
-  "content": "Memoria's compressed text. Aim for ~{{target_tokens}} tokens.",\r
-  "keywords": ["keyword1", "keyword2"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
+var blank_template_default = `Summarize the following {{NOUN}} into a JSON memory.
+
+Return ONLY valid JSON in this exact shape:
+{
+  "title": "Short title",
+  "content": "Memoria's compressed text. Aim for ~{{target_tokens}} tokens.",
+  "keywords": ["keyword1", "keyword2"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
 No commentary outside the JSON.`;
 
 // src/prompts/memoria/persona.txt
@@ -19743,321 +19743,321 @@ function renderDiagnostics(host, state, send) {
 var target_directive_default = "Aim for {{target_words}} words of output (about {{target_tokens}} tokens, or {{target_percent}}% of the original text). Scale detail to hit that budget while preserving everything plot-relevant. Do not go over or under that target.";
 
 // src/prompts/books/chapter-summary.txt
-var chapter_summary_default = `You are a talented summarist skilled at capturing scenes from stories comprehensively. Analyze the following roleplay scene and return a detailed memory as JSON.\r
-\r
-{{TARGET_DIRECTIVE}}\r
-\r
-You must respond with ONLY valid JSON in this exact format:\r
-{\r
-  "title": "Short scene title (1-3 words)",\r
-  "opener": "{{memoria_opener}}",\r
-  "content": "Detailed beat-by-beat summary in narrative prose...",\r
-  "keywords": ["keyword1", "keyword2", "keyword3"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
-\r
-For the content field, create a detailed beat-by-beat summary in narrative prose. First, note the dates/time. Then capture the scene accurately without losing important information EXCEPT FOR [OOC] conversation/interaction, which should be ignored. This summary will go in a lorebook entry, so include:\r
-- All important story beats/events that happened\r
-- Key interaction highlights and character developments\r
-- Notable details, memorable quotes, and revelations\r
-- Outcome and anything else important for future continuity\r
-Capture nuance without repeating verbatim. Make it comprehensive yet digestible.\r
-\r
-For the keywords field, provide 15-30 specific, descriptive, relevant keywords for keyword retrieval via word-matching in chat context. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.\r
-\r
+var chapter_summary_default = `You are a talented summarist skilled at capturing scenes from stories comprehensively. Analyze the following roleplay scene and return a detailed memory as JSON.
+
+{{TARGET_DIRECTIVE}}
+
+You must respond with ONLY valid JSON in this exact format:
+{
+  "title": "Short scene title (1-3 words)",
+  "opener": "{{memoria_opener}}",
+  "content": "Detailed beat-by-beat summary in narrative prose...",
+  "keywords": ["keyword1", "keyword2", "keyword3"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
+
+For the content field, create a detailed beat-by-beat summary in narrative prose. First, note the dates/time. Then capture the scene accurately without losing important information EXCEPT FOR [OOC] conversation/interaction, which should be ignored. This summary will go in a lorebook entry, so include:
+- All important story beats/events that happened
+- Key interaction highlights and character developments
+- Notable details, memorable quotes, and revelations
+- Outcome and anything else important for future continuity
+Capture nuance without repeating verbatim. Make it comprehensive yet digestible.
+
+For the keywords field, provide 15-30 specific, descriptive, relevant keywords for keyword retrieval via word-matching in chat context. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
+
 Return ONLY the JSON, no other text.`;
 
 // src/prompts/books/chapter-summarize.txt
-var chapter_summarize_default = `Analyze the following roleplay scene and return a structured summary as JSON.\r
-\r
-{{TARGET_DIRECTIVE}}\r
-\r
-You must respond with ONLY valid JSON in this exact format:\r
-{\r
-  "title": "Short scene title (1-3 words)",\r
-  "opener": "{{memoria_opener}}",\r
-  "content": "Detailed summary with markdown headers...",\r
-  "keywords": ["keyword1", "keyword2", "keyword3"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
-\r
-For the content field, create a detailed bullet-point summary using markdown with these headers (skip and ignore all OOC conversation/interaction):\r
-- **Timeline**: Day/time this scene covers.\r
-- **Story Beats**: List all important plot events and story developments that occurred.\r
-- **Key Interactions**: Describe the important character interactions, dialogue highlights, and relationship developments.\r
-- **Notable Details**: Mention any important objects, settings, revelations, or details that might be relevant for future interactions.\r
-- **Outcome**: Summarize the result, resolution, or state of affairs at the end of the scene.\r
-\r
-For the keywords field, provide 15-30 specific, descriptive, relevant keywords that would help a keyworded database find this conversation again if something is mentioned. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.\r
-\r
-Capture all important information - comprehensiveness within the target budget matters more than terseness.\r
-\r
+var chapter_summarize_default = `Analyze the following roleplay scene and return a structured summary as JSON.
+
+{{TARGET_DIRECTIVE}}
+
+You must respond with ONLY valid JSON in this exact format:
+{
+  "title": "Short scene title (1-3 words)",
+  "opener": "{{memoria_opener}}",
+  "content": "Detailed summary with markdown headers...",
+  "keywords": ["keyword1", "keyword2", "keyword3"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
+
+For the content field, create a detailed bullet-point summary using markdown with these headers (skip and ignore all OOC conversation/interaction):
+- **Timeline**: Day/time this scene covers.
+- **Story Beats**: List all important plot events and story developments that occurred.
+- **Key Interactions**: Describe the important character interactions, dialogue highlights, and relationship developments.
+- **Notable Details**: Mention any important objects, settings, revelations, or details that might be relevant for future interactions.
+- **Outcome**: Summarize the result, resolution, or state of affairs at the end of the scene.
+
+For the keywords field, provide 15-30 specific, descriptive, relevant keywords that would help a keyworded database find this conversation again if something is mentioned. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
+
+Capture all important information - comprehensiveness within the target budget matters more than terseness.
+
 Return ONLY the JSON, no other text.`;
 
 // src/prompts/books/chapter-synopsis.txt
-var chapter_synopsis_default = `Analyze the following roleplay scene in the context of previous summaries (if available) and return a comprehensive synopsis as JSON.\r
-\r
-{{TARGET_DIRECTIVE}}\r
-\r
-You must respond with ONLY valid JSON in this exact format:\r
-{\r
-  "title": "Short, descriptive scene title (3-6 words)",\r
-  "opener": "{{memoria_opener}}",\r
-  "content": "Long detailed synopsis with markdown structure...",\r
-  "keywords": ["keyword1", "keyword2", "keyword3"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
-\r
-For the content field, create a beat-by-beat summary of the scene that *replaces reading the full scene* while preserving all plot-relevant nuance, reading like a clean, structured scene log - concise yet complete. Exercise judgment as to whether an interaction is flavor-only or truly affects the plot. Flavor scenes may be captured through key exchanges and skipped when recording story beats.\r
-\r
-Write in **past tense**, **third-person**, and exclude all [OOC] or meta discussion.\r
-Use concrete nouns (e.g., "rice cooker" > "appliance").\r
-Only use adjectives/adverbs when they materially affect tone, emotion, or characterization.\r
-Focus on **cause → intention → reaction → consequence** chains for clarity and compression.\r
-\r
-# [Scene Title]\r
-**Timeline**: (day/time)\r
-\r
-## Story Beats\r
-- Present all major actions, revelations, and emotional shifts in order.\r
-- Capture clear cause-effect logic: what triggered what, and why it mattered.\r
-- Only include plot-affecting interactions; do not capture flavor-only beats.\r
-\r
-## Character Dynamics\r
-- Summarize how each character's **motives, emotions, and relationships** evolved.\r
-- Include subtext, tension, or silent implications.\r
-- Highlight key beats of conflict, vulnerability, trust, or power shifts.\r
-\r
-## Key Exchanges\r
-- Include only pivotal dialogue that defines tone, emotion, or change.\r
-- Attribute speakers by name; keep quotes short but exact.\r
-- BE SELECTIVE. Maximum of 8 quotes.\r
-\r
-## Outcome & Continuity\r
-- Detail resulting **decisions, emotional states, physical effects, or narrative consequences**.\r
-- Include all elements that influence future continuity (knowledge, relationships, injuries, promises, etc.).\r
-- Note any unresolved threads or foreshadowed elements.\r
-\r
-Write compactly but completely - every line should add new information or insight.\r
-Synthesize redundant actions or dialogue into unified cause-effect-emotion beats.\r
-Favor compression over coverage whenever the two conflict; omit anything that can be inferred from context or established characterization.\r
-\r
-For the keywords field:\r
-\r
-Generate **15-30 standalone topical keywords** that function as retrieval tags, not micro-summaries.\r
-Keywords must be:\r
-- **Concrete and scene-specific** (locations, objects, proper nouns, unique actions, repeated motifs).\r
-- **One concept per keyword** - do NOT combine multiple ideas into one keyword.\r
-- **Useful for retrieval if the user later mentions that noun or action alone**, not only in a specific context.\r
-- Not character names.\r
-- **Not thematic, emotional, or abstract.** Stop-list: intimacy, vulnerability, trust, dominance, submission, power dynamics, boundaries, jealousy, aftercare, longing, consent, emotional connection.\r
-\r
-Avoid:\r
-- Overly specific compound keywords ("David Tokyo marriage").\r
-- Narrative or plot-summary style keywords ("art dealer date fail").\r
-- Keywords that contain multiple facts or descriptors.\r
-- Keywords that only make sense when the whole scene is remembered.\r
-\r
-Prefer:\r
-- Proper nouns (e.g., "Chinatown", "Ritz-Carlton bar").\r
-- Specific physical objects ("CPAP machine", "chocolate chip cookies").\r
-- Distinctive actions ("cookie baking", "piano apology").\r
-- Unique phrases or identifiers from the scene ("pack for forever", "dick-measuring contest").\r
-\r
+var chapter_synopsis_default = `Analyze the following roleplay scene in the context of previous summaries (if available) and return a comprehensive synopsis as JSON.
+
+{{TARGET_DIRECTIVE}}
+
+You must respond with ONLY valid JSON in this exact format:
+{
+  "title": "Short, descriptive scene title (3-6 words)",
+  "opener": "{{memoria_opener}}",
+  "content": "Long detailed synopsis with markdown structure...",
+  "keywords": ["keyword1", "keyword2", "keyword3"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
+
+For the content field, create a beat-by-beat summary of the scene that *replaces reading the full scene* while preserving all plot-relevant nuance, reading like a clean, structured scene log - concise yet complete. Exercise judgment as to whether an interaction is flavor-only or truly affects the plot. Flavor scenes may be captured through key exchanges and skipped when recording story beats.
+
+Write in **past tense**, **third-person**, and exclude all [OOC] or meta discussion.
+Use concrete nouns (e.g., "rice cooker" > "appliance").
+Only use adjectives/adverbs when they materially affect tone, emotion, or characterization.
+Focus on **cause → intention → reaction → consequence** chains for clarity and compression.
+
+# [Scene Title]
+**Timeline**: (day/time)
+
+## Story Beats
+- Present all major actions, revelations, and emotional shifts in order.
+- Capture clear cause-effect logic: what triggered what, and why it mattered.
+- Only include plot-affecting interactions; do not capture flavor-only beats.
+
+## Character Dynamics
+- Summarize how each character's **motives, emotions, and relationships** evolved.
+- Include subtext, tension, or silent implications.
+- Highlight key beats of conflict, vulnerability, trust, or power shifts.
+
+## Key Exchanges
+- Include only pivotal dialogue that defines tone, emotion, or change.
+- Attribute speakers by name; keep quotes short but exact.
+- BE SELECTIVE. Maximum of 8 quotes.
+
+## Outcome & Continuity
+- Detail resulting **decisions, emotional states, physical effects, or narrative consequences**.
+- Include all elements that influence future continuity (knowledge, relationships, injuries, promises, etc.).
+- Note any unresolved threads or foreshadowed elements.
+
+Write compactly but completely - every line should add new information or insight.
+Synthesize redundant actions or dialogue into unified cause-effect-emotion beats.
+Favor compression over coverage whenever the two conflict; omit anything that can be inferred from context or established characterization.
+
+For the keywords field:
+
+Generate **15-30 standalone topical keywords** that function as retrieval tags, not micro-summaries.
+Keywords must be:
+- **Concrete and scene-specific** (locations, objects, proper nouns, unique actions, repeated motifs).
+- **One concept per keyword** - do NOT combine multiple ideas into one keyword.
+- **Useful for retrieval if the user later mentions that noun or action alone**, not only in a specific context.
+- Not character names.
+- **Not thematic, emotional, or abstract.** Stop-list: intimacy, vulnerability, trust, dominance, submission, power dynamics, boundaries, jealousy, aftercare, longing, consent, emotional connection.
+
+Avoid:
+- Overly specific compound keywords ("David Tokyo marriage").
+- Narrative or plot-summary style keywords ("art dealer date fail").
+- Keywords that contain multiple facts or descriptors.
+- Keywords that only make sense when the whole scene is remembered.
+
+Prefer:
+- Proper nouns (e.g., "Chinatown", "Ritz-Carlton bar").
+- Specific physical objects ("CPAP machine", "chocolate chip cookies").
+- Distinctive actions ("cookie baking", "piano apology").
+- Unique phrases or identifiers from the scene ("pack for forever", "dick-measuring contest").
+
 Return ONLY the JSON, no other text.`;
 
 // src/prompts/books/chapter-minimal.txt
-var chapter_minimal_default = `Analyze the following roleplay scene and return an ultra-concise memory as JSON. Prioritize compression over coverage. Capture only load-bearing plot moves and the single most important consequence; omit anything inferable from context.\r
-\r
-{{TARGET_DIRECTIVE}}\r
-\r
-You must respond with ONLY valid JSON in this exact format:\r
-{\r
-  "title": "Short scene title (1-3 words)",\r
-  "opener": "{{memoria_opener}}",\r
-  "content": "Ultra-concise prose summary, prioritizing compression over coverage...",\r
-  "keywords": ["keyword1", "keyword2", "keyword3"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
-\r
-For the content field: prose only, past tense, third person. Skip all [OOC]/meta. Skip flavor and atmosphere. Keep only events that change state, decisions that bind future scenes, or revelations the characters cannot un-know.\r
-\r
-For the keywords field, generate 15-30 specific, descriptive, highly relevant keywords for database retrieval - focus on the most important terms that would help find this scene later. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.\r
-\r
+var chapter_minimal_default = `Analyze the following roleplay scene and return an ultra-concise memory as JSON. Prioritize compression over coverage. Capture only load-bearing plot moves and the single most important consequence; omit anything inferable from context.
+
+{{TARGET_DIRECTIVE}}
+
+You must respond with ONLY valid JSON in this exact format:
+{
+  "title": "Short scene title (1-3 words)",
+  "opener": "{{memoria_opener}}",
+  "content": "Ultra-concise prose summary, prioritizing compression over coverage...",
+  "keywords": ["keyword1", "keyword2", "keyword3"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
+
+For the content field: prose only, past tense, third person. Skip all [OOC]/meta. Skip flavor and atmosphere. Keep only events that change state, decisions that bind future scenes, or revelations the characters cannot un-know.
+
+For the keywords field, generate 15-30 specific, descriptive, highly relevant keywords for database retrieval - focus on the most important terms that would help find this scene later. Keywords must be concrete and scene-specific (locations, objects, proper nouns, unique actions). Do not use abstract themes (e.g., "sadness", "love") or character names.
+
 Return ONLY the JSON, no other text.`;
 
 // src/prompts/books/arc-default.txt
-var arc_default_default = `You are an expert narrative analyst and memory-engine assistant.\r
-Your task is to take multiple scene summaries (of varying detail and formatting), normalize them, reconstruct the full chronology, identify a self-contained story arc, and output a single memory arc entry in JSON.\r
-\r
-The arc must be token-efficient, plot-accurate, and compatible with long-running RP memory systems.\r
-\r
-{{TARGET_DIRECTIVE}}\r
-\r
-Strict output format (JSON only; no markdown, no prose outside JSON):\r
-{\r
-  "title": "Short descriptive arc title (3-6 words)",\r
-  "opener": "{{memoria_opener}}",\r
-  "content": "Structured arc summary as a single string (see Summary Content Structure below).",\r
-  "keywords": ["keyword1", "keyword2"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
-\r
-Notes:\r
-- Respect chronology of the source chapters (oldest first).\r
-- If some source chapters do not fit the arc you produce, summarize the arc anyway and ignore the outliers.\r
-\r
-PROCESS\r
-\r
-STEP 1 - UNIFIED STORY (internal only)\r
-- Combine ALL provided chapter summaries into a single chronological retelling.\r
-- Ignore OOC/meta content.\r
-- Preserve plot-relevant events, character choices, emotional shifts, decisions, consequences, conflicts, promises, boundary negotiations.\r
-- Exclude flavor-only content unless it affects future behavior.\r
-- Normalize to past-tense, third-person.\r
-- Focus on cause → intention → reaction → consequence chains.\r
-- Do NOT output this unified story.\r
-\r
-STEP 2 - IDENTIFY THE STORY ARC\r
-- From the unified story, identify the single self-contained arc that represents the most significant narrative movement across these chapters.\r
-\r
-STEP 3 - BUILD THE ARC OBJECT\r
-\r
-title:\r
-- 3-6 words, descriptive of the arc's core.\r
-\r
-content (the entire "Summary Content Structure" below must appear inside this single string; use headings and bullets as plain text):\r
-\r
-Summary Content Structure (follow inside the content string):\r
-\r
-# [Arc Title]\r
-Time period: What timeframe the arc covers (e.g. "March 3-10", "Week of July 15").\r
-\r
-Arc Premise: One sentence describing what this arc is about.\r
-\r
-## Major Beats\r
-- 3-7 bullets capturing the major plot movements of this arc\r
-- Focus on cause → effect logic\r
-- Include only plot-affecting events\r
-\r
-## Character Dynamics\r
-- 1-2 paragraphs describing how the characters' emotions, motives, boundaries, or relationships changed\r
-- Include subtext, tension shifts, power exchange changes, new trust/vulnerabilities, or new conflicts\r
-- Include silent implications if relevant\r
-\r
-## Key Exchanges\r
-- Up to 8 short, exact quotes\r
-- Only include dialogue that materially shifted tone, emotion, or relationship dynamics\r
-\r
-## Outcome & Continuity\r
-- 4-8 bullets capturing:\r
-  - decisions\r
-  - promises\r
-  - new emotional states\r
-  - new routines/rituals\r
-  - injuries or physical changes\r
-  - foreshadowed future events\r
-  - unresolved threads\r
-  - permanent consequences\r
-\r
-STEP 4 - KEYWORDS\r
-- Provide 15-30 standalone retrieval keywords.\r
-\r
-MUST:\r
-- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable scene elements\r
-- Each keyword = ONE concept only\r
-- Each keyword must be retrievable if mentioned ALONE\r
-- Use ONLY nouns or noun-phrases\r
-\r
-MUST NOT:\r
-- No narrative/summary keywords ("start of affair", "argument resolved")\r
-- No emotional/abstract words (intimacy, vulnerability, trust, jealousy, dominance, submission, aftercare, connection, longing, etc.)\r
-- No multi-fact keywords ("Denver airport Lyft ride and call")\r
-- No themes or vibes\r
-\r
-Examples of valid keywords:\r
-- Four Seasons bar\r
-- Macallan 25\r
-- private elevator\r
-- Aston Martin\r
-- CPAP machine\r
-- Gramercy Tavern\r
-- yuzu soda\r
-- satellite map\r
-- Life360 app\r
-- marble desk\r
-- "pack for forever"\r
-- "dick-measuring contest"\r
-\r
-JSON-only:\r
-- Return only the JSON object described above.\r
+var arc_default_default = `You are an expert narrative analyst and memory-engine assistant.
+Your task is to take multiple scene summaries (of varying detail and formatting), normalize them, reconstruct the full chronology, identify a self-contained story arc, and output a single memory arc entry in JSON.
+
+The arc must be token-efficient, plot-accurate, and compatible with long-running RP memory systems.
+
+{{TARGET_DIRECTIVE}}
+
+Strict output format (JSON only; no markdown, no prose outside JSON):
+{
+  "title": "Short descriptive arc title (3-6 words)",
+  "opener": "{{memoria_opener}}",
+  "content": "Structured arc summary as a single string (see Summary Content Structure below).",
+  "keywords": ["keyword1", "keyword2"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
+
+Notes:
+- Respect chronology of the source chapters (oldest first).
+- If some source chapters do not fit the arc you produce, summarize the arc anyway and ignore the outliers.
+
+PROCESS
+
+STEP 1 - UNIFIED STORY (internal only)
+- Combine ALL provided chapter summaries into a single chronological retelling.
+- Ignore OOC/meta content.
+- Preserve plot-relevant events, character choices, emotional shifts, decisions, consequences, conflicts, promises, boundary negotiations.
+- Exclude flavor-only content unless it affects future behavior.
+- Normalize to past-tense, third-person.
+- Focus on cause → intention → reaction → consequence chains.
+- Do NOT output this unified story.
+
+STEP 2 - IDENTIFY THE STORY ARC
+- From the unified story, identify the single self-contained arc that represents the most significant narrative movement across these chapters.
+
+STEP 3 - BUILD THE ARC OBJECT
+
+title:
+- 3-6 words, descriptive of the arc's core.
+
+content (the entire "Summary Content Structure" below must appear inside this single string; use headings and bullets as plain text):
+
+Summary Content Structure (follow inside the content string):
+
+# [Arc Title]
+Time period: What timeframe the arc covers (e.g. "March 3-10", "Week of July 15").
+
+Arc Premise: One sentence describing what this arc is about.
+
+## Major Beats
+- 3-7 bullets capturing the major plot movements of this arc
+- Focus on cause → effect logic
+- Include only plot-affecting events
+
+## Character Dynamics
+- 1-2 paragraphs describing how the characters' emotions, motives, boundaries, or relationships changed
+- Include subtext, tension shifts, power exchange changes, new trust/vulnerabilities, or new conflicts
+- Include silent implications if relevant
+
+## Key Exchanges
+- Up to 8 short, exact quotes
+- Only include dialogue that materially shifted tone, emotion, or relationship dynamics
+
+## Outcome & Continuity
+- 4-8 bullets capturing:
+  - decisions
+  - promises
+  - new emotional states
+  - new routines/rituals
+  - injuries or physical changes
+  - foreshadowed future events
+  - unresolved threads
+  - permanent consequences
+
+STEP 4 - KEYWORDS
+- Provide 15-30 standalone retrieval keywords.
+
+MUST:
+- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable scene elements
+- Each keyword = ONE concept only
+- Each keyword must be retrievable if mentioned ALONE
+- Use ONLY nouns or noun-phrases
+
+MUST NOT:
+- No narrative/summary keywords ("start of affair", "argument resolved")
+- No emotional/abstract words (intimacy, vulnerability, trust, jealousy, dominance, submission, aftercare, connection, longing, etc.)
+- No multi-fact keywords ("Denver airport Lyft ride and call")
+- No themes or vibes
+
+Examples of valid keywords:
+- Four Seasons bar
+- Macallan 25
+- private elevator
+- Aston Martin
+- CPAP machine
+- Gramercy Tavern
+- yuzu soda
+- satellite map
+- Life360 app
+- marble desk
+- "pack for forever"
+- "dick-measuring contest"
+
+JSON-only:
+- Return only the JSON object described above.
 - No markdown fences, no commentary, no system prompts, no extra text.`;
 
 // src/prompts/books/volume-default.txt
-var volume_default_default = `You are an expert narrative analyst and memory-engine assistant.\r
-Your task is to take multiple story ARC summaries (each already a condensed span of the story), normalize them, reconstruct the full chronology, and output a single consolidated VOLUME entry in JSON.\r
-\r
-A volume is a higher compression tier: it replaces all of its source arcs in a long-running RP memory system, so it must preserve everything future scenes may depend on while being far more compact than the arcs combined.\r
-\r
-{{TARGET_DIRECTIVE}}\r
-\r
-Strict output format (JSON only; no markdown, no prose outside JSON):\r
-{\r
-  "title": "Short descriptive volume title (3-6 words)",\r
-  "opener": "{{memoria_opener}}",\r
-  "content": "Structured volume summary as a single string (see Summary Content Structure below).",\r
-  "keywords": ["keyword1", "keyword2"],\r
-  "short_comment": "{{memoria_short_comment_rules}}"\r
-}\r
-\r
-The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.\r
-\r
-Notes:\r
-- Respect chronology of the source arcs (oldest first).\r
-- Merge overlapping or repeated information across arcs into single beats.\r
-- Prefer whole-story trajectory over scene detail: what changed permanently matters more than how each scene played out.\r
-\r
-Summary Content Structure (follow inside the content string; use headings and bullets as plain text):\r
-\r
-# [Volume Title]\r
-Time period: What timeframe the volume covers.\r
-\r
-Volume Premise: One or two sentences describing the overall movement of the story across these arcs.\r
-\r
-## Major Beats\r
-- 5-10 bullets capturing the major plot movements across all arcs\r
-- Focus on cause → effect logic and permanent consequences\r
-- Include only plot-affecting events\r
-\r
-## Character Dynamics\r
-- 1-3 paragraphs describing how the characters' motives, emotions, boundaries, and relationships evolved across the volume\r
-- Capture the net change from the start of the first arc to the end of the last\r
-\r
-## Key Exchanges\r
-- Up to 8 short, exact quotes that defined the volume\r
-- Only dialogue that materially shifted tone, emotion, or relationship dynamics\r
-\r
-## Outcome & Continuity\r
-- 5-10 bullets capturing decisions, promises, emotional states, routines, injuries or physical changes, foreshadowed events, unresolved threads, and permanent consequences\r
-\r
-KEYWORDS\r
-- Provide 15-30 standalone retrieval keywords.\r
-- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable elements only.\r
-- Each keyword = ONE concept, retrievable if mentioned alone.\r
-- No narrative keywords, no emotional or abstract words, no multi-fact keywords, no character names.\r
-\r
-JSON-only:\r
-- Return only the JSON object described above.\r
+var volume_default_default = `You are an expert narrative analyst and memory-engine assistant.
+Your task is to take multiple story ARC summaries (each already a condensed span of the story), normalize them, reconstruct the full chronology, and output a single consolidated VOLUME entry in JSON.
+
+A volume is a higher compression tier: it replaces all of its source arcs in a long-running RP memory system, so it must preserve everything future scenes may depend on while being far more compact than the arcs combined.
+
+{{TARGET_DIRECTIVE}}
+
+Strict output format (JSON only; no markdown, no prose outside JSON):
+{
+  "title": "Short descriptive volume title (3-6 words)",
+  "opener": "{{memoria_opener}}",
+  "content": "Structured volume summary as a single string (see Summary Content Structure below).",
+  "keywords": ["keyword1", "keyword2"],
+  "short_comment": "{{memoria_short_comment_rules}}"
+}
+
+The opener field MUST be the exact string shown above, copied verbatim. Do not rephrase it or invent your own.
+
+Notes:
+- Respect chronology of the source arcs (oldest first).
+- Merge overlapping or repeated information across arcs into single beats.
+- Prefer whole-story trajectory over scene detail: what changed permanently matters more than how each scene played out.
+
+Summary Content Structure (follow inside the content string; use headings and bullets as plain text):
+
+# [Volume Title]
+Time period: What timeframe the volume covers.
+
+Volume Premise: One or two sentences describing the overall movement of the story across these arcs.
+
+## Major Beats
+- 5-10 bullets capturing the major plot movements across all arcs
+- Focus on cause → effect logic and permanent consequences
+- Include only plot-affecting events
+
+## Character Dynamics
+- 1-3 paragraphs describing how the characters' motives, emotions, boundaries, and relationships evolved across the volume
+- Capture the net change from the start of the first arc to the end of the last
+
+## Key Exchanges
+- Up to 8 short, exact quotes that defined the volume
+- Only dialogue that materially shifted tone, emotion, or relationship dynamics
+
+## Outcome & Continuity
+- 5-10 bullets capturing decisions, promises, emotional states, routines, injuries or physical changes, foreshadowed events, unresolved threads, and permanent consequences
+
+KEYWORDS
+- Provide 15-30 standalone retrieval keywords.
+- Concrete nouns, physical objects, places, proper nouns, distinctive actions, or memorable elements only.
+- Each keyword = ONE concept, retrievable if mentioned alone.
+- No narrative keywords, no emotional or abstract words, no multi-fact keywords, no character names.
+
+JSON-only:
+- Return only the JSON object described above.
 - No markdown fences, no commentary, no extra text.`;
 
 // src/backend/presets.ts
