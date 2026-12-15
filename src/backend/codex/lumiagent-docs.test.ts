@@ -42,7 +42,7 @@ test("documentation rejects invalid targets and cannot become a Codex mutation",
 
 test("registered phone line checks attested caller before accepting a documentation envelope", async () => {
   let handler!: (context: { requesterExtensionId: string }) => Promise<any>;
-  let reads = 0, envelope: unknown = { op: "list_items", surfaceId: "lumibooks_docs" };
+  let reads = 0, envelope: unknown = { op: "list_items", userId: "guest", surfaceId: "lumibooks_docs" };
   (globalThis as any).spindle = { rpcPool: {
     handle: (endpoint: string, fn: typeof handler, policy: unknown) => {
       expect(endpoint).toBe("lumi_books.phoneline");
@@ -50,10 +50,14 @@ test("registered phone line checks attested caller before accepting a documentat
     },
     read: async (endpoint: string) => { expect(endpoint).toBe("lumiagent.phoneline_request"); reads++; return envelope; },
   } } as unknown as SpindleAPI;
-  registerLumiAgentCodex(() => { throw new Error("Unexpected write callback"); });
+  registerLumiAgentCodex(() => { throw new Error("Unexpected write callback"); }, "guest");
   await expect(handler({ requesterExtensionId: "foreign" })).rejects.toThrow("Unauthorized");
   expect(reads).toBe(0);
   expect((await handler({ requesterExtensionId: "lumiagent" })).total).toBeGreaterThan(0);
+  envelope = { op: "list_items", surfaceId: "lumibooks_docs", userId: "owner" };
+  await expect(handler({ requesterExtensionId: "lumiagent" })).rejects.toThrow("another account");
+  envelope = { op: "describe" };
+  expect((await handler({ requesterExtensionId: "lumiagent" })).extension.id).toBe("lumi_books");
   envelope = null;
   await expect(handler({ requesterExtensionId: "lumiagent" })).rejects.toThrow("Invalid Codex request");
 });

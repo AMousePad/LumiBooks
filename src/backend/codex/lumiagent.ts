@@ -89,11 +89,12 @@ export async function handleLumiAgentCodex(request: Record<string, unknown>, cha
   } finally { clearBusy(userId, meta.chatId, "codex"); }
 }
 
-export function registerLumiAgentCodex(changed: (userId: string, chatId: string) => void): void {
+export function registerLumiAgentCodex(changed: (userId: string, chatId: string) => void, account: string): void {
   spindle.rpcPool.handle("lumi_books.phoneline", async ctx => {
     if (ctx.requesterExtensionId !== "lumiagent") throw new Error("Unauthorized Codex caller");
     const request = await spindle.rpcPool.read<Record<string, unknown>>("lumiagent.phoneline_request");
     if (!request || typeof request !== "object") throw new Error("Invalid Codex request");
+    if (request.op !== "describe" && request.userId !== account) throw new Error("Codex request belongs to another account");
     return handleLumiAgentCodex(request, changed);
   }, { requires: ["characters", "chats", "world_books"] });
 }

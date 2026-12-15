@@ -1,43 +1,8 @@
 import { t as tr } from "../i18n";
 declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
-import type { BackendToFrontend, FrontendToBackend } from "../types";
+import type { BackendToFrontend } from "../types";
 import { CHAT_STATE_DIR } from "../shared";
-
-let lastFrontendUserId: string | null = null;
-const CHAT_USER_MAP_CAP = 2000;
-const chatUserIds = new Map<string, string>();
-
-export function setLastFrontendUserId(userId: string): void {
-  lastFrontendUserId = userId;
-}
-
-export function getLastFrontendUserId(): string | null {
-  return lastFrontendUserId;
-}
-
-export function rememberChatUser(chatId: string | null | undefined, userId: string | null | undefined): void {
-  if (!chatId || !userId) return;
-  if (chatUserIds.has(chatId)) {
-    chatUserIds.delete(chatId);
-  } else if (chatUserIds.size >= CHAT_USER_MAP_CAP) {
-    const oldestKey = chatUserIds.keys().next().value;
-    if (oldestKey !== undefined) chatUserIds.delete(oldestKey);
-  }
-  chatUserIds.set(chatId, userId);
-}
-
-export function resolveUserId(chatId?: string | null): string | null {
-  if (chatId) {
-    const mapped = chatUserIds.get(chatId);
-    if (mapped) return mapped;
-  }
-  return null;
-}
-
-export function getBootstrapUserId(): string | null {
-  return lastFrontendUserId;
-}
 
 export function send(payload: BackendToFrontend, userId: string): void {
   spindle.sendToFrontend(payload as unknown, userId);
@@ -60,12 +25,6 @@ export function hostToast(
   } catch (err) {
     warn(`toast call failed: ${describeError(err)}`);
   }
-}
-
-export function readChatIdFromMessage(msg: FrontendToBackend): string | null {
-  if (!("chatId" in msg)) return null;
-  const value = (msg as { chatId?: unknown }).chatId;
-  return typeof value === "string" && value.trim() ? value : null;
 }
 
 export function getChatStateDir(chatId: string): string {

@@ -1,3 +1,4 @@
+import { AsyncLocalStorage } from "node:async_hooks";
 import { t as tr } from "../i18n";
 import { clearSummaryShelf, editSummaryEntry, removeSummaryEntry } from "./shelf-actions";
 import { loadPromptBreakdown } from "./prompt-breakdown";
@@ -20,13 +21,8 @@ import {
   describeError,
   ensureUserFolders,
   error,
-  getBootstrapUserId,
   info,
-  readChatIdFromMessage,
-  rememberChatUser,
-  resolveUserId,
   send,
-  setLastFrontendUserId,
   warn,
 } from "./runtime";
 import { chatScope, syncScopeVisibility } from "./scope";
@@ -121,6 +117,8 @@ import { buildTransfer, importTransfer } from "./migration";
 import { buildState } from "./state";
 import { summaryRuns } from "./binding";
 import { parseStmbPresetExport } from "./presets";
+
+if (!spindle.host?.capabilities["account-scoped-rpc-pool-v1"]) throw new Error("LumiBooks requires account-scoped Shared RPC. Update Lumiverse.");
 
 async function notify(
   userId: string,
@@ -272,7 +270,8 @@ spindle.registerWorldInfoInterceptor(async (ctx) => {
     }
   }
   if (codexIds.length > 0) {
-    const userId = ctx.userId ?? resolveUserId(ctx.chatId);
+    const userId = ctx.userId;
+    activateRpc(userId);
     if (userId) {
       let gateTimer: ReturnType<typeof setTimeout> | undefined;
       const gate = (async (): Promise<{ off: boolean; cut: string[] }> => {
@@ -349,17 +348,8 @@ spindle.registerInterceptor(async (messages, context) => {
     }).contracts;
     const worldInfoActivationCapture =
       (contracts?.["worldInfoActivationCapture"] ?? 0) >= 1;
-    let userId = resolveUserId(chatId);
-    if (!userId) {
-      const bootstrap = getBootstrapUserId();
-      if (bootstrap) {
-        const chat = await spindle.chats.get(chatId, bootstrap).catch(() => null);
-        if (chat) {
-          rememberChatUser(chatId, bootstrap);
-          userId = bootstrap;
-        }
-      }
-    }
+    const userId = typeof interceptorContext?.userId === "string" ? interceptorContext.userId : undefined;
+    activateRpc(userId);
     if (!userId) return messages;
     const settings = await loadSettings(userId);
     if (!(await chatScope(userId, chatId, settings)).books) return messages;
@@ -391,12 +381,11 @@ function scheduleStatusRefresh(userId: string, chatId: string) {
   }, 750));
 }
 
-spindle.on("MESSAGE_SENT", async (payload: unknown, hostUserId?: string) => {
+spindle.on("MESSAGE_SENT", async (payload: unknown, userId?: string) => {
+  activateRpc(userId);
   const p = payload as { chatId?: string; messageId?: string };
   if (!p?.chatId) return;
-  const userId = hostUserId ?? resolveUserId(p.chatId);
   if (!userId) return;
-  rememberChatUser(p.chatId, userId);
   void recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "created" });
   void syncChatEntrySettings(userId, p.chatId);
   scheduleStatusRefresh(userId, p.chatId);
@@ -409,13 +398,12 @@ onHostEvent("GENERATION_IN_PROGRESS", (payload) => {
 });
 spindle.on("GENERATION_STOPPED", (payload: { generationId?: string }) => { takeContextStats(payload?.generationId); });
 
-spindle.on("GENERATION_ENDED", async (payload: unknown, hostUserId?: string) => {
+spindle.on("GENERATION_ENDED", async (payload: unknown, userId?: string) => {
+  activateRpc(userId);
   const p = payload as { chatId?: string; error?: string; generationId?: string; usage?: { prompt_tokens?: number } };
   const contextStats = takeContextStats(p?.generationId);
   if (!p?.chatId || p.error) return;
-  const userId = hostUserId ?? resolveUserId(p.chatId);
   if (!userId) return;
-  rememberChatUser(p.chatId, userId);
   await ensureUserFolders(userId).catch(() => {});
   let settings = await loadSettings(userId).catch(() => null);
   if (!settings?.enabled) return;
@@ -465,11 +453,10 @@ spindle.on("GENERATION_ENDED", async (payload: unknown, hostUserId?: string) => 
   });
 });
 
-spindle.on("CHAT_SWITCHED", async (payload: unknown, hostUserId?: string) => {
+spindle.on("CHAT_SWITCHED", async (payload: unknown, userId?: string) => {
+  activateRpc(userId);
   const p = payload as { chatId?: string | null };
-  const userId = hostUserId ?? resolveUserId(p?.chatId ?? null);
   if (!userId) return;
-  if (p?.chatId) rememberChatUser(p.chatId, userId);
   invalidateConnectionsCache(userId);
   await pushState(userId, p?.chatId ?? null);
   await syncChatEntrySettings(userId, p?.chatId);
@@ -478,10 +465,9 @@ spindle.on("CHAT_SWITCHED", async (payload: unknown, hostUserId?: string) => {
   await pushState(userId, p?.chatId ?? null);
 });
 
-spindle.on("CHAT_DELETED", async (payload: unknown, hostUserId?: string) => {
+spindle.on("CHAT_DELETED", async (payload: unknown, userId?: string) => {
   const p = payload as { id?: string };
   if (!p?.id) return;
-  const userId = hostUserId ?? resolveUserId(p.id);
   if (!userId) return;
   forgetChatEntrySettings(userId, p.id);
   try {
@@ -491,22 +477,19 @@ spindle.on("CHAT_DELETED", async (payload: unknown, hostUserId?: string) => {
   }
 });
 
-spindle.on("MESSAGE_DELETED", async (payload: unknown, hostUserId?: string) => {
+spindle.on("MESSAGE_DELETED", async (payload: unknown, userId?: string) => {
   const p = payload as { chatId?: string; messageId?: string };
   if (!p?.chatId) return;
-  const userId = hostUserId ?? resolveUserId(p.chatId);
   if (!userId) return;
-  rememberChatUser(p.chatId, userId);
   void recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "removed" });
   invalidateBookCache(userId, p.chatId);
   await warnIfFiledMessageChanged(p.chatId, p.messageId, userId, true).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
   await pushState(userId, p.chatId);
 });
 
-spindle.on("MESSAGE_EDITED", async (payload: unknown, hostUserId?: string) => {
+spindle.on("MESSAGE_EDITED", async (payload: unknown, userId?: string) => {
   const p = payload as { chatId?: string; message?: { id?: string } };
   if (!p?.chatId) return;
-  const userId = hostUserId ?? resolveUserId(p.chatId);
   if (!userId) return;
   scheduleStatusRefresh(userId, p.chatId);
   await warnIfFiledMessageChanged(p.chatId, p.message?.id, userId, false).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
@@ -675,13 +658,14 @@ async function syncChatEntrySettings(userId: string, chatId: string | null | und
 }
 
 spindle.onFrontendMessage(async (raw, userId) => {
-  setLastFrontendUserId(userId);
+  if (!userId) return;
+  activateRpc(userId);
+  if ((raw as {type?: string} | null)?.type === "lv_host_check") return;
   const msg = raw as FrontendToBackend;
   if (msg.type === "ui_diagnostics") {
     await recordUiDiagnostics(userId, msg.rows);
     return;
   }
-  rememberChatUser(readChatIdFromMessage(msg), userId);
 
   try {
     await ensureUserFolders(userId);
@@ -2024,7 +2008,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
       default:
         debug(userId, `unknown frontend msg type`, (msg as { type?: string }).type);
     }
-    if (CACHE_BREAKING_ACTIONS.has(msg.type) && "chatId" in msg && msg.chatId && (await loadSettings(userId)).cacheFriendly) bumpCacheEpoch(msg.chatId);
+    if (CACHE_BREAKING_ACTIONS.has(msg.type) && "chatId" in msg && msg.chatId && (await loadSettings(userId)).cacheFriendly) bumpCacheEpoch(msg.chatId, userId);
     recordFrontendAction(userId, msg, "finished");
   } catch (err) {
     recordFrontendAction(userId, msg, "failed");
@@ -2057,9 +2041,17 @@ registerForkAnomalyCallback((userId, text) => {
   void notify(userId, "error", text);
 });
 
-registerHookEndpoints();
-registerLumiAgentCodex((userId, chatId) => {
-  invalidateCodexInjectionCache(chatId);
-  void pushState(userId, chatId);
-});
+const rpcAccounts = new Set<string>();
+function activateRpc(account?: string) {
+  if (!account || rpcAccounts.has(account)) return;
+  registerHookEndpoints(account);
+  // The state push can outlive the delegated Codex write.
+  registerLumiAgentCodex(AsyncLocalStorage.bind((_userId: string, chatId: string) => {
+    invalidateCodexInjectionCache(chatId);
+    void pushState(account, chatId);
+  }), account);
+  rpcAccounts.add(account);
+  void loadSettings(account).catch(err => warn(`cache mode initialization failed: ${describeError(err)}`));
+}
+spindle.on("GENERATION_STARTED", (_, user) => activateRpc(user));
 info("LumiBooks loaded.");

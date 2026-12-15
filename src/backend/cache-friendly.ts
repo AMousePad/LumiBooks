@@ -13,14 +13,21 @@ import { listLmbEntries } from "./world-book";
 
 const LUMICACHE_STATUS = "lumicache.status";
 
-export async function lumiCacheAvailable(): Promise<boolean> {
-  if (!spindle.rpcPool?.read) return false;
-  try {
-    await spindle.rpcPool.read(LUMICACHE_STATUS);
-    return true;
-  } catch (err) {
-    if (/not registered/i.test(describeError(err))) return false;
-    throw err;
+const checkedAccounts = new Set<string>();
+
+// Retry during initial discovery or explicit enablement. Routine refreshes read once.
+export async function lumiCacheAvailable(refreshUser?: string): Promise<boolean> {
+  const retry = !refreshUser || !checkedAccounts.has(refreshUser);
+  if (refreshUser) checkedAccounts.add(refreshUser);
+  for (let attempt = 0; ; attempt++) {
+    try {
+      await spindle.rpcPool.read(LUMICACHE_STATUS);
+      return true;
+    } catch (err) {
+      if (!describeError(err).includes('Shared RPC endpoint "lumicache.status" is not registered')) throw err;
+      if (!retry || attempt === 3) return false;
+      await new Promise(resolve => setTimeout(resolve, 100));
+    }
   }
 }
 
@@ -40,7 +47,7 @@ async function runSummaryWindow(chatId: string, profile: LMBProfile, settings: L
   try {
     await maybeRunPipeline(chatId, profile, settings, userId);
   } finally {
-    if (await liveSummaryIds(chatId, userId) !== before) bumpCacheEpoch(chatId);
+    if (await liveSummaryIds(chatId, userId) !== before) bumpCacheEpoch(chatId, userId);
   }
 }
 
@@ -72,10 +79,10 @@ export async function runCacheFriendlyWindow(
     }
     await promoteGhostChapters(chatId, profile, userId, true);
     await syncCodexEntries(chatId, userId, profile.codexRelationsTable);
-    bumpCacheEpoch(chatId);
+    bumpCacheEpoch(chatId, userId);
     const before = await bindingCount(chatId, userId);
     await maybeRunArcCheck(chatId, profile, settings, userId, true);
-    if (await bindingCount(chatId, userId) !== before) bumpCacheEpoch(chatId);
+    if (await bindingCount(chatId, userId) !== before) bumpCacheEpoch(chatId, userId);
   } finally {
     running.delete(key);
   }

@@ -289,7 +289,7 @@ async function doSync(chatId: string, userId: string, relationsTableFallback: bo
   await spindle.userStorage.setJson(manifestPath, { bookId, records, suppressed: [...suppressed].filter(record => records.includes(record)), cut,
     stamp: codexSettingsStamp(settings) }, { userId });
   cutWarning?.(userId, chatId, cut, manifest?.cut ?? []);
-  if (wrote && settings.cacheFriendly) bumpCacheEpoch(chatId);
+  if (wrote && settings.cacheFriendly) bumpCacheEpoch(chatId, userId);
   void recordDiagnostic(userId, { event: "codex", chatId, outcome: "success",
     numbers: { entries: desired.length },
     flags: { vector: profile.codexActivationMode === "vector", constant: profile.codexActivationMode === "always" } });

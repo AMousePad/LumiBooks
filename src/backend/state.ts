@@ -81,7 +81,7 @@ export async function buildState(userId: string, requestedChatId?: string | null
     entryCount: c.entryCount,
   }));
   const resolved = await resolveConnection(activeProfile, userId).catch(() => null);
-  const lumiCache = await lumiCacheAvailable().catch((err) => {
+  const lumiCache = await lumiCacheAvailable(userId).catch((err) => {
     warn(`LumiCache status read failed: ${describeError(err)}`);
     return false;
   });

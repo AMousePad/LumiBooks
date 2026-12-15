@@ -1331,7 +1331,7 @@ export async function publishCodexPool(
     const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
     const { bundle } = await loadCodex(chatId, userId, { relationsTable: diskMode });
     const rendered = await buildCodexInjectionText(chatId, userId, profile);
-    publishCodexSnapshot(chatId, {
+    publishCodexSnapshot(userId, chatId, {
       chatId,
       userId,
       files: bundle as unknown as Record<string, unknown>,

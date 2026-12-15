@@ -3,6 +3,7 @@ declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
 import type { LMBSettings } from "../shared";
 import { SETTINGS_PATH, STORAGE_VERSION, diskVersionFor, normalizeSettings } from "../shared";
+import { publishForAccount } from "./hooks";
 import { describeError, warn } from "./runtime";
 
 const warnedNewerForUser = new Set<string>();
@@ -25,8 +26,7 @@ function publishCacheMode(userId: string, data: LMBSettings): void {
   const published = JSON.stringify(mode);
   if (publishedCacheMode.get(userId) === published) return;
   try {
-    spindle.rpcPool?.sync?.(cacheModeEndpoint(userId), mode, { requires: [] });
-    publishedCacheMode.set(userId, published);
+    if (publishForAccount(userId, cacheModeEndpoint(userId), mode)) publishedCacheMode.set(userId, published);
   } catch (err) {
     warn(`cache mode publish failed: ${describeError(err)}`);
   }
@@ -109,7 +109,10 @@ function migrateSettings(userId: string, raw: Partial<LMBSettings>, fromVersion:
 
 export async function loadSettings(userId: string): Promise<LMBSettings> {
   const cached = settingsCache.get(userId);
-  if (cached && Date.now() - cached.at < SETTINGS_CACHE_TTL_MS) return cached.data;
+  if (cached && Date.now() - cached.at < SETTINGS_CACHE_TTL_MS) {
+    publishCacheMode(userId, cached.data);
+    return cached.data;
+  }
   return withSettingsLock(userId, () => loadSettingsUnlocked(userId));
 }
 
@@ -117,7 +120,10 @@ export async function loadSettings(userId: string): Promise<LMBSettings> {
  * read or migration cannot overwrite a newly saved profile or logs opt-out. */
 async function loadSettingsUnlocked(userId: string): Promise<LMBSettings> {
   const cached = settingsCache.get(userId);
-  if (cached && Date.now() - cached.at < SETTINGS_CACHE_TTL_MS) return cached.data;
+  if (cached && Date.now() - cached.at < SETTINGS_CACHE_TTL_MS) {
+    publishCacheMode(userId, cached.data);
+    return cached.data;
+  }
   // Transport faults propagate: a locked mutation reading defaults here would
   // persist them over the user's file. Corrupt JSON is deterministic and
   // falls back to defaults so the next save can recover the install.

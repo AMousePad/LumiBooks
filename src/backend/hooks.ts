@@ -1,5 +1,6 @@
 declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
+import { AsyncLocalStorage } from "node:async_hooks";
 import { CODEX_FILE_KEYS, EXTENSION_ID } from "../shared";
 import { describeError, warn } from "./runtime";
 
@@ -68,38 +69,44 @@ const CODEX_UPDATED_KEY = `${EXTENSION_ID}.codex_updated`;
 
 const codexEndpoint = (chatId: string): string => `${EXTENSION_ID}.codex.${chatId}`;
 
-let registered = false;
+// Deferred work may run in a different host callback from the one that queued it.
+const publishers = new Map<string, (name: string, value: unknown) => void>();
+
+function sync(name: string, value: unknown): void {
+  spindle.rpcPool.sync(name, value, { requires: [] });
+}
+
+export function publishForAccount(userId: string, name: string, value: unknown): boolean {
+  const publish = publishers.get(userId);
+  if (!publish) return false;
+  publish(name, value);
+  return true;
+}
 
 /** LumiCache reads this per chat, so a planned prompt change does not read as an accident. */
-export function bumpCacheEpoch(chatId: string): void {
+export function bumpCacheEpoch(chatId: string, userId: string): void {
   try {
-    spindle.rpcPool?.sync?.(`cache_epoch.${chatId}`, { epoch: `${Date.now()}` }, { requires: [] });
+    publishForAccount(userId, `cache_epoch.${chatId}`, { epoch: `${Date.now()}` });
   } catch (err) {
     warn(`cache epoch publish failed: ${describeError(err)}`);
   }
 }
 
-export function registerHookEndpoints(): void {
-  if (registered) return;
-  registered = true;
-  try {
-    spindle.rpcPool?.sync?.(CHAPTER_KEY, null, { requires: [] });
-    spindle.rpcPool?.sync?.(ARC_KEY, null, { requires: [] });
-    spindle.rpcPool?.sync?.(VOLUME_KEY, null, { requires: [] });
-    spindle.rpcPool?.sync?.(CODEX_UPDATED_KEY, null, { requires: [] });
-  } catch (err) {
-    warn(`rpcPool unavailable: ${describeError(err)}`);
-  }
+export function registerHookEndpoints(userId: string): void {
+  if (publishers.has(userId)) return;
+  for (const name of [CHAPTER_KEY, ARC_KEY, VOLUME_KEY, CODEX_UPDATED_KEY]) sync(name, null);
+  publishers.set(userId, AsyncLocalStorage.bind(sync));
 }
 
 export function publishCodexSnapshot(
+  userId: string,
   chatId: string,
   snapshot: CodexSnapshotPayload | null,
   rendered: string | null,
 ): void {
   try {
-    spindle.rpcPool?.sync?.(codexEndpoint(chatId), snapshot, { requires: [] });
-    spindle.rpcPool?.sync?.(`${codexEndpoint(chatId)}.rendered`, rendered, { requires: [] });
+    publishForAccount(userId, codexEndpoint(chatId), snapshot);
+    publishForAccount(userId, `${codexEndpoint(chatId)}.rendered`, rendered);
   } catch (err) {
     warn(`failed to publish codex snapshot: ${describeError(err)}`);
   }
@@ -107,14 +114,14 @@ export function publishCodexSnapshot(
 
 export function publishCodexUpdated(event: Omit<CodexUpdatedEvent, "updatedAt">): void {
   try {
-    spindle.rpcPool?.sync?.(CODEX_UPDATED_KEY, { ...event, updatedAt: Date.now() }, { requires: [] });
+    publishForAccount(event.userId, CODEX_UPDATED_KEY, { ...event, updatedAt: Date.now() });
   } catch (err) {
     warn(`failed to publish codex_updated: ${describeError(err)}`);
   }
 }
 
 export function publishCodexWiped(chatId: string, userId: string): void {
-  publishCodexSnapshot(chatId, null, null);
+  publishCodexSnapshot(userId, chatId, null, null);
   publishCodexUpdated({ chatId, userId, changedFiles: [...CODEX_FILE_KEYS], reason: "wipe" });
 }
 
@@ -125,7 +132,7 @@ export function publishChapterCreated(userId: string, event: Omit<ChapterCreated
     userId,
   };
   try {
-    spindle.rpcPool?.sync?.(CHAPTER_KEY, payload, { requires: [] });
+    publishForAccount(userId, CHAPTER_KEY, payload);
   } catch (err) {
     warn(`failed to publish chapter_created: ${describeError(err)}`);
   }
@@ -138,7 +145,7 @@ export function publishArcCreated(userId: string, event: Omit<ArcCreatedEvent, "
     userId,
   };
   try {
-    spindle.rpcPool?.sync?.(ARC_KEY, payload, { requires: [] });
+    publishForAccount(userId, ARC_KEY, payload);
   } catch (err) {
     warn(`failed to publish arc_created: ${describeError(err)}`);
   }
@@ -151,7 +158,7 @@ export function publishVolumeCreated(userId: string, event: Omit<VolumeCreatedEv
     userId,
   };
   try {
-    spindle.rpcPool?.sync?.(VOLUME_KEY, payload, { requires: [] });
+    publishForAccount(userId, VOLUME_KEY, payload);
   } catch (err) {
     warn(`failed to publish volume_created: ${describeError(err)}`);
   }

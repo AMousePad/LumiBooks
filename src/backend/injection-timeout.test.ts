@@ -78,6 +78,7 @@ const globalWithSpindle = globalThis as typeof globalThis & { spindle?: unknown 
 const previousSpindle = globalWithSpindle.spindle;
 
 globalWithSpindle.spindle = {
+  host: { capabilities: { "account-scoped-rpc-pool-v1": 1 } },
   registerWorldInfoInterceptor(handler: WorldInfoInterceptor, _priority?: number): void {
     registeredWorldInfoInterceptor = handler;
   },
@@ -148,7 +149,6 @@ globalWithSpindle.spindle = {
 };
 
 await import("./index");
-const { rememberChatUser } = await import("./runtime");
 
 afterAll(() => {
   if (previousSpindle === undefined) delete globalWithSpindle.spindle;
@@ -159,7 +159,6 @@ test("waits for lorebook reads beyond three seconds", async () => {
   expect(registeredPriority).toBe(40);
   expect(registeredInterceptor).toBeDefined();
 
-  rememberChatUser(chatId, userId);
   const mockSpindle = globalWithSpindle.spindle as {
     contracts?: Record<string, number>;
   };
@@ -179,7 +178,7 @@ test("waits for lorebook reads beyond three seconds", async () => {
   jest.useFakeTimers();
   try {
     let settled = false;
-    const pending = registeredInterceptor!(messages, { chatId }).then((result) => {
+    const pending = registeredInterceptor!(messages, { chatId, userId }).then((result) => {
       settled = true;
       return result;
     });
@@ -205,7 +204,6 @@ test("waits for lorebook reads beyond three seconds", async () => {
 });
 
 test("coalesces legacy activation reads and retries after a hung one", async () => {
-  rememberChatUser(chatId, userId);
   getActivatedCalls = 0;
   const messages: TestMessage[] = [{
     role: "user",
@@ -218,8 +216,8 @@ test("coalesces legacy activation reads and retries after a hung one", async () 
 
   jest.useFakeTimers();
   try {
-    const first = registeredInterceptor!(messages, { chatId });
-    const second = registeredInterceptor!(messages, { chatId });
+    const first = registeredInterceptor!(messages, { chatId, userId });
+    const second = registeredInterceptor!(messages, { chatId, userId });
     await activationStarted.promise;
     expect(getActivatedCalls).toBe(1);
     jest.advanceTimersByTime(239_000);
@@ -234,7 +232,7 @@ test("coalesces legacy activation reads and retries after a hung one", async () 
     expect(secondResult).toEqual(firstResult);
 
     for (let i = 0; i < 5; i++) await Promise.resolve();
-    const third = registeredInterceptor!(messages, { chatId });
+    const third = registeredInterceptor!(messages, { chatId, userId });
     for (let i = 0; i < 5; i++) await Promise.resolve();
     expect(getActivatedCalls).toBe(2);
     jest.advanceTimersByTime(240_000);
@@ -247,7 +245,6 @@ test("coalesces legacy activation reads and retries after a hung one", async () 
 test("uses captured activation and source metadata without full-chat calls", async () => {
   expect(registeredInterceptor).toBeDefined();
   expect(registeredWorldInfoInterceptor).toBeDefined();
-  rememberChatUser(chatId, userId);
 
   const mockSpindle = globalWithSpindle.spindle as {
     contracts?: Record<string, number>;
@@ -276,7 +273,7 @@ test("uses captured activation and source metadata without full-chat calls", asy
     sourceMessageMetadata: {},
   }];
   const result = await registeredInterceptor!(messages, {
-    chatId,
+    chatId, userId,
     capturedWorldInfo: [{ id: entryId }],
   });
 
@@ -289,7 +286,6 @@ test("uses captured activation and source metadata without full-chat calls", asy
 });
 
 test("honors exclusions from source metadata without reading the chat", async () => {
-  rememberChatUser(chatId, userId);
   getActivatedCalls = 0;
   getMessagesCalls = 0;
   const messages: TestMessage[] = [{
@@ -301,7 +297,7 @@ test("honors exclusions from source metadata without reading the chat", async ()
     sourceMessageMetadata: { lmb_excluded: true },
   }];
   const result = await registeredInterceptor!(messages, {
-    chatId,
+    chatId, userId,
     capturedWorldInfo: [{ id: entryId }],
   });
 
@@ -317,7 +313,6 @@ test("honors exclusions from source metadata without reading the chat", async ()
 });
 
 test("treats an explicit empty activation capture as authoritative", async () => {
-  rememberChatUser(chatId, userId);
   getActivatedCalls = 0;
   getMessagesCalls = 0;
   const messages: TestMessage[] = [{
@@ -329,7 +324,7 @@ test("treats an explicit empty activation capture as authoritative", async () =>
     sourceMessageMetadata: {},
   }];
   const result = await registeredInterceptor!(messages, {
-    chatId,
+    chatId, userId,
     capturedWorldInfo: [],
   });
 
@@ -339,7 +334,6 @@ test("treats an explicit empty activation capture as authoritative", async () =>
 });
 
 test("new hosts avoid legacy activation when no capture is present", async () => {
-  rememberChatUser(chatId, userId);
   const mockSpindle = globalWithSpindle.spindle as {
     contracts?: Record<string, number>;
   };
@@ -354,7 +348,7 @@ test("new hosts avoid legacy activation when no capture is present", async () =>
     sourceIndexInChat: 0,
     sourceMessageMetadata: {},
   }];
-  const result = await registeredInterceptor!(messages, { chatId });
+  const result = await registeredInterceptor!(messages, { chatId, userId });
 
   expect(result).toEqual({
     messages: [{ role: "assistant", content: "memory", __lumibooksSummary: "Chapter" }],
@@ -365,7 +359,6 @@ test("new hosts avoid legacy activation when no capture is present", async () =>
 });
 
 test("new hosts verify an empty history when capture is missing", async () => {
-  rememberChatUser(chatId, userId);
   const mockSpindle = globalWithSpindle.spindle as {
     contracts?: Record<string, number>;
   };
@@ -377,7 +370,7 @@ test("new hosts verify an empty history when capture is missing", async () => {
     content: "preset",
   }];
 
-  const result = await registeredInterceptor!(messages, { chatId });
+  const result = await registeredInterceptor!(messages, { chatId, userId });
 
   expect(result).toBe(messages);
   expect(getActivatedCalls).toBe(0);
@@ -389,4 +382,10 @@ test("declares the maximum host interceptor timeout", () => {
     readFileSync(new URL("../../spindle.json", import.meta.url), "utf8"),
   ) as { interceptorTimeoutMs?: number };
   expect(manifest.interceptorTimeoutMs).toBe(300000);
+});
+
+test("an interceptor without an account cannot reuse a prior chat's user", async () => {
+  const messages = [{ role: "user" as const, content: "hello" }];
+  await registeredInterceptor!(messages, { chatId, userId });
+  expect(await registeredInterceptor!(messages, { chatId })).toBe(messages);
 });

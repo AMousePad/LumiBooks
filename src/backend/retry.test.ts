@@ -20,6 +20,7 @@ beforeEach(async () => {
  entries = []; calls = 0; serial = 0; profile = makeDefaultProfile("higher", "test");
  profile.autoCreateArc = false; profile.retryCount = 0;
  (globalThis as any).spindle = {
+  host: { capabilities: { "account-scoped-rpc-pool-v1": 1 } },
   log: { info() {}, warn: console.warn, error: console.error }, rpcPool: { sync() {}, handle() {} },
   userStorage: { async setJson() {}, async getJson() { return settings(); } },
   chat: { async getMessages() { return []; } },

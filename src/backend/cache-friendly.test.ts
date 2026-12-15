@@ -9,6 +9,7 @@ import { emptyCursor, loadCursor } from "./codex/store";
 import { registerCodexCallbacks } from "./codex/index";
 import { filedMessageChanged, lumiCacheAvailable, runCacheFriendlyWindow } from "./cache-friendly";
 import { registerPipelineCallbacks } from "./pipeline";
+import { registerHookEndpoints } from "./hooks";
 import { cacheModeEndpoint, saveSettings } from "./storage";
 import { invalidateBookCache } from "./world-book";
 import { createCodexCutWarning } from "./codex/cut-warnings";
@@ -88,6 +89,7 @@ beforeEach(() => {
   };
   registerPipelineCallbacks({ onBusyChange() {}, onStateChange() {}, onToast() {}, onStreamText() {} });
   registerCodexCallbacks({ onToast() {}, onStateChange() {} });
+  registerHookEndpoints(user);
   invalidateBookCache(user, chat);
 });
 afterAll(() => { (globalThis as any).spindle = original; });
@@ -265,6 +267,7 @@ test("the cache mode is published per user, only when it changes", async () => {
   rpc.sync = (name: string, value: unknown) => { if (name.startsWith("cache_mode.")) published.push([name, value]); };
   try {
     const reader = "92tiaFOy", endpoint = "cache_mode.3932746961464f79";
+    registerHookEndpoints(reader);
     expect(cacheModeEndpoint(reader)).toBe(endpoint);
     await saveSettings(reader, normalizeSettings({ ...DEFAULT_SETTINGS, cacheFriendly: false }));
     await saveSettings(reader, normalizeSettings({ ...DEFAULT_SETTINGS, cacheFriendly: false }));
@@ -283,8 +286,13 @@ test("LumiCache presence reads its endpoint and surfaces other failures", async 
   const rpc = (globalThis as any).spindle.rpcPool;
   rpc.read = async () => { throw new Error('Shared RPC endpoint "lumicache.status" is not registered'); };
   expect(await lumiCacheAvailable()).toBe(false);
-  rpc.read = async () => ({ version: 1 });
+  let attempts = 0;
+  rpc.read = async () => {
+    if (++attempts === 1) throw new Error('Shared RPC endpoint "lumicache.status" is not registered');
+    return { version: 1 };
+  };
   expect(await lumiCacheAvailable()).toBe(true);
+  expect(attempts).toBe(2);
   rpc.read = async () => { throw new Error("worker crashed"); };
   await expect(lumiCacheAvailable()).rejects.toThrow("worker crashed");
 });
