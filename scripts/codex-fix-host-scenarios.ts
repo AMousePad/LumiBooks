@@ -54,11 +54,14 @@ export async function runCodexFixScenarios(h: {
   ]), {});
   for (const permission of permissions) manager.grantPermission("lumiagent", permission);
   const rpc = await fromHost("spindle/shared-rpc-pool.service.ts");
+  const agent = { identifier: "lumiagent", userId: state.userId };
   const dial = async (request: any) => {
-    rpc.syncSharedRpcEndpoint("lumiagent", "phoneline_request", request, { requires: ["characters"] });
-    return rpc.readSharedRpcEndpoint("lumi_books.phoneline", "lumiagent", manager.getGrantedPermissions);
+    const envelope = request.op === "describe" ? request : { userId: state.userId, ...request };
+    rpc.syncSharedRpcEndpoint(agent, "phoneline_request", envelope, { requires: ["characters"] });
+    return rpc.readSharedRpcEndpoint("lumi_books.phoneline", agent, manager.getGrantedPermissions);
   };
   assert.equal((await dial({ op: "describe" })).extension.id, "lumi_books");
+  await assert.rejects(dial({ op: "list_items", surfaceId: "lumibooks_docs", userId: "other-account" }), /another account/);
     const guide = await dial({ op: "list_items", surfaceId: "lumibooks_docs" });
     assert.equal(guide.total, guide.items.length); assert(guide.total > 0);
     for (const topic of guide.items) {
@@ -66,11 +69,11 @@ export async function runCodexFixScenarios(h: {
       assert.equal(typeof page.value, "string"); assert(page.value.length > 100);
     }
     assert.equal((await dial({ op: "write_field", surfaceId: "lumibooks_docs", itemId: "overview", field: "text", value: "changed" })).ok, false);
-    pass("LumiBooks worker serves read-only guide topics without a character or user request");
+    pass("LumiBooks worker serves read-only guide topics for the active account without a character");
   const bridgeRequest = { userId: state.userId, surfaceId: "lumi_books.codex", itemId: alice.id, field: "key" };
   assert.deepEqual(await dial({ ...bridgeRequest, op: "write_field", value: ["agent-specific"] }), { ok: true });
   assert.deepEqual((await dial({ ...bridgeRequest, op: "read_item" })).value, ["agent-specific"]);
-  await assert.rejects(rpc.readSharedRpcEndpoint("lumi_books.phoneline", "unapproved", manager.getGrantedPermissions));
+  await assert.rejects(rpc.readSharedRpcEndpoint("lumi_books.phoneline", { ...agent, identifier: "unapproved" }, manager.getGrantedPermissions));
   pass("the permission-checked LumiAgent bridge reads and edits real Codex records through the worker");
   await api(`/api/v1/world-books/${bookId}/entries/${alice.id}`, "PUT", { content: "USER_LOREBOOK_CORRECTION", key: ["specific fact"], keysecondary: ["condition"] });
   await response({ type: "codex_write_file", chatId, file: "characters", content: JSON.stringify({ entities: [{ id: "char:alice", name: "Alice", description: "Generated change" }, { id: "char:bob", name: "Bob", noInject: true }] }) }, "codex_files");
