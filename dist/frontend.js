@@ -23127,7 +23127,7 @@ function drawGuide(canvas, t, guide = "switch") {
 }
 
 // src/host-update.ts
-function showUpdate(host, branch) {
+function showUpdate(host, branch, desktop = false) {
   const name = host.manifest.name;
   const existing = document.querySelector("[data-lv-staging-guide]");
   const others = existing?.shadowRoot?.querySelector(".others");
@@ -23144,8 +23144,9 @@ function showUpdate(host, branch) {
     };
   }
   const localApk = window.__LUMIVERSE_ANDROID_LOCAL__ === true;
-  const warning = localApk ? "Error! This extension needs a newer Lumiverse Android app. Your server runs on this device and updates with the APK." : branch === "main" ? "Error! Please update your Lumiverse build. If you are up to date but still getting this error, you are on the wrong branch! Please switch to the staging branch of Lumiverse. You can do this in your operator settings menu. See the discord for help." : branch === "staging" ? "Error! Your Lumiverse staging build needs an update. Ask the server owner to open Settings → Operator and select Check for Updates. If no update is available, see the Discord for help." : "Error! Please update Lumiverse. We couldn’t confirm your branch. Ask the server owner to check Settings → Operator. If Branch says main, see the staging guide below.";
-  const modal = host.ui.showModal({ title: name + " · Lumiverse update required", width: localApk ? 500 : 680, maxHeight: 810 });
+  const appHosted = localApk || desktop;
+  const warning = localApk ? "Error! This extension needs a newer Lumiverse Android app. Your server runs on this device and updates with the APK." : desktop ? "Error! This extension needs a newer version of Lumiverse Desktop. The server is built into the app, so update the app on the computer running it." : branch === "main" ? "Error! Please update your Lumiverse build. If you are up to date but still getting this error, you are on the wrong branch! Please switch to the staging branch of Lumiverse. You can do this in your operator settings menu. See the discord for help." : branch === "staging" ? "Error! Your Lumiverse staging build needs an update. Ask the server owner to open Settings → Operator and select Check for Updates. If no update is available, see the Discord for help." : "Error! Please update Lumiverse. We couldn’t confirm your branch. Ask the server owner to check Settings → Operator. If Branch says main, see the staging guide below.";
+  const modal = host.ui.showModal({ title: name + " · Lumiverse update required", width: appHosted ? 500 : 680, maxHeight: 810 });
   const root = modal.root;
   root.dataset.lvStagingGuide = name;
   const pane = root.attachShadow({ mode: "open" });
@@ -23201,7 +23202,21 @@ function showUpdate(host, branch) {
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 4a2.3 2.3 0 0 1 4 0l8 14a2.2 2.2 0 0 1-2 3H4a2.2 2.2 0 0 1-2-3Z"/><path d="M12 9v4m0 4v.1"/></svg>
     <div><strong>${warning.slice(0, 6)}</strong>${warning.slice(6)}</div>
   </div>
-  ${localApk ? `
+  ${desktop && !localApk ? `
+  <section class="apk">
+    <h4><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 6v6m-3-3 3 3 3-3M8 21h8M12 17v4"/></svg>Update Lumiverse Desktop</h4>
+    <ol>
+      <li>Click the <b>Lumiverse icon</b> in the system tray, or in the menu bar on macOS. On Windows it may be behind the <b>^</b> arrow.</li>
+      <li>Open <b>Desktop Updates</b> and choose <b>Check for Desktop Updates</b>.</li>
+      <li>If an update is available, open <b>Desktop Updates</b> again and choose <b>Update to</b> the new version.</li>
+      <li>Save your work, then select <b>Update and restart</b>. The server restarts for everyone.</li>
+    </ol>
+    <p>No update found? Set <b>Update Channel</b> to <b>Nightly</b> in the same menu and check again. If the menu says updates are unavailable, install the newest nightly from the releases page.</p>
+  </section>
+  <div class="footer">
+    <a class="releases" href="https://github.com/prolix-oc/Lumiverse/releases?q=%22Lumiverse+Desktop%22" target="_blank" rel="noopener noreferrer">Official Desktop releases</a>
+    <button class="close">Got it</button>
+  </div>` : localApk ? `
   <section class="apk">
     <h4><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="5" y="1.5" width="14" height="21" rx="3"/><path d="M12 6v8m-3-3 3 3 3-3M11 19h2"/></svg>Update the Android app</h4>
     <ol>
@@ -23253,8 +23268,45 @@ function showUpdate(host, branch) {
   modal.onDismiss(() => root.removeEventListener("keydown", escape));
   root.tabIndex = -1;
   root.focus({ preventScroll: true });
-  if (!localApk)
+  if (!appHosted)
     setupPlayer(pane, modal, branch);
+  return () => modal.dismiss();
+}
+async function hasDesktopServer() {
+  try {
+    const response = await fetch("/api/v1/system/info", { signal: AbortSignal.timeout(3000) });
+    if (!response.ok)
+      return false;
+    const info = await response.json();
+    return info?.backend?.distribution === "bundled" && info.os?.platform !== "android";
+  } catch {
+    return false;
+  }
+}
+function showFailure(host, error) {
+  const name = host.manifest.name;
+  const modal = host.ui.showModal({ title: name + (error === undefined ? " · Not responding" : " · Failed to start"), width: 500, maxHeight: 640 });
+  const pane = modal.root.attachShadow({ mode: "open" });
+  pane.innerHTML = `<style>
+    :host{display:block;color:var(--lumiverse-text,#ebebf5);font:400 15px/1.55 "Segoe UI",system-ui,sans-serif}
+    p{margin:3px 3px 12px;overflow-wrap:anywhere}
+    pre{margin:0 3px 14px;padding:10px 12px;max-height:180px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:9px;background:#8580ac20;font:13px/1.5 ui-monospace,Consolas,monospace}
+    .footer{display:flex;justify-content:flex-end}
+    button{appearance:none;border:0;cursor:pointer;border-radius:9px;font:650 14px/1.55 "Segoe UI",system-ui,sans-serif;background:#c7b8ff;color:#211935;padding:9px 24px}
+    button:focus-visible{outline:3px solid #9b87f3;outline-offset:3px}
+    [hidden]{display:none}
+  </style>
+  <p role="alert"><strong>Error!</strong> <span></span></p>
+  <pre hidden></pre>
+  <p>Open the <b>Extensions</b> panel, select <b>Restart</b> on this extension, then reload this page. If it keeps failing, check for an extension update and report the error to its developer.</p>
+  <div class="footer"><button>Got it</button></div>`;
+  pane.querySelector("span").textContent = error === undefined ? name + " has not responded for a minute. It may have crashed, or the server may still be starting. This message closes if it recovers." : name + " crashed while starting, so its features are unavailable.";
+  if (error) {
+    const details = pane.querySelector("pre");
+    details.textContent = error;
+    details.hidden = false;
+  }
+  pane.querySelector("button").onclick = () => modal.dismiss();
   return () => modal.dismiss();
 }
 function setupPlayer(pane, modal, branch) {
@@ -23357,6 +23409,12 @@ function checkHost(host, mount) {
   let teardown;
   const pending = [];
   const listeners = new Set;
+  function fail(error) {
+    state = "failed";
+    pending.length = 0;
+    listeners.clear();
+    teardown = showFailure(host, error);
+  }
   function deliver(raw) {
     for (const fn of [...listeners]) {
       try {
@@ -23367,7 +23425,7 @@ function checkHost(host, mount) {
     }
   }
   const off = host.onBackendMessage((raw) => {
-    if (state === "closed" || state === "blocked")
+    if (state === "closed" || state === "blocked" || state === "failed")
       return;
     const reply = raw;
     if (reply?.type !== "lv_host_support") {
@@ -23383,10 +23441,19 @@ function checkHost(host, mount) {
     if (state !== "waiting" || typeof reply.supported !== "boolean")
       return;
     clearTimeout(timer);
+    teardown?.();
+    teardown = undefined;
     if (!reply.supported) {
       state = "blocked";
       pending.length = 0;
-      teardown = showUpdate(host, reply.branch);
+      hasDesktopServer().then((desktop) => {
+        if (state === "blocked")
+          teardown = showUpdate(host, reply.branch, desktop);
+      });
+      return;
+    }
+    if (typeof reply.error === "string") {
+      fail(reply.error);
       return;
     }
     state = "starting";
@@ -23398,15 +23465,24 @@ function checkHost(host, mount) {
         };
       } }
     });
-    teardown = mount(app);
+    try {
+      teardown = mount(app);
+    } catch (err) {
+      console.error("Extension failed to start", err);
+      fail(err instanceof Error ? err.message : String(err));
+      return;
+    }
     for (const message of pending)
       deliver(message);
     pending.length = 0;
     state = "ready";
   });
+  let probes = 0;
   function probe(delay) {
     if (state !== "waiting")
       return;
+    if (++probes === 10)
+      teardown = showFailure(host);
     timer = setTimeout(() => probe(Math.min(1e4, delay * 2)), delay);
     host.sendToBackend({ type: "lv_host_check" });
   }

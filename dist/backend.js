@@ -21596,9 +21596,15 @@ var init_backend2 = __esm(() => {
 // src/host-backend.ts
 var supported = (spindle.host?.capabilities?.["account-scoped-rpc-pool-v1"] ?? 0) >= 1;
 var branch = null;
-if (supported)
-  await Promise.resolve().then(() => (init_backend2(), {}));
-else {
+var failure;
+if (supported) {
+  try {
+    await Promise.resolve().then(() => (init_backend2(), {}));
+  } catch (error) {
+    failure = (error instanceof Error ? error.message : String(error)).slice(0, 300);
+    spindle.log.error("Error! The extension failed to start: " + (error instanceof Error && error.stack || failure));
+  }
+} else {
   let timer;
   try {
     const reported = await Promise.race([
@@ -21612,10 +21618,10 @@ else {
   } catch {} finally {
     clearTimeout(timer);
   }
-  spindle.log.error(branch === "main" ? "Error! Please update your Lumiverse build. If you are up to date but still getting this error, you are on the wrong branch! Please switch to the staging branch of Lumiverse. You can do this in your operator settings menu. See the discord for help." : branch === "staging" ? "Error! Please update your Lumiverse staging build in Settings > Operator > Check for Updates." : "Error! Please update Lumiverse. The branch could not be identified as main or staging.");
+  spindle.log.error(branch === "main" ? "Error! Please update your Lumiverse build. If you are up to date but still getting this error, you are on the wrong branch! Please switch to the staging branch of Lumiverse. You can do this in your operator settings menu. See the discord for help." : branch === "staging" ? "Error! Please update your Lumiverse staging build in Settings > Operator > Check for Updates. Lumiverse Desktop updates from its tray menu." : "Error! Please update Lumiverse. The branch could not be identified as main or staging.");
 }
 spindle.onFrontendMessage((raw, userId, session) => {
   if (!userId || raw?.type !== "lv_host_check")
     return;
-  spindle.sendToFrontend({ type: "lv_host_support", supported, ...!supported && { branch } }, userId, session ? { frontendSessionId: session } : undefined);
+  spindle.sendToFrontend({ type: "lv_host_support", supported, ...!supported && { branch }, ...failure !== undefined && { error: failure } }, userId, session ? { frontendSessionId: session } : undefined);
 });
