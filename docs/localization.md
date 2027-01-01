@@ -49,8 +49,4 @@ The checker verifies explicit catalog calls; it cannot prove that arbitrary new 
 
 ## Korean catalog
 
-The Korean translations come from [mallang0723’s contribution](https://github.com/AMousePad/LumiBooks/pull/7)
-at commit `5ccbec7e05663892c0f4f6baf119e6e6c4d075ce`. Entries whose English
-source changed or disappeared since the contribution were omitted. Missing
-translations fall back to English. Catalog validation checks ICU arguments
-and message keys. The app currently loads only English.
+The Korean translations come from [mallang0723’s contribution](https://github.com/AMousePad/LumiBooks/pull/7).
