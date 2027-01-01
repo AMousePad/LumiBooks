@@ -80,7 +80,7 @@ import {
   setStreamWatcher,
 } from "./pipeline";
 import { clearBusy } from "./pipeline";
-import { buildCoverage, computeCoverageStats, countCompressibleEligible, resyncVisibility, syncHiddenForCoveredMessages, unhideCoveredMessages } from "./coverage";
+import { buildCoverage, countCompressibleEligible, resyncVisibility, syncHiddenForCoveredMessages, unhideCoveredMessages } from "./coverage";
 import {
   dryRunCodex,
   getCodexRevision,
@@ -939,20 +939,29 @@ spindle.onFrontendMessage(async (raw, userId) => {
         const cur = await loadSettings(userId);
         const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
         if (!rawProfile) break;
-        const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+        const profile = effectiveProfile({ ...rawProfile, codexEnabled: (await chatScope(userId, msg.chatId, cur)).codex }, await ensureLessons(userId));
         if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
           await notify(userId, "warn", tr("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
+          break;
+        }
+        // A ghost already past the lag files here instead of waiting for the next reply.
+        if (extraContextActive(profile) && await promoteGhostChapters(msg.chatId, profile, userId) > 0) {
+          await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+          await pushState(userId, msg.chatId);
           break;
         }
         const chapterMessages = await spindle.chat.getMessages(msg.chatId);
         // The gate must see the same coverage createChapterAuto will, ghosts
         // included, or the click silently no-ops without the toast below.
         const chapterCoverage = await buildCoverage(msg.chatId, userId, undefined, extraContextActive(profile));
-        const chapterStats = computeCoverageStats(chapterMessages, chapterCoverage, profile);
         // A hand-pressed button files whatever sits behind the lag. Only the
         // lag reserve blocks it: the window is an automation cadence.
-        if (!chapterStats.lagSatisfied || countCompressibleEligible(chapterMessages, chapterCoverage, profile) === 0) {
-          await notify(userId, "info", tr("backend.index.messages.yourStoryNeedsMoreMessagesForMe"));
+        if (countCompressibleEligible(chapterMessages, chapterCoverage, profile) === 0) {
+          const staged = extraContextActive(profile)
+            && countCompressibleEligible(chapterMessages, await buildCoverage(msg.chatId, userId), profile) > 0;
+          await notify(userId, "info", staged
+            ? tr("backend.pipeline.commitChapter.thoseMessagesAreAlreadyStagedAsA")
+            : tr("backend.index.messages.yourStoryNeedsMoreMessagesForMe"));
           break;
         }
         await createChapterAuto(msg.chatId, profile, cur, userId, false, false, true);
@@ -2020,6 +2029,7 @@ spindle.onFrontendMessage(async (raw, userId) => {
     error(`frontend handler failed: ${description}`);
     if (msg.type === "summary_import" || msg.type === "summary_export" || msg.type === "summary_import_resolve") {
       send({ type: "summary_transfer_status", status: { id: getSummaryTransfer(userId, msg.chatId)?.id ?? "local", chatId: msg.chatId, stage: "error", text: description } }, userId);
+      return;
     }
     send({ type: msg.type === "ready" || msg.type === "refresh" ? "state_error" : "error", text: description }, userId);
   }

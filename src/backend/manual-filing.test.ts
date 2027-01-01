@@ -128,3 +128,12 @@ test("pending cancellation follows the controller handoff for every tier and Cod
     p.clearBusy("cancel-user", "cancel-chat", kind);
   }
 });
+
+test("lag is not ready when every message behind it is already filed", () => {
+  const p = profile(4, 3);
+  const msgs = messages(10);
+  const coverage = { ...noCoverage, coveredBy: new Map(msgs.slice(0, 6).map((m) => [m.id, "chapter"])) };
+  expect(computeCoverageStats(msgs, coverage, p).lagSatisfied).toBe(false);
+  coverage.coveredBy.delete("m6");
+  expect(computeCoverageStats(msgs, coverage, p).lagSatisfied).toBe(true);
+});

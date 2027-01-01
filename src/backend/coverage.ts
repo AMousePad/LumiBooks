@@ -136,7 +136,7 @@ export function computeCoverageStats(
     }
   }
   const uncoveredMessages = totalMessages - coveredMessages;
-  const lagSatisfied = sizeEligible(messages, profile.lagUnit, profile) >= profile.lagValue;
+  const lagSatisfied = countCompressibleEligible(messages, coverage, profile) > 0;
   const windowAvailable = selectUncoveredChapterWindow(messages, coverage, profile).length > 0;
 
   return {

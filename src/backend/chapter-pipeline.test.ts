@@ -709,3 +709,15 @@ test("transfer restores coverage to new message IDs, rejects history changes and
   await expect(importTransfer(userId, chatId, "chat", file)).rejects.toThrow("already has");
   expect(entries).toHaveLength(1);
 });
+
+test("readiness treats a ghost as filed until its whole window clears the lag", async () => {
+  entries = [chapter(1, 0, 14), ghost(2, 14, 54)];
+  Object.assign(profile, { codexEnabled: true, codexExtraContext: true, lagValue: 65, windowValue: 18 });
+  const real = await buildCoverage(chatId, userId);
+  const staged = await buildCoverage(chatId, userId, undefined, true);
+  expect(computeCoverageStats(messages, real, profile)).toMatchObject({ lagSatisfied: true, windowAvailable: true });
+  expect(computeCoverageStats(messages, staged, profile)).toMatchObject({ lagSatisfied: false, windowAvailable: false });
+  expect(await promoteGhostChapters(chatId, profile, userId)).toBe(0);
+  profile.lagValue = 46;
+  expect(await promoteGhostChapters(chatId, profile, userId)).toBe(1);
+});

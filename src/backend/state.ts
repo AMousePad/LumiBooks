@@ -166,13 +166,13 @@ export async function buildState(userId: string, requestedChatId?: string | null
 
   const entries = withLiveMessageRanges(await listLmbEntries(chat.id, userId).catch(() => []), messages);
   const coverage = await buildCoverage(chat.id, userId, entries);
-  const stats = computeCoverageStats(messages, coverage, activeProfile);
-
   // The advertised backlog must match what the filing paths can actually
   // drain, which in extra-context mode means ghost-aware coverage.
   const backlogCoverage = extraContextActive(activeProfile)
     ? await buildCoverage(chat.id, userId, entries, true)
     : coverage;
+  const fileable = computeCoverageStats(messages, extraContextActive(codexProfile) ? backlogCoverage : coverage, activeProfile);
+  const stats = { ...computeCoverageStats(messages, coverage, activeProfile), lagSatisfied: fileable.lagSatisfied, windowAvailable: fileable.windowAvailable };
   const compressibleSize = countCompressibleEligible(messages, backlogCoverage, activeProfile);
   const windowDenom = Math.max(1, activeProfile.windowValue);
   const backlogChapters = Math.max(0, Math.floor(compressibleSize / windowDenom));

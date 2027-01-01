@@ -8395,7 +8395,7 @@ function computeCoverageStats(messages, coverage, profile) {
     }
   }
   const uncoveredMessages = totalMessages - coveredMessages;
-  const lagSatisfied = sizeEligible(messages, profile.lagUnit, profile) >= profile.lagValue;
+  const lagSatisfied = countCompressibleEligible(messages, coverage, profile) > 0;
   const windowAvailable = selectUncoveredChapterWindow(messages, coverage, profile).length > 0;
   return {
     totalMessages,
@@ -19542,8 +19542,9 @@ async function buildState(userId, requestedChatId) {
   }
   const entries = withLiveMessageRanges(await listLmbEntries(chat.id, userId).catch(() => []), messages);
   const coverage = await buildCoverage(chat.id, userId, entries);
-  const stats = computeCoverageStats(messages, coverage, activeProfile);
   const backlogCoverage = extraContextActive(activeProfile) ? await buildCoverage(chat.id, userId, entries, true) : coverage;
+  const fileable = computeCoverageStats(messages, extraContextActive(codexProfile) ? backlogCoverage : coverage, activeProfile);
+  const stats = { ...computeCoverageStats(messages, coverage, activeProfile), lagSatisfied: fileable.lagSatisfied, windowAvailable: fileable.windowAvailable };
   const compressibleSize = countCompressibleEligible(messages, backlogCoverage, activeProfile);
   const windowDenom = Math.max(1, activeProfile.windowValue);
   const backlogChapters = Math.max(0, Math.floor(compressibleSize / windowDenom));
@@ -20526,16 +20527,21 @@ var init_backend = __esm(() => {
           const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
           if (!rawProfile)
             break;
-          const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
+          const profile = effectiveProfile({ ...rawProfile, codexEnabled: (await chatScope(userId, msg.chatId, cur)).codex }, await ensureLessons(userId));
           if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
             await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
             break;
           }
+          if (extraContextActive(profile) && await promoteGhostChapters(msg.chatId, profile, userId) > 0) {
+            await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+            await pushState(userId, msg.chatId);
+            break;
+          }
           const chapterMessages = await spindle.chat.getMessages(msg.chatId);
           const chapterCoverage = await buildCoverage(msg.chatId, userId, undefined, extraContextActive(profile));
-          const chapterStats = computeCoverageStats(chapterMessages, chapterCoverage, profile);
-          if (!chapterStats.lagSatisfied || countCompressibleEligible(chapterMessages, chapterCoverage, profile) === 0) {
-            await notify(userId, "info", t("backend.index.messages.yourStoryNeedsMoreMessagesForMe"));
+          if (countCompressibleEligible(chapterMessages, chapterCoverage, profile) === 0) {
+            const staged = extraContextActive(profile) && countCompressibleEligible(chapterMessages, await buildCoverage(msg.chatId, userId), profile) > 0;
+            await notify(userId, "info", staged ? t("backend.pipeline.commitChapter.thoseMessagesAreAlreadyStagedAsA") : t("backend.index.messages.yourStoryNeedsMoreMessagesForMe"));
             break;
           }
           await createChapterAuto(msg.chatId, profile, cur, userId, false, false, true);
@@ -21567,6 +21573,7 @@ var init_backend = __esm(() => {
       error(`frontend handler failed: ${description}`);
       if (msg.type === "summary_import" || msg.type === "summary_export" || msg.type === "summary_import_resolve") {
         send({ type: "summary_transfer_status", status: { id: getSummaryTransfer(userId, msg.chatId)?.id ?? "local", chatId: msg.chatId, stage: "error", text: description } }, userId);
+        return;
       }
       send({ type: msg.type === "ready" || msg.type === "refresh" ? "state_error" : "error", text: description }, userId);
     }

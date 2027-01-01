@@ -7,13 +7,14 @@ export async function runGhostScenarios(h: {
   api(path: string, method?: string, body?: unknown): Promise<any>;
   action(payload: FrontendToBackend, predicate?: (state: any) => boolean): Promise<any>;
   send(payload: FrontendToBackend): void;
+  response(payload: FrontendToBackend, type: string): Promise<any>;
   until(label: string, read: () => Promise<any>, valid: (value: any) => boolean): Promise<any>;
   pass(name: string): void;
   characterId: string;
   connectionId: string;
   requests: any[];
 }) {
-  const { api, action, send, until, pass, characterId, connectionId, requests } = h;
+  const { api, action, send, response, until, pass, characterId, connectionId, requests } = h;
   for (const preview of [false, true]) {
     const chat = await api("/api/v1/chats", "POST", { character_id: characterId, name: `Manual ghosts ${preview}` });
     const chatId = chat.id;
@@ -73,4 +74,36 @@ export async function runGhostScenarios(h: {
     }
     pass(`manual ${selected.length}-message ghost replacement${preview ? " with edited preview and partial overlap" : ""}: exact model input, persisted chapter, retired ghosts and correct hiding`);
   }
+  const chatId = (await api("/api/v1/chats", "POST", { character_id: characterId, name: "File chapter ghosts" })).id;
+  const profile = { ...makeDefaultProfile("default", "Ghost integration"), connectionId,
+    autoCreate: false, autoCreateChapter: false, autoCreateArc: false, codexEnabled: true,
+    codexExtraContext: true, lagValue: 65, codexLagValue: 6, windowValue: 18, previousMemoriesCount: 0, retryCount: 0 };
+  await action({ type: "save_settings", chatId, patch: { ...DEFAULT_SETTINGS, profiles: [profile] } });
+  await action({ type: "lesson_seal_skip", course: "codex", chatId });
+  const messages: any[] = [];
+  for (let i = 0; i < 100; i++) messages.push(await api(`/api/v1/chats/${chatId}/messages`, "POST", {
+    name: "User", is_user: true, content: `FILE_GHOST_SOURCE_${i}_END`,
+  }));
+  let state = await action({ type: "create_chapter_range", chatId, messageIds: messages.slice(0, 18).map((m) => m.id) },
+    (s) => s.activeChatId === chatId && s.chapters.length === 1 && !s.busy.length);
+  await api(`/api/v1/world-books/${state.bookId}/entries`, "POST", {
+    comment: "Staged chapter 2", content: "GHOST_SUMMARY", disabled: true,
+    extensions: { lumibooks: normalizeEntryMeta({ tier: 1, chatId, ghost: true, sceneNumber: 2,
+      msgIds: messages.slice(18, 36).map((m) => m.id), firstMsgIdx: 18, lastMsgIdx: 35 }) },
+  });
+  // Message 35 is the first one inside the lag, so the ghost cannot file yet.
+  state = await until("ghost inside the lag visible", () => action({ type: "refresh", chatId }),
+    (s) => s.activeChatId === chatId && s.messages.filter((m: any) => m.staged).length === 18);
+  assert.equal(state.coverage.lagSatisfied, false);
+  assert.equal(state.coverage.windowAvailable, false);
+  const before = requests.length;
+  const toast = await response({ type: "create_chapter", chatId }, "toast");
+  assert.match(toast.text, /ghost chapter/);
+  await action({ type: "save_profile", chatId, profile: { id: profile.id, lagValue: 64 } }, (s) => s.activeProfile.lagValue === 64);
+  state = await action({ type: "create_chapter", chatId },
+    (s) => s.activeChatId === chatId && !s.busy.length && !s.chapters.some((e: any) => e.isGhost));
+  assert.equal(requests.length, before);
+  assert.equal(state.chapters.filter((e: any) => !e.isGhost).length, 2);
+  assert(state.messages.slice(18, 36).every((m: any) => m.covered && m.hidden && !m.staged));
+  pass("File chapter explains a ghost still inside the lag and files it without a model call once it clears");
 }

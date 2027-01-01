@@ -22595,7 +22595,8 @@ function setupApp(ctx, diagnostics, setContext) {
           }
           break;
         case "error":
-          console.warn(`[LumiBooks] error: ${msg.text}`);
+          console.error(`[LumiBooks] error: ${msg.text}`);
+          showToast("error", msg.text);
           break;
         case "dry_run_result":
           showDryRunModal(msg.kind, msg.messages, msg.diagnostics);

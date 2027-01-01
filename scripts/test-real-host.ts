@@ -391,7 +391,7 @@ try {
   diagnostics = { bytes: new TextEncoder().encode(saturatedExport).length, retained: saturated.events.length, evicted: saturated.droppedEvents, queueDrops: saturated.queueDropsThisSession, writeFailures: saturated.writeFailuresThisSession };
   }
   if (!process.argv.includes("--codex-fixes-only")) {
-    if (!process.argv.includes("--prompt-only") && !process.argv.includes("--vectors-only")) await runGhostScenarios({ api, action, send, until, pass, connectionId: connection.id, characterId: character.id, requests });
+    if (!process.argv.includes("--prompt-only") && !process.argv.includes("--vectors-only")) await runGhostScenarios({ api, action, send, response, until, pass, connectionId: connection.id, characterId: character.id, requests });
     if (!process.argv.includes("--prompt-only") && !process.argv.includes("--ghosts-only")) await runVectorScenarios({ api, action, response, until, pass, fromHost, connectionId: connection.id, characterId: character.id, extensionId });
   }
   if (process.argv.includes("--codex-fixes-only")) await runCodexFixScenarios({ api, action, response, until, pass, fromHost, connectionId: connection.id, characterId: character.id, extensionId });
