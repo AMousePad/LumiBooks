@@ -8875,7 +8875,7 @@ var spindle_default;
 var init_spindle = __esm(() => {
   spindle_default = {
     identifier: "lumi_books",
-    version: "2.0.2",
+    version: "2.1.0",
     name: "LumiBooks",
     author: "AMousePad",
     github: "https://github.com/AMousePad/LumiBooks",
