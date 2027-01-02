@@ -1,25 +1,27 @@
 import { t as tr } from "../../i18n";
-import { loadSettings } from "../storage";
-import { activationFlags } from "../../activation";
-import type { LMBProfile, LMBSettings } from "../../shared";
+import { loadSettings } from "../host/storage";
+import { activationFlags } from "../../shared/activation";
+import type { LMBProfile } from "../../shared/profile";
+import type { LMBSettings } from "../../shared/settings";
 import { setCodexOrphaned } from "./store";
 declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
 import type { WorldBookEntryDTO, WorldInfoInterceptorEntryDTO } from "lumiverse-spindle-types";
-import { CODEX_ENTRY_EXTENSION_KEY, approximateTokensFromChars } from "../../shared";
+import { CODEX_ENTRY_EXTENSION_KEY } from "../../shared/entry-meta";
+import { approximateTokensFromChars } from "../../shared/numbers";
 import type { CodexFileKey } from "./schema";
 import { CODEX_FILE_KEYS } from "./schema";
 import type { CodexRecordRender } from "./prompt";
 import { renderCodexRecords } from "./prompt";
 import { codexPresence, loadCodex, loadCursor } from "./store";
-import { ensureCodexBookForChat, findCodexBookForChat, invalidateBookCache, listAllEntries } from "../world-book";
-import { describeError, warn } from "../runtime";
-import { updateEntriesBatched, type EntryUpdate } from "../entry-batch";
-import { recordDiagnostic } from "../diagnostics";
+import { ensureCodexBookForChat, findCodexBookForChat, invalidateBookCache, listAllEntries } from "../host/world-book";
+import { describeError, warn } from "../host/runtime";
+import { updateEntriesBatched, type EntryUpdate } from "../host/entry-batch";
+import { recordDiagnostic } from "../host/diagnostics";
 import { mergeLorebookEdits, type LorebookEditState } from "./lorebook-edits";
 import { selectCodexCuts, type CutCandidate } from "./limits";
 import { alignCacheFileStates } from "./cache-states";
-import { bumpCacheEpoch } from "../hooks";
+import { bumpCacheEpoch } from "../host/hooks";
 
 /** Identity payload stored on every synced entry. */
 interface CodexEntryMeta extends LorebookEditState {

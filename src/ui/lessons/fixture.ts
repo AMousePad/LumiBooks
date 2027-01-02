@@ -1,14 +1,11 @@
 import { t as tr } from "../../i18n";
-import type { ArcView, ChapterView, CoverageStats, FrontendState, MessageStub } from "../../types";
-import type { LMBEntryMeta, LessonsState } from "../../shared";
-import {
-  DEFAULT_SETTINGS,
-  LESSON_CHAT_PREFIX,
-  emptyLessonCourse,
-  makeDefaultProfile,
-  unlockedLessons,
-} from "../../shared";
-import { BUILTIN_ARC_PRESETS, BUILTIN_CHAPTER_PRESETS, BUILTIN_CODEX_PRESETS, BUILTIN_VOLUME_PRESETS } from "../../backend/presets";
+import { messageRuns } from "../../shared/message-runs";
+import type { ChapterView, CoverageStats, FrontendState, MessageStub } from "../../shared/wire";
+import type { LMBEntryMeta } from "../../shared/entry-meta";
+import type { LessonsState } from "../../shared/lessons";
+import { DEFAULT_SETTINGS } from "../../shared/settings";
+import { LESSON_CHAT_PREFIX, emptyLessonCourse, unlockedLessons } from "../../shared/lessons";
+import { makeDefaultProfile } from "../../shared/profile";
 
 export const FIXTURE_CHAT_ID = `${LESSON_CHAT_PREFIX}ashford` as const;
 const FIXTURE_MODEL = "example/tutor-model";
@@ -71,30 +68,14 @@ interface EntrySpec {
   inTokens: number;
 }
 
-function msgIds(first: number, last: number): string[] {
-  const out: string[] = [];
-  for (let i = first; i <= last; i++) out.push(`m${i + 1}`);
-  return out;
-}
-
-function makeMeta(e: EntrySpec): LMBEntryMeta {
+function makeMeta(e: EntrySpec): ChapterView["meta"] {
   return {
     tier: e.tier,
-    chatId: FIXTURE_CHAT_ID,
-    msgIds: msgIds(e.first, e.last),
-    sourceChapterEntryIds: e.sources,
     firstMsgIdx: e.first,
     lastMsgIdx: e.last,
-    tokenCountInput: e.inTokens,
-    tokenCountOutput: e.outTokens,
     model: FIXTURE_MODEL,
-    connectionId: FIXTURE_CONN,
-    createdAt: Date.now() - (100 - e.n) * 3600_000,
     title: tr("ui.lessons.fixture.makeMeta.msgs", { title: e.title, first1: e.first + 1, last1: e.last + 1 }),
     shortComment: e.nyaa,
-    presetKey: e.tier === 1 ? "summary" : e.tier === 2 ? "arc_default" : "volume_default",
-    sceneNumber: e.n,
-    ...(e.ghost ? { ghost: true } : {}),
   };
 }
 
@@ -105,13 +86,12 @@ function makeView(e: EntrySpec): ChapterView {
     : tr("ui.lessons.fixture.comment.msgs2", { tag: tag, n: e.n, title: e.title, first1: e.first + 1, last1: e.last + 1 });
   return {
     entryId: e.id,
-    bookId: "book_lesson",
     comment,
     content: e.body,
     meta: makeMeta(e),
+    messageCount: e.last - e.first + 1,
     active: !e.superseded && !e.ghost,
     contentTokens: e.outTokens,
-    contentChars: e.outTokens * 4,
     sourceTokensInput: e.inTokens,
     isRoot: false,
     isGhost: !!e.ghost,
@@ -287,10 +267,7 @@ function coverageFor(stubs: MessageStub[], profileLag: number, profileWindow: nu
 function applyCoverage(stubs: MessageStub[], entries: ChapterView[], hide: boolean): void {
   for (const e of entries) {
     if (e.isGhost || !e.active) continue;
-    for (const id of e.meta.msgIds) {
-      const idx = Number(id.slice(1)) - 1;
-      const m = stubs[idx];
-      if (!m) continue;
+    for (const m of stubs.slice(e.meta.firstMsgIdx, e.meta.lastMsgIdx! + 1)) {
       m.covered = true;
       m.coveredByEntryId = e.entryId;
       m.hidden = hide;
@@ -362,8 +339,7 @@ export function buildFixture(variant: string): FrontendState {
   const superseded = new Set((spec.arcs ?? []).flatMap((a) => a.sources ?? []));
   const chapters = spec.chapters.map((c) => makeView({ ...c, superseded: superseded.has(c.id) }));
   if (spec.ghost) chapters.push(makeView(CH[5]!));
-  const arcs = (spec.arcs ?? []).map((a) => makeView(a) as ArcView);
-  for (const a of arcs) a.sourceChapterEntryIds = (spec.arcs ?? []).find((s) => s.id === a.entryId)?.sources ?? [];
+  const arcs = (spec.arcs ?? []).map(makeView);
 
   applyCoverage(stubs, [...arcs, ...chapters], profile.hideCoveredMessages);
   const coverage = coverageFor(stubs, profile.lagValue, profile.windowValue);
@@ -395,10 +371,9 @@ export function buildFixture(variant: string): FrontendState {
       ? { kind: "chapter", message: tr("ui.lessons.fixture.buildFixture.noTokenWithin60sTheProviderMay"), retriedTimes: 4, at: Date.now() - 90_000 }
       : null,
     messages: stubs,
-    chapterPresets: BUILTIN_CHAPTER_PRESETS,
-    arcPresets: BUILTIN_ARC_PRESETS,
-    volumePresets: BUILTIN_VOLUME_PRESETS,
-    codexPresets: BUILTIN_CODEX_PRESETS,
+    messageRows: "all",
+    messageRuns: messageRuns(stubs),
+    newestMessageId: stubs.at(-1)?.id ?? null,
     customPresets: [],
     pendingPreviews: [],
     backlogChapters: Math.floor(headroom / Math.max(1, profile.windowValue)),
@@ -439,6 +414,7 @@ export function applyFiledChapter(state: FrontendState): void {
   const view = makeView(spec);
   state.chapters.push(view);
   applyCoverage(state.messages, [view], state.activeProfile.hideCoveredMessages);
+  state.messageRuns = messageRuns(state.messages);
   const cov = coverageFor(state.messages, state.activeProfile.lagValue, state.activeProfile.windowValue);
   state.coverage = cov;
   const headroom = Math.max(0, cov.uncoveredMessages - state.activeProfile.lagValue);

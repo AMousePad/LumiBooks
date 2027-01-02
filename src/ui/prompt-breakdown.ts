@@ -1,6 +1,6 @@
 import { t as tr } from "../i18n";
-import type { FrontendToBackend } from "../types";
-import type { PromptBreakdownRequest, PromptBreakdownResponse, PromptBreakdownResult } from "../prompt-breakdown";
+import type { FrontendToBackend } from "../shared/wire";
+import type { PromptBreakdownRequest, PromptBreakdownResponse, PromptBreakdownResult } from "../shared/prompt-breakdown";
 import { reportUi } from "./diagnostics";
 import { newId } from "./uuid";
 

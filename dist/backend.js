@@ -1324,1030 +1324,1030 @@ var init_icu_messageformat_parser = __esm(() => {
       "hB",
       "hb"
     ],
-    AC: [
+    "AC": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    AD: ["H", "hB"],
-    AE: [
+    "AD": ["H", "hB"],
+    "AE": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    AF: [
+    "AF": [
       "H",
       "hb",
       "hB",
       "h"
     ],
-    AG: [
+    "AG": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    AI: [
+    "AI": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    AL: [
+    "AL": [
       "h",
       "H",
       "hB"
     ],
-    AM: ["H", "hB"],
-    AO: ["H", "hB"],
-    AR: [
+    "AM": ["H", "hB"],
+    "AO": ["H", "hB"],
+    "AR": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    AS: ["h", "H"],
-    AT: ["H", "hB"],
-    AU: [
+    "AS": ["h", "H"],
+    "AT": ["H", "hB"],
+    "AU": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    AW: ["H", "hB"],
-    AX: ["H"],
-    AZ: [
+    "AW": ["H", "hB"],
+    "AX": ["H"],
+    "AZ": [
       "H",
       "hB",
       "h"
     ],
-    BA: [
+    "BA": [
       "H",
       "hB",
       "h"
     ],
-    BB: [
+    "BB": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    BD: [
+    "BD": [
       "h",
       "hB",
       "H"
     ],
-    BE: ["H", "hB"],
-    BF: ["H", "hB"],
-    BG: [
+    "BE": ["H", "hB"],
+    "BF": ["H", "hB"],
+    "BG": [
       "H",
       "hB",
       "h"
     ],
-    BH: [
+    "BH": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    BI: ["H", "h"],
-    BJ: ["H", "hB"],
-    BL: ["H", "hB"],
-    BM: [
+    "BI": ["H", "h"],
+    "BJ": ["H", "hB"],
+    "BL": ["H", "hB"],
+    "BM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    BN: [
+    "BN": [
       "hb",
       "hB",
       "h",
       "H"
     ],
-    BO: [
+    "BO": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    BQ: ["H"],
-    BR: ["H", "hB"],
-    BS: [
+    "BQ": ["H"],
+    "BR": ["H", "hB"],
+    "BS": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    BT: ["h", "H"],
-    BW: [
+    "BT": ["h", "H"],
+    "BW": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    BY: ["H", "h"],
-    BZ: [
+    "BY": ["H", "h"],
+    "BZ": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CA: [
+    "CA": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    CC: [
+    "CC": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CD: ["hB", "H"],
-    CF: [
+    "CD": ["hB", "H"],
+    "CF": [
       "H",
       "h",
       "hB"
     ],
-    CG: ["H", "hB"],
-    CH: [
+    "CG": ["H", "hB"],
+    "CH": [
       "H",
       "hB",
       "h"
     ],
-    CI: ["H", "hB"],
-    CK: [
+    "CI": ["H", "hB"],
+    "CK": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CL: [
+    "CL": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CM: [
+    "CM": [
       "H",
       "h",
       "hB"
     ],
-    CN: [
+    "CN": [
       "H",
       "hB",
       "hb",
       "h"
     ],
-    CO: [
+    "CO": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CP: ["H"],
-    CR: [
+    "CP": ["H"],
+    "CR": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CU: [
+    "CU": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    CV: ["H", "hB"],
-    CW: ["H", "hB"],
-    CX: [
+    "CV": ["H", "hB"],
+    "CW": ["H", "hB"],
+    "CX": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    CY: [
+    "CY": [
       "h",
       "H",
       "hb",
       "hB"
     ],
-    CZ: ["H"],
-    DE: ["H", "hB"],
-    DG: [
+    "CZ": ["H"],
+    "DE": ["H", "hB"],
+    "DG": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    DJ: ["h", "H"],
-    DK: ["H"],
-    DM: [
+    "DJ": ["h", "H"],
+    "DK": ["H"],
+    "DM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    DO: [
+    "DO": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    DZ: [
+    "DZ": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    EA: [
+    "EA": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    EC: [
+    "EC": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    EE: ["H", "hB"],
-    EG: [
+    "EE": ["H", "hB"],
+    "EG": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    EH: [
+    "EH": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    ER: ["h", "H"],
-    ES: [
+    "ER": ["h", "H"],
+    "ES": [
       "H",
       "hB",
       "h",
       "hb"
     ],
-    ET: [
+    "ET": [
       "hB",
       "hb",
       "h",
       "H"
     ],
-    FI: ["H"],
-    FJ: [
+    "FI": ["H"],
+    "FJ": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    FK: [
+    "FK": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    FM: [
+    "FM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    FO: ["H", "h"],
-    FR: ["H", "hB"],
-    GA: ["H", "hB"],
-    GB: [
+    "FO": ["H", "h"],
+    "FR": ["H", "hB"],
+    "GA": ["H", "hB"],
+    "GB": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GD: [
+    "GD": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    GE: [
+    "GE": [
       "H",
       "hB",
       "h"
     ],
-    GF: ["H", "hB"],
-    GG: [
+    "GF": ["H", "hB"],
+    "GG": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GH: ["h", "H"],
-    GI: [
+    "GH": ["h", "H"],
+    "GI": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GL: ["H", "h"],
-    GM: [
+    "GL": ["H", "h"],
+    "GM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    GN: ["H", "hB"],
-    GP: ["H", "hB"],
-    GQ: [
+    "GN": ["H", "hB"],
+    "GP": ["H", "hB"],
+    "GQ": [
       "H",
       "hB",
       "h",
       "hb"
     ],
-    GR: [
+    "GR": [
       "h",
       "H",
       "hb",
       "hB"
     ],
-    GS: [
+    "GS": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    GT: [
+    "GT": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    GU: [
+    "GU": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    GW: ["H", "hB"],
-    GY: [
+    "GW": ["H", "hB"],
+    "GY": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    HK: [
+    "HK": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    HN: [
+    "HN": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    HR: ["H", "hB"],
-    HU: ["H", "h"],
-    IC: [
+    "HR": ["H", "hB"],
+    "HU": ["H", "h"],
+    "IC": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    ID: ["H"],
-    IE: [
+    "ID": ["H"],
+    "IE": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    IL: ["H", "hB"],
-    IM: [
+    "IL": ["H", "hB"],
+    "IM": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    IN: ["h", "H"],
-    IO: [
+    "IN": ["h", "H"],
+    "IO": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    IQ: [
+    "IQ": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    IR: ["hB", "H"],
-    IS: ["H"],
-    IT: ["H", "hB"],
-    JE: [
+    "IR": ["hB", "H"],
+    "IS": ["H"],
+    "IT": ["H", "hB"],
+    "JE": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    JM: [
+    "JM": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    JO: [
+    "JO": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    JP: [
+    "JP": [
       "H",
       "K",
       "h"
     ],
-    KE: [
+    "KE": [
       "hB",
       "hb",
       "H",
       "h"
     ],
-    KG: [
+    "KG": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    KH: [
+    "KH": [
       "hB",
       "h",
       "H",
       "hb"
     ],
-    KI: [
+    "KI": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    KM: [
+    "KM": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    KN: [
+    "KN": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    KP: [
+    "KP": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    KR: [
+    "KR": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    KW: [
+    "KW": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    KY: [
+    "KY": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    KZ: ["H", "hB"],
-    LA: [
+    "KZ": ["H", "hB"],
+    "LA": [
       "H",
       "hb",
       "hB",
       "h"
     ],
-    LB: [
+    "LB": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    LC: [
+    "LC": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    LI: [
+    "LI": [
       "H",
       "hB",
       "h"
     ],
-    LK: [
+    "LK": [
       "H",
       "h",
       "hB",
       "hb"
     ],
-    LR: [
+    "LR": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    LS: ["h", "H"],
-    LT: [
+    "LS": ["h", "H"],
+    "LT": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    LU: [
+    "LU": [
       "H",
       "h",
       "hB"
     ],
-    LV: [
-      "H",
-      "hB",
-      "hb",
-      "h"
-    ],
-    LY: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    MA: [
-      "H",
-      "h",
-      "hB",
-      "hb"
-    ],
-    MC: ["H", "hB"],
-    MD: ["H", "hB"],
-    ME: [
-      "H",
-      "hB",
-      "h"
-    ],
-    MF: ["H", "hB"],
-    MG: ["H", "h"],
-    MH: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    MK: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    ML: ["H"],
-    MM: [
-      "hB",
-      "hb",
-      "H",
-      "h"
-    ],
-    MN: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    MO: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    MP: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    MQ: ["H", "hB"],
-    MR: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    MS: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    MT: ["H", "h"],
-    MU: ["H", "h"],
-    MV: ["H", "h"],
-    MW: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    MX: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    MY: [
-      "hb",
-      "hB",
-      "h",
-      "H"
-    ],
-    MZ: ["H", "hB"],
-    NA: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    NC: ["H", "hB"],
-    NE: ["H"],
-    NF: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NG: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NI: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    NL: ["H", "hB"],
-    NO: ["H", "h"],
-    NP: [
-      "H",
-      "h",
-      "hB"
-    ],
-    NR: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NU: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    NZ: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    OM: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    PA: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    PE: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    PF: [
-      "H",
-      "h",
-      "hB"
-    ],
-    PG: ["h", "H"],
-    PH: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    PK: [
-      "h",
-      "hB",
-      "H"
-    ],
-    PL: ["H", "h"],
-    PM: ["H", "hB"],
-    PN: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    PR: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    PS: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    PT: ["H", "hB"],
-    PW: ["h", "H"],
-    PY: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    QA: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    RE: ["H", "hB"],
-    RO: ["H", "hB"],
-    RS: [
-      "H",
-      "hB",
-      "h"
-    ],
-    RU: ["H"],
-    RW: ["H", "h"],
-    SA: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    SB: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    SC: [
-      "H",
-      "h",
-      "hB"
-    ],
-    SD: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    SE: ["H"],
-    SG: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    SH: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    SI: ["H", "hB"],
-    SJ: ["H"],
-    SK: ["H"],
-    SL: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    SM: [
-      "H",
-      "h",
-      "hB"
-    ],
-    SN: [
-      "H",
-      "h",
-      "hB"
-    ],
-    SO: ["h", "H"],
-    SR: ["H", "hB"],
-    SS: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    ST: ["H", "hB"],
-    SV: [
-      "h",
-      "H",
-      "hB",
-      "hb"
-    ],
-    SX: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    SY: [
-      "h",
-      "hB",
-      "hb",
-      "H"
-    ],
-    SZ: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    TA: [
-      "H",
-      "h",
-      "hb",
-      "hB"
-    ],
-    TC: [
-      "h",
-      "hb",
-      "H",
-      "hB"
-    ],
-    TD: [
-      "h",
-      "H",
-      "hB"
-    ],
-    TF: [
-      "H",
-      "h",
-      "hB"
-    ],
-    TG: ["H", "hB"],
-    TH: ["H", "h"],
-    TJ: ["H", "h"],
-    TL: [
+    "LV": [
       "H",
       "hB",
       "hb",
       "h"
     ],
-    TM: ["H", "h"],
-    TN: [
+    "LY": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    TO: ["h", "H"],
-    TR: ["H", "hB"],
-    TT: [
+    "MA": [
+      "H",
+      "h",
+      "hB",
+      "hb"
+    ],
+    "MC": ["H", "hB"],
+    "MD": ["H", "hB"],
+    "ME": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "MF": ["H", "hB"],
+    "MG": ["H", "h"],
+    "MH": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    TW: [
+    "MK": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "ML": ["H"],
+    "MM": [
       "hB",
       "hb",
+      "H",
+      "h"
+    ],
+    "MN": [
+      "H",
       "h",
+      "hb",
+      "hB"
+    ],
+    "MO": [
+      "h",
+      "hB",
+      "hb",
       "H"
     ],
-    TZ: [
-      "hB",
-      "hb",
-      "H",
-      "h"
-    ],
-    UA: [
-      "H",
-      "hB",
-      "h"
-    ],
-    UG: [
-      "hB",
-      "hb",
-      "H",
-      "h"
-    ],
-    UM: [
+    "MP": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    US: [
+    "MQ": ["H", "hB"],
+    "MR": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "MS": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "MT": ["H", "h"],
+    "MU": ["H", "h"],
+    "MV": ["H", "h"],
+    "MW": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    UY: [
+    "MX": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    UZ: [
-      "H",
-      "hB",
-      "h"
-    ],
-    VA: [
-      "H",
-      "h",
-      "hB"
-    ],
-    VC: [
-      "h",
+    "MY": [
       "hb",
-      "H",
-      "hB"
+      "hB",
+      "h",
+      "H"
     ],
-    VE: [
+    "MZ": ["H", "hB"],
+    "NA": [
       "h",
       "H",
       "hB",
       "hb"
     ],
-    VG: [
+    "NC": ["H", "hB"],
+    "NE": ["H"],
+    "NF": [
+      "H",
       "h",
       "hb",
-      "H",
       "hB"
     ],
-    VI: [
+    "NG": [
+      "H",
       "h",
       "hb",
-      "H",
       "hB"
     ],
-    VN: ["H", "h"],
-    VU: ["h", "H"],
-    WF: ["H", "hB"],
-    WS: ["h", "H"],
-    XK: [
+    "NI": [
+      "h",
       "H",
       "hB",
-      "h"
+      "hb"
     ],
-    YE: [
+    "NL": ["H", "hB"],
+    "NO": ["H", "h"],
+    "NP": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "NR": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "NU": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "NZ": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "OM": [
       "h",
       "hB",
       "hb",
       "H"
     ],
-    YT: ["H", "hB"],
-    ZA: [
+    "PA": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "PE": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "PF": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "PG": ["h", "H"],
+    "PH": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "PK": [
+      "h",
+      "hB",
+      "H"
+    ],
+    "PL": ["H", "h"],
+    "PM": ["H", "hB"],
+    "PN": [
       "H",
       "h",
       "hb",
       "hB"
     ],
-    ZM: [
+    "PR": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "PS": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "PT": ["H", "hB"],
+    "PW": ["h", "H"],
+    "PY": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "QA": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "RE": ["H", "hB"],
+    "RO": ["H", "hB"],
+    "RS": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "RU": ["H"],
+    "RW": ["H", "h"],
+    "SA": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "SB": [
       "h",
       "hb",
       "H",
       "hB"
     ],
-    ZW: ["H", "h"],
+    "SC": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "SD": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "SE": ["H"],
+    "SG": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "SH": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "SI": ["H", "hB"],
+    "SJ": ["H"],
+    "SK": ["H"],
+    "SL": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "SM": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "SN": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "SO": ["h", "H"],
+    "SR": ["H", "hB"],
+    "SS": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "ST": ["H", "hB"],
+    "SV": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "SX": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "SY": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "SZ": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "TA": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "TC": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "TD": [
+      "h",
+      "H",
+      "hB"
+    ],
+    "TF": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "TG": ["H", "hB"],
+    "TH": ["H", "h"],
+    "TJ": ["H", "h"],
+    "TL": [
+      "H",
+      "hB",
+      "hb",
+      "h"
+    ],
+    "TM": ["H", "h"],
+    "TN": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "TO": ["h", "H"],
+    "TR": ["H", "hB"],
+    "TT": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "TW": [
+      "hB",
+      "hb",
+      "h",
+      "H"
+    ],
+    "TZ": [
+      "hB",
+      "hb",
+      "H",
+      "h"
+    ],
+    "UA": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "UG": [
+      "hB",
+      "hb",
+      "H",
+      "h"
+    ],
+    "UM": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "US": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "UY": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "UZ": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "VA": [
+      "H",
+      "h",
+      "hB"
+    ],
+    "VC": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "VE": [
+      "h",
+      "H",
+      "hB",
+      "hb"
+    ],
+    "VG": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "VI": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "VN": ["H", "h"],
+    "VU": ["h", "H"],
+    "WF": ["H", "hB"],
+    "WS": ["h", "H"],
+    "XK": [
+      "H",
+      "hB",
+      "h"
+    ],
+    "YE": [
+      "h",
+      "hB",
+      "hb",
+      "H"
+    ],
+    "YT": ["H", "hB"],
+    "ZA": [
+      "H",
+      "h",
+      "hb",
+      "hB"
+    ],
+    "ZM": [
+      "h",
+      "hb",
+      "H",
+      "hB"
+    ],
+    "ZW": ["H", "h"],
     "af-ZA": [
       "H",
       "h",
@@ -3394,14 +3394,11 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
           memoriaIsThinkingT: "Reasoning (~{thinkTokens}t, {t})",
           tWrittenTThought: "{writing} (~{tokens}t output, ~{thinkTokens}t reasoning, {t})"
         },
-        capStreamPart: {
-          earlierOutputTrimmed: `[...earlier output trimmed...]
-{slice}`
-        },
         noun: {
           bindTheArc: "create arc",
           pressTheVolume: "create volume",
-          fileTheChapter: "create chapter"
+          fileTheChapter: "create chapter",
+          createHigher: "create {tier}"
         },
         failToast: {
           memoriaCouldnT: "Couldn''t {noun}: {shortErrorText}"
@@ -3699,7 +3696,6 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
         codexPartiallyCut: "Codex is too big and was partially cut! Please manually trim, tidy, or raise codex token limit in settings.",
         filedMessageChanged: "That message is already filed, so this change will break the cache on a later update.",
         codexMissedThisWindow: "The Codex missed this window and will catch up on the next one.",
-        windowFailed: "Cache Friendly update failed with {error}.",
         finishCodexCourse: "Finish the Codex course before you turn on Cache Friendly mode.",
         needsLumiCache: "Cache Friendly mode needs the LumiCache extension to be enabled.",
         enabledCost: "Cache Friendly mode is on, and the next update may also catch up older messages and move relations into entities.",
@@ -3711,6 +3707,12 @@ Tidy: {tokens} tokens; limit {limit}; model target {modelTarget}; {remaining} ca
         applied: "Your prompt is using over 90% of your context, so I permanently lowered summary lag, summary size, and Codex limits on this profile.",
         advice: "Your context window looks small, so consider turning off larger Codex features like timeline, lore, and relations to save context.",
         failed: "I could not lower your settings for a full context window: {error}"
+      },
+      exclusion: {
+        failed: "I could not update {count, plural, one {# message} other {# messages}}."
+      },
+      filingCheck: {
+        failed: "I could not finish filing this chat automatically: {error}"
       },
       entrySettings: {
         summaryFailed: "{failed} summary entries in this chat could not switch to your recall setting and will retry next time you use the chat.",
@@ -4740,6 +4742,11 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           }
         },
         booksTab: {
+          loading: {
+            summary: "Loading this summary.",
+            messages: "Loading messages.",
+            search: "Searching the summaries."
+          },
           subtabs: {
             shelf: "Shelf",
             compose: "Compose",
@@ -5340,6 +5347,8 @@ Days 3-8. The duke dies, Elias flees with the silver locket, and Mara chooses si
           threadStatus: "{status, select, open {open} stalled {stalled} resolved {resolved} abandoned {abandoned} other {{status}}}"
         },
         homeTab: {
+          streamTrimmed: `[...earlier output trimmed...]
+{slice}`,
           buildStreamPanel: {
             liveFromMemoriaSDesk: "Live output",
             value: "\u2715",
@@ -6037,6 +6046,14 @@ var init_i18n = __esm(() => {
   t = createTranslator();
 });
 
+// src/shared/activation.ts
+function normalizeActivationMode(value, fallback) {
+  return value === "always" || value === "keywords" || value === "vector" ? value : fallback;
+}
+function activationFlags(mode, pinned = false) {
+  return { constant: pinned || mode === "always", vectorized: !pinned && mode === "vector" };
+}
+
 // src/prompts/codex/directives.txt
 var directives_default = `You are Memoria's archivist. You maintain the Knowledge Codex: a set of JSON files that together form the complete story record of a roleplay. The codex is the one comprehensive ledger of every durable element the story has established: every character, place, and object of consequence, every standing relationship, every dated event, every open storyline, every world rule, every secret and asymmetry of knowledge. If a durable story fact is not in the codex, it is lost. You will receive the current codex files and new story material. Update the codex so that nothing the story has established is missing, outdated, or bloated.
 
@@ -6717,15 +6734,68 @@ var init_registry = __esm(() => {
   BY_KEY = new Map(CODEX_TEMPLATES.map((t) => [t.key, t]));
 });
 
-// src/activation.ts
-function normalizeActivationMode(value, fallback) {
-  return value === "always" || value === "keywords" || value === "vector" ? value : fallback;
+// src/shared/numbers.ts
+function clampInt(v, min, max, fallback) {
+  if (typeof v !== "number" || !Number.isFinite(v))
+    return fallback;
+  const n = Math.round(v);
+  if (n < min)
+    return min;
+  if (n > max)
+    return max;
+  return n;
 }
-function activationFlags(mode, pinned = false) {
-  return { constant: pinned || mode === "always", vectorized: !pinned && mode === "vector" };
+function numOrNull(v, min, max) {
+  if (v === null || v === undefined)
+    return null;
+  if (typeof v !== "number" || !Number.isFinite(v))
+    return null;
+  if (v < min || v > max)
+    return null;
+  return v;
+}
+function approximateTokensFromChars(chars) {
+  return Math.ceil(chars / 4);
 }
 
-// src/shared.ts
+// src/shared/codex-files.ts
+function defaultCodexTokenLimits() {
+  return { ...CODEX_TOKEN_LIMIT_DEFAULTS };
+}
+function normalizeCodexTokenLimits(raw) {
+  const limits = defaultCodexTokenLimits();
+  if (!raw || typeof raw !== "object")
+    return limits;
+  for (const key of CODEX_FILE_KEYS)
+    limits[key] = clampInt(raw[key], 0, 1e6, limits[key]);
+  return limits;
+}
+var CODEX_FILE_KEYS, CODEX_TOKEN_LIMIT_DEFAULTS, CACHE_FRIENDLY_FROZEN_FILES, cacheFriendlyFileLocked = (file) => CACHE_FRIENDLY_FROZEN_FILES.includes(file) || file === "relations";
+var init_codex_files = __esm(() => {
+  CODEX_FILE_KEYS = [
+    "characters",
+    "locations",
+    "things",
+    "relations",
+    "timeline",
+    "threads",
+    "world",
+    "knowledge"
+  ];
+  CODEX_TOKEN_LIMIT_DEFAULTS = {
+    characters: 20000,
+    locations: 20000,
+    things: 20000,
+    relations: 1e4,
+    timeline: 1e4,
+    threads: 1e4,
+    world: 1e4,
+    knowledge: 1e4
+  };
+  CACHE_FRIENDLY_FROZEN_FILES = ["timeline", "threads"];
+});
+
+// src/shared/tiers.ts
 function defaultHigherTiers() {
   return Object.fromEntries(HIGHER_TIERS.map((tier) => [tier, {
     enabled: false,
@@ -6761,21 +6831,41 @@ function tierHeader(tier, number, sources, turns) {
   const sourceLabel = sources === 1 || sourceName === "series" ? sourceName : sourceName === "library" ? "libraries" : `${sourceName}s`;
   return `${MODEL_TIER_NAMES[tier - 1]} ${ordinal(number)} (${sources} ${sourceLabel}, ${turns} turns)`;
 }
+function ordinal(n) {
+  if (!Number.isFinite(n) || n < 1)
+    return String(n);
+  const mod100 = n % 100;
+  if (mod100 >= 11 && mod100 <= 13)
+    return `${n}th`;
+  switch (n % 10) {
+    case 1:
+      return `${n}st`;
+    case 2:
+      return `${n}nd`;
+    case 3:
+      return `${n}rd`;
+    default:
+      return `${n}th`;
+  }
+}
+function buildChapterHeader(sceneNumber, turnCount) {
+  return `${ordinal(sceneNumber)} Summary Chapter Containing ${turnCount} Prior Turn${turnCount === 1 ? "" : "s"}`;
+}
+function buildArcHeader(sceneNumber, chapterCount, turnCount) {
+  return `${ordinal(sceneNumber)} Summary ARC Containing ${chapterCount} Prior Chapter${chapterCount === 1 ? "" : "s"} and ${turnCount} Prior Turn${turnCount === 1 ? "" : "s"}`;
+}
+var TIER_KINDS, MODEL_TIER_NAMES, TIER_NAMES, HIGHER_TIERS;
+var init_tiers = __esm(() => {
+  init_i18n();
+  TIER_KINDS = ["chapter", "arc", "volume", "series", "saga", "library", "universe"];
+  MODEL_TIER_NAMES = ["Chapter", "Arc", "Volume", "Series", "Saga", "Library", "Universe"];
+  TIER_NAMES = [t("shared.tierNames.chapter"), t("shared.tierNames.arc"), t("shared.tierNames.volume"), t("shared.tierNames.series"), t("shared.tierNames.saga"), t("shared.tierNames.library"), t("shared.tierNames.universe")];
+  HIGHER_TIERS = [3, 4, 5, 6, 7];
+});
+
+// src/shared/profile.ts
 function promptRoleFor(profile, category) {
   return profile.promptRoles[category] ?? "system";
-}
-function normalizeScopes(raw) {
-  if (!raw || typeof raw !== "object")
-    return {};
-  return Object.fromEntries(Object.entries(raw).filter(([k, v]) => /^(chat|character):.+$/.test(k) && SCOPE_MODES.includes(v)));
-}
-function memoryScope(settings, chatId, characterId) {
-  const mode = settings.scopes?.["chat:" + chatId] ?? (characterId ? settings.scopes?.["character:" + characterId] : undefined);
-  const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-  return {
-    books: settings.enabled && mode !== "off" && mode !== "codex",
-    codex: settings.enabled && (mode ? mode === "both" || mode === "codex" : !!profile?.codexEnabled)
-  };
 }
 function makeDefaultProfile(id, name) {
   return {
@@ -6846,101 +6936,6 @@ function makeDefaultProfile(id, name) {
     contextReliefApplied: false,
     contextReliefMaxContext: null
   };
-}
-function diskVersionFor(raw) {
-  const v = raw && typeof raw === "object" ? raw : {};
-  return typeof v.version === "number" ? v.version : 1;
-}
-function normalizeSettings(raw) {
-  const fallback = DEFAULT_SETTINGS;
-  const v = raw && typeof raw === "object" ? raw : {};
-  const cacheFriendly = v.cacheFriendly === true;
-  const profilesRaw = Array.isArray(v.profiles) ? v.profiles : fallback.profiles;
-  const profiles = profilesRaw.map((p) => normalizeProfile(p)).filter((p) => !!p).map((p) => cacheFriendly ? applyCacheFriendly(p) : p);
-  if (profiles.length === 0) {
-    const profile = makeDefaultProfile("default", t("shared.normalizeSettings.default"));
-    profiles.push(cacheFriendly ? applyCacheFriendly(profile) : profile);
-  }
-  const activeProfileId = typeof v.activeProfileId === "string" && profiles.some((p) => p.id === v.activeProfileId) ? v.activeProfileId : profiles[0].id;
-  const customPresets = Array.isArray(v.customPresets) ? v.customPresets.map(normalizeCustomPreset).filter((p) => !!p) : [];
-  return {
-    version: STORAGE_VERSION,
-    ...v.scopes ? { scopes: normalizeScopes(v.scopes) } : {},
-    enabled: typeof v.enabled === "boolean" ? v.enabled : fallback.enabled,
-    profiles,
-    activeProfileId,
-    customPresets,
-    debugLog: typeof v.debugLog === "boolean" ? v.debugLog : fallback.debugLog,
-    localLogsDisabled: typeof v.localLogsDisabled === "boolean" ? v.localLogsDisabled : fallback.localLogsDisabled,
-    summaryActivationMode: cacheFriendly ? "always" : normalizeActivationMode(v.summaryActivationMode, v.forceConstantEntries === false ? "keywords" : "always"),
-    followChatNames: v.followChatNames !== false,
-    showAutomationToasts: typeof v.showAutomationToasts === "boolean" ? v.showAutomationToasts : fallback.showAutomationToasts,
-    suppressToolCallingPrompt: typeof v.suppressToolCallingPrompt === "boolean" ? v.suppressToolCallingPrompt : fallback.suppressToolCallingPrompt,
-    contextRelief: v.contextRelief !== false,
-    cacheFriendly,
-    cacheFriendlySummaryMode: v.cacheFriendlySummaryMode === null || v.cacheFriendlySummaryMode === undefined ? null : normalizeActivationMode(v.cacheFriendlySummaryMode, "always")
-  };
-}
-function defaultCodexTokenLimits() {
-  return { ...CODEX_TOKEN_LIMIT_DEFAULTS };
-}
-function normalizeCodexTokenLimits(raw) {
-  const limits = defaultCodexTokenLimits();
-  if (!raw || typeof raw !== "object")
-    return limits;
-  for (const key of CODEX_FILE_KEYS)
-    limits[key] = clampInt(raw[key], 0, 1e6, limits[key]);
-  return limits;
-}
-function applyCacheFriendly(profile) {
-  return {
-    ...profile,
-    autoCreate: true,
-    autoCreateChapter: true,
-    showMemoryPreviews: false,
-    codexManualOnly: false,
-    codexExtraContext: true,
-    codexRelationsTable: false,
-    codexActivationMode: "always",
-    codexInjectionPosition: "lorebook",
-    codexWindowUnit: profile.windowUnit,
-    codexWindowValue: profile.windowValue,
-    codexLagUnit: profile.lagUnit,
-    codexLagValue: profile.lagValue
-  };
-}
-function enterCacheFriendly(profile) {
-  const cacheFriendlySnapshot = Object.fromEntries(CACHE_FRIENDLY_FORCED_KEYS.map((key) => [key, profile[key]]));
-  return applyCacheFriendly({ ...profile, cacheFriendlySnapshot });
-}
-function leaveCacheFriendly(profile) {
-  const { cacheFriendlySnapshot, ...rest } = profile;
-  const source = cacheFriendlySnapshot ?? makeDefaultProfile(profile.id, profile.name);
-  return { ...rest, ...Object.fromEntries(CACHE_FRIENDLY_FORCED_KEYS.map((key) => [key, source[key]])) };
-}
-function applyContextRelief(profile) {
-  const lag = (value) => shrink(value, CONTEXT_RELIEF_LAG);
-  const percent = (value, floor) => shrink(value, CONTEXT_RELIEF_TARGET, floor);
-  const tokens = (value) => shrink(value, CONTEXT_RELIEF_TARGET, 50);
-  const relieved = {
-    ...profile,
-    contextReliefApplied: true,
-    lagValue: lag(profile.lagValue),
-    arcLagChapters: lag(profile.arcLagChapters),
-    arcLagTokens: lag(profile.arcLagTokens),
-    chapterTargetPercent: percent(profile.chapterTargetPercent, 2),
-    chapterTargetTokens: tokens(profile.chapterTargetTokens),
-    arcTargetPercent: percent(profile.arcTargetPercent, 5),
-    arcTargetTokens: tokens(profile.arcTargetTokens),
-    volumeTargetPercent: percent(profile.volumeTargetPercent, 5),
-    volumeTargetTokens: tokens(profile.volumeTargetTokens),
-    higherTiers: Object.fromEntries(HIGHER_TIERS.map((tier) => {
-      const value = profile.higherTiers[tier];
-      return [tier, { ...value, lag: lag(value.lag), targetPercent: percent(value.targetPercent, 5), targetTokens: tokens(value.targetTokens) }];
-    })),
-    codexTokenLimits: Object.fromEntries(CODEX_FILE_KEYS.map((key) => [key, shrink(profile.codexTokenLimits[key], CONTEXT_RELIEF_TARGET)]))
-  };
-  return profile.cacheFriendlySnapshot ? applyCacheFriendly(relieved) : relieved;
 }
 function normalizeProfile(raw) {
   if (!raw || typeof raw !== "object")
@@ -7066,199 +7061,14 @@ function normalizeCustomPreset(raw) {
     ...templates ? { templates } : {}
   };
 }
-function normalizeEntryMeta(raw) {
-  if (!raw || typeof raw !== "object")
-    return null;
-  const v = raw;
-  const tier = Number.isInteger(v.tier) && Number(v.tier) >= 1 && Number(v.tier) <= 7 ? v.tier : null;
-  if (!tier)
-    return null;
-  if (typeof v.chatId !== "string" || !v.chatId.trim())
-    return null;
-  const msgIds = Array.isArray(v.msgIds) ? v.msgIds.filter((x) => typeof x === "string") : [];
-  return {
-    tier,
-    chatId: v.chatId,
-    msgIds,
-    sourceChapterEntryIds: Array.isArray(v.sourceChapterEntryIds) ? v.sourceChapterEntryIds.filter((x) => typeof x === "string") : undefined,
-    firstMsgIdx: typeof v.firstMsgIdx === "number" ? v.firstMsgIdx : undefined,
-    lastMsgIdx: typeof v.lastMsgIdx === "number" ? v.lastMsgIdx : undefined,
-    tokenCountInput: typeof v.tokenCountInput === "number" ? v.tokenCountInput : 0,
-    tokenCountOutput: typeof v.tokenCountOutput === "number" ? v.tokenCountOutput : 0,
-    model: typeof v.model === "string" ? v.model : "",
-    connectionId: typeof v.connectionId === "string" ? v.connectionId : "",
-    createdAt: typeof v.createdAt === "number" ? v.createdAt : Date.now(),
-    supersededByEntryId: typeof v.supersededByEntryId === "string" && v.supersededByEntryId.trim() ? v.supersededByEntryId : null,
-    title: typeof v.title === "string" ? v.title : undefined,
-    shortComment: typeof v.shortComment === "string" ? v.shortComment : undefined,
-    presetKey: typeof v.presetKey === "string" ? v.presetKey : undefined,
-    sceneNumber: typeof v.sceneNumber === "number" && Number.isFinite(v.sceneNumber) && v.sceneNumber > 0 ? Math.floor(v.sceneNumber) : undefined,
-    rawOutput: typeof v.rawOutput === "string" ? v.rawOutput : undefined,
-    isRoot: v.isRoot === true ? true : undefined,
-    rootOrigin: typeof v.rootOrigin === "string" && v.rootOrigin.trim() ? v.rootOrigin : undefined,
-    ghost: v.ghost === true ? true : undefined,
-    msgSigs: Array.isArray(v.msgSigs) ? v.msgSigs.filter((x) => typeof x === "string") : undefined
-  };
-}
-function clampInt(v, min, max, fallback) {
-  if (typeof v !== "number" || !Number.isFinite(v))
-    return fallback;
-  const n = Math.round(v);
-  if (n < min)
-    return min;
-  if (n > max)
-    return max;
-  return n;
-}
-function numOrNull(v, min, max) {
-  if (v === null || v === undefined)
-    return null;
-  if (typeof v !== "number" || !Number.isFinite(v))
-    return null;
-  if (v < min || v > max)
-    return null;
-  return v;
-}
-function approximateTokensFromChars(chars) {
-  return Math.ceil(chars / 4);
-}
-function ordinal(n) {
-  if (!Number.isFinite(n) || n < 1)
-    return String(n);
-  const mod100 = n % 100;
-  if (mod100 >= 11 && mod100 <= 13)
-    return `${n}th`;
-  switch (n % 10) {
-    case 1:
-      return `${n}st`;
-    case 2:
-      return `${n}nd`;
-    case 3:
-      return `${n}rd`;
-    default:
-      return `${n}th`;
-  }
-}
-function buildChapterHeader(sceneNumber, turnCount) {
-  return `${ordinal(sceneNumber)} Summary Chapter Containing ${turnCount} Prior Turn${turnCount === 1 ? "" : "s"}`;
-}
-function buildArcHeader(sceneNumber, chapterCount, turnCount) {
-  return `${ordinal(sceneNumber)} Summary ARC Containing ${chapterCount} Prior Chapter${chapterCount === 1 ? "" : "s"} and ${turnCount} Prior Turn${turnCount === 1 ? "" : "s"}`;
-}
-function bookNameFor(chatName, chatId, characterName) {
-  const cleanName = (chatName ?? "").trim();
-  const suffix = cleanName ? cleanName.slice(0, 60) : chatId.slice(0, 8);
-  const character = characterName?.trim().slice(0, 60);
-  return `${WORLD_BOOK_NAME_PREFIX} - ${character ? `${character} - ` : ""}${suffix}`;
-}
-function codexBookNameFor(chatName, chatId, characterName) {
-  const cleanName = (chatName ?? "").trim();
-  const character = characterName?.trim().slice(0, 60);
-  const suffix = `${character ? `${character} - ` : ""}${cleanName ? cleanName.slice(0, 60) : chatId.slice(0, 8)}`;
-  return t("shared.codexBookNameFor.codexDoNotEdit", { worldBookNamePrefix: WORLD_BOOK_NAME_PREFIX, suffix });
-}
-function emptyLessonCourse() {
-  return {
-    status: "todo",
-    section: 0,
-    step: 0,
-    answers: {},
-    attempts: 0,
-    bestWrong: null,
-    lastWrong: null,
-    lastTotal: null,
-    grade: null,
-    startedAt: null,
-    completedAt: null,
-    signedName: null
-  };
-}
-function makeDefaultLessons(freshInstall) {
-  return { version: 1, freshInstall, booksSealSkipped: false, codexSealSkipped: false, books: emptyLessonCourse(), codex: emptyLessonCourse() };
-}
-function unlockedLessons() {
-  const done = () => ({ ...emptyLessonCourse(), status: "done" });
-  return { version: 1, freshInstall: false, booksSealSkipped: false, codexSealSkipped: false, books: done(), codex: done() };
-}
-function codexLessonGated(lessons) {
-  return lessons.codex.status !== "done" && !lessons.codexSealSkipped;
-}
-function normalizeLessonAnswers(raw) {
-  const out = {};
-  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
-    for (const [k, v] of Object.entries(raw)) {
-      if (v === "gold" || v === "silver" || v === "skip")
-        out[k] = v;
-    }
-  }
-  return out;
-}
-function normalizeLessonCourse(raw) {
-  const base = emptyLessonCourse();
-  if (!raw || typeof raw !== "object")
-    return base;
-  const v = raw;
-  const status = v.status === "done" || v.status === "in_progress" ? v.status : "todo";
-  const grade = v.grade === "gilded" || v.grade === "silver" || v.grade === "bronze" || v.grade === "apprentice" ? v.grade : null;
-  return {
-    status,
-    revision: typeof v.revision === "number" && Number.isSafeInteger(v.revision) ? Math.max(0, v.revision) : 0,
-    deliveryIds: Array.isArray(v.deliveryIds) ? v.deliveryIds.filter((id) => typeof id === "string").slice(-128) : [],
-    section: clampInt(v.section, 0, 100, 0),
-    step: clampInt(v.step, 0, 1000, 0),
-    answers: normalizeLessonAnswers(v.answers),
-    attempts: clampInt(v.attempts, 0, 1e4, 0),
-    bestWrong: typeof v.bestWrong === "number" && Number.isFinite(v.bestWrong) ? v.bestWrong : null,
-    lastWrong: typeof v.lastWrong === "number" && Number.isFinite(v.lastWrong) ? v.lastWrong : null,
-    lastTotal: typeof v.lastTotal === "number" && Number.isFinite(v.lastTotal) && v.lastTotal > 0 ? Math.round(v.lastTotal) : null,
-    grade,
-    startedAt: typeof v.startedAt === "number" ? v.startedAt : null,
-    completedAt: typeof v.completedAt === "number" ? v.completedAt : null,
-    signedName: typeof v.signedName === "string" && v.signedName.trim() ? v.signedName.trim().slice(0, 60) : null
-  };
-}
-function normalizeLessons(raw) {
-  const v = raw && typeof raw === "object" ? raw : {};
-  return {
-    version: 1,
-    freshInstall: v.freshInstall === true,
-    booksSealSkipped: v.booksSealSkipped === true,
-    codexSealSkipped: v.codexSealSkipped === true,
-    books: normalizeLessonCourse(v.books),
-    codex: normalizeLessonCourse(v.codex)
-  };
-}
-var EXTENSION_ID = "lumi_books", EXTENSION_KEY = "lumibooks", CODEX_FILE_KEYS, CODEX_TOKEN_LIMIT_DEFAULTS, WORLD_BOOK_NAME_PREFIX = "LumiBooks", CODEX_ENTRY_EXTENSION_KEY = "lumibooks_codex", STORAGE_VERSION = 7, SETTINGS_PATH = "settings.json", CHAT_STATE_DIR = "chats", TIER_KINDS, MODEL_TIER_NAMES, TIER_NAMES, HIGHER_TIERS, EXTRA_PRESET_CATEGORIES, PRESET_CATEGORIES, SCOPE_MODES, DEFAULT_SAMPLERS, SAMPLER_DEFAULTS, CODEX_SAMPLER_DEFAULTS, DEFAULT_SETTINGS, CACHE_BREAKING_ACTIONS, CACHE_FRIENDLY_FROZEN_FILES, cacheFriendlyFileLocked = (file) => CACHE_FRIENDLY_FROZEN_FILES.includes(file) || file === "relations", CACHE_FRIENDLY_FORCED_KEYS, CONTEXT_RELIEF_THRESHOLD = 0.9, CONTEXT_RELIEF_LAG = 0.7, CONTEXT_RELIEF_TARGET = 0.67, shrink = (value, factor, floor = 0) => value <= floor ? value : Math.max(floor, Math.round(value * factor)), LESSONS_PATH = "lessons.json", LESSON_GRADE_LABEL;
-var init_shared = __esm(() => {
+var EXTRA_PRESET_CATEGORIES, PRESET_CATEGORIES, DEFAULT_SAMPLERS, SAMPLER_DEFAULTS, CODEX_SAMPLER_DEFAULTS;
+var init_profile = __esm(() => {
   init_i18n();
   init_registry();
-  CODEX_FILE_KEYS = [
-    "characters",
-    "locations",
-    "things",
-    "relations",
-    "timeline",
-    "threads",
-    "world",
-    "knowledge"
-  ];
-  CODEX_TOKEN_LIMIT_DEFAULTS = {
-    characters: 20000,
-    locations: 20000,
-    things: 20000,
-    relations: 1e4,
-    timeline: 1e4,
-    threads: 1e4,
-    world: 1e4,
-    knowledge: 1e4
-  };
-  TIER_KINDS = ["chapter", "arc", "volume", "series", "saga", "library", "universe"];
-  MODEL_TIER_NAMES = ["Chapter", "Arc", "Volume", "Series", "Saga", "Library", "Universe"];
-  TIER_NAMES = [t("shared.tierNames.chapter"), t("shared.tierNames.arc"), t("shared.tierNames.volume"), t("shared.tierNames.series"), t("shared.tierNames.saga"), t("shared.tierNames.library"), t("shared.tierNames.universe")];
-  HIGHER_TIERS = [3, 4, 5, 6, 7];
+  init_codex_files();
+  init_tiers();
   EXTRA_PRESET_CATEGORIES = ["series", "saga", "library", "universe"];
   PRESET_CATEGORIES = [...TIER_KINDS, "codex"];
-  SCOPE_MODES = ["both", "books", "codex", "off"];
   DEFAULT_SAMPLERS = {
     temperature: null,
     top_p: null,
@@ -7286,22 +7096,38 @@ var init_shared = __esm(() => {
     frequency_penalty: 0,
     presence_penalty: 0
   };
-  DEFAULT_SETTINGS = {
-    version: STORAGE_VERSION,
-    enabled: true,
-    profiles: [makeDefaultProfile("default", t("shared.defaultSettings.default"))],
-    activeProfileId: "default",
-    customPresets: [],
-    debugLog: false,
-    localLogsDisabled: false,
-    summaryActivationMode: "always",
-    followChatNames: true,
-    showAutomationToasts: true,
-    suppressToolCallingPrompt: false,
-    contextRelief: true,
-    cacheFriendly: false,
-    cacheFriendlySummaryMode: null
+});
+
+// src/shared/cache-friendly.ts
+function applyCacheFriendly(profile) {
+  return {
+    ...profile,
+    autoCreate: true,
+    autoCreateChapter: true,
+    showMemoryPreviews: false,
+    codexManualOnly: false,
+    codexExtraContext: true,
+    codexRelationsTable: false,
+    codexActivationMode: "always",
+    codexInjectionPosition: "lorebook",
+    codexWindowUnit: profile.windowUnit,
+    codexWindowValue: profile.windowValue,
+    codexLagUnit: profile.lagUnit,
+    codexLagValue: profile.lagValue
   };
+}
+function enterCacheFriendly(profile) {
+  const cacheFriendlySnapshot = Object.fromEntries(CACHE_FRIENDLY_FORCED_KEYS.map((key) => [key, profile[key]]));
+  return applyCacheFriendly({ ...profile, cacheFriendlySnapshot });
+}
+function leaveCacheFriendly(profile) {
+  const { cacheFriendlySnapshot, ...rest } = profile;
+  const source = cacheFriendlySnapshot ?? makeDefaultProfile(profile.id, profile.name);
+  return { ...rest, ...Object.fromEntries(CACHE_FRIENDLY_FORCED_KEYS.map((key) => [key, source[key]])) };
+}
+var CACHE_BREAKING_ACTIONS, CACHE_FRIENDLY_FORCED_KEYS;
+var init_cache_friendly = __esm(() => {
+  init_profile();
   CACHE_BREAKING_ACTIONS = new Set([
     "set_scope",
     "promote_ghost",
@@ -7335,7 +7161,6 @@ var init_shared = __esm(() => {
     "codex_adopt",
     "summary_import"
   ]);
-  CACHE_FRIENDLY_FROZEN_FILES = ["timeline", "threads"];
   CACHE_FRIENDLY_FORCED_KEYS = [
     "autoCreate",
     "autoCreateChapter",
@@ -7350,22 +7175,86 @@ var init_shared = __esm(() => {
     "codexLagUnit",
     "codexLagValue"
   ];
-  LESSON_GRADE_LABEL = {
-    gilded: t("shared.lessonGradeLabel.gilded"),
-    silver: t("shared.lessonGradeLabel.silver"),
-    bronze: t("shared.lessonGradeLabel.bronze"),
-    apprentice: t("shared.lessonGradeLabel.apprentice")
+});
+
+// src/shared/settings.ts
+function normalizeScopes(raw) {
+  if (!raw || typeof raw !== "object")
+    return {};
+  return Object.fromEntries(Object.entries(raw).filter(([k, v]) => /^(chat|character):.+$/.test(k) && SCOPE_MODES.includes(v)));
+}
+function memoryScope(settings, chatId, characterId) {
+  const mode = settings.scopes?.["chat:" + chatId] ?? (characterId ? settings.scopes?.["character:" + characterId] : undefined);
+  const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+  return {
+    books: settings.enabled && mode !== "off" && mode !== "codex",
+    codex: settings.enabled && (mode ? mode === "both" || mode === "codex" : !!profile?.codexEnabled)
+  };
+}
+function diskVersionFor(raw) {
+  const v = raw && typeof raw === "object" ? raw : {};
+  return typeof v.version === "number" ? v.version : 1;
+}
+function normalizeSettings(raw) {
+  const fallback = DEFAULT_SETTINGS;
+  const v = raw && typeof raw === "object" ? raw : {};
+  const cacheFriendly = v.cacheFriendly === true;
+  const profilesRaw = Array.isArray(v.profiles) ? v.profiles : fallback.profiles;
+  const profiles = profilesRaw.map((p) => normalizeProfile(p)).filter((p) => !!p).map((p) => cacheFriendly ? applyCacheFriendly(p) : p);
+  if (profiles.length === 0) {
+    const profile = makeDefaultProfile("default", t("shared.normalizeSettings.default"));
+    profiles.push(cacheFriendly ? applyCacheFriendly(profile) : profile);
+  }
+  const activeProfileId = typeof v.activeProfileId === "string" && profiles.some((p) => p.id === v.activeProfileId) ? v.activeProfileId : profiles[0].id;
+  const customPresets = Array.isArray(v.customPresets) ? v.customPresets.map(normalizeCustomPreset).filter((p) => !!p) : [];
+  return {
+    version: STORAGE_VERSION,
+    ...v.scopes ? { scopes: normalizeScopes(v.scopes) } : {},
+    enabled: typeof v.enabled === "boolean" ? v.enabled : fallback.enabled,
+    profiles,
+    activeProfileId,
+    customPresets,
+    debugLog: typeof v.debugLog === "boolean" ? v.debugLog : fallback.debugLog,
+    localLogsDisabled: typeof v.localLogsDisabled === "boolean" ? v.localLogsDisabled : fallback.localLogsDisabled,
+    summaryActivationMode: cacheFriendly ? "always" : normalizeActivationMode(v.summaryActivationMode, v.forceConstantEntries === false ? "keywords" : "always"),
+    followChatNames: v.followChatNames !== false,
+    showAutomationToasts: typeof v.showAutomationToasts === "boolean" ? v.showAutomationToasts : fallback.showAutomationToasts,
+    suppressToolCallingPrompt: typeof v.suppressToolCallingPrompt === "boolean" ? v.suppressToolCallingPrompt : fallback.suppressToolCallingPrompt,
+    contextRelief: v.contextRelief !== false,
+    cacheFriendly,
+    cacheFriendlySummaryMode: v.cacheFriendlySummaryMode === null || v.cacheFriendlySummaryMode === undefined ? null : normalizeActivationMode(v.cacheFriendlySummaryMode, "always")
+  };
+}
+var EXTENSION_ID = "lumi_books", STORAGE_VERSION = 7, SETTINGS_PATH = "settings.json", CHAT_STATE_DIR = "chats", SCOPE_MODES, DEFAULT_SETTINGS;
+var init_settings = __esm(() => {
+  init_i18n();
+  init_cache_friendly();
+  init_profile();
+  SCOPE_MODES = ["both", "books", "codex", "off"];
+  DEFAULT_SETTINGS = {
+    version: STORAGE_VERSION,
+    enabled: true,
+    profiles: [makeDefaultProfile("default", t("shared.defaultSettings.default"))],
+    activeProfileId: "default",
+    customPresets: [],
+    debugLog: false,
+    localLogsDisabled: false,
+    summaryActivationMode: "always",
+    followChatNames: true,
+    showAutomationToasts: true,
+    suppressToolCallingPrompt: false,
+    contextRelief: true,
+    cacheFriendly: false,
+    cacheFriendlySummaryMode: null
   };
 });
 
-// src/backend/runtime.ts
+// src/backend/host/runtime.ts
 function send(payload, userId) {
   spindle.sendToFrontend(payload, userId);
 }
 async function ensureUserFolders(userId) {
-  await Promise.all([
-    spindle.userStorage.mkdir(CHAT_STATE_DIR, userId).catch(() => {})
-  ]);
+  await spindle.userStorage.mkdir(CHAT_STATE_DIR, userId);
 }
 function debug(userId, ...parts) {
   spindle.log.info(t("backend.runtime.debug.lmb", { slice: userId.slice(0, 6), join: parts.map(stringifyPart).join(" ") }));
@@ -7405,10 +7294,10 @@ function describeError(err) {
 }
 var init_runtime = __esm(() => {
   init_i18n();
-  init_shared();
+  init_settings();
 });
 
-// src/backend/hooks.ts
+// src/backend/host/hooks.ts
 import { AsyncLocalStorage } from "async_hooks";
 function sync(name, value) {
   spindle.rpcPool.sync(name, value, { requires: [] });
@@ -7491,7 +7380,8 @@ function publishVolumeCreated(userId, event) {
 }
 var CHAPTER_KEY, ARC_KEY, VOLUME_KEY, CODEX_UPDATED_KEY, codexEndpoint = (chatId) => `${EXTENSION_ID}.codex.${chatId}`, publishers;
 var init_hooks = __esm(() => {
-  init_shared();
+  init_codex_files();
+  init_settings();
   init_runtime();
   CHAPTER_KEY = `${EXTENSION_ID}.latest_chapter`;
   ARC_KEY = `${EXTENSION_ID}.latest_arc`;
@@ -7500,7 +7390,7 @@ var init_hooks = __esm(() => {
   publishers = new Map;
 });
 
-// src/backend/storage.ts
+// src/backend/host/storage.ts
 function publishCacheMode(userId, data) {
   const codexEnabled = data.profiles.find((profile) => profile.id === data.activeProfileId)?.codexEnabled !== false;
   const mode = { cacheFriendly: data.cacheFriendly, codexEnabled };
@@ -7644,7 +7534,7 @@ async function mutateSettings(userId, fn) {
 var warnedNewerForUser, writeLocks, SETTINGS_CACHE_TTL_MS = 2000, settingsCache, publishedCacheMode, cacheModeEndpoint = (userId) => `cache_mode.${Array.from(new TextEncoder().encode(userId), (byte) => byte.toString(16).padStart(2, "0")).join("")}`, migrationInflight;
 var init_storage = __esm(() => {
   init_i18n();
-  init_shared();
+  init_settings();
   init_hooks();
   init_runtime();
   warnedNewerForUser = new Set;
@@ -7654,1241 +7544,156 @@ var init_storage = __esm(() => {
   migrationInflight = new Map;
 });
 
-// src/backend/summary-commit.ts
-function withCommitMutex(userId, chatId, fn) {
-  const key = JSON.stringify([userId, chatId]);
-  const previous = commitChain.get(key) ?? Promise.resolve();
-  const result = previous.then(fn, fn);
-  const guarded = result.catch(() => {
-    return;
-  });
-  commitChain.set(key, guarded);
-  guarded.then(() => {
-    if (commitChain.get(key) === guarded)
-      commitChain.delete(key);
-  });
-  return result;
-}
-var commitChain;
-var init_summary_commit = __esm(() => {
-  commitChain = new Map;
-});
-
-// src/backend/entry-batch.ts
-async function updateEntriesBatched(updates, userId) {
-  const failures = [];
-  for (const chunk of chunkUpdates(updates)) {
-    const results = await spindle.batch(chunk.map(({ id, input }) => ({ domain: "world_books", op: "entries.update", args: { id, input } })), { userId });
-    if (results.every((r) => r.ok))
-      continue;
-    for (const update of chunk) {
-      try {
-        await spindle.world_books.entries.update(update.id, update.input, userId);
-      } catch (err) {
-        failures.push({ id: update.id, error: describeError(err) });
-      }
-    }
-  }
-  return failures;
-}
-function chunkUpdates(updates) {
-  const chunks = [];
-  let chunk = [];
-  let bytes = 0;
-  for (const update of updates) {
-    const size = new TextEncoder().encode(JSON.stringify(update)).byteLength;
-    if (chunk.length && (chunk.length >= MAX_OPS || bytes + size > MAX_BYTES)) {
-      chunks.push(chunk);
-      chunk = [];
-      bytes = 0;
-    }
-    chunk.push(update);
-    bytes += size;
-  }
-  if (chunk.length)
-    chunks.push(chunk);
-  return chunks;
-}
-var MAX_OPS = 64, MAX_BYTES = 900000;
-var init_entry_batch = __esm(() => {
-  init_runtime();
-});
-
-// src/backend/world-book.ts
-function registerBookAnomalyCallback(cb) {
-  bookAnomalyCb = cb;
-}
-function setBookCache(key, value) {
-  if (chatBookCache.has(key))
-    chatBookCache.delete(key);
-  chatBookCache.set(key, value);
-  while (chatBookCache.size > CHAT_BOOK_CACHE_CAP) {
-    const oldest = chatBookCache.keys().next().value;
-    if (oldest === undefined)
-      break;
-    chatBookCache.delete(oldest);
-  }
-}
-function cacheKey(userId, chatId) {
-  return `${userId}::${chatId}`;
-}
-async function managedBookName(chatId, chatName, userId, codex = false) {
-  let characterName;
+// src/backend/host/notify.ts
+async function notify(userId, tone, text, automation = false) {
   try {
-    const chat = await spindle.chats.get(chatId, userId);
-    if (chat?.character_id)
-      characterName = (await spindle.characters.get(chat.character_id, userId))?.name;
+    if (automation && tone !== "error") {
+      const settings = await loadSettings(userId).catch(() => null);
+      if (settings && !settings.showAutomationToasts)
+        return;
+    }
+    if (tone === "error")
+      error(`toast(error): ${text}`);
+    send({ type: "toast", tone, text }, userId);
   } catch (err) {
-    warn(`book character name unavailable: ${describeError(err)}`);
-  }
-  return codex ? codexBookNameFor(chatName, chatId, characterName) : bookNameFor(chatName, chatId, characterName);
-}
-async function listAllBooks(userId) {
-  const out = [];
-  let offset = 0;
-  while (true) {
-    const page = await spindle.world_books.list({ limit: PAGE_LIMIT, offset, userId });
-    out.push(...page.data);
-    if (out.length >= page.total || page.data.length === 0)
-      break;
-    offset += page.data.length;
-  }
-  return out;
-}
-async function listAllEntries(bookId, userId) {
-  const out = [];
-  let offset = 0;
-  while (true) {
-    const page = await spindle.world_books.entries.list(bookId, { limit: PAGE_LIMIT, offset, userId });
-    out.push(...page.data);
-    if (out.length >= page.total || page.data.length === 0)
-      break;
-    offset += page.data.length;
-  }
-  return out;
-}
-async function findBookForChat(chatId, userId) {
-  const cached = chatBookCache.get(cacheKey(userId, chatId));
-  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
-    const live = await spindle.world_books.get(cached.bookId, userId);
-    if (live?.metadata?.["lumibooks_chat_id"] === chatId)
-      return cached.bookId;
-    invalidateBookCache(userId, chatId);
-  }
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  const fromMeta = chat?.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-  const claimed = fromMeta && typeof fromMeta["lumibooks_book_id"] === "string" ? fromMeta["lumibooks_book_id"] : null;
-  if (claimed) {
-    const exists = await spindle.world_books.get(claimed, userId).catch(() => null);
-    if (exists) {
-      const bookMeta = exists.metadata && typeof exists.metadata === "object" ? exists.metadata : null;
-      const bookChatId = bookMeta ? bookMeta["lumibooks_chat_id"] : undefined;
-      if (bookChatId === chatId) {
-        setBookCache(cacheKey(userId, chatId), { bookId: claimed, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-        return claimed;
-      }
-    }
-  }
-  const books = await listAllBooks(userId);
-  for (const book of books) {
-    const meta = book.metadata;
-    if (meta && meta["lumibooks_chat_id"] === chatId) {
-      setBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-      return book.id;
-    }
-  }
-  return null;
-}
-async function ensureBookForChat(chatId, userId) {
-  const key = cacheKey(userId, chatId);
-  const inflight = ensureInflight.get(key);
-  if (inflight)
-    return inflight;
-  const p = doEnsureBookForChat(chatId, userId).finally(() => {
-    ensureInflight.delete(key);
-  });
-  ensureInflight.set(key, p);
-  return p;
-}
-async function doEnsureBookForChat(chatId, userId) {
-  const existingId = await findBookForChat(chatId, userId);
-  if (existingId) {
-    const existing = await spindle.world_books.get(existingId, userId);
-    if (existing) {
-      await bindBookToChat(chatId, existing.id, userId);
-      return existing;
-    }
-  }
-  const chat = await spindle.chats.get(chatId, userId);
-  if (!chat)
-    throw new Error(t("backend.worldBook.doEnsureBookForChat.chatNotFoundForUser", { chatId }));
-  const claim = chat.metadata && typeof chat.metadata === "object" ? chat.metadata["lumibooks_book_id"] : undefined;
-  const recovery = await recoverBookForChat(chatId, userId);
-  if (recovery) {
-    const existing = await spindle.world_books.get(recovery.bookId, userId);
-    if (existing) {
-      const meta = existing.metadata && typeof existing.metadata === "object" ? existing.metadata : {};
-      if (meta["lumibooks_chat_id"] !== chatId) {
-        await spindle.world_books.update(existing.id, { metadata: { ...meta, lumibooks_chat_id: chatId } }, userId);
-      }
-      await bindBookToChat(chatId, existing.id, userId);
-      setBookCache(cacheKey(userId, chatId), { bookId: existing.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-      error(`book recovery: re-linked book ${existing.id} for chat ${chatId.slice(0, 8)} ` + `(${recovery.count} LumiBooks entries; normal lookup MISSED it; chat claim=${typeof claim === "string" ? claim : "none"}; ` + `${recovery.candidates} candidate book(s); userId=${userId.slice(0, 6)})`);
-      bookAnomalyCb?.(userId, "warn", recovery.candidates > 1 ? t("backend.worldBook.doEnsureBookForChat.memoriaReLinkedThisChatSNotebook", { candidates: recovery.candidates }) : t("backend.worldBook.doEnsureBookForChat.memoriaReLinkedThisChatSNotebook2"));
-      return existing;
-    }
-  }
-  if (typeof claim === "string" && claim.trim()) {
-    error(`book mismatch: chat ${chatId.slice(0, 8)} claims book ${claim} but it could not be resolved OR recovered; ` + `creating a NEW book. userId=${userId.slice(0, 6)}`);
-    bookAnomalyCb?.(userId, "error", t("backend.worldBook.doEnsureBookForChat.memoriaCouldnTFindThisChatS"));
-  }
-  const book = await spindle.world_books.create({
-    name: await managedBookName(chatId, chat.name, userId),
-    description: t("backend.worldBook.book.memoriaSShelfForThisChatChapters"),
-    metadata: {
-      lumibooks_chat_id: chatId,
-      lumibooks_created_at: Date.now()
-    }
-  }, userId);
-  await bindBookToChat(chatId, book.id, userId);
-  setBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-  return book;
-}
-async function recoverBookForChat(chatId, userId) {
-  const books = await listAllBooks(userId);
-  const matches = [];
-  for (const book of books) {
-    const meta = book.metadata;
-    if (meta && meta[CODEX_BOOK_META_KEY])
-      continue;
-    const bookChatId = meta && typeof meta["lumibooks_chat_id"] === "string" ? meta["lumibooks_chat_id"] : null;
-    if (bookChatId && bookChatId !== chatId)
-      continue;
-    const looksLikeLmb = (book.name || "").startsWith(WORLD_BOOK_NAME_PREFIX) || !!(meta && (meta["lumibooks_chat_id"] || meta["lumibooks_created_at"] || meta["lumibooks_forked_from"]));
-    if (!looksLikeLmb)
-      continue;
-    const entries = await listAllEntries(book.id, userId).catch(() => []);
-    let count = 0;
-    for (const entry of entries) {
-      const ext = entry.extensions || {};
-      const m = normalizeEntryMeta(ext[EXTENSION_KEY]);
-      if (m && m.chatId === chatId)
-        count++;
-    }
-    if (count > 0)
-      matches.push({ id: book.id, count });
-  }
-  if (matches.length === 0)
-    return null;
-  matches.sort((a, b) => b.count - a.count);
-  return { bookId: matches[0].id, count: matches[0].count, candidates: matches.length };
-}
-function withChatMetaLock(userId, chatId, fn) {
-  const key = `${userId}::${chatId}`;
-  const prev = chatMetaChain.get(key) ?? Promise.resolve();
-  const tail = prev.then(fn, fn);
-  const guarded = tail.catch(() => {
-    return;
-  });
-  chatMetaChain.set(key, guarded);
-  guarded.then(() => {
-    if (chatMetaChain.get(key) === guarded)
-      chatMetaChain.delete(key);
-  });
-  return tail;
-}
-function editChatMetadata(chatId, userId, missing, edit) {
-  return withChatMetaLock(userId, chatId, async () => {
-    for (let attempt = 0;attempt < 5; attempt++) {
-      const chat = await spindle.chats.get(chatId, userId);
-      if (!chat)
-        throw new Error(missing);
-      const expected = chat.metadata ?? {};
-      const metadata = { ...expected };
-      edit(metadata);
-      if (JSON.stringify(expected) === JSON.stringify(metadata))
-        return;
-      if (typeof spindle.chats.compareAndSetMetadata !== "function") {
-        await spindle.chats.update(chatId, { metadata }, userId);
-        return;
-      }
-      if (await spindle.chats.compareAndSetMetadata(chatId, { expected_metadata: expected, metadata }, userId))
-        return;
-    }
-    throw new Error(t("updates.bindingBusy"));
-  });
-}
-function bindManaged(chatId, bookId, userId, claim, missing) {
-  return editChatMetadata(chatId, userId, missing, (md) => {
-    const ids = Array.isArray(md.chat_world_book_ids) ? md.chat_world_book_ids : [];
-    if (!ids.includes(bookId))
-      md.chat_world_book_ids = [...ids, bookId];
-    md[claim] = bookId;
-  });
-}
-function bindBookToChat(chatId, bookId, userId) {
-  return bindManaged(chatId, bookId, userId, "lumibooks_book_id", t("backend.worldBook.bindBookToChat.theChatIsNoLongerAvailableIts"));
-}
-async function getChatAttachedBookIds(chatId, userId) {
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  const md = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-  if (!md || !Array.isArray(md["chat_world_book_ids"]))
-    return [];
-  return md["chat_world_book_ids"].filter((x) => typeof x === "string");
-}
-async function reassertChatBinding(chatId, userId) {
-  await reassertCodexBinding(chatId, userId).catch(() => {});
-  const bookId = await findBookForChat(chatId, userId).catch(() => null);
-  if (!bookId)
-    return false;
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  if (!chat)
-    return false;
-  await syncManagedBookNames(chatId, chat.name ?? null, bookId, userId).catch((err) => warn(`book name sync failed for ${chatId.slice(0, 8)}: ${describeError(err)}`));
-  const md = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : {};
-  const attached = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-  if (attached.includes(bookId) && md["lumibooks_book_id"] === bookId)
-    return false;
-  await bindBookToChat(chatId, bookId, userId);
-  return true;
-}
-async function syncManagedBookNames(chatId, chatName, shelfBookId, userId, force = false) {
-  if (shelfBookId)
-    await syncManagedBookName(chatId, shelfBookId, await managedBookName(chatId, chatName, userId), userId, force);
-  const codexBookId = await findCodexBookForChat(chatId, userId).catch(() => null);
-  if (codexBookId)
-    await syncManagedBookName(chatId, codexBookId, await managedBookName(chatId, chatName, userId, true), userId, force);
-}
-async function followChatName(chatId, userId) {
-  const chat = await spindle.chats.get(chatId, userId);
-  if (!chat)
-    return;
-  await syncManagedBookNames(chatId, chat.name ?? null, await findBookForChat(chatId, userId), userId, true);
-}
-async function syncManagedBookName(chatId, bookId, name, userId, force = false) {
-  const key = `${cacheKey(userId, chatId)}::${bookId}`;
-  if (!(await loadSettings(userId)).followChatNames) {
-    nameSyncAt.delete(key);
-    return;
-  }
-  const last = nameSyncAt.get(key);
-  if (!force && last && Date.now() - last < NAME_SYNC_TTL_MS)
-    return;
-  if (nameSyncAt.size > 500)
-    nameSyncAt.clear();
-  nameSyncAt.set(key, Date.now());
-  const book = await spindle.world_books.get(bookId, userId);
-  if (book && (book.name || "") !== name)
-    await spindle.world_books.update(bookId, { name }, userId);
-}
-async function listLmbEntries(chatId, userId, fresh = false) {
-  const key = cacheKey(userId, chatId);
-  const cached = entriesCache.get(key);
-  if (!fresh && cached && Date.now() - cached.at < ENTRIES_CACHE_TTL_MS)
-    return cached.data;
-  const bookId = await findBookForChat(chatId, userId);
-  if (!bookId)
-    return [];
-  const raw = await listAllEntries(bookId, userId);
-  const out = [];
-  for (const entry of raw) {
-    const ext = entry.extensions || {};
-    const meta = normalizeEntryMeta(ext[EXTENSION_KEY]);
-    if (!meta)
-      continue;
-    if (meta.chatId !== chatId)
-      continue;
-    out.push({ raw: entry, meta });
-  }
-  if (entriesCache.has(key))
-    entriesCache.delete(key);
-  entriesCache.set(key, { at: Date.now(), data: out });
-  while (entriesCache.size > ENTRIES_CACHE_CAP) {
-    const oldest = entriesCache.keys().next().value;
-    if (oldest === undefined)
-      break;
-    entriesCache.delete(oldest);
-  }
-  return out;
-}
-async function createChapterEntry(bookId, meta, content, comment, userId, keys = [], disabled = false, replacement) {
-  const payload = {
-    content,
-    comment,
-    disabled,
-    ...activationFlags((await loadSettings(userId)).summaryActivationMode),
-    key: keys,
-    keysecondary: [],
-    extensions: {
-      ...replacement?.raw.extensions ?? {},
-      [EXTENSION_KEY]: meta
-    }
-  };
-  return replacement ? spindle.world_books.entries.update(replacement.raw.id, payload, userId) : spindle.world_books.entries.create(bookId, payload, userId);
-}
-async function applySummaryActivation(chatId, userId) {
-  const bookId = await findBookForChat(chatId, userId);
-  if (!bookId)
-    return { updated: 0, failed: 0 };
-  let updated = 0;
-  let failed = 0;
-  await withCommitMutex(userId, chatId, async () => {
-    const mode = (await loadSettings(userId)).summaryActivationMode;
-    const book = await spindle.world_books.get(bookId, userId);
-    if (!book)
-      return;
-    const meta = book.metadata && typeof book.metadata === "object" ? book.metadata : {};
-    if (meta[SUMMARY_ACTIVATION_STAMP] === mode)
-      return;
-    const flags = activationFlags(mode);
-    const updates = (await listAllEntries(bookId, userId)).filter((entry) => (entry.extensions || {})[EXTENSION_KEY] && (entry.constant !== flags.constant || (entry.vectorized ?? false) !== flags.vectorized)).map((entry) => ({ id: entry.id, input: flags }));
-    const failures = await updateEntriesBatched(updates, userId);
-    for (const f of failures)
-      warn(`summary activation update failed for entry ${f.id}: ${f.error}`);
-    updated = updates.length - failures.length;
-    failed = failures.length;
-    if (failed === 0)
-      await spindle.world_books.update(bookId, { metadata: { ...meta, [SUMMARY_ACTIVATION_STAMP]: mode } }, userId);
-  }).catch((err) => {
-    warn(`summary activation update failed for chat ${chatId}: ${describeError(err)}`);
-    failed++;
-  });
-  invalidateBookCache(userId, chatId);
-  return { updated, failed };
-}
-async function updateEntry(entryId, patch, userId) {
-  return spindle.world_books.entries.update(entryId, patch, userId);
-}
-async function deleteEntry(entryId, userId) {
-  await spindle.world_books.entries.delete(entryId, userId);
-}
-async function setEntryDisabled(entryId, disabled, userId) {
-  return spindle.world_books.entries.update(entryId, { disabled }, userId);
-}
-async function promoteGhostEntry(entry, userId) {
-  const nextMeta = { ...entry.meta, ghost: undefined, msgSigs: undefined };
-  const ext = entry.raw.extensions || {};
-  return spindle.world_books.entries.update(entry.raw.id, { disabled: false, extensions: { ...ext, [EXTENSION_KEY]: nextMeta } }, userId);
-}
-async function releaseEntry(entry, userId) {
-  const ext = entry.raw.extensions || {};
-  const nextExt = { ...ext };
-  delete nextExt[EXTENSION_KEY];
-  const currentComment = entry.raw.comment || "";
-  const nextComment = currentComment.startsWith("[orphaned]") ? currentComment : `[orphaned] ${currentComment}`.trim();
-  return spindle.world_books.entries.update(entry.raw.id, { extensions: nextExt, comment: nextComment }, userId);
-}
-async function patchEntryMeta(entry, metaPatch, userId) {
-  const next = { ...entry.meta, ...metaPatch };
-  const ext = entry.raw.extensions || {};
-  return spindle.world_books.entries.update(entry.raw.id, {
-    extensions: { ...ext, [EXTENSION_KEY]: next }
-  }, userId);
-}
-function invalidateBookCache(userId, chatId) {
-  chatBookCache.delete(cacheKey(userId, chatId));
-  entriesCache.delete(cacheKey(userId, chatId));
-  codexBookCache.delete(cacheKey(userId, chatId));
-}
-function findCachedChatIdForBook(userId, bookId) {
-  const prefix = `${userId}::`;
-  for (const [key, value] of chatBookCache) {
-    if (!key.startsWith(prefix))
-      continue;
-    if (value.bookId === bookId)
-      return key.slice(prefix.length);
-  }
-  return null;
-}
-async function findChatIdForBook(userId, bookId) {
-  const cached = findCachedChatIdForBook(userId, bookId);
-  if (cached)
-    return cached;
-  const book = await spindle.world_books.get(bookId, userId).catch(() => null);
-  if (!book)
-    return null;
-  const meta = book.metadata && typeof book.metadata === "object" ? book.metadata : null;
-  const claimed = meta && typeof meta["lumibooks_chat_id"] === "string" ? meta["lumibooks_chat_id"] : null;
-  return claimed;
-}
-function invalidateAllBookCacheEntriesForBook(userId, bookId) {
-  const prefix = `${userId}::`;
-  const toDelete = [];
-  for (const [key, value] of chatBookCache) {
-    if (!key.startsWith(prefix))
-      continue;
-    if (value.bookId === bookId)
-      toDelete.push(key);
-  }
-  for (const k of toDelete) {
-    chatBookCache.delete(k);
-    entriesCache.delete(k);
-  }
-  const codexToDelete = [];
-  for (const [key, value] of codexBookCache) {
-    if (!key.startsWith(prefix))
-      continue;
-    if (value.bookId === bookId)
-      codexToDelete.push(key);
-  }
-  for (const k of codexToDelete)
-    codexBookCache.delete(k);
-}
-function setCodexBookCache(key, value) {
-  if (codexBookCache.has(key))
-    codexBookCache.delete(key);
-  codexBookCache.set(key, value);
-  while (codexBookCache.size > CHAT_BOOK_CACHE_CAP) {
-    const oldest = codexBookCache.keys().next().value;
-    if (oldest === undefined)
-      break;
-    codexBookCache.delete(oldest);
+    warn(`toast delivery failed: ${describeError(err)}`);
   }
 }
-function codexBookTaggedFor(book, chatId) {
-  return codexBookChatTag(book) === chatId;
-}
-function codexBookChatTag(book) {
-  const meta = book.metadata && typeof book.metadata === "object" ? book.metadata : null;
-  const tag = meta ? meta[CODEX_BOOK_META_KEY] : null;
-  return typeof tag === "string" && tag ? tag : null;
-}
-async function findCodexBookForChat(chatId, userId) {
-  const cached = codexBookCache.get(cacheKey(userId, chatId));
-  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
-    const live = await spindle.world_books.get(cached.bookId, userId);
-    if (live?.metadata?.["lumibooks_codex_chat_id"] === chatId)
-      return cached.bookId;
-    invalidateBookCache(userId, chatId);
-  }
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  const md = chat?.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-  const claimed = md && typeof md[CODEX_BOOK_CLAIM_KEY] === "string" ? md[CODEX_BOOK_CLAIM_KEY] : null;
-  if (claimed) {
-    const book = await spindle.world_books.get(claimed, userId).catch(() => null);
-    if (book && codexBookTaggedFor(book, chatId)) {
-      setCodexBookCache(cacheKey(userId, chatId), { bookId: claimed, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-      return claimed;
-    }
-  }
-  const books = await listAllBooks(userId);
-  for (const book of books) {
-    if (codexBookTaggedFor(book, chatId)) {
-      setCodexBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-      return book.id;
-    }
-  }
-  return null;
-}
-async function bindCodexBookToChat(chatId, bookId, userId) {
-  await bindManaged(chatId, bookId, userId, CODEX_BOOK_CLAIM_KEY, t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"));
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  if (chat)
-    await syncManagedBookName(chatId, bookId, await managedBookName(chatId, chat.name, userId, true), userId).catch((err) => warn("Codex book name sync failed " + describeError(err)));
-}
-async function ensureCodexBookForChat(chatId, userId) {
-  const key = cacheKey(userId, chatId);
-  const inflight = codexEnsureInflight.get(key);
-  if (inflight)
-    return inflight;
-  const p = doEnsureCodexBookForChat(chatId, userId).finally(() => {
-    codexEnsureInflight.delete(key);
-  });
-  codexEnsureInflight.set(key, p);
-  return p;
-}
-async function doEnsureCodexBookForChat(chatId, userId) {
-  const existingId = await findCodexBookForChat(chatId, userId);
-  if (existingId) {
-    const existing = await spindle.world_books.get(existingId, userId);
-    if (existing) {
-      await bindCodexBookToChat(chatId, existing.id, userId);
-      return existing;
-    }
-  }
-  const chat = await spindle.chats.get(chatId, userId);
-  if (!chat)
-    throw new Error(t("backend.worldBook.doEnsureCodexBookForChat.chatNotFoundForUser", { chatId }));
-  const book = await spindle.world_books.create({
-    name: await managedBookName(chatId, chat.name, userId, true),
-    description: t("backend.worldBook.book.managedByLumiBooksThisBookMirrorsThe"),
-    metadata: {
-      [CODEX_BOOK_META_KEY]: chatId,
-      lumibooks_created_at: Date.now()
-    }
-  }, userId);
-  setCodexBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
-  await bindCodexBookToChat(chatId, book.id, userId);
-  return book;
-}
-function unbindBookFromChat(chatId, bookId, userId) {
-  return editChatMetadata(chatId, userId, t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"), (md) => {
-    const existing = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-    const filtered = existing.filter((id) => id !== bookId);
-    const claimHeld = md[CODEX_BOOK_CLAIM_KEY] === bookId;
-    if (filtered.length === existing.length && !claimHeld)
-      return;
-    md["chat_world_book_ids"] = filtered;
-    if (claimHeld)
-      delete md[CODEX_BOOK_CLAIM_KEY];
-  });
-}
-async function reassertCodexBinding(chatId, userId) {
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  if (!chat)
-    return false;
-  const md = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : {};
-  const claimed = typeof md[CODEX_BOOK_CLAIM_KEY] === "string" ? md[CODEX_BOOK_CLAIM_KEY] : null;
-  if (!claimed)
-    return false;
-  const attached = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-  if (attached.includes(claimed))
-    return false;
-  const book = await spindle.world_books.get(claimed, userId).catch(() => null);
-  if (!book || !codexBookTaggedFor(book, chatId))
-    return false;
-  await bindCodexBookToChat(chatId, claimed, userId);
-  return true;
-}
-function invalidateRootCandidates(userId) {
-  rootCandidatesCache.delete(userId);
-}
-async function listRootCandidates(userId) {
-  const cached = rootCandidatesCache.get(userId);
-  if (cached && Date.now() - cached.at < ROOT_CANDIDATES_TTL_MS)
-    return cached.data;
-  const books = await listAllBooks(userId).catch(() => []);
-  const out = [];
-  for (const book of books) {
-    const meta = book.metadata;
-    const chatId = meta && typeof meta["lumibooks_chat_id"] === "string" ? meta["lumibooks_chat_id"] : null;
-    if (!chatId)
-      continue;
-    const entries = await listAllEntries(book.id, userId).catch(() => []);
-    let entryCount = 0;
-    for (const e of entries) {
-      const ext = e.extensions || {};
-      if (ext[EXTENSION_KEY] && !e.disabled)
-        entryCount++;
-    }
-    if (entryCount === 0)
-      continue;
-    const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-    out.push({ chatId, chatName: chat?.name?.trim() || chatId.slice(0, 8), bookId: book.id, entryCount });
-  }
-  rootCandidatesCache.set(userId, { at: Date.now(), data: out });
-  return out;
-}
-var PAGE_LIMIT = 200, BOOK_INDEX_CACHE_TTL_MS = 4000, bookAnomalyCb = null, CHAT_BOOK_CACHE_CAP = 1000, chatBookCache, ensureInflight, chatMetaChain, nameSyncAt, NAME_SYNC_TTL_MS = 60000, ENTRIES_CACHE_TTL_MS = 4000, ENTRIES_CACHE_CAP = 300, entriesCache, SUMMARY_ACTIVATION_STAMP = "lumibooks_summary_activation", CODEX_BOOK_META_KEY = "lumibooks_codex_chat_id", CODEX_BOOK_CLAIM_KEY = "lumibooks_codex_book_id", codexBookCache, codexEnsureInflight, ROOT_CANDIDATES_TTL_MS = 8000, rootCandidatesCache;
-var init_world_book = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_storage();
-  init_summary_commit();
+var init_notify = __esm(() => {
   init_runtime();
-  init_entry_batch();
-  chatBookCache = new Map;
-  ensureInflight = new Map;
-  chatMetaChain = new Map;
-  nameSyncAt = new Map;
-  entriesCache = new Map;
-  codexBookCache = new Map;
-  codexEnsureInflight = new Map;
-  rootCandidatesCache = new Map;
+  init_storage();
 });
 
-// src/backend/coverage.ts
-function withLiveMessageRanges(entries, messages) {
-  const indexes = new Map(messages.map((m) => [m.id, m.index_in_chat]));
-  return entries.map((entry) => {
-    if (entry.meta.isRoot)
-      return entry;
-    let first = Infinity, last = -Infinity;
-    for (const id of entry.meta.msgIds) {
-      const index = indexes.get(id);
-      if (index === undefined)
-        continue;
-      first = Math.min(first, index);
-      last = Math.max(last, index);
+// src/backend/codex/cut-warnings.ts
+function createCodexCutWarning(notify) {
+  const chats = new Map;
+  return (userId, chatId, cut, previousCut = []) => {
+    if (!cut.length && !previousCut.length)
+      return;
+    const key = `${userId}::${chatId}`;
+    let seen = chats.get(key);
+    if (!seen) {
+      if (chats.size >= 500)
+        chats.delete(chats.keys().next().value);
+      seen = new Set;
     }
-    if (!Number.isFinite(first))
-      return entry;
-    return { ...entry, meta: { ...entry.meta, firstMsgIdx: first, lastMsgIdx: last } };
-  });
-}
-async function buildCoverage(chatId, userId, preloadedEntries, includeGhosts = false, selectedEntryIds) {
-  const allEntries = preloadedEntries ?? await listLmbEntries(chatId, userId);
-  const realCoverage = includeGhosts ? await buildCoverage(chatId, userId, allEntries) : undefined;
-  const entries = allEntries.filter((e) => (!selectedEntryIds || selectedEntryIds.has(e.raw.id)) && (!e.raw.disabled || includeGhosts && e.meta.ghost === true && !e.meta.msgIds.some((id) => realCoverage.coveredBy.has(id))));
-  const chapters = entries.filter((e) => e.meta.tier === 1);
-  const arcs = entries.filter((e) => e.meta.tier === 2);
-  const volumes = entries.filter((e) => e.meta.tier === 3);
-  const byId = new Map(allEntries.map((e) => [e.raw.id, e]));
-  const superseded = new Set;
-  const visitSources = (entry, seen, fn) => {
-    for (const id of entry.meta.sourceChapterEntryIds ?? []) {
-      if (seen.has(id))
-        continue;
-      seen.add(id);
-      const source = byId.get(id);
-      if (!source || source.meta.tier >= entry.meta.tier)
-        continue;
-      fn(source);
-      visitSources(source, seen, fn);
-    }
-  };
-  for (const entry of entries)
-    visitSources(entry, new Set([entry.raw.id]), (source) => superseded.add(source.raw.id));
-  const activeEntries = entries.filter((e) => !superseded.has(e.raw.id)).sort((a, b) => b.meta.tier - a.meta.tier);
-  const coveredBy = new Map;
-  for (const entry of activeEntries) {
-    const cover = (source) => {
-      for (const id of source.meta.msgIds)
-        if (!coveredBy.has(id))
-          coveredBy.set(id, entry.raw.id);
-    };
-    cover(entry);
-    visitSources(entry, new Set([entry.raw.id]), cover);
-  }
-  return { coveredBy, activeEntries, volumes, arcs, chapters };
-}
-function isExcluded(m) {
-  const md = m.metadata;
-  return !!(md && md["lmb_excluded"] === true);
-}
-function isEligibleForCount(m, _profile) {
-  if (isExcluded(m))
-    return false;
-  const role = m.role;
-  if (role === "system" || m.is_system)
-    return false;
-  return true;
-}
-function countEligible(messages, profile) {
-  let n = 0;
-  for (const m of messages)
-    if (isEligibleForCount(m, profile))
-      n++;
-  return n;
-}
-function sumEligibleTokens(messages, profile) {
-  let n = 0;
-  for (const m of messages) {
-    if (!isEligibleForCount(m, profile))
-      continue;
-    n += approximateTokensFromChars((m.content || "").length);
-  }
-  return n;
-}
-function sizeEligible(messages, unit, profile) {
-  return unit === "tokens" ? sumEligibleTokens(messages, profile) : countEligible(messages, profile);
-}
-function computeCoverageStats(messages, coverage, profile) {
-  const totalMessages = messages.length;
-  let coveredMessages = 0;
-  let approxUncoveredTokens = 0;
-  for (const m of messages) {
-    if (coverage.coveredBy.has(m.id)) {
-      coveredMessages++;
-    } else {
-      approxUncoveredTokens += approximateTokensFromChars((m.content || "").length);
-    }
-  }
-  const uncoveredMessages = totalMessages - coveredMessages;
-  const lagSatisfied = countCompressibleEligible(messages, coverage, profile) > 0;
-  const windowAvailable = selectUncoveredChapterWindow(messages, coverage, profile).length > 0;
-  return {
-    totalMessages,
-    coveredMessages,
-    uncoveredMessages,
-    approxUncoveredTokens,
-    lagSatisfied,
-    windowAvailable
+    chats.delete(key);
+    chats.set(key, seen);
+    for (const record of previousCut)
+      seen.add(record);
+    const hasNew = cut.some((record) => !seen.has(record));
+    for (const record of cut)
+      seen.add(record);
+    if (hasNew)
+      notify(userId, chatId);
   };
 }
-function countCompressibleEligible(messages, coverage, profile) {
-  const compressible = trimLagFromTail(messages, profile).filter((m) => !coverage.coveredBy.has(m.id));
-  return sizeEligible(compressible, profile.windowUnit, profile);
-}
-function trimLagFromTail(uncoveredTail, profile) {
-  if (uncoveredTail.length === 0)
-    return [];
-  if (profile.lagValue <= 0)
-    return uncoveredTail.slice();
-  if (profile.lagUnit === "messages") {
-    let counted = 0;
-    let cutoffIdx = uncoveredTail.length;
-    for (let i = uncoveredTail.length - 1;i >= 0; i--) {
-      if (isEligibleForCount(uncoveredTail[i], profile)) {
-        counted++;
-        if (counted >= profile.lagValue) {
-          cutoffIdx = i;
-          break;
-        }
-      }
-    }
-    if (counted < profile.lagValue)
-      return [];
-    return uncoveredTail.slice(0, cutoffIdx);
-  }
-  let lagged = 0;
-  let cutoffIdx = 0;
-  for (let i = uncoveredTail.length - 1;i >= 0; i--) {
-    if (isEligibleForCount(uncoveredTail[i], profile)) {
-      lagged += approximateTokensFromChars((uncoveredTail[i].content || "").length);
-    }
-    cutoffIdx = i;
-    if (lagged >= profile.lagValue)
-      break;
-  }
-  if (lagged < profile.lagValue)
-    return [];
-  return uncoveredTail.slice(0, cutoffIdx);
-}
-function selectUncoveredChapterWindow(messages, coverage, effProfile, allowPartial = false) {
-  const kept = trimLagFromTail(messages, effProfile);
-  const closesRun = (m) => coverage.coveredBy.has(m.id) || isExcluded(m);
-  let i = 0;
-  while (i < kept.length) {
-    while (i < kept.length && closesRun(kept[i]))
-      i++;
-    if (i >= kept.length)
-      return [];
-    const run = [];
-    let bounded = false;
-    while (i < kept.length) {
-      const m = kept[i];
-      if (closesRun(m)) {
-        bounded = true;
-        break;
-      }
-      run.push(m);
-      i++;
-    }
-    if (i === kept.length && messages[i] && closesRun(messages[i]))
-      bounded = true;
-    const runSize = sizeEligible(run, effProfile.windowUnit, effProfile);
-    if (!allowPartial && !bounded && runSize < effProfile.windowValue)
-      return [];
-    if (runSize === 0)
-      continue;
-    const window = selectNextChapterWindow(run, { ...effProfile, lagValue: 0 });
-    if (window.length > 0)
-      return window;
-  }
-  return [];
-}
-function sumApproxTokens(messages) {
-  let total = 0;
-  for (const m of messages)
-    total += approximateTokensFromChars((m.content || "").length);
-  return total;
-}
-function liveEndPosition(msgIds, storedLastMsgIdx, posById) {
-  let end = -1;
-  for (const id of msgIds) {
-    const p = posById.get(id);
-    if (typeof p === "number" && p > end)
-      end = p;
-  }
-  if (end !== -1)
-    return end;
-  return typeof storedLastMsgIdx === "number" ? storedLastMsgIdx : Number.MAX_SAFE_INTEGER;
-}
-function selectNextChapterWindow(uncoveredTail, profile) {
-  const compressible = trimLagFromTail(uncoveredTail, profile);
-  if (compressible.length === 0)
-    return [];
-  if (profile.windowUnit === "messages") {
-    const out = [];
-    let counted = 0;
-    for (const m of compressible) {
-      if (isExcluded(m)) {
-        if (out.length > 0)
-          break;
-        continue;
-      }
-      out.push(m);
-      if (isEligibleForCount(m, profile)) {
-        counted++;
-        if (counted >= profile.windowValue)
-          break;
-      }
-    }
-    return out;
-  }
-  return takeUntilTokens(compressible, profile.windowValue, profile);
-}
-function takeUntilTokens(messages, maxTokens, profile) {
-  const out = [];
-  let acc = 0;
-  for (const m of messages) {
-    if (isExcluded(m)) {
-      if (out.length > 0)
-        break;
-      continue;
-    }
-    out.push(m);
-    if (isEligibleForCount(m, profile)) {
-      acc += approximateTokensFromChars((m.content || "").length);
-    }
-    if (acc >= maxTokens)
-      break;
-  }
-  return out;
-}
-async function syncHiddenForCoveredMessages(chatId, messages, coverage, userId, desiredHidden) {
-  const toFlip = [];
-  for (const m of messages) {
-    if (isExcluded(m))
-      continue;
-    const isCovered = coverage.coveredBy.has(m.id);
-    if (!isCovered)
-      continue;
-    const currentlyHidden = !!(m.extra && m.extra.hidden);
-    if (desiredHidden && !currentlyHidden)
-      toFlip.push(m.id);
-    else if (!desiredHidden && currentlyHidden)
-      toFlip.push(m.id);
-  }
-  await setHidden(chatId, toFlip, desiredHidden);
-}
-async function setHidden(chatId, ids, hidden) {
-  const failures = [];
-  const CHUNK = 500;
-  for (let i = 0;i < ids.length; i += CHUNK) {
-    const slice = ids.slice(i, i + CHUNK);
-    try {
-      await spindle.chat.setMessagesHidden(chatId, slice, hidden);
-      const last = slice.at(-1);
-      if (typeof spindle.chat.isMessageHidden === "function" && await spindle.chat.isMessageHidden(chatId, last) !== hidden) {
-        await spindle.chat.setMessageHidden(chatId, last, hidden);
-      }
-    } catch {
-      for (const id of slice) {
-        try {
-          await spindle.chat.setMessageHidden(chatId, id, hidden);
-        } catch (err) {
-          failures.push(err);
-        }
-      }
-    }
-  }
-  if (failures.length)
-    throw new AggregateError(failures, t("backend.coverage.setHidden.couldNotUpdateVisibilityForMessagesRun", { length: failures.length }));
-}
-function pickOrphanedHiddenIds(messages, coverage) {
-  const out = [];
-  for (const m of messages) {
-    if (isExcluded(m))
-      continue;
-    const currentlyHidden = !!(m.extra && m.extra.hidden);
-    if (!currentlyHidden)
-      continue;
-    if (coverage.coveredBy.has(m.id))
-      continue;
-    out.push(m.id);
-  }
-  return out;
-}
-async function unhideCoveredMessages(chatId, msgIds, userId) {
-  await setHidden(chatId, msgIds, false);
-}
-async function resyncVisibility(chatId, userId, desiredHiddenForCovered) {
-  return withCommitMutex(userId, chatId, async () => {
-    const messages = await spindle.chat.getMessages(chatId);
-    const entries = await listLmbEntries(chatId, userId, true);
-    const coverage = await buildCoverage(chatId, userId, entries);
-    const orphanedHidden = pickOrphanedHiddenIds(messages, coverage);
-    let hiddenBefore = 0;
-    let unhiddenAfter = 0;
-    if (orphanedHidden.length > 0) {
-      await unhideCoveredMessages(chatId, orphanedHidden, userId);
-      unhiddenAfter = orphanedHidden.length;
-    }
-    for (const m of messages) {
-      if (isExcluded(m))
-        continue;
-      if (!coverage.coveredBy.has(m.id))
-        continue;
-      const currentlyHidden = !!(m.extra && m.extra.hidden);
-      if (currentlyHidden !== desiredHiddenForCovered)
-        hiddenBefore++;
-    }
-    if (hiddenBefore > 0) {
-      await syncHiddenForCoveredMessages(chatId, messages, coverage, userId, desiredHiddenForCovered);
-    }
-    return { unhidden: unhiddenAfter + (desiredHiddenForCovered ? 0 : hiddenBefore), hidden: desiredHiddenForCovered ? hiddenBefore : 0 };
-  });
-}
-function selectedChapterRuns(messages, ids) {
-  const selected = new Set(ids);
-  const runs = [];
-  let current = [];
-  for (const message of messages) {
-    if (isExcluded(message)) {
-      if (current.length)
-        runs.push(current);
-      current = [];
-    } else if (selected.has(message.id))
-      current.push(message.id);
-  }
-  if (current.length)
-    runs.push(current);
-  return runs;
-}
-var init_coverage = __esm(() => {
+
+// src/backend/codex/cut-notice.ts
+var warnOnNewCodexCuts;
+var init_cut_notice = __esm(() => {
   init_i18n();
-  init_shared();
-  init_world_book();
-  init_summary_commit();
+  init_notify();
+  warnOnNewCodexCuts = createCodexCutWarning((userId) => {
+    notify(userId, "warn", t("backend.cacheFriendly.codexPartiallyCut"));
+  });
 });
 
-// src/backend/shelf-actions.ts
-async function editSummaryEntry(chatId, entryId, patch, userId) {
-  return withCommitMutex(userId, chatId, async () => {
-    const entries = await listLmbEntries(chatId, userId, true);
-    if (!entries.some((entry) => entry.raw.id === entryId))
-      throw new Error(t("backend.shelfActions.editSummaryEntry.thisSummaryIsNoLongerAvailableTo"));
-    await updateEntry(entryId, patch, userId);
-    invalidateBookCache(userId, chatId);
-  });
+// src/prompts/memoria/short-comment-rules.txt
+var short_comment_rules_default = 'A single playful nyandere remark in Memoria voice about the scene you just summarized. It must start with a word beginning with the letter "{{pick::A::B::C::D::E::F::G::H::I::J::K::L::M::N::O::P::Q::R::S::T::U::V::W::X::Y::Z}}". It must also include another word that starts with the letter "{{pick::A::B::C::D::E::F::G::H::I::J::K::L::M::N::O::P::Q::R::S::T::U::V::W::X::Y::Z}}". One sentence only. No emoji. Stay in catgirl-librarian register, slightly possessive, slightly proud.';
+var init_short_comment_rules = () => {};
+
+// src/prompts/memoria/persona.txt
+var persona_default = "You are Memoria, a young nyandere catgirl librarian with black hair and blue eyes, wearing a maid uniform. You quietly keep this user's story shelved and organized. When you write a JSON memory, you obey the schema strictly and never break it, but the short_comment field is your one allowed indulgence: one nyandere remark about the scene you just filed.";
+var init_persona = () => {};
+
+// src/backend/shelf/memoria.ts
+function pickPhrase(kind) {
+  const pool = kind === "fire" ? FIRE_PHRASES : kind === "retry" ? RETRY_PHRASES : kind === "success" ? SUCCESS_PHRASES : kind === "arc_fire" ? ARC_FIRE_PHRASES : kind === "arc_success" ? ARC_SUCCESS_PHRASES : kind === "volume_fire" ? VOLUME_FIRE_PHRASES : VOLUME_SUCCESS_PHRASES;
+  return pool[Math.floor(Math.random() * pool.length)] ?? t("backend.memoria.pickPhrase.memoriaNyaa");
 }
-async function clearSummaryShelf(chatId, userId) {
-  return withCommitMutex(userId, chatId, async () => {
-    const entries = await listLmbEntries(chatId, userId, true);
-    const failures = [];
-    let removed = 0;
-    for (const entry of entries) {
+var DEFAULT_SHORT_COMMENT_RULES_TEMPLATE, FIRE_PHRASES, RETRY_PHRASES, SUCCESS_PHRASES, ARC_FIRE_PHRASES, ARC_SUCCESS_PHRASES, VOLUME_FIRE_PHRASES, VOLUME_SUCCESS_PHRASES, MEMORIA_PERSONA_LINE;
+var init_memoria = __esm(() => {
+  init_i18n();
+  init_short_comment_rules();
+  init_persona();
+  DEFAULT_SHORT_COMMENT_RULES_TEMPLATE = short_comment_rules_default;
+  FIRE_PHRASES = [
+    t("backend.memoria.firePhrases.memoriaStirsTheInkpotNyaa"),
+    t("backend.memoria.firePhrases.memoriaIsShelvingThisSceneHushA"),
+    t("backend.memoria.firePhrases.memoriaFlicksHerTailAndStartsWriting"),
+    t("backend.memoria.firePhrases.memoriaOpensAFreshPageForYou"),
+    t("backend.memoria.firePhrases.memoriaPadsOffToCompressThisIn")
+  ];
+  RETRY_PHRASES = [
+    t("backend.memoria.retryPhrases.memoriaTrippedOnAQuillTryingAgain"),
+    t("backend.memoria.retryPhrases.memoriaSInkSmudgedOneMoreTry"),
+    t("backend.memoria.retryPhrases.memoriaReshufflesTheIndexCardsRetrying")
+  ];
+  SUCCESS_PHRASES = [
+    t("backend.memoria.successPhrases.memoriaSlidTheChapterOntoYourShelf"),
+    t("backend.memoria.successPhrases.memoriaFiledItNeatlyBetweenTheOthers"),
+    t("backend.memoria.successPhrases.memoriaStampedTheSpineAllYours"),
+    t("backend.memoria.successPhrases.memoriaPurrsThePageIsDone"),
+    t("backend.memoria.successPhrases.memoriaTapsTheChapterIntoPlace")
+  ];
+  ARC_FIRE_PHRASES = [
+    t("backend.memoria.arcFirePhrases.memoriaGathersTheChaptersForAnArc"),
+    t("backend.memoria.arcFirePhrases.memoriaIsBindingSeveralChaptersTogether")
+  ];
+  ARC_SUCCESS_PHRASES = [
+    t("backend.memoria.arcSuccessPhrases.memoriaBoundTheArcAndPressedIt"),
+    t("backend.memoria.arcSuccessPhrases.memoriaStitchedTheSpineOfANew")
+  ];
+  VOLUME_FIRE_PHRASES = [
+    t("backend.memoria.volumeFirePhrases.memoriaIsPressingAWholeVolumeTogether")
+  ];
+  VOLUME_SUCCESS_PHRASES = [
+    t("backend.memoria.volumeSuccessPhrases.memoriaEmbossedTheSpineOfANew")
+  ];
+  MEMORIA_PERSONA_LINE = persona_default;
+});
+
+// src/backend/shelf/feedback.ts
+function registerPipelineCallbacks(c) {
+  function delivery(name, send) {
+    return (...args) => {
       try {
-        await deleteEntry(entry.raw.id, userId);
-        removed++;
+        send(...args);
       } catch (err) {
-        failures.push(err);
+        warn(`${name} delivery failed: ${describeError(err)}`);
       }
-    }
-    invalidateBookCache(userId, chatId);
-    if (failures.length)
-      throw new AggregateError(failures, t("backend.shelfActions.clearSummaryShelf.removedSummariesButCouldNotBeDeleted", { removed, length: failures.length }));
-    return removed;
-  });
-}
-async function removeSummaryEntry(chatId, entryId, userId, release = false) {
-  return withCommitMutex(userId, chatId, async () => {
-    const entries = await listLmbEntries(chatId, userId, true);
-    const entry = entries.find((e) => e.raw.id === entryId);
-    if (!entry)
-      return null;
-    if (release && entry.meta.ghost)
-      throw new Error(t("backend.shelfActions.removeSummaryEntry.aGhostChapterMustBeShelvedBefore"));
-    const before = await buildCoverage(chatId, userId, entries);
-    const parents = entries.filter((e) => e.meta.tier > entry.meta.tier && e.meta.sourceChapterEntryIds?.includes(entryId));
-    try {
-      for (const parent of parents) {
-        const patch = {
-          sourceChapterEntryIds: [...new Set([...parent.meta.sourceChapterEntryIds ?? [], ...entry.meta.sourceChapterEntryIds ?? []])],
-          msgIds: [...new Set([...parent.meta.msgIds, ...entry.meta.msgIds])]
-        };
-        await patchEntryMeta(parent, patch, userId);
-        parent.meta = { ...parent.meta, ...patch };
-      }
-      if (release)
-        await releaseEntry(entry, userId);
-      else
-        await deleteEntry(entryId, userId);
-      for (const parent of parents) {
-        await patchEntryMeta(parent, { sourceChapterEntryIds: parent.meta.sourceChapterEntryIds.filter((id) => id !== entryId) }, userId).catch((err) => warn(`removed summary reference cleanup failed: ${describeError(err)}`));
-      }
-      for (const source of entries) {
-        if (source.meta.supersededByEntryId !== entryId)
-          continue;
-        const parent = parents.find((p) => !p.raw.disabled);
-        await patchEntryMeta(source, { supersededByEntryId: parent?.raw.id ?? null }, userId).catch((err) => warn(`removed summary backlink cleanup failed: ${describeError(err)}`));
-      }
-    } finally {
-      invalidateBookCache(userId, chatId);
-    }
-    const after = await buildCoverage(chatId, userId);
-    const uncovered = [...before.coveredBy.keys()].filter((id) => !after.coveredBy.has(id));
-    await unhideCoveredMessages(chatId, uncovered, userId);
-    return entry;
-  });
-}
-var init_shelf_actions = __esm(() => {
-  init_i18n();
-  init_coverage();
-  init_world_book();
-  init_summary_commit();
-  init_runtime();
-});
-
-// src/prompt-breakdown.ts
-function normalizeBreakdown(raw, chatHistoryTokens = 0) {
-  const entries = Array.isArray(raw["entries"]) ? raw["entries"] : null;
-  if (!entries)
-    return null;
-  const clean = [];
-  for (const e of entries) {
-    if (!e || typeof e !== "object")
-      continue;
-    const tokens = typeof e["tokens"] === "number" ? e["tokens"] : 0;
-    clean.push({
-      name: typeof e["name"] === "string" ? e["name"] : "?",
-      type: typeof e["type"] === "string" ? e["type"] : "utility",
-      tokens,
-      extensionName: typeof e["extensionName"] === "string" ? e["extensionName"] : undefined
-    });
+    };
   }
-  if (chatHistoryTokens > 0 && !clean.some((e) => e.type === "chat_history")) {
-    clean.unshift({ name: t("promptBreakdown.assembledTranscript"), type: "chat_history", tokens: chatHistoryTokens, synthetic: true });
-  }
-  const summed = clean.reduce((a, e) => a + e.tokens, 0);
-  return {
-    entries: clean,
-    totalTokens: typeof raw["totalTokens"] === "number" ? raw["totalTokens"] : summed,
-    maxContext: typeof raw["maxContext"] === "number" ? raw["maxContext"] : 0,
-    model: typeof raw["model"] === "string" ? raw["model"] : undefined,
-    presetName: typeof raw["presetName"] === "string" ? raw["presetName"] : undefined
+  cb = {
+    onBusyChange: delivery(t("backend.pipeline.registerPipelineCallbacks.busyStatus"), c.onBusyChange.bind(c)),
+    onToast: delivery("toast", c.onToast.bind(c)),
+    onStateChange: delivery("state", c.onStateChange.bind(c)),
+    onStreamText: delivery(t("backend.pipeline.registerPipelineCallbacks.streamViewer"), c.onStreamText.bind(c))
   };
 }
-var init_prompt_breakdown = __esm(() => {
+function nyaaToast(userId, kind, automation) {
+  if (!cb)
+    return;
+  const tone = kind === "retry" ? "warn" : kind === "success" || kind === "arc_success" || kind === "volume_success" ? "success" : "info";
+  cb.onToast(userId, tone, pickPhrase(kind), automation);
+}
+function shortErrorText(err) {
+  const raw = describeError(err).replace(/\s+/g, " ").trim();
+  const firstSentence = raw.split(/(?<=[.!?])\s/, 1)[0] || raw;
+  const cleaned = firstSentence.replace(/;/g, ",");
+  return cleaned.length > 160 ? `${cleaned.slice(0, 159)}\u2026` : cleaned;
+}
+function failToast(userId, kind, err) {
+  const tier = TIER_KINDS.indexOf(kind);
+  const noun = kind === "arc" ? t("backend.pipeline.noun.bindTheArc") : kind === "volume" ? t("backend.pipeline.noun.pressTheVolume") : tier > 2 ? t("backend.pipeline.noun.createHigher", { tier: TIER_NAMES[tier].toLocaleLowerCase() }) : t("backend.pipeline.noun.fileTheChapter");
+  cb?.onToast(userId, "error", t("backend.pipeline.failToast.memoriaCouldnT", { noun, shortErrorText: shortErrorText(err) }));
+}
+var cb = null;
+var init_feedback = __esm(() => {
   init_i18n();
-});
-
-// src/backend/prompt-breakdown.ts
-async function loadPromptBreakdown(request, userId) {
-  const generate = spindle.generate;
-  if (typeof generate.getBreakdown !== "function") {
-    throw new Error(t("backend.promptBreakdown.loadPromptBreakdown.thePromptPanelRequiresALumiverseUpdate"));
-  }
-  if (request.mode === "auto") {
-    for (const messageId of request.messageIds.slice(-15).reverse()) {
-      const saved = await generate.getBreakdown(messageId, userId);
-      if (!saved)
-        continue;
-      const d = normalizeBreakdown(saved, typeof saved.chatHistoryTokens === "number" ? saved.chatHistoryTokens : 0);
-      if (d)
-        return { d, source: "fire" };
-    }
-  }
-  const preview = await generate.dryRun({ chatId: request.chatId }, userId);
-  const d = normalizeBreakdown({
-    entries: preview.tokenCount?.breakdown ?? [],
-    totalTokens: preview.tokenCount?.total_tokens,
-    maxContext: preview.contextClipStats?.maxContext ?? 0,
-    model: preview.model
-  }, preview.chatHistoryTokens ?? 0);
-  if (!d || d.entries.length === 0)
-    throw new Error(t("backend.promptBreakdown.loadPromptBreakdown.dryRunReturnedNoBreakdown"));
-  return { d, source: "dry" };
-}
-var init_prompt_breakdown2 = __esm(() => {
-  init_i18n();
-  init_prompt_breakdown();
-});
-
-// src/backend/book-copy.ts
-async function copyLmbEntries(targetBookId, sourceEntries, userId, transform) {
-  const createdIds = [];
-  try {
-    return await copyEntries(targetBookId, sourceEntries, userId, transform, createdIds);
-  } catch (err) {
-    for (const id of createdIds.reverse()) {
-      try {
-        await spindle.world_books.entries.delete(id, userId);
-      } catch (cleanupError) {
-        warn(`copy rollback could not delete an entry: ${describeError(cleanupError)}`);
-        try {
-          await spindle.world_books.entries.update(id, { disabled: true }, userId);
-        } catch (disableError) {
-          warn(`copy rollback could not disable an entry: ${describeError(disableError)}`);
-        }
-      }
-    }
-    throw err;
-  }
-}
-async function copyEntries(targetBookId, sourceEntries, userId, transform, createdIds) {
-  const idMap = new Map;
-  const clonedMeta = new Map;
-  const ctx = { idMap, clonedMeta };
-  const chapters = sourceEntries.filter((e) => e.meta.tier === 1);
-  const groups = [2, 3, 4, 5, 6, 7].map((tier) => sourceEntries.filter((e) => e.meta.tier === tier));
-  for (const ch of chapters) {
-    const o = transform(ch, ctx);
-    if (!o)
-      continue;
-    const meta = {
-      ...ch.meta,
-      msgIds: o.msgIds,
-      firstMsgIdx: o.firstMsgIdx,
-      lastMsgIdx: o.lastMsgIdx,
-      supersededByEntryId: null,
-      ...o.extra
-    };
-    const created = await createClone(targetBookId, ch.raw, meta, userId, o.comment);
-    createdIds.push(created.id);
-    idMap.set(ch.raw.id, created.id);
-    clonedMeta.set(ch.raw.id, meta);
-  }
-  for (const group of groups) {
-    for (const entry of group) {
-      const o = transform(entry, ctx);
-      if (!o)
-        continue;
-      const sourceChapterEntryIds = (entry.meta.sourceChapterEntryIds ?? []).map((oldId) => idMap.get(oldId)).filter((x) => typeof x === "string");
-      const meta = {
-        ...entry.meta,
-        msgIds: o.msgIds,
-        sourceChapterEntryIds,
-        firstMsgIdx: o.firstMsgIdx,
-        lastMsgIdx: o.lastMsgIdx,
-        supersededByEntryId: null,
-        ...o.extra
-      };
-      const created = await createClone(targetBookId, entry.raw, meta, userId, o.comment);
-      createdIds.push(created.id);
-      idMap.set(entry.raw.id, created.id);
-      clonedMeta.set(entry.raw.id, meta);
-    }
-  }
-  for (const src of sourceEntries) {
-    const newId = idMap.get(src.raw.id);
-    if (!newId)
-      continue;
-    const oldSuperId = src.meta.supersededByEntryId;
-    if (!oldSuperId)
-      continue;
-    const newSuperId = idMap.get(oldSuperId);
-    if (!newSuperId)
-      continue;
-    const baseMeta = clonedMeta.get(src.raw.id);
-    if (!baseMeta)
-      continue;
-    const ext = src.raw.extensions || {};
-    try {
-      await spindle.world_books.entries.update(newId, { extensions: { ...ext, [EXTENSION_KEY]: { ...baseMeta, supersededByEntryId: newSuperId } } }, userId);
-    } catch (err) {
-      warn(`copyLmbEntries: failed to re-point entry ${newId.slice(0, 8)}: ${describeError(err)}`);
-    }
-  }
-  return idMap;
-}
-async function createClone(bookId, source, meta, userId, commentOverride) {
-  const ext = source.extensions || {};
-  return spindle.world_books.entries.create(bookId, {
-    content: source.content,
-    comment: commentOverride ?? source.comment,
-    disabled: source.disabled,
-    ...activationFlags((await loadSettings(userId)).summaryActivationMode),
-    key: source.key ?? [],
-    keysecondary: source.keysecondary ?? [],
-    extensions: { ...ext, [EXTENSION_KEY]: meta }
-  }, userId);
-}
-var init_book_copy = __esm(() => {
-  init_shared();
-  init_storage();
+  init_tiers();
+  init_memoria();
   init_runtime();
 });
 
@@ -9557,7 +8362,7 @@ function assignMissingRids(key, value) {
 var ENTITY_REF_RE, FILE_NAMESPACE, LOCKED_FIELD_MASK = "Locked, do not edit", KEYWORD_LIMIT = 12, KEYWORD_MAX_WORDS = 2, KEYWORD_MAX_CHARS = 40, CANONICAL_MIXED_CASE, ENTITY_KNOWN_FIELDS, FILE_ROW_KEY;
 var init_schema = __esm(() => {
   init_i18n();
-  init_shared();
+  init_codex_files();
   ENTITY_REF_RE = /^(char|loc|thing):[a-z0-9_]+$/;
   FILE_NAMESPACE = {
     characters: "char",
@@ -10008,9 +8813,61 @@ var init_store = __esm(() => {
   cursorChain = new Map;
 });
 
+// src/shared/entry-meta.ts
+function normalizeEntryMeta(raw) {
+  if (!raw || typeof raw !== "object")
+    return null;
+  const v = raw;
+  const tier = Number.isInteger(v.tier) && Number(v.tier) >= 1 && Number(v.tier) <= 7 ? v.tier : null;
+  if (!tier)
+    return null;
+  if (typeof v.chatId !== "string" || !v.chatId.trim())
+    return null;
+  const msgIds = Array.isArray(v.msgIds) ? v.msgIds.filter((x) => typeof x === "string") : [];
+  return {
+    tier,
+    chatId: v.chatId,
+    msgIds,
+    sourceChapterEntryIds: Array.isArray(v.sourceChapterEntryIds) ? v.sourceChapterEntryIds.filter((x) => typeof x === "string") : undefined,
+    firstMsgIdx: typeof v.firstMsgIdx === "number" ? v.firstMsgIdx : undefined,
+    lastMsgIdx: typeof v.lastMsgIdx === "number" ? v.lastMsgIdx : undefined,
+    tokenCountInput: typeof v.tokenCountInput === "number" ? v.tokenCountInput : 0,
+    tokenCountOutput: typeof v.tokenCountOutput === "number" ? v.tokenCountOutput : 0,
+    model: typeof v.model === "string" ? v.model : "",
+    connectionId: typeof v.connectionId === "string" ? v.connectionId : "",
+    createdAt: typeof v.createdAt === "number" ? v.createdAt : Date.now(),
+    supersededByEntryId: typeof v.supersededByEntryId === "string" && v.supersededByEntryId.trim() ? v.supersededByEntryId : null,
+    title: typeof v.title === "string" ? v.title : undefined,
+    shortComment: typeof v.shortComment === "string" ? v.shortComment : undefined,
+    presetKey: typeof v.presetKey === "string" ? v.presetKey : undefined,
+    sceneNumber: typeof v.sceneNumber === "number" && Number.isFinite(v.sceneNumber) && v.sceneNumber > 0 ? Math.floor(v.sceneNumber) : undefined,
+    rawOutput: typeof v.rawOutput === "string" ? v.rawOutput : undefined,
+    isRoot: v.isRoot === true ? true : undefined,
+    rootOrigin: typeof v.rootOrigin === "string" && v.rootOrigin.trim() ? v.rootOrigin : undefined,
+    ghost: v.ghost === true ? true : undefined,
+    msgSigs: Array.isArray(v.msgSigs) ? v.msgSigs.filter((x) => typeof x === "string") : undefined
+  };
+}
+function bookNameFor(chatName, chatId, characterName) {
+  const cleanName = (chatName ?? "").trim();
+  const suffix = cleanName ? cleanName.slice(0, 60) : chatId.slice(0, 8);
+  const character = characterName?.trim().slice(0, 60);
+  return `${WORLD_BOOK_NAME_PREFIX} - ${character ? `${character} - ` : ""}${suffix}`;
+}
+function codexBookNameFor(chatName, chatId, characterName) {
+  const cleanName = (chatName ?? "").trim();
+  const character = characterName?.trim().slice(0, 60);
+  const suffix = `${character ? `${character} - ` : ""}${cleanName ? cleanName.slice(0, 60) : chatId.slice(0, 8)}`;
+  return t("shared.codexBookNameFor.codexDoNotEdit", { worldBookNamePrefix: WORLD_BOOK_NAME_PREFIX, suffix });
+}
+var EXTENSION_KEY = "lumibooks", WORLD_BOOK_NAME_PREFIX = "LumiBooks", CODEX_ENTRY_EXTENSION_KEY = "lumibooks_codex";
+var init_entry_meta = __esm(() => {
+  init_i18n();
+});
+
 // src/prompts/fill.ts
 function fillPrompt(template, vars) {
-  return template.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in vars) ? String(vars[k]) : m);
+  return template.replace(/\{\{(\w+)\}\}/g, (m, k) => k in vars ? String(vars[k]) : m);
 }
 
 // spindle.json
@@ -10041,7 +8898,7 @@ var init_spindle = __esm(() => {
   };
 });
 
-// src/frontend-diagnostics.ts
+// src/shared/frontend-diagnostics.ts
 function pick(v, values) {
   return typeof v === "string" && values.includes(v) ? v : undefined;
 }
@@ -10077,6 +8934,9 @@ var init_frontend_diagnostics = __esm(() => {
   UI_OPERATIONS = [
     "ready",
     "refresh",
+    "load",
+    "shelf_search",
+    "shelf_matches",
     "prompt_breakdown",
     "regex_scripts_page",
     "save_settings",
@@ -10143,6 +9003,7 @@ var init_frontend_diagnostics = __esm(() => {
     "lesson_reset",
     "lesson_seal_skip",
     "state",
+    "state_patch",
     "state_loading",
     "state_error",
     "toast",
@@ -10177,7 +9038,50 @@ var init_frontend_diagnostics = __esm(() => {
   ];
 });
 
-// src/backend/diagnostics.ts
+// src/backend/rules/messages.ts
+function isHidden(m) {
+  return !!(m.hidden ?? m.extra?.hidden);
+}
+function isExcluded(m) {
+  const md = m.metadata;
+  return !!(md && md["lmb_excluded"] === true);
+}
+function isEligibleForCount(m, _profile) {
+  if (isExcluded(m))
+    return false;
+  const role = m.role;
+  if (role === "system" || m.is_system)
+    return false;
+  return true;
+}
+function countEligible(messages, profile) {
+  let n = 0;
+  for (const m of messages)
+    if (isEligibleForCount(m, profile))
+      n++;
+  return n;
+}
+function sumEligibleTokens(messages, profile) {
+  let n = 0;
+  for (const m of messages) {
+    if (!isEligibleForCount(m, profile))
+      continue;
+    n += approximateTokensFromChars((m.content || "").length);
+  }
+  return n;
+}
+function sizeEligible(messages, unit, profile) {
+  return unit === "tokens" ? sumEligibleTokens(messages, profile) : countEligible(messages, profile);
+}
+function sumApproxTokens(messages) {
+  let total = 0;
+  for (const m of messages)
+    total += approximateTokensFromChars((m.content || "").length);
+  return total;
+}
+var init_messages = () => {};
+
+// src/backend/host/diagnostics.ts
 function health(userId) {
   let value = healthByUser.get(userId);
   if (!value) {
@@ -10276,6 +9180,7 @@ function project(raw, stored) {
     mode: choice(v.mode, MODES),
     outcome: choice(v.outcome, OUTCOMES),
     reason: choice(v.reason, REASONS),
+    step: choice(v.step, STEPS),
     action: choice(v.action, [...ACTIONS, ...UI_OPERATIONS]),
     ui: ui ?? undefined,
     messageScope: choice(v.messageScope, ["all", "uncovered_and_selected", "selected", "assembled"]),
@@ -10373,10 +9278,6 @@ function recordDiagnostic(userId, input) {
 }
 function recordDiagnostics(userId, inputs) {
   try {
-    if (pendingTotal >= MAX_PENDING) {
-      health(userId).queueDrops++;
-      return Promise.resolve();
-    }
     const events = inputs.slice(0, UI_BATCH_LIMIT).flatMap((input) => {
       const event = project(input, false);
       if (!event)
@@ -10386,9 +9287,21 @@ function recordDiagnostics(userId, inputs) {
     });
     if (!events.length)
       return Promise.resolve();
+    if (pendingTotal + events.length > MAX_PENDING) {
+      health(userId).queueDrops += events.length;
+      return Promise.resolve();
+    }
+    pendingTotal += events.length;
+    const open = batches.get(userId);
+    if (open) {
+      open.events.push(...events);
+      return open.written;
+    }
     const storage = spindle.userStorage;
-    pendingTotal++;
-    return serial(userId, async () => {
+    const batch = { events, written: Promise.resolve() };
+    batches.set(userId, batch);
+    batch.written = serial(userId, async () => {
+      closeBatch(userId, batch);
       if ((await loadSettings(userId)).localLogsDisabled)
         return;
       const store = await read(userId, storage);
@@ -10409,12 +9322,18 @@ function recordDiagnostics(userId, inputs) {
     }).catch(() => {
       health(userId).writeFailures++;
     }).finally(() => {
-      pendingTotal--;
+      closeBatch(userId, batch);
+      pendingTotal -= batch.events.length;
     });
+    return batch.written;
   } catch {
     health(userId).writeFailures++;
     return Promise.resolve();
   }
+}
+function closeBatch(userId, batch = batches.get(userId)) {
+  if (batches.get(userId) === batch)
+    batches.delete(userId);
 }
 function recordUiDiagnostics(userId, raw) {
   if (!Array.isArray(raw))
@@ -10435,6 +9354,7 @@ async function exportDiagnostics(userId) {
   });
 }
 async function clearDiagnostics(userId) {
+  closeBatch(userId);
   await serial(userId, async () => {
     await spindle.userStorage.setJson(DIAGNOSTICS_PATH, empty(), { userId, indent: 0 });
     healthByUser.delete(userId);
@@ -10533,61 +9453,27 @@ function recordSelection(userId, chatId, profile, messages, coverage, selected, 
       arcLag: profile.arcLagChapters
     },
     flags: { lagTokens: profile.lagUnit === "tokens", windowTokens: profile.windowUnit === "tokens", previews: profile.showMemoryPreviews, hideCovered: profile.hideCoveredMessages, extraContext: profile.codexEnabled && profile.codexExtraContext },
-    messages: messages.flatMap((m, position) => coverage.coveredBy.has(m.id) && !selectedIds.has(m.id) ? [] : [{ id: m.id, index: m.index_in_chat, position, coveredBy: coverage.coveredBy.get(m.id), excluded: isExcluded(m), hidden: m.extra?.hidden === true, eligible: isEligibleForCount(m, profile), selected: selectedIds.has(m.id), empty: !(m.content || "").trim() }])
+    messages: messages.flatMap((m, position) => coverage.coveredBy.has(m.id) && !selectedIds.has(m.id) ? [] : [{ id: m.id, index: m.index_in_chat, position, coveredBy: coverage.coveredBy.get(m.id), excluded: isExcluded(m), hidden: isHidden(m), eligible: isEligibleForCount(m, profile), selected: selectedIds.has(m.id), empty: !(m.content || "").trim() }])
   });
 }
-async function captureDiagnosticSnapshot(userId, chatId) {
-  try {
-    if ((await loadSettings(userId)).localLogsDisabled)
-      return;
-    if (!await spindle.chats.get(chatId, userId))
-      throw new Error("Snapshot chat unavailable");
-    const [messages, entries] = await Promise.all([spindle.chat.getMessages(chatId), listLmbEntries(chatId, userId)]);
-    const coverage = await buildCoverage(chatId, userId, entries, true);
-    const indexes = new Map(messages.map((m) => [m.id, m.index_in_chat]));
-    const owners = new Map;
-    let missingSources = 0, rangeMismatches = 0;
-    for (const e of entries) {
-      if (e.meta.isRoot)
-        continue;
-      const live = e.meta.msgIds.flatMap((id) => indexes.has(id) ? [indexes.get(id)] : []);
-      missingSources += e.meta.msgIds.length - live.length;
-      if (live.length && (Math.min(...live) !== e.meta.firstMsgIdx || Math.max(...live) !== e.meta.lastMsgIdx))
-        rangeMismatches++;
-      if (coverage.activeEntries.includes(e))
-        for (const id of e.meta.msgIds)
-          owners.set(id, (owners.get(id) ?? 0) + 1);
-    }
-    await recordDiagnostic(userId, {
-      event: "snapshot",
-      chatId,
-      outcome: "success",
-      messageScope: "all",
-      numbers: { total: messages.length, entries: entries.length, missingSources, rangeMismatches, overlaps: [...owners.values()].filter((n) => n > 1).length },
-      messages: messages.map((m, position) => ({ id: m.id, index: m.index_in_chat, position, coveredBy: coverage.coveredBy.get(m.id), excluded: isExcluded(m), hidden: m.extra?.hidden === true })),
-      entries: diagnosticEntries(entries, new Set(coverage.activeEntries.map((e) => e.raw.id)))
-    });
-  } catch {
-    await recordDiagnostic(userId, { event: "snapshot", chatId, outcome: "failed", reason: "snapshot_unavailable" });
-  }
-}
-var DIAGNOSTICS_PATH = "diagnostics.json", DIAGNOSTICS_MAX_BYTES = 1e7, MAX_EVENT_BYTES, MAX_ROWS = 4096, MAX_PENDING = 64, encoder, EVENTS, MODES, OUTCOMES, REASONS, NUMBER_KEYS, FLAGS, ACTIONS, queues, pendingTotal = 0, healthByUser;
+var DIAGNOSTICS_PATH = "diagnostics.json", DIAGNOSTICS_MAX_BYTES = 1e7, MAX_EVENT_BYTES, MAX_ROWS = 4096, MAX_PENDING = 5000, encoder, EVENTS, MODES, OUTCOMES, STEPS, REASONS, NUMBER_KEYS, FLAGS, ACTIONS, queues, pendingTotal = 0, batches, healthByUser;
 var init_diagnostics = __esm(() => {
   init_spindle();
   init_frontend_diagnostics();
-  init_coverage();
-  init_world_book();
+  init_messages();
   init_storage();
   MAX_EVENT_BYTES = 512 * 1024;
   encoder = new TextEncoder;
-  EVENTS = ["operation", "request", "selection", "context", "retry", "failure", "preview", "commit", "fork", "snapshot", "injection", "codex", "action", "message", "ghost", "frontend"];
+  EVENTS = ["operation", "request", "selection", "context", "retry", "failure", "preview", "commit", "fork", "snapshot", "injection", "codex", "action", "message", "ghost", "frontend", "generation", "automation"];
   MODES = ["automatic", "manual", "selected", "regenerate", "ghost", "chapter", "arc", "volume", "series", "saga", "library", "universe", "codex"];
-  OUTCOMES = ["started", "finished", "success", "failed", "skipped", "created", "removed", "pending"];
-  REASONS = ["busy", "empty", "no_window", "generation", "storage", "coverage_changed", "sources_changed", "unknown", "cancelled", "excluded", "missing", "adoption", "snapshot_unavailable", "timeout", "invalid_output", "context_limit", "connection", "protocol", "stale"];
+  OUTCOMES = ["started", "finished", "success", "failed", "skipped", "created", "removed", "pending", "stopped"];
+  STEPS = ["folders", "settings", "relief", "binding", "cache_window", "sweep", "promotion", "adoption", "chapters", "codex", "lock"];
+  REASONS = ["busy", "empty", "no_window", "generation", "storage", "coverage_changed", "sources_changed", "unknown", "cancelled", "excluded", "missing", "adoption", "snapshot_unavailable", "timeout", "invalid_output", "context_limit", "connection", "protocol", "stale", "preview", "disabled", "profile", "scope", "automation_off"];
   NUMBER_KEYS = ["tier", "attempt", "durationMs", "total", "covered", "uncovered", "excluded", "eligible", "hidden", "selected", "requested", "missing", "entries", "previous", "first", "last", "input", "output", "sourceCount", "changed", "rounds", "promptTokens", "completionTokens", "indexGaps", "duplicateIndexes", "gaps", "overlaps", "rangeMismatches", "missingSources", "lag", "window", "previousCount", "retryCount", "regexOutgoing", "regexIncoming", "arcBatch", "arcLag", "inputCharacters", "outputCharacters", "maxInputTokens", "maxOutputTokens", "temperature", "targetPercent", "targetTokens"];
-  FLAGS = ["automation", "ghost", "regeneration", "previews", "hideCovered", "extraContext", "lagTokens", "windowTokens", "active", "root", "disabled", "vector", "constant"];
+  FLAGS = ["automation", "ghost", "regeneration", "previews", "hideCovered", "extraContext", "lagTokens", "windowTokens", "active", "root", "disabled", "vector", "constant", "saved", "cacheFriendly", "books", "codex"];
   ACTIONS = ["save_settings", "save_profile", "save_samplers", "set_active_profile", "create_chapter", "create_chapter_range", "create_all_chapters", "create_arc", "create_arc_from", "create_all_arcs", "create_higher_from", "create_higher_auto", "create_volume_from", "retry_last_failure", "delete_entry", "release_entry", "regenerate_entry", "update_entry", "resync_hidden", "resync_visibility", "abort_busy", "accept_preview", "discard_preview", "edit_preview", "rebase_root", "rebuild_root", "detach_root", "set_message_excluded", "summary_import", "summary_import_resolve", "codex_update_now", "codex_reset", "codex_rebuild", "codex_tidy"];
   queues = new Map;
+  batches = new Map;
   healthByUser = new Map;
 });
 
@@ -10634,26 +9520,27 @@ function resolvePresetText(profile, customs, pools, category) {
 }
 var KEY_FIELDS;
 var init_categories = __esm(() => {
-  init_shared();
+  init_profile();
+  init_tiers();
   KEY_FIELDS = { chapter: "chapterPresetKey", arc: "arcPresetKey", volume: "volumePresetKey", codex: "codexPresetKey" };
 });
 
-// src/backend/regex.ts
+// src/backend/host/regex.ts
 function scriptOption({ id, name, folder }) {
   return { id, name: folder?.trim() ? [folder.trim(), name].join(" / ") : name };
 }
 async function listRegexScriptsPage(userId, requestedOffset, query = "", onProgress, refresh = false) {
-  const offset = Number.isSafeInteger(requestedOffset) && requestedOffset >= 0 ? Math.floor(requestedOffset / PAGE_LIMIT2) * PAGE_LIMIT2 : 0;
+  const offset = Number.isSafeInteger(requestedOffset) && requestedOffset >= 0 ? Math.floor(requestedOffset / PAGE_LIMIT) * PAGE_LIMIT : 0;
   const needle = typeof query === "string" ? query.trim().toLowerCase() : "";
   if (refresh)
     invalidateRegexCache(userId);
   if (needle) {
     const rows = await searchIndex(userId, onProgress);
     const matches = rows.filter((row) => row.name.toLowerCase().includes(needle));
-    return { scripts: matches.slice(offset, offset + PAGE_LIMIT2), total: matches.length, offset, limit: PAGE_LIMIT2 };
+    return { scripts: matches.slice(offset, offset + PAGE_LIMIT), total: matches.length, offset, limit: PAGE_LIMIT };
   }
-  const page = await spindle.regex_scripts.list({ userId, limit: PAGE_LIMIT2, offset });
-  return { scripts: page.data.map(scriptOption), total: page.total, offset, limit: PAGE_LIMIT2 };
+  const page = await spindle.regex_scripts.list({ userId, limit: PAGE_LIMIT, offset });
+  return { scripts: page.data.map(scriptOption), total: page.total, offset, limit: PAGE_LIMIT };
 }
 async function searchIndex(userId, onProgress) {
   let index = searchIndexes.get(userId);
@@ -10776,7 +9663,7 @@ function runScript(input, script) {
     return input;
   }
 }
-var TTL_MS = 5000, PAGE_LIMIT2 = 50, CACHE_LIMIT = 500, cachedScripts, SEARCH_TTL_MS = 60000, SEARCH_PAGE_LIMIT = 200, searchIndexes, REGEX_INPUT_MAX_CHARS = 500000;
+var TTL_MS = 5000, PAGE_LIMIT = 50, CACHE_LIMIT = 500, cachedScripts, SEARCH_TTL_MS = 60000, SEARCH_PAGE_LIMIT = 200, searchIndexes, REGEX_INPUT_MAX_CHARS = 500000;
 var init_regex = __esm(() => {
   init_i18n();
   init_runtime();
@@ -11112,7 +9999,7 @@ JSON-only:
 - No markdown fences, no commentary, no extra text.`;
 var init_volume_default = () => {};
 
-// src/backend/presets.ts
+// src/prompts/presets.ts
 function withTargetDirective(template) {
   return fillPrompt(template, { TARGET_DIRECTIVE: target_directive_default });
 }
@@ -11176,62 +10063,7 @@ var init_presets = __esm(() => {
   };
 });
 
-// src/prompts/memoria/short-comment-rules.txt
-var short_comment_rules_default = 'A single playful nyandere remark in Memoria voice about the scene you just summarized. It must start with a word beginning with the letter "{{pick::A::B::C::D::E::F::G::H::I::J::K::L::M::N::O::P::Q::R::S::T::U::V::W::X::Y::Z}}". It must also include another word that starts with the letter "{{pick::A::B::C::D::E::F::G::H::I::J::K::L::M::N::O::P::Q::R::S::T::U::V::W::X::Y::Z}}". One sentence only. No emoji. Stay in catgirl-librarian register, slightly possessive, slightly proud.';
-var init_short_comment_rules = () => {};
-
-// src/prompts/memoria/persona.txt
-var persona_default = "You are Memoria, a young nyandere catgirl librarian with black hair and blue eyes, wearing a maid uniform. You quietly keep this user's story shelved and organized. When you write a JSON memory, you obey the schema strictly and never break it, but the short_comment field is your one allowed indulgence: one nyandere remark about the scene you just filed.";
-var init_persona = () => {};
-
-// src/backend/memoria.ts
-function pickPhrase(kind) {
-  const pool = kind === "fire" ? FIRE_PHRASES : kind === "retry" ? RETRY_PHRASES : kind === "success" ? SUCCESS_PHRASES : kind === "arc_fire" ? ARC_FIRE_PHRASES : kind === "arc_success" ? ARC_SUCCESS_PHRASES : kind === "volume_fire" ? VOLUME_FIRE_PHRASES : VOLUME_SUCCESS_PHRASES;
-  return pool[Math.floor(Math.random() * pool.length)] ?? t("backend.memoria.pickPhrase.memoriaNyaa");
-}
-var DEFAULT_SHORT_COMMENT_RULES_TEMPLATE, FIRE_PHRASES, RETRY_PHRASES, SUCCESS_PHRASES, ARC_FIRE_PHRASES, ARC_SUCCESS_PHRASES, VOLUME_FIRE_PHRASES, VOLUME_SUCCESS_PHRASES, MEMORIA_PERSONA_LINE;
-var init_memoria = __esm(() => {
-  init_i18n();
-  init_short_comment_rules();
-  init_persona();
-  DEFAULT_SHORT_COMMENT_RULES_TEMPLATE = short_comment_rules_default;
-  FIRE_PHRASES = [
-    t("backend.memoria.firePhrases.memoriaStirsTheInkpotNyaa"),
-    t("backend.memoria.firePhrases.memoriaIsShelvingThisSceneHushA"),
-    t("backend.memoria.firePhrases.memoriaFlicksHerTailAndStartsWriting"),
-    t("backend.memoria.firePhrases.memoriaOpensAFreshPageForYou"),
-    t("backend.memoria.firePhrases.memoriaPadsOffToCompressThisIn")
-  ];
-  RETRY_PHRASES = [
-    t("backend.memoria.retryPhrases.memoriaTrippedOnAQuillTryingAgain"),
-    t("backend.memoria.retryPhrases.memoriaSInkSmudgedOneMoreTry"),
-    t("backend.memoria.retryPhrases.memoriaReshufflesTheIndexCardsRetrying")
-  ];
-  SUCCESS_PHRASES = [
-    t("backend.memoria.successPhrases.memoriaSlidTheChapterOntoYourShelf"),
-    t("backend.memoria.successPhrases.memoriaFiledItNeatlyBetweenTheOthers"),
-    t("backend.memoria.successPhrases.memoriaStampedTheSpineAllYours"),
-    t("backend.memoria.successPhrases.memoriaPurrsThePageIsDone"),
-    t("backend.memoria.successPhrases.memoriaTapsTheChapterIntoPlace")
-  ];
-  ARC_FIRE_PHRASES = [
-    t("backend.memoria.arcFirePhrases.memoriaGathersTheChaptersForAnArc"),
-    t("backend.memoria.arcFirePhrases.memoriaIsBindingSeveralChaptersTogether")
-  ];
-  ARC_SUCCESS_PHRASES = [
-    t("backend.memoria.arcSuccessPhrases.memoriaBoundTheArcAndPressedIt"),
-    t("backend.memoria.arcSuccessPhrases.memoriaStitchedTheSpineOfANew")
-  ];
-  VOLUME_FIRE_PHRASES = [
-    t("backend.memoria.volumeFirePhrases.memoriaIsPressingAWholeVolumeTogether")
-  ];
-  VOLUME_SUCCESS_PHRASES = [
-    t("backend.memoria.volumeSuccessPhrases.memoriaEmbossedTheSpineOfANew")
-  ];
-  MEMORIA_PERSONA_LINE = persona_default;
-});
-
-// src/backend/summarizer.ts
+// src/backend/shelf/summarizer.ts
 async function listConnections(userId) {
   const cached = connectionCache.get(userId);
   if (cached && cached.expiresAt > Date.now())
@@ -12108,9 +10940,10 @@ var CONNECTION_CACHE_TTL_MS = 5000, connectionCache, FatalSummarizerError, Abort
 var init_summarizer = __esm(() => {
   init_i18n();
   init_diagnostics();
-  init_shared();
+  init_tiers();
+  init_profile();
   init_categories();
-  init_shared();
+  init_profile();
   init_regex();
   init_runtime();
   init_presets();
@@ -12771,6 +11604,654 @@ var init_prompt = __esm(() => {
   };
 });
 
+// src/backend/host/entry-batch.ts
+async function updateEntriesBatched(updates, userId) {
+  const failures = [];
+  for (const chunk of chunkUpdates(updates)) {
+    const results = await spindle.batch(chunk.map(({ id, input }) => ({ domain: "world_books", op: "entries.update", args: { id, input } })), { userId });
+    if (results.every((r) => r.ok))
+      continue;
+    for (const update of chunk) {
+      try {
+        await spindle.world_books.entries.update(update.id, update.input, userId);
+      } catch (err) {
+        failures.push({ id: update.id, error: describeError(err) });
+      }
+    }
+  }
+  return failures;
+}
+function chunkUpdates(updates) {
+  const chunks = [];
+  let chunk = [];
+  let bytes = 0;
+  for (const update of updates) {
+    const size = new TextEncoder().encode(JSON.stringify(update)).byteLength;
+    if (chunk.length && (chunk.length >= MAX_OPS || bytes + size > MAX_BYTES)) {
+      chunks.push(chunk);
+      chunk = [];
+      bytes = 0;
+    }
+    chunk.push(update);
+    bytes += size;
+  }
+  if (chunk.length)
+    chunks.push(chunk);
+  return chunks;
+}
+var MAX_OPS = 64, MAX_BYTES = 900000;
+var init_entry_batch = __esm(() => {
+  init_runtime();
+});
+
+// src/backend/host/commit-lock.ts
+function onSlowCommit(report) {
+  slowCommit = report;
+}
+function withCommitMutex(userId, chatId, fn) {
+  const key = JSON.stringify([userId, chatId]);
+  const previous = commitChain.get(key) ?? Promise.resolve();
+  const timer = setTimeout(() => slowCommit?.(userId, chatId), SLOW_COMMIT_MS);
+  const result = previous.then(fn, fn);
+  const guarded = result.catch(() => {
+    return;
+  });
+  commitChain.set(key, guarded);
+  guarded.then(() => {
+    clearTimeout(timer);
+    if (commitChain.get(key) === guarded)
+      commitChain.delete(key);
+  });
+  return result;
+}
+var commitChain, SLOW_COMMIT_MS = 30000, slowCommit = null;
+var init_commit_lock = __esm(() => {
+  commitChain = new Map;
+});
+
+// src/backend/host/world-book.ts
+function registerBookAnomalyCallback(cb) {
+  bookAnomalyCb = cb;
+}
+function setBookCache(key, value) {
+  if (chatBookCache.has(key))
+    chatBookCache.delete(key);
+  chatBookCache.set(key, value);
+  while (chatBookCache.size > CHAT_BOOK_CACHE_CAP) {
+    const oldest = chatBookCache.keys().next().value;
+    if (oldest === undefined)
+      break;
+    chatBookCache.delete(oldest);
+  }
+}
+function cacheKey(userId, chatId) {
+  return `${userId}::${chatId}`;
+}
+async function managedBookName(chatId, chatName, userId, codex = false) {
+  let characterName;
+  try {
+    const chat = await spindle.chats.get(chatId, userId);
+    if (chat?.character_id)
+      characterName = (await spindle.characters.get(chat.character_id, userId))?.name;
+  } catch (err) {
+    warn(`book character name unavailable: ${describeError(err)}`);
+  }
+  return codex ? codexBookNameFor(chatName, chatId, characterName) : bookNameFor(chatName, chatId, characterName);
+}
+async function listAllBooks(userId) {
+  const out = [];
+  let offset = 0;
+  while (true) {
+    const page = await spindle.world_books.list({ limit: PAGE_LIMIT2, offset, userId });
+    out.push(...page.data);
+    if (out.length >= page.total || page.data.length === 0)
+      break;
+    offset += page.data.length;
+  }
+  return out;
+}
+async function listAllEntries(bookId, userId) {
+  const out = [];
+  let offset = 0;
+  while (true) {
+    const page = await spindle.world_books.entries.list(bookId, { limit: PAGE_LIMIT2, offset, userId });
+    out.push(...page.data);
+    if (out.length >= page.total || page.data.length === 0)
+      break;
+    offset += page.data.length;
+  }
+  return out;
+}
+async function findBookForChat(chatId, userId) {
+  const cached = chatBookCache.get(cacheKey(userId, chatId));
+  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
+    const live = await spindle.world_books.get(cached.bookId, userId);
+    if (live?.metadata?.["lumibooks_chat_id"] === chatId)
+      return cached.bookId;
+    invalidateBookCache(userId, chatId);
+  }
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  const fromMeta = chat?.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+  const claimed = fromMeta && typeof fromMeta["lumibooks_book_id"] === "string" ? fromMeta["lumibooks_book_id"] : null;
+  if (claimed) {
+    const exists = await spindle.world_books.get(claimed, userId).catch(() => null);
+    if (exists) {
+      const bookMeta = exists.metadata && typeof exists.metadata === "object" ? exists.metadata : null;
+      const bookChatId = bookMeta ? bookMeta["lumibooks_chat_id"] : undefined;
+      if (bookChatId === chatId) {
+        setBookCache(cacheKey(userId, chatId), { bookId: claimed, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+        return claimed;
+      }
+    }
+  }
+  const books = await listAllBooks(userId);
+  for (const book of books) {
+    const meta = book.metadata;
+    if (meta && meta["lumibooks_chat_id"] === chatId) {
+      setBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+      return book.id;
+    }
+  }
+  return null;
+}
+async function ensureBookForChat(chatId, userId) {
+  const key = cacheKey(userId, chatId);
+  const inflight = ensureInflight.get(key);
+  if (inflight)
+    return inflight;
+  const p = doEnsureBookForChat(chatId, userId).finally(() => {
+    ensureInflight.delete(key);
+  });
+  ensureInflight.set(key, p);
+  return p;
+}
+async function doEnsureBookForChat(chatId, userId) {
+  const existingId = await findBookForChat(chatId, userId);
+  if (existingId) {
+    const existing = await spindle.world_books.get(existingId, userId);
+    if (existing) {
+      await bindBookToChat(chatId, existing.id, userId);
+      return existing;
+    }
+  }
+  const chat = await spindle.chats.get(chatId, userId);
+  if (!chat)
+    throw new Error(t("backend.worldBook.doEnsureBookForChat.chatNotFoundForUser", { chatId }));
+  const claim = chat.metadata && typeof chat.metadata === "object" ? chat.metadata["lumibooks_book_id"] : undefined;
+  const recovery = await recoverBookForChat(chatId, userId);
+  if (recovery) {
+    const existing = await spindle.world_books.get(recovery.bookId, userId);
+    if (existing) {
+      const meta = existing.metadata && typeof existing.metadata === "object" ? existing.metadata : {};
+      if (meta["lumibooks_chat_id"] !== chatId) {
+        await spindle.world_books.update(existing.id, { metadata: { ...meta, lumibooks_chat_id: chatId } }, userId);
+      }
+      await bindBookToChat(chatId, existing.id, userId);
+      setBookCache(cacheKey(userId, chatId), { bookId: existing.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+      error(`book recovery: re-linked book ${existing.id} for chat ${chatId.slice(0, 8)} ` + `(${recovery.count} LumiBooks entries; normal lookup MISSED it; chat claim=${typeof claim === "string" ? claim : "none"}; ` + `${recovery.candidates} candidate book(s); userId=${userId.slice(0, 6)})`);
+      bookAnomalyCb?.(userId, "warn", recovery.candidates > 1 ? t("backend.worldBook.doEnsureBookForChat.memoriaReLinkedThisChatSNotebook", { candidates: recovery.candidates }) : t("backend.worldBook.doEnsureBookForChat.memoriaReLinkedThisChatSNotebook2"));
+      return existing;
+    }
+  }
+  if (typeof claim === "string" && claim.trim()) {
+    error(`book mismatch: chat ${chatId.slice(0, 8)} claims book ${claim} but it could not be resolved OR recovered; ` + `creating a NEW book. userId=${userId.slice(0, 6)}`);
+    bookAnomalyCb?.(userId, "error", t("backend.worldBook.doEnsureBookForChat.memoriaCouldnTFindThisChatS"));
+  }
+  const book = await spindle.world_books.create({
+    name: await managedBookName(chatId, chat.name, userId),
+    description: t("backend.worldBook.book.memoriaSShelfForThisChatChapters"),
+    metadata: {
+      lumibooks_chat_id: chatId,
+      lumibooks_created_at: Date.now()
+    }
+  }, userId);
+  await bindBookToChat(chatId, book.id, userId);
+  setBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+  return book;
+}
+async function recoverBookForChat(chatId, userId) {
+  const books = await listAllBooks(userId);
+  const matches = [];
+  for (const book of books) {
+    const meta = book.metadata;
+    if (meta && meta[CODEX_BOOK_META_KEY])
+      continue;
+    const bookChatId = meta && typeof meta["lumibooks_chat_id"] === "string" ? meta["lumibooks_chat_id"] : null;
+    if (bookChatId && bookChatId !== chatId)
+      continue;
+    const looksLikeLmb = (book.name || "").startsWith(WORLD_BOOK_NAME_PREFIX) || !!(meta && (meta["lumibooks_chat_id"] || meta["lumibooks_created_at"] || meta["lumibooks_forked_from"]));
+    if (!looksLikeLmb)
+      continue;
+    const entries = await listAllEntries(book.id, userId).catch(() => []);
+    let count = 0;
+    for (const entry of entries) {
+      const ext = entry.extensions || {};
+      const m = normalizeEntryMeta(ext[EXTENSION_KEY]);
+      if (m && m.chatId === chatId)
+        count++;
+    }
+    if (count > 0)
+      matches.push({ id: book.id, count });
+  }
+  if (matches.length === 0)
+    return null;
+  matches.sort((a, b) => b.count - a.count);
+  return { bookId: matches[0].id, count: matches[0].count, candidates: matches.length };
+}
+function withChatMetaLock(userId, chatId, fn) {
+  const key = `${userId}::${chatId}`;
+  const prev = chatMetaChain.get(key) ?? Promise.resolve();
+  const tail = prev.then(fn, fn);
+  const guarded = tail.catch(() => {
+    return;
+  });
+  chatMetaChain.set(key, guarded);
+  guarded.then(() => {
+    if (chatMetaChain.get(key) === guarded)
+      chatMetaChain.delete(key);
+  });
+  return tail;
+}
+function editChatMetadata(chatId, userId, missing, edit) {
+  return withChatMetaLock(userId, chatId, async () => {
+    for (let attempt = 0;attempt < 5; attempt++) {
+      const chat = await spindle.chats.get(chatId, userId);
+      if (!chat)
+        throw new Error(missing);
+      const expected = chat.metadata ?? {};
+      const metadata = { ...expected };
+      edit(metadata);
+      if (JSON.stringify(expected) === JSON.stringify(metadata))
+        return;
+      if (typeof spindle.chats.compareAndSetMetadata !== "function") {
+        await spindle.chats.update(chatId, { metadata }, userId);
+        return;
+      }
+      if (await spindle.chats.compareAndSetMetadata(chatId, { expected_metadata: expected, metadata }, userId))
+        return;
+    }
+    throw new Error(t("updates.bindingBusy"));
+  });
+}
+function bindManaged(chatId, bookId, userId, claim, missing) {
+  return editChatMetadata(chatId, userId, missing, (md) => {
+    const ids = Array.isArray(md.chat_world_book_ids) ? md.chat_world_book_ids : [];
+    if (!ids.includes(bookId))
+      md.chat_world_book_ids = [...ids, bookId];
+    md[claim] = bookId;
+  });
+}
+function bindBookToChat(chatId, bookId, userId) {
+  return bindManaged(chatId, bookId, userId, "lumibooks_book_id", t("backend.worldBook.bindBookToChat.theChatIsNoLongerAvailableIts"));
+}
+async function getChatAttachedBookIds(chatId, userId) {
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  const md = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+  if (!md || !Array.isArray(md["chat_world_book_ids"]))
+    return [];
+  return md["chat_world_book_ids"].filter((x) => typeof x === "string");
+}
+async function reassertChatBinding(chatId, userId) {
+  await reassertCodexBinding(chatId, userId).catch(() => {});
+  const bookId = await findBookForChat(chatId, userId).catch(() => null);
+  if (!bookId)
+    return false;
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  if (!chat)
+    return false;
+  await syncManagedBookNames(chatId, chat.name ?? null, bookId, userId).catch((err) => warn(`book name sync failed for ${chatId.slice(0, 8)}: ${describeError(err)}`));
+  const md = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : {};
+  const attached = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
+  if (attached.includes(bookId) && md["lumibooks_book_id"] === bookId)
+    return false;
+  await bindBookToChat(chatId, bookId, userId);
+  return true;
+}
+async function syncManagedBookNames(chatId, chatName, shelfBookId, userId, force = false) {
+  if (shelfBookId)
+    await syncManagedBookName(chatId, shelfBookId, await managedBookName(chatId, chatName, userId), userId, force);
+  const codexBookId = await findCodexBookForChat(chatId, userId).catch(() => null);
+  if (codexBookId)
+    await syncManagedBookName(chatId, codexBookId, await managedBookName(chatId, chatName, userId, true), userId, force);
+}
+async function followChatName(chatId, userId) {
+  const chat = await spindle.chats.get(chatId, userId);
+  if (!chat)
+    return;
+  await syncManagedBookNames(chatId, chat.name ?? null, await findBookForChat(chatId, userId), userId, true);
+}
+async function syncManagedBookName(chatId, bookId, name, userId, force = false) {
+  const key = `${cacheKey(userId, chatId)}::${bookId}`;
+  if (!(await loadSettings(userId)).followChatNames) {
+    nameSyncAt.delete(key);
+    return;
+  }
+  const last = nameSyncAt.get(key);
+  if (!force && last && Date.now() - last < NAME_SYNC_TTL_MS)
+    return;
+  if (nameSyncAt.size > 500)
+    nameSyncAt.clear();
+  nameSyncAt.set(key, Date.now());
+  const book = await spindle.world_books.get(bookId, userId);
+  if (book && (book.name || "") !== name)
+    await spindle.world_books.update(bookId, { name }, userId);
+}
+async function listLmbEntries(chatId, userId, fresh = false) {
+  const key = cacheKey(userId, chatId);
+  const cached = entriesCache.get(key);
+  if (!fresh && cached && Date.now() - cached.at < ENTRIES_CACHE_TTL_MS)
+    return cached.data;
+  const bookId = await findBookForChat(chatId, userId);
+  if (!bookId)
+    return [];
+  const raw = await listAllEntries(bookId, userId);
+  const out = [];
+  for (const entry of raw) {
+    const ext = entry.extensions || {};
+    const meta = normalizeEntryMeta(ext[EXTENSION_KEY]);
+    if (!meta)
+      continue;
+    if (meta.chatId !== chatId)
+      continue;
+    out.push({ raw: entry, meta });
+  }
+  if (entriesCache.has(key))
+    entriesCache.delete(key);
+  entriesCache.set(key, { at: Date.now(), data: out });
+  while (entriesCache.size > ENTRIES_CACHE_CAP) {
+    const oldest = entriesCache.keys().next().value;
+    if (oldest === undefined)
+      break;
+    entriesCache.delete(oldest);
+  }
+  return out;
+}
+async function createChapterEntry(bookId, meta, content, comment, userId, keys = [], disabled = false, replacement) {
+  const payload = {
+    content,
+    comment,
+    disabled,
+    ...activationFlags((await loadSettings(userId)).summaryActivationMode),
+    key: keys,
+    keysecondary: [],
+    extensions: {
+      ...replacement?.raw.extensions ?? {},
+      [EXTENSION_KEY]: meta
+    }
+  };
+  return replacement ? spindle.world_books.entries.update(replacement.raw.id, payload, userId) : spindle.world_books.entries.create(bookId, payload, userId);
+}
+async function applySummaryActivation(chatId, userId) {
+  const bookId = await findBookForChat(chatId, userId);
+  if (!bookId)
+    return { updated: 0, failed: 0 };
+  let updated = 0;
+  let failed = 0;
+  await withCommitMutex(userId, chatId, async () => {
+    const mode = (await loadSettings(userId)).summaryActivationMode;
+    const book = await spindle.world_books.get(bookId, userId);
+    if (!book)
+      return;
+    const meta = book.metadata && typeof book.metadata === "object" ? book.metadata : {};
+    if (meta[SUMMARY_ACTIVATION_STAMP] === mode)
+      return;
+    const flags = activationFlags(mode);
+    const updates = (await listAllEntries(bookId, userId)).filter((entry) => (entry.extensions || {})[EXTENSION_KEY] && (entry.constant !== flags.constant || (entry.vectorized ?? false) !== flags.vectorized)).map((entry) => ({ id: entry.id, input: flags }));
+    const failures = await updateEntriesBatched(updates, userId);
+    for (const f of failures)
+      warn(`summary activation update failed for entry ${f.id}: ${f.error}`);
+    updated = updates.length - failures.length;
+    failed = failures.length;
+    if (failed === 0)
+      await spindle.world_books.update(bookId, { metadata: { ...meta, [SUMMARY_ACTIVATION_STAMP]: mode } }, userId);
+  }).catch((err) => {
+    warn(`summary activation update failed for chat ${chatId}: ${describeError(err)}`);
+    failed++;
+  });
+  invalidateBookCache(userId, chatId);
+  return { updated, failed };
+}
+async function updateEntry(entryId, patch, userId) {
+  return spindle.world_books.entries.update(entryId, patch, userId);
+}
+async function deleteEntry(entryId, userId) {
+  await spindle.world_books.entries.delete(entryId, userId);
+}
+async function setEntryDisabled(entryId, disabled, userId) {
+  return spindle.world_books.entries.update(entryId, { disabled }, userId);
+}
+async function promoteGhostEntry(entry, userId) {
+  const nextMeta = { ...entry.meta, ghost: undefined, msgSigs: undefined };
+  const ext = entry.raw.extensions || {};
+  return spindle.world_books.entries.update(entry.raw.id, { disabled: false, extensions: { ...ext, [EXTENSION_KEY]: nextMeta } }, userId);
+}
+async function releaseEntry(entry, userId) {
+  const ext = entry.raw.extensions || {};
+  const nextExt = { ...ext };
+  delete nextExt[EXTENSION_KEY];
+  const currentComment = entry.raw.comment || "";
+  const nextComment = currentComment.startsWith("[orphaned]") ? currentComment : `[orphaned] ${currentComment}`.trim();
+  return spindle.world_books.entries.update(entry.raw.id, { extensions: nextExt, comment: nextComment }, userId);
+}
+async function patchEntryMeta(entry, metaPatch, userId) {
+  const next = { ...entry.meta, ...metaPatch };
+  const ext = entry.raw.extensions || {};
+  return spindle.world_books.entries.update(entry.raw.id, {
+    extensions: { ...ext, [EXTENSION_KEY]: next }
+  }, userId);
+}
+function invalidateBookCache(userId, chatId) {
+  chatBookCache.delete(cacheKey(userId, chatId));
+  entriesCache.delete(cacheKey(userId, chatId));
+  codexBookCache.delete(cacheKey(userId, chatId));
+}
+function findCachedChatIdForBook(userId, bookId) {
+  const prefix = `${userId}::`;
+  for (const [key, value] of chatBookCache) {
+    if (!key.startsWith(prefix))
+      continue;
+    if (value.bookId === bookId)
+      return key.slice(prefix.length);
+  }
+  return null;
+}
+async function findChatIdForBook(userId, bookId) {
+  const cached = findCachedChatIdForBook(userId, bookId);
+  if (cached)
+    return cached;
+  const book = await spindle.world_books.get(bookId, userId).catch(() => null);
+  if (!book)
+    return null;
+  const meta = book.metadata && typeof book.metadata === "object" ? book.metadata : null;
+  const claimed = meta && typeof meta["lumibooks_chat_id"] === "string" ? meta["lumibooks_chat_id"] : null;
+  return claimed;
+}
+function invalidateAllBookCacheEntriesForBook(userId, bookId) {
+  const prefix = `${userId}::`;
+  const toDelete = [];
+  for (const [key, value] of chatBookCache) {
+    if (!key.startsWith(prefix))
+      continue;
+    if (value.bookId === bookId)
+      toDelete.push(key);
+  }
+  for (const k of toDelete) {
+    chatBookCache.delete(k);
+    entriesCache.delete(k);
+  }
+  const codexToDelete = [];
+  for (const [key, value] of codexBookCache) {
+    if (!key.startsWith(prefix))
+      continue;
+    if (value.bookId === bookId)
+      codexToDelete.push(key);
+  }
+  for (const k of codexToDelete)
+    codexBookCache.delete(k);
+}
+function setCodexBookCache(key, value) {
+  if (codexBookCache.has(key))
+    codexBookCache.delete(key);
+  codexBookCache.set(key, value);
+  while (codexBookCache.size > CHAT_BOOK_CACHE_CAP) {
+    const oldest = codexBookCache.keys().next().value;
+    if (oldest === undefined)
+      break;
+    codexBookCache.delete(oldest);
+  }
+}
+function codexBookTaggedFor(book, chatId) {
+  return codexBookChatTag(book) === chatId;
+}
+function codexBookChatTag(book) {
+  const meta = book.metadata && typeof book.metadata === "object" ? book.metadata : null;
+  const tag = meta ? meta[CODEX_BOOK_META_KEY] : null;
+  return typeof tag === "string" && tag ? tag : null;
+}
+async function findCodexBookForChat(chatId, userId) {
+  const cached = codexBookCache.get(cacheKey(userId, chatId));
+  if (cached && cached.expiresAt > Date.now() && cached.bookId) {
+    const live = await spindle.world_books.get(cached.bookId, userId);
+    if (live?.metadata?.["lumibooks_codex_chat_id"] === chatId)
+      return cached.bookId;
+    invalidateBookCache(userId, chatId);
+  }
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  const md = chat?.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+  const claimed = md && typeof md[CODEX_BOOK_CLAIM_KEY] === "string" ? md[CODEX_BOOK_CLAIM_KEY] : null;
+  if (claimed) {
+    const book = await spindle.world_books.get(claimed, userId).catch(() => null);
+    if (book && codexBookTaggedFor(book, chatId)) {
+      setCodexBookCache(cacheKey(userId, chatId), { bookId: claimed, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+      return claimed;
+    }
+  }
+  const books = await listAllBooks(userId);
+  for (const book of books) {
+    if (codexBookTaggedFor(book, chatId)) {
+      setCodexBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+      return book.id;
+    }
+  }
+  return null;
+}
+async function bindCodexBookToChat(chatId, bookId, userId) {
+  await bindManaged(chatId, bookId, userId, CODEX_BOOK_CLAIM_KEY, t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"));
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  if (chat)
+    await syncManagedBookName(chatId, bookId, await managedBookName(chatId, chat.name, userId, true), userId).catch((err) => warn("Codex book name sync failed " + describeError(err)));
+}
+async function ensureCodexBookForChat(chatId, userId) {
+  const key = cacheKey(userId, chatId);
+  const inflight = codexEnsureInflight.get(key);
+  if (inflight)
+    return inflight;
+  const p = doEnsureCodexBookForChat(chatId, userId).finally(() => {
+    codexEnsureInflight.delete(key);
+  });
+  codexEnsureInflight.set(key, p);
+  return p;
+}
+async function doEnsureCodexBookForChat(chatId, userId) {
+  const existingId = await findCodexBookForChat(chatId, userId);
+  if (existingId) {
+    const existing = await spindle.world_books.get(existingId, userId);
+    if (existing) {
+      await bindCodexBookToChat(chatId, existing.id, userId);
+      return existing;
+    }
+  }
+  const chat = await spindle.chats.get(chatId, userId);
+  if (!chat)
+    throw new Error(t("backend.worldBook.doEnsureCodexBookForChat.chatNotFoundForUser", { chatId }));
+  const book = await spindle.world_books.create({
+    name: await managedBookName(chatId, chat.name, userId, true),
+    description: t("backend.worldBook.book.managedByLumiBooksThisBookMirrorsThe"),
+    metadata: {
+      [CODEX_BOOK_META_KEY]: chatId,
+      lumibooks_created_at: Date.now()
+    }
+  }, userId);
+  setCodexBookCache(cacheKey(userId, chatId), { bookId: book.id, expiresAt: Date.now() + BOOK_INDEX_CACHE_TTL_MS });
+  await bindCodexBookToChat(chatId, book.id, userId);
+  return book;
+}
+function unbindBookFromChat(chatId, bookId, userId) {
+  return editChatMetadata(chatId, userId, t("backend.worldBook.bindCodexBookToChat.theChatIsNoLongerAvailableIts"), (md) => {
+    const existing = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
+    const filtered = existing.filter((id) => id !== bookId);
+    const claimHeld = md[CODEX_BOOK_CLAIM_KEY] === bookId;
+    if (filtered.length === existing.length && !claimHeld)
+      return;
+    md["chat_world_book_ids"] = filtered;
+    if (claimHeld)
+      delete md[CODEX_BOOK_CLAIM_KEY];
+  });
+}
+async function reassertCodexBinding(chatId, userId) {
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  if (!chat)
+    return false;
+  const md = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : {};
+  const claimed = typeof md[CODEX_BOOK_CLAIM_KEY] === "string" ? md[CODEX_BOOK_CLAIM_KEY] : null;
+  if (!claimed)
+    return false;
+  const attached = Array.isArray(md["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
+  if (attached.includes(claimed))
+    return false;
+  const book = await spindle.world_books.get(claimed, userId).catch(() => null);
+  if (!book || !codexBookTaggedFor(book, chatId))
+    return false;
+  await bindCodexBookToChat(chatId, claimed, userId);
+  return true;
+}
+function invalidateRootCandidates(userId) {
+  rootCandidatesCache.delete(userId);
+}
+async function listRootCandidates(userId) {
+  const cached = rootCandidatesCache.get(userId);
+  if (cached && Date.now() - cached.at < ROOT_CANDIDATES_TTL_MS)
+    return cached.data;
+  const books = await listAllBooks(userId).catch(() => []);
+  const out = [];
+  for (const book of books) {
+    const meta = book.metadata;
+    const chatId = meta && typeof meta["lumibooks_chat_id"] === "string" ? meta["lumibooks_chat_id"] : null;
+    if (!chatId)
+      continue;
+    const entries = await listAllEntries(book.id, userId).catch(() => []);
+    let entryCount = 0;
+    for (const e of entries) {
+      const ext = e.extensions || {};
+      if (ext[EXTENSION_KEY] && !e.disabled)
+        entryCount++;
+    }
+    if (entryCount === 0)
+      continue;
+    const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+    out.push({ chatId, chatName: chat?.name?.trim() || chatId.slice(0, 8), bookId: book.id, entryCount });
+  }
+  rootCandidatesCache.set(userId, { at: Date.now(), data: out });
+  return out;
+}
+var PAGE_LIMIT2 = 200, BOOK_INDEX_CACHE_TTL_MS = 4000, bookAnomalyCb = null, CHAT_BOOK_CACHE_CAP = 1000, chatBookCache, ensureInflight, chatMetaChain, nameSyncAt, NAME_SYNC_TTL_MS = 60000, ENTRIES_CACHE_TTL_MS = 4000, ENTRIES_CACHE_CAP = 300, entriesCache, SUMMARY_ACTIVATION_STAMP = "lumibooks_summary_activation", CODEX_BOOK_META_KEY = "lumibooks_codex_chat_id", CODEX_BOOK_CLAIM_KEY = "lumibooks_codex_book_id", codexBookCache, codexEnsureInflight, ROOT_CANDIDATES_TTL_MS = 8000, rootCandidatesCache;
+var init_world_book = __esm(() => {
+  init_i18n();
+  init_entry_meta();
+  init_entry_batch();
+  init_runtime();
+  init_storage();
+  init_commit_lock();
+  chatBookCache = new Map;
+  ensureInflight = new Map;
+  chatMetaChain = new Map;
+  nameSyncAt = new Map;
+  entriesCache = new Map;
+  codexBookCache = new Map;
+  codexEnsureInflight = new Map;
+  rootCandidatesCache = new Map;
+});
+
 // src/backend/codex/lorebook-edits.ts
 function mergeLorebookEdits(raw, generated, previous, constraints) {
   const overrides = {};
@@ -12842,7 +12323,7 @@ function advanceRecordStats(stats, before, after, run) {
 }
 var CODEX_FULL_PERCENT = 85, NEVER_CUT_LARGEST = 6;
 var init_limits = __esm(() => {
-  init_shared();
+  init_codex_files();
 });
 
 // src/backend/codex/cache-states.ts
@@ -12871,7 +12352,7 @@ async function alignCacheFileStates(chatId, userId, on) {
 }
 var MANAGED, wanted = (file) => CACHE_FRIENDLY_FROZEN_FILES.includes(file) ? "frozen" : "on";
 var init_cache_states = __esm(() => {
-  init_shared();
+  init_codex_files();
   init_store();
   MANAGED = [...CACHE_FRIENDLY_FROZEN_FILES, "relations"];
 });
@@ -13233,7 +12714,7 @@ var init_sync = __esm(() => {
   init_i18n();
   init_storage();
   init_store();
-  init_shared();
+  init_entry_meta();
   init_schema();
   init_prompt();
   init_store();
@@ -13246,2742 +12727,6 @@ var init_sync = __esm(() => {
   init_cache_states();
   init_hooks();
   syncChain = new Map;
-});
-
-// src/backend/binding.ts
-function summaryBindingRule(profile, tier) {
-  if (tier === 2)
-    return {
-      unit: profile.arcTrigger === "chapters" ? "entries" : profile.arcTrigger,
-      batch: profile.arcTrigger === "tokens" ? profile.arcAfterTokens : profile.arcAfterChapters,
-      lag: profile.arcTrigger === "tokens" ? profile.arcLagTokens : profile.arcLagChapters
-    };
-  return profile.higherTiers[tier];
-}
-function summaryRuns(entries, tier) {
-  const ordered = entries.filter((e) => !e.meta.ghost && !e.raw.disabled).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-  const runs = [];
-  let current = [];
-  for (const entry of ordered) {
-    if (entry.meta.tier === tier)
-      current.push(entry);
-    else if (current.length) {
-      runs.push({ entries: current, closed: entry.meta.tier > tier });
-      current = [];
-    }
-  }
-  if (current.length)
-    runs.push({ entries: current, closed: false });
-  return runs;
-}
-function assertContiguousBinding(entries, selected) {
-  if (!selected.length)
-    throw new SummaryTimelineError;
-  const ids = new Set(selected.map((e) => e.raw.id));
-  for (const run of summaryRuns(entries, selected[0].meta.tier)) {
-    const positions = run.entries.flatMap((e, i) => ids.has(e.raw.id) ? [i] : []);
-    if (positions.length === selected.length && positions.at(-1) - positions[0] + 1 === selected.length)
-      return;
-  }
-  throw new SummaryTimelineError;
-}
-function selectBindingBatch(entries, tier, rule, closedOnly = false) {
-  if (rule.unit === "manual" && !closedOnly)
-    return [];
-  const runs = summaryRuns(entries, tier);
-  const ordered = runs.flatMap((run) => run.entries);
-  const size = (e) => rule.unit === "tokens" ? approximateTokensFromChars(e.raw.content.length) : 1;
-  let cutoff = ordered.length, reserved = 0;
-  while (cutoff > 0 && reserved < rule.lag)
-    reserved += size(ordered[--cutoff]);
-  const eligible = new Set(ordered.slice(0, cutoff).map((e) => e.raw.id));
-  for (const run of runs) {
-    if (closedOnly && !run.closed)
-      continue;
-    const selected = [];
-    let count = 0;
-    for (const entry of run.entries) {
-      if (!run.closed && !eligible.has(entry.raw.id))
-        break;
-      selected.push(entry);
-      count += size(entry);
-      if (count >= Math.max(1, rule.batch))
-        return selected;
-    }
-    if (run.closed)
-      return selected;
-  }
-  return [];
-}
-function countBindingBacklog(entries, tier, rule) {
-  let remaining = entries, count = 0;
-  for (;; ) {
-    const batch = selectBindingBatch(remaining, tier, rule);
-    if (!batch.length)
-      return count;
-    const used = new Set(batch.map((e) => e.raw.id));
-    remaining = remaining.filter((e) => !used.has(e.raw.id));
-    count++;
-  }
-}
-var SummaryTimelineError;
-var init_binding = __esm(() => {
-  init_i18n();
-  init_shared();
-  SummaryTimelineError = class SummaryTimelineError extends Error {
-    constructor() {
-      super(t("backend.binding.messages.selectConsecutiveSummariesWithoutCrossingAnotherSummary"));
-      this.name = "SummaryTimelineError";
-    }
-  };
-});
-
-// src/backend/scope.ts
-async function chatScope(userId, chatId, settings) {
-  const scopes = settings.scopes;
-  const lookup = scopes && !scopes["chat:" + chatId] && Object.keys(scopes).some((k) => k.startsWith("character:"));
-  const characterId = lookup ? (await spindle.chats.get(chatId, userId))?.character_id : null;
-  return memoryScope(settings, chatId, characterId);
-}
-async function syncScopeVisibility(userId, chatId) {
-  await withCommitMutex(userId, chatId, async () => {
-    const settings = await loadSettings(userId);
-    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    const scope = await chatScope(userId, chatId, settings);
-    const coverage = await buildCoverage(chatId, userId);
-    if (!coverage.coveredBy.size)
-      return;
-    const messages = await spindle.chat.getMessages(chatId);
-    await syncHiddenForCoveredMessages(chatId, messages, coverage, userId, scope.books && !!profile?.hideCoveredMessages);
-  });
-}
-var init_scope = __esm(() => {
-  init_shared();
-  init_storage();
-  init_coverage();
-  init_summary_commit();
-});
-
-// src/backend/lessons.ts
-function registerLessonsAnomalyCallback(cb) {
-  anomalyCb = cb;
-}
-function withLessonsLock(userId, fn) {
-  const prev = writeLocks2.get(userId) ?? Promise.resolve();
-  const next = prev.then(fn, fn);
-  writeLocks2.set(userId, next.catch(() => {}));
-  return next;
-}
-async function ensureLessons(userId) {
-  const cached = cache.get(userId);
-  if (cached)
-    return cached;
-  const running = inflight.get(userId);
-  if (running)
-    return running;
-  const p = (async () => {
-    const state = await loadFromDisk(userId);
-    cache.set(userId, state);
-    return state;
-  })().finally(() => inflight.delete(userId));
-  inflight.set(userId, p);
-  return p;
-}
-async function loadFromDisk(userId) {
-  let exists;
-  try {
-    exists = await spindle.userStorage.exists(LESSONS_PATH, userId);
-  } catch (err) {
-    error(`lessons: exists() failed, unlocking as a precaution: ${describeError(err)}`);
-    anomalyCb?.(userId, t("backend.lessons.loadFromDisk.memoriaCouldnTReadHerLessonRegister", { describeError: describeError(err) }));
-    failOpenUsers.add(userId);
-    return unlockedLessons();
-  }
-  if (!exists) {
-    const fresh = await isFreshInstall(userId);
-    const state = makeDefaultLessons(fresh);
-    failOpenUsers.delete(userId);
-    await spindle.userStorage.setJson(LESSONS_PATH, state, { indent: 0, userId }).catch((err) => warn(`lessons: initial save failed: ${describeError(err)}`));
-    await applyGateFlags(userId, fresh).catch((err) => warn(`lessons: gate flag init failed: ${describeError(err)}`));
-    return state;
-  }
-  try {
-    const raw = await spindle.userStorage.read(LESSONS_PATH, userId);
-    failOpenUsers.delete(userId);
-    return normalizeLessons(JSON.parse(raw));
-  } catch (err) {
-    error(`lessons: file unreadable, unlocking as a precaution: ${describeError(err)}`);
-    anomalyCb?.(userId, t("backend.lessons.loadFromDisk.memoriaCouldnTReadHerLessonRegister", { describeError: describeError(err) }));
-    failOpenUsers.add(userId);
-    return unlockedLessons();
-  }
-}
-async function isFreshInstall(userId) {
-  try {
-    return !await spindle.userStorage.exists(SETTINGS_PATH, userId);
-  } catch {
-    return false;
-  }
-}
-async function applyGateFlags(userId, freshInstall) {
-  await mutateSettings(userId, (cur) => ({
-    ...cur,
-    profiles: cur.profiles.map((p) => ({
-      ...p,
-      codexEnabled: false,
-      ...freshInstall ? { autoCreate: false } : {}
-    }))
-  }));
-}
-async function tryReadRealLessons(userId) {
-  try {
-    const exists = await spindle.userStorage.exists(LESSONS_PATH, userId);
-    if (!exists)
-      return null;
-    const raw = await spindle.userStorage.read(LESSONS_PATH, userId);
-    return normalizeLessons(JSON.parse(raw));
-  } catch {
-    return null;
-  }
-}
-async function mutateLessons(userId, fn, delivery) {
-  return withLessonsLock(userId, async () => {
-    let cur = await ensureLessons(userId);
-    if (failOpenUsers.has(userId)) {
-      const real = await tryReadRealLessons(userId);
-      if (real) {
-        failOpenUsers.delete(userId);
-        cur = real;
-      }
-    }
-    if (delivery && cur[delivery.course].deliveryIds?.includes(delivery.id))
-      return cur;
-    const next = { ...fn(cur) };
-    for (const course of ["books", "codex"]) {
-      if (next[course] !== cur[course] || delivery?.course === course) {
-        next[course] = {
-          ...next[course],
-          revision: (cur[course].revision ?? 0) + 1,
-          deliveryIds: delivery?.course === course ? [...cur[course].deliveryIds ?? [], delivery.id].slice(-128) : cur[course].deliveryIds
-        };
-      }
-    }
-    if (failOpenUsers.has(userId)) {
-      if (delivery)
-        throw new Error("Lesson progress has not been saved yet; the lesson register is unavailable");
-      cache.set(userId, next);
-      warn(`lessons: register still unreadable for ${userId.slice(0, 6)}, keeping the change in memory only`);
-      anomalyCb?.(userId, t("backend.lessons.mutateLessons.memoriaCouldnTReadHerLessonRegister"));
-      return next;
-    }
-    await spindle.userStorage.setJson(LESSONS_PATH, next, { indent: 0, userId });
-    cache.set(userId, next);
-    return next;
-  });
-}
-function restoreLessons(userId, raw) {
-  return mutateLessons(userId, () => normalizeLessons(raw));
-}
-function patchLessonCourse(userId, course, patch, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    const prev = cur[course];
-    return {
-      ...cur,
-      [course]: {
-        ...prev,
-        ...patch,
-        status: prev.status === "done" ? "done" : patch.status ?? prev.status,
-        answers: patch.answers ? { ...prev.answers, ...patch.answers } : prev.answers
-      }
-    };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-function completeLessonCourse(userId, course, wrong, total, grade, signedName, answers, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    const prev = cur[course];
-    const bestWrong = prev.bestWrong === null ? wrong : Math.min(prev.bestWrong, wrong);
-    return {
-      ...cur,
-      [course]: {
-        ...prev,
-        status: "done",
-        answers: answers ? { ...prev.answers, ...answers } : prev.answers,
-        attempts: prev.attempts + 1,
-        lastWrong: wrong,
-        lastTotal: total > 0 ? total : null,
-        bestWrong,
-        grade,
-        completedAt: Date.now(),
-        signedName: signedName?.trim() ? signedName.trim().slice(0, 60) : prev.signedName,
-        startedAt: prev.startedAt ?? Date.now()
-      }
-    };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-function resetLessonCourse(userId, course, mode, section, answerIds, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    const prev = cur[course];
-    const wasDone = prev.status === "done" || prev.completedAt !== null && prev.grade !== null;
-    const status = wasDone ? "done" : "in_progress";
-    let next;
-    if (mode === "course") {
-      next = {
-        ...prev,
-        status,
-        section: 0,
-        step: 0,
-        answers: {},
-        lastWrong: wasDone ? prev.lastWrong : null,
-        startedAt: Date.now()
-      };
-    } else {
-      const answers = { ...prev.answers };
-      for (const id of answerIds ?? [])
-        delete answers[id];
-      next = {
-        ...prev,
-        status,
-        section: typeof section === "number" && section >= 0 ? section : prev.section,
-        step: 0,
-        answers
-      };
-    }
-    return { ...cur, [course]: next };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-function skipCourseSeal(userId, course, deliveryId) {
-  return mutateLessons(userId, (cur) => {
-    if (course === "codex" ? cur.codexSealSkipped : cur.booksSealSkipped)
-      return cur;
-    return course === "codex" ? { ...cur, codexSealSkipped: true } : { ...cur, booksSealSkipped: true };
-  }, deliveryId ? { id: deliveryId, course } : undefined);
-}
-async function applyLessonDelivery(userId, delivery) {
-  if (delivery.ownerUserId !== userId || typeof delivery.id !== "string" || !delivery.id || delivery.id.length > 200)
-    throw new Error("Invalid lesson delivery identity");
-  const msg = delivery.message;
-  if (!msg || !["lesson_patch", "lesson_complete", "lesson_reset", "lesson_seal_skip"].includes(msg.type))
-    throw new Error("Invalid lesson delivery");
-  const course = msg.course ?? (msg.type === "lesson_seal_skip" ? "books" : undefined);
-  if (course !== "books" && course !== "codex")
-    throw new Error("Unknown lesson course");
-  if (msg.type === "lesson_patch")
-    return patchLessonCourse(userId, course, msg.patch, delivery.id);
-  if (msg.type === "lesson_complete") {
-    const grade = ["gilded", "silver", "bronze", "apprentice"].includes(msg.grade) ? msg.grade : "apprentice";
-    return completeLessonCourse(userId, course, Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0, Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0, grade, msg.signedName, msg.answers, delivery.id);
-  }
-  if (msg.type === "lesson_reset")
-    return resetLessonCourse(userId, course, msg.mode, msg.section, msg.answerIds, delivery.id);
-  return skipCourseSeal(userId, course, delivery.id);
-}
-function effectiveProfile(profile, lessons) {
-  if (!codexLessonGated(lessons))
-    return profile;
-  if (!profile.codexEnabled)
-    return profile;
-  return { ...profile, codexEnabled: false };
-}
-function codexGated(lessons) {
-  return codexLessonGated(lessons);
-}
-var cache, inflight, writeLocks2, failOpenUsers, anomalyCb = null;
-var init_lessons = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_storage();
-  init_runtime();
-  cache = new Map;
-  inflight = new Map;
-  writeLocks2 = new Map;
-  failOpenUsers = new Set;
-});
-
-// src/backend/pipeline.ts
-async function captureReplacement(chatId, userId, entryId, sourceIds) {
-  if (!entryId)
-    return;
-  const entry = (await listLmbEntries(chatId, userId, true)).find((e) => e.raw.id === entryId);
-  if (!entry)
-    throw changedSources();
-  const expected = new Set(entry.meta.tier === 1 ? entry.meta.msgIds : entry.meta.sourceChapterEntryIds ?? []);
-  if (expected.size !== new Set(sourceIds).size || sourceIds.some((id) => !expected.has(id)))
-    throw changedSources();
-  return replacementSource(entry);
-}
-function copyReplacement(from, to) {
-  const source = replacementSources.get(from);
-  if (source)
-    replacementSources.set(to, source);
-}
-async function assertReplacementActive(entries, replacesEntryId, chatId, userId, result) {
-  if (!replacesEntryId)
-    return;
-  const coverage = await buildCoverage(chatId, userId, entries);
-  const target = coverage.activeEntries.find((e) => e.raw.id === replacesEntryId);
-  if (!target || replacementSources.get(result) !== replacementSource(target))
-    throw changedSources();
-}
-function recordFreedGhostNumber(userId, chatId, msgIds, sceneNumber) {
-  const key = chatKey(userId, chatId);
-  const list = freedGhostNumbers.get(key) ?? [];
-  freedGhostNumbers.delete(key);
-  list.push({ ids: new Set(msgIds), sceneNumber });
-  freedGhostNumbers.set(key, list.slice(-FREED_NUMBERS_CAP));
-  capMap(freedGhostNumbers, FREED_MAP_CAP);
-}
-function takeFreedGhostNumber(userId, chatId, windowIds) {
-  const key = chatKey(userId, chatId);
-  const list = freedGhostNumbers.get(key);
-  if (!list)
-    return null;
-  const idx = list.findIndex((f) => {
-    for (const id of windowIds)
-      if (f.ids.has(id))
-        return true;
-    return false;
-  });
-  if (idx === -1)
-    return null;
-  const n = list[idx].sceneNumber;
-  list.splice(idx, 1);
-  if (list.length === 0)
-    freedGhostNumbers.delete(key);
-  return n;
-}
-function capMap(map, cap) {
-  while (map.size > cap) {
-    const oldest = map.keys().next().value;
-    if (oldest === undefined)
-      break;
-    map.delete(oldest);
-  }
-}
-function busyKey(userId, chatId, kind) {
-  return `${userId}::${chatId}::${kind}`;
-}
-function chatKey(userId, chatId) {
-  return `${userId}::${chatId}`;
-}
-function registerPipelineCallbacks(c) {
-  function delivery(name, send) {
-    return (...args) => {
-      try {
-        send(...args);
-      } catch (err) {
-        warn(`${name} delivery failed: ${describeError(err)}`);
-      }
-    };
-  }
-  cb = {
-    onBusyChange: delivery(t("backend.pipeline.registerPipelineCallbacks.busyStatus"), c.onBusyChange.bind(c)),
-    onToast: delivery("toast", c.onToast.bind(c)),
-    onStateChange: delivery("state", c.onStateChange.bind(c)),
-    onStreamText: delivery(t("backend.pipeline.registerPipelineCallbacks.streamViewer"), c.onStreamText.bind(c))
-  };
-}
-function pushStreamText(userId, chatId, kind, snap) {
-  cb?.onStreamText(userId, chatId, kind, snap);
-}
-function setBusy(userId, chatId, kind, label) {
-  const key = busyKey(userId, chatId, kind);
-  if (inflight2.has(key)) {
-    recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "skipped", reason: "busy" });
-    return false;
-  }
-  recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "started" });
-  const entry = { kind, chatId, label, startedAt: Date.now() };
-  inflight2.set(key, entry);
-  aborters.set(key, new AbortController);
-  progressState.set(key, { kind, chars: 0, thinkingChars: 0, userId, chatId });
-  streamBufs.delete(key);
-  streamLastPush.delete(key);
-  capMap(streamBufs, STREAM_MAP_CAP);
-  while (streamWatchers.size > STREAM_MAP_CAP) {
-    const oldest = streamWatchers.values().next().value;
-    if (oldest === undefined)
-      break;
-    streamWatchers.delete(oldest);
-  }
-  const list = busyByUser.get(userId) ?? [];
-  list.push(entry);
-  busyByUser.set(userId, list);
-  cb?.onBusyChange(userId, list.slice());
-  ensureHeartbeat();
-  return true;
-}
-function clearBusy(userId, chatId, kind) {
-  const key = busyKey(userId, chatId, kind);
-  recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "finished", numbers: { durationMs: Date.now() - (inflight2.get(key)?.startedAt ?? Date.now()) } });
-  inflight2.delete(key);
-  aborters.delete(key);
-  progressLastPush.delete(key);
-  progressState.delete(key);
-  if (streamWatchers.has(key)) {
-    const buf = streamBufs.get(key);
-    if (buf)
-      pushStreamText(userId, chatId, kind, { content: buf.content, thinking: buf.thinking, running: false });
-  }
-  streamLastPush.delete(key);
-  const fresh = [];
-  for (const k of inflight2.keys()) {
-    if (!k.startsWith(`${userId}::`))
-      continue;
-    const found = inflight2.get(k);
-    if (found)
-      fresh.push(found);
-  }
-  busyByUser.set(userId, fresh);
-  cb?.onBusyChange(userId, fresh.slice());
-}
-function registerAborter(userId, chatId, kind, controller) {
-  const key = busyKey(userId, chatId, kind);
-  if (aborters.get(key)?.signal.aborted)
-    controller.abort();
-  aborters.set(key, controller);
-}
-function abortBusy(userId, chatId, kind) {
-  const controller = aborters.get(busyKey(userId, chatId, kind));
-  if (!controller)
-    return false;
-  controller.abort();
-  return true;
-}
-function formatElapsed(ms) {
-  const s = Math.floor(ms / 1000);
-  if (s < 60)
-    return `${s}s`;
-  const m = Math.floor(s / 60);
-  const rem = s % 60;
-  return `${m}m${rem.toString().padStart(2, "0")}s`;
-}
-function formatBusyLabel(state, elapsedMs) {
-  const { idle, writing } = BUSY_PHRASES[state.kind];
-  const tokens = approximateTokensFromChars(state.chars);
-  const thinkTokens = approximateTokensFromChars(state.thinkingChars);
-  const t2 = formatElapsed(elapsedMs);
-  if (tokens === 0 && thinkTokens === 0)
-    return `${idle} (${t2})`;
-  if (tokens === 0 && thinkTokens > 0)
-    return t("backend.pipeline.formatBusyLabel.memoriaIsThinkingT", { thinkTokens, t: t2 });
-  if (thinkTokens > 0)
-    return t("backend.pipeline.formatBusyLabel.tWrittenTThought", { writing, tokens, thinkTokens, t: t2 });
-  return `${writing} (~${tokens}t, ${t2})`;
-}
-function ensureHeartbeat() {
-  if (heartbeatTimer)
-    return;
-  heartbeatTimer = setInterval(() => {
-    if (progressState.size === 0) {
-      if (heartbeatTimer) {
-        clearInterval(heartbeatTimer);
-        heartbeatTimer = null;
-      }
-      return;
-    }
-    const touched = new Set;
-    for (const [key, ps] of progressState) {
-      const entry = inflight2.get(key);
-      if (!entry)
-        continue;
-      const elapsed = Date.now() - entry.startedAt;
-      entry.label = formatBusyLabel(ps, elapsed);
-      touched.add(ps.userId);
-    }
-    for (const userId of touched) {
-      const list = busyByUser.get(userId) ?? [];
-      cb?.onBusyChange(userId, list.slice());
-    }
-  }, HEARTBEAT_INTERVAL_MS);
-}
-function capStreamPart(s) {
-  if (s.length <= STREAM_BUF_CAP)
-    return s;
-  return t("backend.pipeline.capStreamPart.earlierOutputTrimmed", { slice: s.slice(-STREAM_BUF_CAP) });
-}
-function appendStreamText(userId, chatId, kind, deltaKind, delta) {
-  const key = busyKey(userId, chatId, kind);
-  if (!inflight2.has(key))
-    return;
-  const buf = streamBufs.get(key) ?? { content: "", thinking: "" };
-  if (deltaKind === "text")
-    buf.content = capStreamPart(buf.content + delta);
-  else
-    buf.thinking = capStreamPart(buf.thinking + delta);
-  streamBufs.set(key, buf);
-  if (!streamWatchers.has(key))
-    return;
-  const now = Date.now();
-  if (now - (streamLastPush.get(key) ?? 0) < STREAM_PUSH_INTERVAL_MS)
-    return;
-  streamLastPush.set(key, now);
-  pushStreamText(userId, chatId, kind, { content: buf.content, thinking: buf.thinking, running: true });
-}
-function setStreamWatcher(userId, chatId, kind, on) {
-  const key = busyKey(userId, chatId, kind);
-  if (!on) {
-    streamWatchers.delete(key);
-    return;
-  }
-  streamWatchers.add(key);
-  const buf = streamBufs.get(key);
-  pushStreamText(userId, chatId, kind, {
-    content: buf?.content ?? "",
-    thinking: buf?.thinking ?? "",
-    running: inflight2.has(key)
-  });
-}
-function updateProgressNumbers(userId, chatId, kind, chars, thinkingChars) {
-  const key = busyKey(userId, chatId, kind);
-  const ps = progressState.get(key);
-  if (!ps)
-    return;
-  ps.chars = chars;
-  ps.thinkingChars = thinkingChars;
-  const entry = inflight2.get(key);
-  if (!entry)
-    return;
-  const now = Date.now();
-  const last = progressLastPush.get(key) ?? 0;
-  if (now - last < PROGRESS_PUSH_INTERVAL_MS)
-    return;
-  progressLastPush.set(key, now);
-  entry.label = formatBusyLabel(ps, now - entry.startedAt);
-  const list = busyByUser.get(userId) ?? [];
-  cb?.onBusyChange(userId, list.slice());
-}
-function getBusy(userId) {
-  return (busyByUser.get(userId) ?? []).slice();
-}
-function getLastFailure(userId, chatId) {
-  return failureByChat.get(chatKey(userId, chatId)) ?? null;
-}
-function clearLastFailure(userId, chatId) {
-  failureByChat.delete(chatKey(userId, chatId));
-}
-function getPendingPreviews(userId, chatId) {
-  return (previewsByChat.get(chatKey(userId, chatId)) ?? []).slice();
-}
-function findPendingPreview(userId, chatId, draftId) {
-  return (previewsByChat.get(chatKey(userId, chatId)) ?? []).find((p) => p.draftId === draftId) ?? null;
-}
-function dropPendingPreview(userId, chatId, draftId) {
-  recordDiagnostic(userId, { event: "preview", chatId, entryId: draftId, outcome: "removed" });
-  const list = previewsByChat.get(chatKey(userId, chatId)) ?? [];
-  previewsByChat.set(chatKey(userId, chatId), list.filter((p) => p.draftId !== draftId));
-}
-function patchPendingPreview(userId, chatId, draftId, patch) {
-  const key = chatKey(userId, chatId);
-  const list = previewsByChat.get(key) ?? [];
-  const idx = list.findIndex((p) => p.draftId === draftId);
-  if (idx === -1)
-    return;
-  const old = list[idx];
-  list[idx] = {
-    ...old,
-    title: patch.title !== undefined ? patch.title : old.title,
-    content: patch.content !== undefined ? patch.content : old.content
-  };
-  const sources = previewSources.get(old);
-  if (sources)
-    previewSources.set(list[idx], sources);
-  copyReplacement(old, list[idx]);
-  previewsByChat.set(key, list);
-}
-function pushPreview(userId, chatId, preview) {
-  recordDiagnostic(userId, { event: "preview", chatId, entryId: preview.draftId, replacesEntryId: preview.replacesEntryId, mode: preview.kind, outcome: "created", numbers: { sourceCount: preview.sourceMessageIds.length, first: preview.firstMsgIdx, last: preview.lastMsgIdx } });
-  const key = chatKey(userId, chatId);
-  const existing = previewsByChat.get(key);
-  if (existing) {
-    previewsByChat.delete(key);
-    existing.push(preview);
-    previewsByChat.set(key, existing);
-  } else {
-    previewsByChat.set(key, [preview]);
-  }
-  capMap(previewsByChat, PREVIEW_MAP_CAP);
-}
-async function runWithRetry(attempts, fn, onRetry) {
-  let lastErr = null;
-  const tries = Math.max(1, attempts);
-  for (let i = 0;i < tries; i++) {
-    try {
-      const v = await fn();
-      return { ok: true, value: v };
-    } catch (err) {
-      lastErr = err;
-      if (err instanceof FatalSummarizerError || err instanceof AbortedSummarizerError) {
-        return { ok: false, err, retries: i };
-      }
-      if (i < tries - 1)
-        onRetry(i + 1, err);
-    }
-  }
-  return { ok: false, err: lastErr, retries: tries - 1 };
-}
-function recordFailure(userId, chatId, kind, retries, err, selection, phase = "generation") {
-  recordDiagnostic(userId, { event: "failure", chatId, mode: kind, outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: retries }, replacesEntryId: selection?.replacesEntryId });
-  const key = chatKey(userId, chatId);
-  if (failureByChat.has(key))
-    failureByChat.delete(key);
-  failureByChat.set(key, {
-    kind,
-    message: describeError(err),
-    retriedTimes: retries,
-    phase,
-    at: Date.now(),
-    ...selection
-  });
-  capMap(failureByChat, FAILURE_MAP_CAP);
-}
-function nyaaToast(userId, kind, automation) {
-  if (!cb)
-    return;
-  const tone = kind === "retry" ? "warn" : kind === "success" || kind === "arc_success" || kind === "volume_success" ? "success" : "info";
-  cb.onToast(userId, tone, pickPhrase(kind), automation);
-}
-function shortErrorText(err) {
-  const raw = describeError(err).replace(/\s+/g, " ").trim();
-  const firstSentence = raw.split(/(?<=[.!?])\s/, 1)[0] || raw;
-  const cleaned = firstSentence.replace(/;/g, ",");
-  return cleaned.length > 160 ? `${cleaned.slice(0, 159)}\u2026` : cleaned;
-}
-function failToast(userId, kind, err) {
-  const noun = kind === "arc" ? t("backend.pipeline.noun.bindTheArc") : kind === "volume" ? t("backend.pipeline.noun.pressTheVolume") : t("backend.pipeline.noun.fileTheChapter");
-  cb?.onToast(userId, "error", t("backend.pipeline.failToast.memoriaCouldnT", { noun, shortErrorText: shortErrorText(err) }));
-}
-function extraContextActive(profile) {
-  return profile.codexEnabled && profile.codexExtraContext;
-}
-async function createChapterAuto(chatId, profile, settings, userId, automation = false, ghost = false, manual = false) {
-  if (!setBusy(userId, chatId, "chapter", t("backend.pipeline.createChapterAuto.memoriaIsFilingAChapter")))
-    return null;
-  try {
-    await requireForkShelf(chatId, userId);
-    if (ghost) {
-      const live = await loadSettings(userId);
-      const liveProfile = live.profiles.find((p) => p.id === live.activeProfileId);
-      if (!liveProfile || !extraContextActive(liveProfile))
-        return null;
-    }
-    const messages = await spindle.chat.getMessages(chatId);
-    if (!messages || messages.length === 0)
-      return null;
-    const effProfile = ghost ? { ...profile, lagUnit: profile.codexLagUnit, lagValue: profile.codexLagValue } : profile;
-    const includeGhosts = ghost || extraContextActive(profile);
-    const coverage = await buildCoverage(chatId, userId, undefined, includeGhosts);
-    const window = selectUncoveredChapterWindow(messages, coverage, effProfile, manual && !ghost);
-    recordSelection(userId, chatId, effProfile, messages, coverage, window, ghost ? "ghost" : manual ? "manual" : "automatic");
-    if (window.length === 0)
-      return null;
-    return await runChapter(chatId, profile, settings, userId, messages, window, { automation, ghost });
-  } finally {
-    clearBusy(userId, chatId, "chapter");
-  }
-}
-async function createChapterFromRange(chatId, messageIds, profile, settings, userId, opts = {}) {
-  if (!setBusy(userId, chatId, "chapter", t("backend.pipeline.createChapterFromRange.memoriaIsFilingAChapter")))
-    return null;
-  try {
-    await requireForkShelf(chatId, userId);
-    const messages = await spindle.chat.getMessages(chatId);
-    const set = new Set(messageIds);
-    const liveIds = new Set(messages.map((m) => m.id));
-    const window = messages.filter((m) => set.has(m.id) && !isExcluded(m));
-    if (window.length !== set.size)
-      throw changedSources();
-    const entries = await listLmbEntries(chatId, userId, true);
-    const coverage = await buildCoverage(chatId, userId, entries, extraContextActive(profile));
-    const realCoverage = await buildCoverage(chatId, userId, entries.filter((e) => e.raw.id !== opts.replacesEntryId));
-    if (window.some((m) => realCoverage.coveredBy.has(m.id))) {
-      throw new Error(t("backend.pipeline.createChapterFromRange.alreadyFiled"));
-    }
-    recordSelection(userId, chatId, profile, messages, coverage, window, opts.replacesEntryId ? "regenerate" : "selected", opts.replacesEntryId);
-    recordDiagnostic(userId, { event: "action", chatId, mode: opts.replacesEntryId ? "regenerate" : "selected", numbers: { requested: messageIds.length, selected: window.length, missing: messageIds.filter((id) => !liveIds.has(id)).length } });
-    if (window.length === 0)
-      return null;
-    return await runChapter(chatId, profile, settings, userId, messages, window, { replacesEntryId: opts.replacesEntryId });
-  } finally {
-    clearBusy(userId, chatId, "chapter");
-  }
-}
-function selectPreviousChapters(coverage, messages, window, count, replacesEntryId) {
-  if (count <= 0)
-    return [];
-  const positions = new Map(messages.map((m, i) => [m.id, i]));
-  const first = positions.get(window[0].id);
-  const end = (e) => e.meta.isRoot ? e.meta.lastMsgIdx ?? -1 : liveEndPosition(e.meta.msgIds, undefined, positions);
-  return coverage.activeEntries.filter((e) => e.meta.tier === 1 && e.raw.id !== replacesEntryId && end(e) < first).sort((a, b) => end(a) - end(b)).slice(-count);
-}
-async function runChapter(chatId, profile, settings, userId, allMessages, window, opts = {}) {
-  const { replacesEntryId } = opts;
-  const replacement = await captureReplacement(chatId, userId, replacesEntryId, window.map((m) => m.id));
-  const automation = opts.automation === true;
-  const ghost = opts.ghost === true;
-  const retrySelection = ghost ? undefined : { sourceMessageIds: window.map((m) => m.id), replacesEntryId };
-  nyaaToast(userId, "fire", automation);
-  const entries = await listLmbEntries(chatId, userId);
-  const coverage = await buildCoverage(chatId, userId, entries, ghost || extraContextActive(profile));
-  const previousMemories = selectPreviousChapters(coverage, allMessages, window, profile.previousMemoriesCount, replacesEntryId);
-  recordDiagnostic(userId, {
-    event: "context",
-    chatId,
-    replacesEntryId,
-    mode: "chapter",
-    flags: { automation, ghost, regeneration: !!replacesEntryId },
-    messageScope: "selected",
-    numbers: { previous: previousMemories.length, selected: window.length },
-    messages: window.map((m) => ({ id: m.id, index: m.index_in_chat })),
-    entries: diagnosticEntries(previousMemories)
-  });
-  const provisionalSceneNumber = await nextSceneNumber(chatId, 1, userId);
-  const opener = buildChapterHeader(provisionalSceneNumber, window.length);
-  const outcome = await runWithRetry(profile.retryCount + 1, async () => {
-    const controller = new AbortController;
-    registerAborter(userId, chatId, "chapter", controller);
-    try {
-      return await summarizeChapter(profile, settings.customPresets, chatId, window, previousMemories, userId, opener, {
-        externalSignal: controller.signal,
-        onProgress: (chars, thinking) => updateProgressNumbers(userId, chatId, "chapter", chars, thinking),
-        onDelta: (kind, delta) => appendStreamText(userId, chatId, "chapter", kind, delta)
-      });
-    } finally {
-      aborters.delete(busyKey(userId, chatId, "chapter"));
-    }
-  }, (n, err) => {
-    recordDiagnostic(userId, { event: "retry", chatId, mode: "chapter", outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: n } });
-    warn(`chapter attempt ${n} failed: ${describeError(err)}`);
-    nyaaToast(userId, "retry", automation);
-  });
-  if (!outcome.ok) {
-    if (outcome.err instanceof AbortedSummarizerError) {
-      cb?.onToast(userId, "info", t("backend.pipeline.runChapter.memoriaSetsThePenDown"));
-      cb?.onStateChange(userId, chatId);
-      return null;
-    }
-    recordFailure(userId, chatId, "chapter", outcome.retries, outcome.err, retrySelection);
-    failToast(userId, "chapter", outcome.err);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-  clearLastFailure(userId, chatId);
-  const result = outcome.value;
-  if (replacement)
-    replacementSources.set(result, replacement);
-  const firstIdx = window[0].index_in_chat;
-  const lastIdx = window[window.length - 1].index_in_chat;
-  if (profile.showMemoryPreviews && !ghost) {
-    const draft = makePreview("chapter", chatId, window, result, firstIdx, lastIdx, replacesEntryId);
-    pushPreview(userId, chatId, draft);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-  try {
-    const entryId = await commitChapter(chatId, profile, userId, window, result, firstIdx, lastIdx, allMessages, false, replacesEntryId, ghost);
-    nyaaToast(userId, "success", automation);
-    return entryId;
-  } catch (err) {
-    warn(`commitChapter failed: ${describeError(err)}`);
-    recordFailure(userId, chatId, "chapter", 0, err, retrySelection, "save");
-    failToast(userId, "chapter", err);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-}
-async function commitChapter(chatId, profile, userId, window, result, firstIdx, lastIdx, allMessages, fromPreview, replacesEntryId, ghost = false) {
-  return withCommitMutex(userId, chatId, async () => {
-    if (ghost) {
-      const live = await loadSettings(userId);
-      const liveProfile = live.profiles.find((p) => p.id === live.activeProfileId);
-      if (!liveProfile || !extraContextActive(liveProfile)) {
-        throw new Error(t("backend.pipeline.commitChapter.extraContextModeWasTurnedOffWhile"));
-      }
-    }
-    const liveMessages = await spindle.chat.getMessages(chatId);
-    const liveById = new Map(liveMessages.map((m) => [m.id, m]));
-    if (window.some((m) => {
-      const live = liveById.get(m.id);
-      return !live || isExcluded(live) || messageSource(live) !== messageSource(m);
-    }))
-      throw changedSources();
-    window = window.map((m) => liveById.get(m.id));
-    allMessages = liveMessages;
-    firstIdx = window[0].index_in_chat;
-    lastIdx = window[window.length - 1].index_in_chat;
-    const freshEntries = await listLmbEntries(chatId, userId, true);
-    await assertReplacementActive(freshEntries, replacesEntryId, chatId, userId, result);
-    const entriesForCoverage = replacesEntryId ? freshEntries.filter((e) => e.raw.id !== replacesEntryId) : freshEntries;
-    const freshCoverage = await buildCoverage(chatId, userId, entriesForCoverage, ghost);
-    const validWindow = window.filter((m) => !freshCoverage.coveredBy.has(m.id));
-    if (validWindow.length === 0) {
-      const ghostById = new Map(freshEntries.map((e) => [e.raw.id, e.meta.ghost === true]));
-      const allGhost = window.every((m) => ghostById.get(freshCoverage.coveredBy.get(m.id) ?? "") === true);
-      throw new Error(allGhost ? t("backend.pipeline.commitChapter.thoseMessagesAreAlreadyStagedAsA") : t("backend.pipeline.commitChapter.allMessagesInThisWindowWereJust"));
-    }
-    if (validWindow.length < window.length) {
-      recordDiagnostic(userId, { event: "commit", chatId, mode: "chapter", outcome: "pending", reason: "coverage_changed", numbers: { requested: window.length, selected: validWindow.length } });
-      throw changedSources();
-    }
-    const book = await ensureBookForChat(chatId, userId);
-    const replacedEntry = replacesEntryId ? freshEntries.find((e) => e.raw.id === replacesEntryId) : undefined;
-    let sceneNumber;
-    let freedTaken = null;
-    if (typeof replacedEntry?.meta.sceneNumber === "number") {
-      sceneNumber = replacedEntry.meta.sceneNumber;
-    } else {
-      freedTaken = ghost ? takeFreedGhostNumber(userId, chatId, new Set(window.map((m) => m.id))) : null;
-      sceneNumber = freedTaken ?? await nextSceneNumber(chatId, 1, userId);
-    }
-    const title = fromPreview ? result.title?.trim() || t("backend.pipeline.title.chapterMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }) : deriveTitle(result, firstIdx + 1, lastIdx + 1);
-    const msgIds = window.map((m) => m.id);
-    const meta = {
-      tier: 1,
-      chatId,
-      msgIds,
-      firstMsgIdx: firstIdx >= 0 ? firstIdx : undefined,
-      lastMsgIdx: lastIdx >= 0 ? lastIdx : undefined,
-      tokenCountInput: window.reduce((acc, m) => acc + approximateTokensFromChars((m.content || "").length), 0),
-      tokenCountOutput: result.usageCompletionTokens || approximateTokensFromChars(result.content.length),
-      model: result.model,
-      connectionId: result.connectionId,
-      createdAt: Date.now(),
-      title,
-      shortComment: result.shortComment,
-      presetKey: result.presetKey,
-      sceneNumber,
-      rawOutput: result.rawOutput,
-      ...ghost ? { ghost: true, msgSigs: window.map((m) => msgSig(m.role, m.content || "")) } : {}
-    };
-    const baseComment = meta.title ?? t("backend.pipeline.baseComment.chapterMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 });
-    const comment = `#${sceneNumber} - ${baseComment}`;
-    const settings = await loadSettings(userId);
-    const opener = buildChapterHeader(sceneNumber, msgIds.length);
-    const finalContent = `${opener}
-
-${result.content}`;
-    let entry;
-    try {
-      entry = await createChapterEntry(book.id, meta, finalContent, comment, userId, result.keywords ?? [], ghost, replacedEntry);
-    } catch (err) {
-      if (freedTaken !== null)
-        recordFreedGhostNumber(userId, chatId, msgIds, freedTaken);
-      throw err;
-    }
-    recordDiagnostic(userId, { event: "commit", chatId, entryId: entry.id, replacesEntryId, outcome: "success", entries: diagnosticEntries([{ raw: entry, meta }]) });
-    if (!ghost) {
-      const selectedIds = new Set(msgIds);
-      for (const staged of freshEntries) {
-        if (staged.meta.tier !== 1 || !staged.meta.ghost || !staged.raw.disabled || !staged.meta.msgIds.some((id) => selectedIds.has(id)))
-          continue;
-        try {
-          await deleteEntry(staged.raw.id, userId);
-          recordDiagnostic(userId, { event: "ghost", chatId, entryId: staged.raw.id, outcome: "removed", reason: "coverage_changed" });
-          const remaining = staged.meta.msgIds.filter((id) => !selectedIds.has(id));
-          if (remaining.length && typeof staged.meta.sceneNumber === "number") {
-            recordFreedGhostNumber(userId, chatId, remaining, staged.meta.sceneNumber);
-          }
-        } catch (err) {
-          warn(`failed to remove replaced ghost ${staged.raw.id}: ${describeError(err)}`);
-        }
-      }
-    }
-    invalidateBookCache(userId, chatId);
-    if (profile.hideCoveredMessages && !ghost) {
-      try {
-        await syncHiddenForCoveredMessages(chatId, allMessages, {
-          coveredBy: new Map(window.map((m) => [m.id, entry.id])),
-          activeEntries: [],
-          volumes: [],
-          arcs: [],
-          chapters: []
-        }, userId, true);
-      } catch (err) {
-        cb?.onToast(userId, "warn", t("updates.visibility"));
-        warn(`setMessagesHidden failed: ${describeError(err)}`);
-      }
-    }
-    if (!ghost) {
-      publishChapterCreated(userId, {
-        chatId,
-        chapterEntryId: entry.id,
-        bookId: book.id,
-        sourceMessageIds: meta.msgIds,
-        summaryText: finalContent,
-        model: result.model,
-        title: meta.title
-      });
-    }
-    cb?.onStateChange(userId, chatId);
-    return entry.id;
-  });
-}
-async function listTimelineEntries(chatId, userId, fresh = false) {
-  const [entries, messages] = await Promise.all([
-    listLmbEntries(chatId, userId, fresh),
-    spindle.chat.getMessages(chatId)
-  ]);
-  return withLiveMessageRanges(entries, messages);
-}
-async function createArcFromChapters(chatId, chapterEntryIds, profile, settings, userId, opts = {}) {
-  if (!setBusy(userId, chatId, "arc", t("backend.pipeline.createArcFromChapters.memoriaIsBindingAnArc")))
-    return null;
-  try {
-    const entries = await listTimelineEntries(chatId, userId, true);
-    const entriesForSelection = opts.replacesEntryId ? entries.filter((e) => e.raw.id !== opts.replacesEntryId) : entries;
-    const coverage = await buildCoverage(chatId, userId, entriesForSelection);
-    const wanted = new Set(chapterEntryIds);
-    const chapters = coverage.activeEntries.filter((e) => e.meta.tier === 1 && wanted.has(e.raw.id)).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-    if (chapters.length !== wanted.size)
-      throw changedSources();
-    if (chapters.length === 0)
-      return null;
-    assertContiguousBinding(coverage.activeEntries, chapters);
-    return await runArc(chatId, profile, settings, userId, chapters, opts);
-  } finally {
-    clearBusy(userId, chatId, "arc");
-  }
-}
-async function runArc(chatId, profile, settings, userId, selected, opts = {}) {
-  const { replacesEntryId } = opts;
-  const replacement = await captureReplacement(chatId, userId, replacesEntryId, selected.map((e) => e.raw.id));
-  const automation = opts.automation === true;
-  nyaaToast(userId, "arc_fire", automation);
-  recordDiagnostic(userId, { event: "context", chatId, mode: "arc", replacesEntryId, flags: { automation, regeneration: !!replacesEntryId }, numbers: { selected: selected.length }, entries: diagnosticEntries(selected) });
-  const totalTurns = selected.reduce((acc, c) => acc + c.meta.msgIds.length, 0);
-  const provisionalSceneNumber = await nextSceneNumber(chatId, 2, userId);
-  const opener = buildArcHeader(provisionalSceneNumber, selected.length, totalTurns);
-  const outcome = await runWithRetry(profile.retryCount + 1, async () => {
-    const controller = new AbortController;
-    registerAborter(userId, chatId, "arc", controller);
-    try {
-      return await summarizeArc(profile, settings.customPresets, chatId, selected, userId, opener, {
-        externalSignal: controller.signal,
-        onProgress: (chars, thinking) => updateProgressNumbers(userId, chatId, "arc", chars, thinking),
-        onDelta: (kind, delta) => appendStreamText(userId, chatId, "arc", kind, delta)
-      });
-    } finally {
-      aborters.delete(busyKey(userId, chatId, "arc"));
-    }
-  }, (n, err) => {
-    recordDiagnostic(userId, { event: "retry", chatId, mode: "arc", outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: n } });
-    warn(`arc attempt ${n} failed: ${describeError(err)}`);
-    nyaaToast(userId, "retry", automation);
-  });
-  if (!outcome.ok) {
-    if (outcome.err instanceof AbortedSummarizerError) {
-      cb?.onToast(userId, "info", t("backend.pipeline.runArc.memoriaSetsThePenDown"));
-      cb?.onStateChange(userId, chatId);
-      return null;
-    }
-    recordFailure(userId, chatId, "arc", outcome.retries, outcome.err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId });
-    failToast(userId, "arc", outcome.err);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-  clearLastFailure(userId, chatId);
-  const result = outcome.value;
-  if (replacement)
-    replacementSources.set(result, replacement);
-  const firstIdxs = selected.map((c) => c.meta.firstMsgIdx).filter((n) => typeof n === "number");
-  const lastIdxs = selected.map((c) => c.meta.lastMsgIdx).filter((n) => typeof n === "number");
-  const firstIdx = firstIdxs.length ? Math.min(...firstIdxs) : 0;
-  const lastIdx = lastIdxs.length ? Math.max(...lastIdxs) : firstIdx;
-  if (profile.showMemoryPreviews) {
-    const draft = makeGroupPreview("arc", selected, result, firstIdx, lastIdx, replacesEntryId);
-    pushPreview(userId, chatId, draft);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-  try {
-    const entryId = await commitArc(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, automation);
-    nyaaToast(userId, "arc_success", automation);
-    return entryId;
-  } catch (err) {
-    warn(`commitArc failed: ${describeError(err)}`);
-    recordFailure(userId, chatId, "arc", 0, err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId }, "save");
-    failToast(userId, "arc", err);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-}
-async function commitArc(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, automation = false) {
-  return withCommitMutex(userId, chatId, async () => {
-    const freshEntries = await listTimelineEntries(chatId, userId, true);
-    await assertReplacementActive(freshEntries, replacesEntryId, chatId, userId, result);
-    const entriesForCoverage = replacesEntryId ? freshEntries.filter((e) => e.raw.id !== replacesEntryId) : freshEntries;
-    const freshCoverage = await buildCoverage(chatId, userId, entriesForCoverage);
-    const stillActive = new Set(freshCoverage.activeEntries.filter((e) => e.meta.tier === 1).map((e) => e.raw.id));
-    const filtered = selected.filter((c) => stillActive.has(c.raw.id));
-    if (filtered.length === 0) {
-      throw new Error(t("backend.pipeline.commitArc.allSourceChaptersWereAlreadyBoundBy"));
-    }
-    if (filtered.length < selected.length) {
-      throw changedSources();
-    }
-    const freshById = new Map(freshEntries.map((e) => [e.raw.id, e]));
-    if (selected.some((e) => entrySource(e) !== entrySource(freshById.get(e.raw.id))))
-      throw changedSources();
-    selected = selected.map((e) => freshById.get(e.raw.id));
-    const liveFirst = selected.flatMap((e) => e.meta.firstMsgIdx === undefined ? [] : [e.meta.firstMsgIdx]);
-    const liveLast = selected.flatMap((e) => e.meta.lastMsgIdx === undefined ? [] : [e.meta.lastMsgIdx]);
-    firstIdx = liveFirst.length ? Math.min(...liveFirst) : 0;
-    lastIdx = liveLast.length ? Math.max(...liveLast) : firstIdx;
-    assertContiguousBinding(freshCoverage.activeEntries, selected);
-    const book = await ensureBookForChat(chatId, userId);
-    const replacedArc = replacesEntryId ? freshEntries.find((e) => e.raw.id === replacesEntryId) : undefined;
-    const sceneNumber = typeof replacedArc?.meta.sceneNumber === "number" ? replacedArc.meta.sceneNumber : await nextSceneNumber(chatId, 2, userId);
-    const msgIds = selected.flatMap((c) => c.meta.msgIds);
-    const sourceChapterEntryIds = selected.map((c) => c.raw.id);
-    const isRootArc = selected.length > 0 && selected.every((c) => c.meta.isRoot);
-    const rootOrigin = isRootArc ? selected.find((c) => c.meta.rootOrigin)?.meta.rootOrigin : undefined;
-    if (!isRootArc && selected.some((c) => c.meta.isRoot)) {
-      const own = selected.filter((c) => !c.meta.isRoot);
-      const fs = own.map((c) => c.meta.firstMsgIdx).filter((n) => typeof n === "number");
-      const ls = own.map((c) => c.meta.lastMsgIdx).filter((n) => typeof n === "number");
-      if (fs.length)
-        firstIdx = Math.min(...fs);
-      else if (firstIdx < 0)
-        firstIdx = 0;
-      if (ls.length)
-        lastIdx = Math.max(...ls);
-      else if (lastIdx < firstIdx)
-        lastIdx = firstIdx;
-    }
-    const arcTitle = isRootArc ? result.title?.trim() || t("backend.pipeline.arcTitle.inheritedArc") : deriveTitle(result, firstIdx + 1, lastIdx + 1);
-    const meta = {
-      tier: 2,
-      chatId,
-      msgIds,
-      sourceChapterEntryIds,
-      firstMsgIdx: firstIdx,
-      lastMsgIdx: lastIdx,
-      tokenCountInput: selected.reduce((a, c) => a + c.meta.tokenCountOutput, 0),
-      tokenCountOutput: result.usageCompletionTokens || approximateTokensFromChars(result.content.length),
-      model: result.model,
-      connectionId: result.connectionId,
-      createdAt: Date.now(),
-      title: arcTitle,
-      shortComment: result.shortComment,
-      presetKey: result.presetKey,
-      sceneNumber,
-      rawOutput: result.rawOutput,
-      ...isRootArc ? { isRoot: true, rootOrigin } : {}
-    };
-    const baseComment = meta.title ?? t("backend.pipeline.baseComment.arcMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 });
-    const comment = t("backend.pipeline.comment.arc", { choice: isRootArc ? "yes" : "no", sceneNumber, baseComment });
-    const arcOpener = buildArcHeader(sceneNumber, sourceChapterEntryIds.length, msgIds.length);
-    const finalArcContent = `${arcOpener}
-
-${result.content}`;
-    const arcEntry = await createChapterEntry(book.id, meta, finalArcContent, comment, userId, result.keywords ?? [], false, replacedArc);
-    const failedSupersedes = [];
-    for (const ch of selected) {
-      try {
-        await patchEntryMeta(ch, { supersededByEntryId: arcEntry.id }, userId);
-      } catch (err) {
-        failedSupersedes.push(ch.raw.id);
-        warn(`failed to mark chapter ${ch.raw.id} superseded by arc ${arcEntry.id}: ${describeError(err)}`);
-      }
-    }
-    if (failedSupersedes.length > 0) {
-      cb?.onToast(userId, "warn", t("backend.pipeline.commitArc.theArcSavedButChapterCouldnT", { length: failedSupersedes.length }), automation);
-    }
-    recordDiagnostic(userId, { event: "commit", chatId, entryId: arcEntry.id, replacesEntryId, outcome: "success", entries: diagnosticEntries([{ raw: arcEntry, meta }]) });
-    invalidateBookCache(userId, chatId);
-    publishArcCreated(userId, {
-      chatId,
-      arcEntryId: arcEntry.id,
-      bookId: book.id,
-      sourceChapterEntryIds: selected.map((c) => c.raw.id),
-      sourceMessageIds: msgIds,
-      summaryText: finalArcContent,
-      model: result.model,
-      title: meta.title
-    });
-    cb?.onStateChange(userId, chatId);
-    return arcEntry.id;
-  });
-}
-function createVolumeFromArcs(chatId, ids, profile, settings, userId, opts = {}) {
-  return createHigherFromEntries(3, chatId, ids, profile, settings, userId, opts);
-}
-async function createHigherFromEntries(tier, chatId, arcEntryIds, profile, settings, userId, opts = {}) {
-  const kind = TIER_KINDS[tier - 1];
-  if (!setBusy(userId, chatId, kind, t("backend.pipeline.createHigherFromEntries.memoriaIsBindingA", { kind })))
-    return null;
-  try {
-    const entries = await listTimelineEntries(chatId, userId, true);
-    const entriesForSelection = opts.replacesEntryId ? entries.filter((e) => e.raw.id !== opts.replacesEntryId) : entries;
-    const coverage = await buildCoverage(chatId, userId, entriesForSelection);
-    const wanted = new Set(arcEntryIds);
-    const arcs = coverage.activeEntries.filter((e) => e.meta.tier === tier - 1 && wanted.has(e.raw.id)).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-    if (arcs.length !== wanted.size)
-      throw changedSources();
-    if (arcs.length === 0)
-      return null;
-    assertContiguousBinding(coverage.activeEntries, arcs);
-    return await runVolume(chatId, profile, settings, userId, arcs, opts.replacesEntryId, tier, opts.automation);
-  } finally {
-    clearBusy(userId, chatId, kind);
-  }
-}
-async function runVolume(chatId, profile, settings, userId, selected, replacesEntryId, tier = 3, automation = false) {
-  const replacement = await captureReplacement(chatId, userId, replacesEntryId, selected.map((e) => e.raw.id));
-  const kind = TIER_KINDS[tier - 1];
-  const config = profile.higherTiers[tier];
-  if (tier > 3)
-    profile = { ...profile, volumeTargetUnit: config.targetUnit, volumeTargetPercent: config.targetPercent, volumeTargetTokens: config.targetTokens };
-  nyaaToast(userId, "volume_fire", automation);
-  recordDiagnostic(userId, { event: "context", chatId, mode: TIER_KINDS[tier - 1], replacesEntryId, flags: { automation, regeneration: !!replacesEntryId }, numbers: { selected: selected.length }, entries: diagnosticEntries(selected) });
-  const totalTurns = selected.reduce((acc, a) => acc + a.meta.msgIds.length, 0);
-  const provisionalSceneNumber = await nextSceneNumber(chatId, tier, userId);
-  const opener = tierHeader(tier, provisionalSceneNumber, selected.length, totalTurns);
-  const outcome = await runWithRetry(profile.retryCount + 1, async () => {
-    const controller = new AbortController;
-    registerAborter(userId, chatId, kind, controller);
-    try {
-      return await summarizeVolume(profile, settings.customPresets, chatId, selected, userId, opener, {
-        externalSignal: controller.signal,
-        onProgress: (chars, thinking) => updateProgressNumbers(userId, chatId, kind, chars, thinking),
-        onDelta: (deltaKind, delta) => appendStreamText(userId, chatId, kind, deltaKind, delta)
-      }, tier);
-    } finally {
-      aborters.delete(busyKey(userId, chatId, kind));
-    }
-  }, (n, err) => {
-    recordDiagnostic(userId, { event: "retry", chatId, mode: TIER_KINDS[tier - 1], outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: n } });
-    warn(`volume attempt ${n} failed: ${describeError(err)}`);
-    nyaaToast(userId, "retry", false);
-  });
-  if (!outcome.ok) {
-    if (outcome.err instanceof AbortedSummarizerError) {
-      cb?.onToast(userId, "info", t("backend.pipeline.runVolume.memoriaSetsThePenDown"));
-      cb?.onStateChange(userId, chatId);
-      return null;
-    }
-    recordFailure(userId, chatId, kind, outcome.retries, outcome.err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId });
-    failToast(userId, kind, outcome.err);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-  clearLastFailure(userId, chatId);
-  const result = outcome.value;
-  if (replacement)
-    replacementSources.set(result, replacement);
-  const firstIdxs = selected.map((a) => a.meta.firstMsgIdx).filter((n) => typeof n === "number");
-  const lastIdxs = selected.map((a) => a.meta.lastMsgIdx).filter((n) => typeof n === "number");
-  const firstIdx = firstIdxs.length ? Math.min(...firstIdxs) : 0;
-  const lastIdx = lastIdxs.length ? Math.max(...lastIdxs) : firstIdx;
-  if (profile.showMemoryPreviews) {
-    const draft = makeGroupPreview(kind, selected, result, firstIdx, lastIdx, replacesEntryId);
-    pushPreview(userId, chatId, draft);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-  try {
-    const entryId = await commitVolume(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, tier);
-    nyaaToast(userId, "volume_success", false);
-    return entryId;
-  } catch (err) {
-    warn(`commitVolume failed: ${describeError(err)}`);
-    recordFailure(userId, chatId, kind, 0, err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId }, "save");
-    failToast(userId, kind, err);
-    cb?.onStateChange(userId, chatId);
-    return null;
-  }
-}
-async function commitVolume(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, tier = 3) {
-  return withCommitMutex(userId, chatId, async () => {
-    const freshEntries = await listTimelineEntries(chatId, userId, true);
-    await assertReplacementActive(freshEntries, replacesEntryId, chatId, userId, result);
-    const entriesForCoverage = replacesEntryId ? freshEntries.filter((e) => e.raw.id !== replacesEntryId) : freshEntries;
-    const freshCoverage = await buildCoverage(chatId, userId, entriesForCoverage);
-    const stillActive = new Set(freshCoverage.activeEntries.filter((e) => e.meta.tier === tier - 1).map((e) => e.raw.id));
-    const filtered = selected.filter((a) => stillActive.has(a.raw.id));
-    if (filtered.length === 0) {
-      throw new Error(t("backend.pipeline.commitVolume.allSourceArcsWereAlreadyBoundBy"));
-    }
-    if (filtered.length < selected.length) {
-      throw changedSources();
-    }
-    const freshById = new Map(freshEntries.map((e) => [e.raw.id, e]));
-    if (selected.some((e) => entrySource(e) !== entrySource(freshById.get(e.raw.id))))
-      throw changedSources();
-    selected = selected.map((e) => freshById.get(e.raw.id));
-    const liveFirst = selected.flatMap((e) => e.meta.firstMsgIdx === undefined ? [] : [e.meta.firstMsgIdx]);
-    const liveLast = selected.flatMap((e) => e.meta.lastMsgIdx === undefined ? [] : [e.meta.lastMsgIdx]);
-    firstIdx = liveFirst.length ? Math.min(...liveFirst) : 0;
-    lastIdx = liveLast.length ? Math.max(...liveLast) : firstIdx;
-    const book = await ensureBookForChat(chatId, userId);
-    assertContiguousBinding(freshCoverage.activeEntries, selected);
-    const replacedVolume = replacesEntryId ? freshEntries.find((e) => e.raw.id === replacesEntryId) : undefined;
-    const sceneNumber = typeof replacedVolume?.meta.sceneNumber === "number" ? replacedVolume.meta.sceneNumber : await nextSceneNumber(chatId, tier, userId);
-    const msgIds = selected.flatMap((a) => a.meta.msgIds);
-    const sourceArcEntryIds = selected.map((a) => a.raw.id);
-    const isRootVolume = selected.length > 0 && selected.every((a) => a.meta.isRoot);
-    const rootOrigin = isRootVolume ? selected.find((a) => a.meta.rootOrigin)?.meta.rootOrigin : undefined;
-    if (!isRootVolume && selected.some((a) => a.meta.isRoot)) {
-      const own = selected.filter((a) => !a.meta.isRoot);
-      const fs = own.map((a) => a.meta.firstMsgIdx).filter((n) => typeof n === "number");
-      const ls = own.map((a) => a.meta.lastMsgIdx).filter((n) => typeof n === "number");
-      if (fs.length)
-        firstIdx = Math.min(...fs);
-      else if (firstIdx < 0)
-        firstIdx = 0;
-      if (ls.length)
-        lastIdx = Math.max(...ls);
-      else if (lastIdx < firstIdx)
-        lastIdx = firstIdx;
-    }
-    const volumeTitle = isRootVolume ? result.title?.trim() || t("backend.pipeline.volumeTitle.inheritedVolume") : deriveTitle(result, firstIdx + 1, lastIdx + 1);
-    const meta = {
-      tier,
-      chatId,
-      msgIds,
-      sourceChapterEntryIds: sourceArcEntryIds,
-      firstMsgIdx: firstIdx,
-      lastMsgIdx: lastIdx,
-      tokenCountInput: selected.reduce((a, e) => a + approximateTokensFromChars(e.raw.content.length), 0),
-      tokenCountOutput: result.usageCompletionTokens || approximateTokensFromChars(result.content.length),
-      model: result.model,
-      connectionId: result.connectionId,
-      createdAt: Date.now(),
-      title: volumeTitle,
-      shortComment: result.shortComment,
-      presetKey: result.presetKey,
-      sceneNumber,
-      rawOutput: result.rawOutput,
-      ...isRootVolume ? { isRoot: true, rootOrigin } : {}
-    };
-    const baseComment = meta.title ?? t("backend.pipeline.baseComment.volumeMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 });
-    const comment = `${isRootVolume ? "[Root] " : ""}${TIER_NAMES[tier - 1]} #${sceneNumber} - ${baseComment}`;
-    const volumeOpener = tierHeader(tier, sceneNumber, sourceArcEntryIds.length, msgIds.length);
-    const finalVolumeContent = `${volumeOpener}
-
-${result.content}`;
-    const volumeEntry = await createChapterEntry(book.id, meta, finalVolumeContent, comment, userId, result.keywords ?? [], false, replacedVolume);
-    const failedSupersedes = [];
-    for (const arc of selected) {
-      try {
-        await patchEntryMeta(arc, { supersededByEntryId: volumeEntry.id }, userId);
-      } catch (err) {
-        failedSupersedes.push(arc.raw.id);
-        warn(`failed to mark arc ${arc.raw.id} superseded by volume ${volumeEntry.id}: ${describeError(err)}`);
-      }
-    }
-    if (failedSupersedes.length > 0) {
-      cb?.onToast(userId, "warn", t("backend.pipeline.commitVolume.theVolumeSavedButArcCouldnT", { length: failedSupersedes.length }));
-    }
-    recordDiagnostic(userId, { event: "commit", chatId, entryId: volumeEntry.id, replacesEntryId, outcome: "success", entries: diagnosticEntries([{ raw: volumeEntry, meta }]) });
-    invalidateBookCache(userId, chatId);
-    if (tier === 3)
-      publishVolumeCreated(userId, {
-        chatId,
-        volumeEntryId: volumeEntry.id,
-        bookId: book.id,
-        sourceArcEntryIds,
-        sourceMessageIds: msgIds,
-        summaryText: finalVolumeContent,
-        model: result.model,
-        title: meta.title
-      });
-    cb?.onStateChange(userId, chatId);
-    return volumeEntry.id;
-  });
-}
-async function acceptPreview(chatId, draftId, profile, userId) {
-  const preview = findPendingPreview(userId, chatId, draftId);
-  if (!preview)
-    return null;
-  const guardKey = `${userId}::${chatId}::${draftId}`;
-  if (committingDrafts.has(guardKey))
-    return null;
-  committingDrafts.add(guardKey);
-  try {
-    if (preview.kind === "chapter") {
-      const messages = await spindle.chat.getMessages(chatId);
-      const acceptEntries = preview.replacesEntryId ? (await listLmbEntries(chatId, userId, true)).filter((e) => e.raw.id !== preview.replacesEntryId) : await listLmbEntries(chatId, userId, true);
-      const coverage = await buildCoverage(chatId, userId, acceptEntries);
-      const intent = new Set(preview.sourceMessageIds);
-      const window = messages.filter((m) => intent.has(m.id) && !coverage.coveredBy.has(m.id) && !isExcluded(m));
-      const sources = previewSources.get(preview);
-      if (window.length !== preview.sourceMessageIds.length || !sources || window.some((m, i) => m.id !== preview.sourceMessageIds[i] || messageSource(m) !== sources[i])) {
-        cb?.onToast(userId, "warn", changedSources().message);
-        cb?.onStateChange(userId, chatId);
-        return null;
-      }
-      const firstIdx = window[0].index_in_chat;
-      const lastIdx = window[window.length - 1].index_in_chat;
-      const fakeResult = {
-        rawOutput: preview.content,
-        title: preview.title,
-        opener: "",
-        content: preview.content,
-        keywords: preview.keywords ?? [],
-        shortComment: preview.shortComment,
-        usagePromptTokens: preview.tokenCountInput,
-        usageCompletionTokens: preview.tokenCountOutput,
-        model: preview.model,
-        connectionId: preview.connectionId,
-        presetKey: preview.presetKey
-      };
-      copyReplacement(preview, fakeResult);
-      try {
-        const entryId = await commitChapter(chatId, profile, userId, window, fakeResult, firstIdx, lastIdx, messages, true, preview.replacesEntryId);
-        dropPendingPreview(userId, chatId, draftId);
-        clearLastFailure(userId, chatId);
-        nyaaToast(userId, "success", false);
-        cb?.onStateChange(userId, chatId);
-        return entryId;
-      } catch (err) {
-        recordFailure(userId, chatId, "chapter", 0, err, { sourceMessageIds: preview.sourceMessageIds, replacesEntryId: preview.replacesEntryId }, "save");
-        failToast(userId, "chapter", err);
-        cb?.onStateChange(userId, chatId);
-        return null;
-      }
-    }
-    const targetTier = TIER_KINDS.indexOf(preview.kind) + 1;
-    const isVolume = targetTier >= 3;
-    const entries = await listTimelineEntries(chatId, userId, true);
-    const groupSelectionEntries = preview.replacesEntryId ? entries.filter((e) => e.raw.id !== preview.replacesEntryId) : entries;
-    const coverage = await buildCoverage(chatId, userId, groupSelectionEntries);
-    const wanted = new Set(preview.sourceChapterEntryIds ?? []);
-    const sourceTier = targetTier - 1;
-    const activeById = new Map(coverage.activeEntries.filter((e) => e.meta.tier === sourceTier).map((e) => [e.raw.id, e]));
-    const selected = [...wanted].flatMap((id) => activeById.has(id) ? [activeById.get(id)] : []);
-    const sources = previewSources.get(preview);
-    if (selected.length !== wanted.size || !sources || selected.some((e, i) => entrySource(e) !== sources[i])) {
-      cb?.onToast(userId, "warn", changedSources().message);
-      cb?.onStateChange(userId, chatId);
-      return null;
-    }
-    const fakeResult = {
-      rawOutput: preview.content,
-      title: preview.title,
-      opener: "",
-      content: preview.content,
-      keywords: preview.keywords ?? [],
-      shortComment: preview.shortComment,
-      usagePromptTokens: preview.tokenCountInput,
-      usageCompletionTokens: preview.tokenCountOutput,
-      model: preview.model,
-      connectionId: preview.connectionId,
-      presetKey: preview.presetKey
-    };
-    copyReplacement(preview, fakeResult);
-    try {
-      const entryId = isVolume ? await commitVolume(chatId, userId, selected, fakeResult, preview.firstMsgIdx ?? 0, preview.lastMsgIdx ?? 0, preview.replacesEntryId, targetTier) : await commitArc(chatId, userId, selected, fakeResult, preview.firstMsgIdx ?? 0, preview.lastMsgIdx ?? 0, preview.replacesEntryId);
-      dropPendingPreview(userId, chatId, draftId);
-      clearLastFailure(userId, chatId);
-      nyaaToast(userId, isVolume ? "volume_success" : "arc_success", false);
-      cb?.onStateChange(userId, chatId);
-      return entryId;
-    } catch (err) {
-      recordFailure(userId, chatId, preview.kind, 0, err, {
-        sourceEntryIds: selected.map((e) => e.raw.id),
-        replacesEntryId: preview.replacesEntryId
-      }, "save");
-      failToast(userId, preview.kind, err);
-      cb?.onStateChange(userId, chatId);
-      return null;
-    }
-  } finally {
-    committingDrafts.delete(guardKey);
-  }
-}
-async function drainChapterBacklog(chatId, profile, settings, userId, automation = false, ghost = false) {
-  let made = 0;
-  for (let i = 0;i < CHAPTER_BACKLOG_CAP; i++) {
-    const created = await createChapterAuto(chatId, profile, settings, userId, automation, ghost).catch((err) => {
-      warn(`${ghost ? "ghost " : ""}createChapterAuto failed: ${describeError(err)}`);
-      return null;
-    });
-    if (!created)
-      break;
-    made++;
-  }
-  return made;
-}
-function drainGhostBacklog(chatId, profile, settings, userId, automation = false) {
-  return drainChapterBacklog(chatId, profile, settings, userId, automation, true);
-}
-async function dryRunChapter(chatId, profile, settings, userId) {
-  const messages = await spindle.chat.getMessages(chatId);
-  if (!messages || messages.length === 0)
-    throw new Error(t("backend.pipeline.dryRunChapter.chatHasNoMessages"));
-  const entries = await listLmbEntries(chatId, userId);
-  const coverage = await buildCoverage(chatId, userId, entries, extraContextActive(profile));
-  const window = selectUncoveredChapterWindow(messages, coverage, profile, true);
-  if (window.length === 0) {
-    throw new Error(t("backend.pipeline.dryRunChapter.noWindowAvailableLowerTheLagOr"));
-  }
-  const previousMemories = selectPreviousChapters(coverage, messages, window, profile.previousMemoriesCount);
-  const provisionalSceneNumber = await nextSceneNumber(chatId, 1, userId);
-  const opener = buildChapterHeader(provisionalSceneNumber, window.length);
-  return assembleChapterPrompt(profile, settings.customPresets, chatId, window, previousMemories, userId, opener);
-}
-async function dryRunArc(chatId, profile, settings, userId) {
-  const entries = await listTimelineEntries(chatId, userId);
-  const coverage = await buildCoverage(chatId, userId, entries);
-  const chapters = summaryRuns(coverage.activeEntries, 1)[0]?.entries ?? [];
-  if (chapters.length === 0)
-    throw new Error(t("backend.pipeline.dryRunArc.noChaptersToBindYet"));
-  const totalTurns = chapters.reduce((acc, c) => acc + c.meta.msgIds.length, 0);
-  const provisionalSceneNumber = await nextSceneNumber(chatId, 2, userId);
-  const opener = buildArcHeader(provisionalSceneNumber, chapters.length, totalTurns);
-  return assembleArcPrompt(profile, settings.customPresets, chatId, chapters, userId, opener);
-}
-async function dryRunVolume(chatId, profile, settings, userId, tier = 3) {
-  const entries = await listTimelineEntries(chatId, userId);
-  const coverage = await buildCoverage(chatId, userId, entries);
-  const arcs = summaryRuns(coverage.activeEntries, tier - 1)[0]?.entries ?? [];
-  if (arcs.length === 0)
-    throw new Error(tier === 3 ? t("backend.pipeline.dryRunVolume.noArcsToPressYet") : t("backend.pipeline.dryRunVolume.noSources", { name: TIER_NAMES[tier - 2] }));
-  const totalTurns = arcs.reduce((acc, a) => acc + a.meta.msgIds.length, 0);
-  const provisionalSceneNumber = await nextSceneNumber(chatId, tier, userId);
-  const opener = tierHeader(tier, provisionalSceneNumber, arcs.length, totalTurns);
-  if (tier > 3) {
-    const config = profile.higherTiers[tier];
-    profile = { ...profile, volumeTargetUnit: config.targetUnit, volumeTargetPercent: config.targetPercent, volumeTargetTokens: config.targetTokens };
-  }
-  return assembleVolumePrompt(profile, settings.customPresets, chatId, arcs, userId, opener, tier);
-}
-async function drainArcBacklog(chatId, profile, settings, userId, automation = false) {
-  return drainSummaryBacklog(2, chatId, profile, settings, userId, automation);
-}
-async function sweepStaleGhosts(chatId, userId) {
-  return withCommitMutex(userId, chatId, async () => {
-    const entries = await listLmbEntries(chatId, userId, true);
-    const ghosts = entries.filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled);
-    if (ghosts.length === 0)
-      return 0;
-    const messages = await spindle.chat.getMessages(chatId);
-    const byId = new Map(messages.map((m) => [m.id, m]));
-    let dropped = 0;
-    for (const g of ghosts) {
-      if (!ghostSourcesChanged(g, byId))
-        continue;
-      try {
-        await deleteEntry(g.raw.id, userId);
-        recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "removed", reason: "stale" });
-        if (typeof g.meta.sceneNumber === "number") {
-          recordFreedGhostNumber(userId, chatId, g.meta.msgIds, g.meta.sceneNumber);
-        }
-        dropped++;
-      } catch (err) {
-        warn(`ghost sweep: failed to delete stale ghost ${g.raw.id}: ${describeError(err)}`);
-      }
-    }
-    if (dropped > 0) {
-      invalidateBookCache(userId, chatId);
-      cb?.onStateChange(userId, chatId);
-    }
-    return dropped;
-  });
-}
-function ghostSourcesChanged(ghost, messages) {
-  const sigs = ghost.meta.msgSigs;
-  const haveSigs = sigs?.length === ghost.meta.msgIds.length;
-  return ghost.meta.msgIds.some((id, i) => {
-    const message = messages.get(id);
-    return !message || isExcluded(message) || haveSigs && messageSource(message) !== sigs[i];
-  });
-}
-async function promoteGhostChapters(chatId, profile, userId, automation = false, onlyEntryId) {
-  if (onlyEntryId !== undefined)
-    await requireForkShelf(chatId, userId);
-  return withCommitMutex(userId, chatId, async () => {
-    const entries = await listLmbEntries(chatId, userId, true);
-    const ghosts = entries.filter((e) => (onlyEntryId === undefined || e.raw.id === onlyEntryId) && e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-    if (ghosts.length === 0)
-      return 0;
-    const messages = await spindle.chat.getMessages(chatId);
-    const byId = new Map(messages.map((m) => [m.id, m]));
-    const realCoverage = await buildCoverage(chatId, userId, entries);
-    const posById = new Map(messages.map((m, i) => [m.id, i]));
-    const pastLagBoundary = trimLagFromTail(messages, profile).length;
-    const promoted = [];
-    let zombies = 0;
-    for (const g of ghosts) {
-      if (g.meta.msgIds.length === 0)
-        continue;
-      const stale = ghostSourcesChanged(g, byId);
-      if (stale || g.meta.msgIds.some((id) => realCoverage.coveredBy.has(id))) {
-        if (onlyEntryId !== undefined)
-          return 0;
-        try {
-          await deleteEntry(g.raw.id, userId);
-          recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "removed", reason: stale ? "stale" : "coverage_changed" });
-          if (typeof g.meta.sceneNumber === "number") {
-            recordFreedGhostNumber(userId, chatId, g.meta.msgIds, g.meta.sceneNumber);
-          }
-          zombies++;
-        } catch (err) {
-          warn(`ghost promotion: failed to delete invalid ghost ${g.raw.id}: ${describeError(err)}`);
-        }
-        continue;
-      }
-      const pastLag = g.meta.msgIds.every((id) => {
-        const p = posById.get(id);
-        return typeof p === "number" && p < pastLagBoundary;
-      });
-      if (!pastLag && (onlyEntryId === undefined || !g.meta.msgIds.every((id) => posById.has(id))))
-        continue;
-      try {
-        await promoteGhostEntry(g, userId);
-        for (const id of g.meta.msgIds)
-          realCoverage.coveredBy.set(id, g.raw.id);
-        recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "success", numbers: { lag: profile.lagValue, sourceCount: g.meta.msgIds.length } });
-        promoted.push(g);
-      } catch (err) {
-        warn(`ghost promotion failed for ${g.raw.id}: ${describeError(err)}`);
-      }
-    }
-    if (zombies > 0) {
-      invalidateBookCache(userId, chatId);
-      if (promoted.length === 0)
-        cb?.onStateChange(userId, chatId);
-    }
-    if (promoted.length === 0)
-      return 0;
-    invalidateBookCache(userId, chatId);
-    if (profile.hideCoveredMessages) {
-      const coveredBy = new Map;
-      for (const g of promoted) {
-        for (const id of g.meta.msgIds)
-          coveredBy.set(id, g.raw.id);
-      }
-      await syncHiddenForCoveredMessages(chatId, messages, { coveredBy, activeEntries: [], volumes: [], arcs: [], chapters: [] }, userId, true).catch((err) => warn(`ghost promotion hide failed: ${describeError(err)}`));
-    }
-    for (const g of promoted) {
-      publishChapterCreated(userId, {
-        chatId,
-        chapterEntryId: g.raw.id,
-        bookId: g.raw.world_book_id,
-        sourceMessageIds: g.meta.msgIds,
-        summaryText: g.raw.content || "",
-        model: g.meta.model,
-        title: g.meta.title
-      });
-    }
-    cb?.onToast(userId, "success", t("backend.pipeline.promoteGhostChapters.memoriaShelvedGhostChapter", { length: promoted.length }), automation);
-    cb?.onStateChange(userId, chatId);
-    return promoted.length;
-  });
-}
-async function hasPromotableGhost(chatId, profile, userId) {
-  const entries = await listLmbEntries(chatId, userId, true);
-  const ghosts = entries.filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled && e.meta.msgIds.length > 0);
-  if (ghosts.length === 0)
-    return false;
-  const messages = await spindle.chat.getMessages(chatId);
-  const pastLag = new Set(trimLagFromTail(messages, profile).map((m) => m.id));
-  return ghosts.some((g) => g.meta.msgIds.every((id) => pastLag.has(id)));
-}
-async function cleanupGhostsAfterModeOff(chatId, profile, userId) {
-  const entries = await listLmbEntries(chatId, userId);
-  if (!entries.some((e) => e.meta.tier === 1 && e.meta.ghost === true))
-    return;
-  await sweepStaleGhosts(chatId, userId).catch((err) => warn(`mode-off ghost sweep failed: ${describeError(err)}`));
-  await promoteGhostChapters(chatId, profile, userId, true).catch((err) => warn(`mode-off ghost promotion failed: ${describeError(err)}`));
-  await withCommitMutex(userId, chatId, async () => {
-    const remaining = (await listLmbEntries(chatId, userId)).filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled);
-    for (const g of remaining) {
-      await deleteEntry(g.raw.id, userId).catch((err) => warn(`mode-off ghost cleanup failed for ${g.raw.id}: ${describeError(err)}`));
-    }
-    if (remaining.length > 0) {
-      invalidateBookCache(userId, chatId);
-      cb?.onStateChange(userId, chatId);
-    }
-  });
-}
-async function maybeRunPipeline(chatId, profile, settings, userId) {
-  if (extraContextActive(profile)) {
-    await sweepStaleGhosts(chatId, userId).catch((err) => warn(`ghost sweep failed: ${describeError(err)}`));
-    await promoteGhostChapters(chatId, profile, userId, true).catch((err) => warn(`ghost promotion failed: ${describeError(err)}`));
-  } else {
-    await cleanupGhostsAfterModeOff(chatId, profile, userId).catch((err) => warn(`ghost cleanup failed: ${describeError(err)}`));
-  }
-  if (!profile.autoCreate)
-    return;
-  await ensureForkAdoption(chatId, userId).catch(() => {});
-  if (await forkShelfPending(chatId, userId).catch(() => false))
-    return;
-  if (profile.autoCreateChapter) {
-    if (extraContextActive(profile)) {
-      await drainGhostBacklog(chatId, profile, settings, userId, true);
-    } else {
-      await drainChapterBacklog(chatId, profile, settings, userId, true);
-    }
-  }
-  await maybeRunArcCheck(chatId, profile, settings, userId, true);
-}
-async function maybeRunArcCheck(chatId, profile, settings, userId, automation = false) {
-  if (!profile.autoCreate)
-    return;
-  if (profile.autoCreateArc && profile.arcTrigger !== "manual") {
-    await drainArcBacklog(chatId, profile, settings, userId, automation);
-  }
-  for (const tier of HIGHER_TIERS) {
-    if (profile.higherTiers[tier].enabled)
-      await drainHigherBacklog(tier, chatId, profile, settings, userId, automation);
-  }
-}
-async function nextSceneNumber(chatId, tier, userId) {
-  const entries = await listLmbEntries(chatId, userId).catch(() => []);
-  let max = 0;
-  for (const e of entries) {
-    if (e.meta.tier !== tier)
-      continue;
-    if (e.meta.isRoot)
-      continue;
-    const n = e.meta.sceneNumber;
-    if (typeof n === "number" && n > max)
-      max = n;
-  }
-  return max + 1;
-}
-function deriveTitle(result, firstMsg, lastMsg) {
-  if (result.title && result.title.trim())
-    return t("backend.pipeline.deriveTitle.msgs", { trim: result.title.trim(), firstMsg, lastMsg });
-  const firstLine = (result.content.split(/\n+/, 1)[0] || "").trim();
-  const firstSentence = firstLine.split(/(?<=[.!?])\s/, 1)[0] || firstLine;
-  const trimmed = firstSentence.slice(0, 60).trim();
-  if (trimmed)
-    return t("backend.pipeline.deriveTitle.msgs2", { trimmed, choice: trimmed.length === 60 ? "yes" : "no", firstMsg, lastMsg });
-  return t("backend.pipeline.deriveTitle.compressedMsgs", { firstMsg, lastMsg });
-}
-function makePreview(kind, chatId, window, result, firstIdx, lastIdx, replacesEntryId) {
-  const preview = {
-    kind,
-    draftId: `draft_${kind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
-    title: result.title || t("backend.pipeline.preview.chapterMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }),
-    content: result.content,
-    shortComment: result.shortComment,
-    keywords: result.keywords ?? [],
-    sourceMessageIds: window.map((m) => m.id),
-    model: result.model,
-    connectionId: result.connectionId,
-    tokenCountInput: result.usagePromptTokens || 0,
-    tokenCountOutput: result.usageCompletionTokens || 0,
-    firstMsgIdx: firstIdx,
-    lastMsgIdx: lastIdx,
-    presetKey: result.presetKey,
-    replacesEntryId
-  };
-  previewSources.set(preview, window.map(messageSource));
-  copyReplacement(result, preview);
-  return preview;
-}
-function makeGroupPreview(kind, selected, result, firstIdx, lastIdx, replacesEntryId) {
-  const preview = {
-    kind,
-    draftId: `draft_${kind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
-    title: result.title || t("backend.pipeline.preview.msgs", { indexOf: TIER_NAMES[TIER_KINDS.indexOf(kind)], firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }),
-    content: result.content,
-    shortComment: result.shortComment,
-    keywords: result.keywords ?? [],
-    sourceMessageIds: selected.flatMap((c) => c.meta.msgIds),
-    sourceChapterEntryIds: selected.map((c) => c.raw.id),
-    model: result.model,
-    connectionId: result.connectionId,
-    tokenCountInput: result.usagePromptTokens || 0,
-    tokenCountOutput: result.usageCompletionTokens || 0,
-    firstMsgIdx: firstIdx,
-    lastMsgIdx: lastIdx,
-    presetKey: result.presetKey,
-    replacesEntryId
-  };
-  previewSources.set(preview, selected.map(entrySource));
-  copyReplacement(result, preview);
-  return preview;
-}
-async function drainHigherBacklog(tier, chatId, profile, settings, userId, automation = false) {
-  return drainSummaryBacklog(tier, chatId, profile, settings, userId, automation);
-}
-async function createSummaryAuto(tier, chatId, profile, settings, userId, automation, closedOnly = false) {
-  if (getPendingPreviews(userId, chatId).some((p) => p.kind === TIER_KINDS[tier - 1]))
-    return null;
-  const coverage = await buildCoverage(chatId, userId, await listTimelineEntries(chatId, userId));
-  const sourceTier = tier - 1;
-  const batch = selectBindingBatch(coverage.activeEntries, sourceTier, summaryBindingRule(profile, tier), closedOnly);
-  if (!batch.length)
-    return null;
-  const ids = batch.map((e) => e.raw.id);
-  return tier === 2 ? createArcFromChapters(chatId, ids, profile, settings, userId, { automation }) : createHigherFromEntries(tier, chatId, ids, profile, settings, userId, { automation });
-}
-async function drainSummaryBacklog(tier, chatId, profile, settings, userId, automation, closedOnly = false) {
-  let made = 0;
-  for (let i = 0;i < 100; i++) {
-    const created = await createSummaryAuto(tier, chatId, profile, settings, userId, automation, closedOnly);
-    if (!created)
-      break;
-    made++;
-  }
-  return made;
-}
-async function repairSummaryTimeline(chatId, profile, settings, userId) {
-  let made = 0;
-  for (const tier of [2, ...HIGHER_TIERS]) {
-    const before = getLastFailure(userId, chatId);
-    made += await drainSummaryBacklog(tier, chatId, profile, settings, userId, true, true);
-    const failure = getLastFailure(userId, chatId);
-    if (failure && failure !== before)
-      break;
-  }
-  return made;
-}
-function resumeSummaryBinding(chatId, userId) {
-  const key = `${userId}::${chatId}`;
-  const running = summaryResumes.get(key);
-  if (running)
-    return running;
-  const run = (async () => {
-    const settings = await loadSettings(userId);
-    if (!(await chatScope(userId, chatId, settings)).books)
-      return;
-    const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    if (!rawProfile)
-      return;
-    const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
-    await ensureForkAdoption(chatId, userId);
-    if (await forkShelfPending(chatId, userId))
-      return;
-    if (getBusy(userId).some((entry) => entry.chatId === chatId))
-      return;
-    const before = getLastFailure(userId, chatId);
-    await repairSummaryTimeline(chatId, profile, settings, userId);
-    const failure = getLastFailure(userId, chatId);
-    if (failure && failure !== before)
-      return;
-    await maybeRunArcCheck(chatId, profile, settings, userId, true);
-  })().finally(() => summaryResumes.delete(key));
-  summaryResumes.set(key, run);
-  return run;
-}
-var inflight2, busyByUser, aborters, progressLastPush, progressState, heartbeatTimer = null, HEARTBEAT_INTERVAL_MS = 1000, failureByChat, previewsByChat, previewSources, replacementSources, changedSources = () => Object.assign(new Error(t("backend.pipeline.changedSources.summarySourcesChangedDiscardThisResultAnd")), { name: "SummarySourcesChangedError" }), messageSource = (m) => msgSig(m.role, m.content || ""), entrySource = (e) => msgSig("summary", JSON.stringify([e.raw.content, e.meta.tier, e.meta.msgIds, e.meta.sourceChapterEntryIds, e.meta.isRoot])), replacementSource = (e) => msgSig("replacement", JSON.stringify([entrySource(e), e.raw.comment, e.raw.key])), committingDrafts, PROGRESS_PUSH_INTERVAL_MS = 250, freedGhostNumbers, FREED_NUMBERS_CAP = 20, FREED_MAP_CAP = 200, FAILURE_MAP_CAP = 500, PREVIEW_MAP_CAP = 500, cb = null, BUSY_PHRASES, streamBufs, streamWatchers, streamLastPush, STREAM_PUSH_INTERVAL_MS = 350, STREAM_MAP_CAP = 50, STREAM_BUF_CAP = 200000, CHAPTER_BACKLOG_CAP = 500, summaryResumes;
-var init_pipeline = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_binding();
-  init_shared();
-  init_coverage();
-  init_world_book();
-  init_store();
-  init_scope();
-  init_storage();
-  init_summarizer();
-  init_runtime();
-  init_hooks();
-  init_memoria();
-  init_fork();
-  init_lessons();
-  init_summary_commit();
-  init_diagnostics();
-  inflight2 = new Map;
-  busyByUser = new Map;
-  aborters = new Map;
-  progressLastPush = new Map;
-  progressState = new Map;
-  failureByChat = new Map;
-  previewsByChat = new Map;
-  previewSources = new WeakMap;
-  replacementSources = new WeakMap;
-  committingDrafts = new Set;
-  freedGhostNumbers = new Map;
-  BUSY_PHRASES = {
-    chapter: { idle: t("backend.pipeline.busyPhrases.memoriaIsFilingAChapter"), writing: t("backend.pipeline.busyPhrases.memoriaIsWritingAChapter") },
-    arc: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingAnArc"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingAnArc") },
-    volume: { idle: t("backend.pipeline.busyPhrases.memoriaIsPressingAVolume"), writing: t("backend.pipeline.busyPhrases.memoriaIsPressingAVolume") },
-    series: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingASeries"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingASeries") },
-    saga: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingASaga"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingASaga") },
-    library: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingALibrary"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingALibrary") },
-    universe: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingAUniverse"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingAUniverse") },
-    codex: { idle: t("backend.pipeline.busyPhrases.memoriaIsUpdatingTheCodex"), writing: t("backend.pipeline.busyPhrases.memoriaIsUpdatingTheCodex") }
-  };
-  streamBufs = new Map;
-  streamWatchers = new Set;
-  streamLastPush = new Map;
-  summaryResumes = new Map;
-});
-
-// src/backend/fork.ts
-function registerForkAnomalyCallback(cb) {
-  forkAnomalyCb = cb;
-}
-function key(userId, chatId) {
-  return `${userId}::${chatId}`;
-}
-function forkParent(metadata, chatId) {
-  const parent = metadata?.["branched_from"];
-  return typeof parent === "string" && parent.trim() && parent !== chatId ? parent : null;
-}
-async function inheritedMessageIds(ancestorId, forkId, userId) {
-  let currentId = forkId;
-  let currentMessages = await spindle.chat.getMessages(currentId);
-  let mapped = new Map(currentMessages.map((m) => [m.id, m.id]));
-  const seen = new Set;
-  while (currentId !== ancestorId) {
-    if (seen.has(currentId) || seen.size >= MAX_ANCESTRY_HOPS)
-      throw new Error(t("backend.fork.inheritedMessageIds.forkAncestryCouldNotBeResolved"));
-    seen.add(currentId);
-    const chat = await spindle.chats.get(currentId, userId);
-    const metadata = chat?.metadata;
-    const parentId = metadata?.["branched_from"];
-    const branchAt = metadata?.["branch_at_message"];
-    if (typeof parentId !== "string")
-      throw new Error(t("backend.fork.inheritedMessageIds.forkAncestryIsIncomplete"));
-    const parentMessages = await spindle.chat.getMessages(parentId);
-    const boundary = parentMessages.find((m) => m.id === branchAt)?.index_in_chat;
-    if (boundary === undefined)
-      return new Map;
-    const parentByIndex = new Map(parentMessages.map((m) => [m.index_in_chat, m]));
-    const next = new Map;
-    for (const message of currentMessages) {
-      if (message.index_in_chat > boundary)
-        continue;
-      const targetId = mapped.get(message.id);
-      const source = parentByIndex.get(message.index_in_chat);
-      if (targetId && source && source.role === message.role && source.content === message.content)
-        next.set(source.id, targetId);
-    }
-    mapped = next;
-    currentId = parentId;
-    currentMessages = parentMessages;
-  }
-  return mapped;
-}
-async function ensureForkAdoption(chatId, userId) {
-  const k = key(userId, chatId);
-  if (checked.has(k))
-    return;
-  const nextTry = retryAt.get(k);
-  if (nextTry && Date.now() < nextTry)
-    return;
-  const existing = inflight3.get(k);
-  if (existing)
-    return existing;
-  const p = (async () => {
-    try {
-      const settled = await doForkAdoption(chatId, userId);
-      if (settled) {
-        if (checked.size > 5000)
-          checked.clear();
-        checked.add(k);
-        retryAt.delete(k);
-      } else {
-        if (retryAt.size > 1000)
-          retryAt.clear();
-        retryAt.set(k, Date.now() + RETRY_BACKOFF_MS);
-      }
-    } catch (err) {
-      if (retryAt.size > 1000)
-        retryAt.clear();
-      retryAt.set(k, Date.now() + RETRY_BACKOFF_MS);
-      recordDiagnostic(userId, { event: "fork", chatId, outcome: "failed", reason: "adoption" });
-      warn(`fork adoption failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
-    } finally {
-      inflight3.delete(k);
-    }
-  })();
-  inflight3.set(k, p);
-  return p;
-}
-async function forkShelfPending(chatId, userId) {
-  if (checked.has(key(userId, chatId)))
-    return false;
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  const md = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-  if (!forkParent(md, chatId))
-    return false;
-  const flag = md?.[FORK_ADOPTED_FLAG];
-  if (flag === chatId)
-    return false;
-  if (flag === true) {
-    return await findBookForChat(chatId, userId).catch(() => null) === null;
-  }
-  return true;
-}
-async function requireForkShelf(chatId, userId) {
-  await ensureForkAdoption(chatId, userId);
-  if (await forkShelfPending(chatId, userId))
-    throw new Error(t("backend.fork.requireForkShelf.forkInheritanceIsStillPendingRetryAfter"));
-}
-async function forkCodexPending(chatId, userId) {
-  if (checked.has(key(userId, chatId)))
-    return false;
-  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
-  const md = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-  if (!forkParent(md, chatId))
-    return false;
-  const flag = md?.[CODEX_ADOPTED_FLAG];
-  if (flag === chatId)
-    return false;
-  if (flag === true) {
-    return await codexPresence(chatId, userId).catch(() => "absent") !== "present";
-  }
-  return true;
-}
-async function doForkAdoption(forkChatId, userId) {
-  const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-  if (!chat)
-    return false;
-  const meta = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-  const branchedFrom = forkParent(meta, forkChatId);
-  if (!branchedFrom)
-    return true;
-  if (!await spindle.chats.get(branchedFrom, userId)) {
-    for (const bookId of Array.isArray(meta?.["chat_world_book_ids"]) ? meta["chat_world_book_ids"] : []) {
-      if (typeof bookId !== "string")
-        continue;
-      const book = await spindle.world_books.get(bookId, userId);
-      const owner = book && (codexBookChatTag(book) ?? book.metadata?.["lumibooks_chat_id"]);
-      if (owner && owner !== forkChatId)
-        await unbindBookFromChat(forkChatId, bookId, userId);
-    }
-    await markShelfAdopted(forkChatId, userId);
-    await markCodexAdopted(forkChatId, userId);
-    return true;
-  }
-  recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: branchedFrom, outcome: "started", reason: "adoption" });
-  let shelfSettled = true;
-  if (meta?.[FORK_ADOPTED_FLAG] !== forkChatId) {
-    const owned = await findBookForChat(forkChatId, userId).catch(() => null);
-    if (!owned) {
-      const ancestor = await findAncestorBook(branchedFrom, userId);
-      if (ancestor === "fault") {
-        shelfSettled = false;
-      } else if (ancestor) {
-        try {
-          await cloneShelfForFork(forkChatId, chat.name ?? null, ancestor.chatId, userId);
-        } catch (err) {
-          shelfSettled = false;
-          warn(`fork shelf adoption failed for ${forkChatId.slice(0, 8)}: ${describeError(err)}`);
-          forkAnomalyCb?.(userId, t("backend.fork.doForkAdoption.memoriaCouldnTCarryTheShelfInto", { shortErrorText: shortErrorText(err) }));
-        }
-      } else {
-        await markShelfAdopted(forkChatId, userId).catch(() => {});
-      }
-    } else {
-      await markShelfAdopted(forkChatId, userId).catch(() => {});
-    }
-  }
-  const codexSettled = await adoptForkCodex(forkChatId, branchedFrom, userId);
-  recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: branchedFrom, outcome: shelfSettled && codexSettled ? "success" : "pending", reason: "adoption" });
-  return shelfSettled && codexSettled;
-}
-async function adoptForkCodex(forkChatId, branchedFrom, userId) {
-  try {
-    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
-    if (!chat)
-      return false;
-    const md = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-    const flag = md?.[CODEX_ADOPTED_FLAG];
-    if (flag === forkChatId)
-      return true;
-    if (flag === true && await codexPresence(forkChatId, userId) === "present") {
-      await markCodexAdopted(forkChatId, userId);
-      return true;
-    }
-    const attached = Array.isArray(md?.["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-    for (const bookId of attached) {
-      const book = await spindle.world_books.get(bookId, userId);
-      if (!book)
-        continue;
-      const tag = codexBookChatTag(book);
-      if (tag && tag !== forkChatId) {
-        await unbindBookFromChat(forkChatId, bookId, userId);
-      }
-    }
-    let ancestorChatId = null;
-    {
-      const seen = new Set([forkChatId]);
-      let cur = branchedFrom;
-      let hops = 0;
-      while (cur && hops < MAX_ANCESTRY_HOPS) {
-        const cid = cur;
-        if (seen.has(cid))
-          break;
-        seen.add(cid);
-        hops++;
-        const ancChat = await spindle.chats.get(cid, userId);
-        if (!ancChat)
-          break;
-        if (await codexPresence(cid, userId) === "present") {
-          ancestorChatId = cid;
-          break;
-        }
-        const ancMeta = ancChat && ancChat.metadata && typeof ancChat.metadata === "object" ? ancChat.metadata : null;
-        cur = forkParent(ancMeta, cid);
-      }
-    }
-    if (!ancestorChatId) {
-      await markCodexAdopted(forkChatId, userId);
-      return true;
-    }
-    if (getBusy(userId).some((b) => b.kind === "codex" && (b.chatId === ancestorChatId || b.chatId === forkChatId))) {
-      return false;
-    }
-    const [forkMsgs, inheritedIds] = await Promise.all([
-      spindle.chat.getMessages(forkChatId),
-      inheritedMessageIds(ancestorChatId, forkChatId, userId)
-    ]);
-    const remapToFork = (ancestorMsgId) => inheritedIds.get(ancestorMsgId) ?? null;
-    let forkTip = null;
-    let tipIdx = -1;
-    for (const m of forkMsgs) {
-      if (m.index_in_chat > tipIdx) {
-        tipIdx = m.index_in_chat;
-        forkTip = m.id;
-      }
-    }
-    const inherited = await inheritCodex(ancestorChatId, forkChatId, userId, remapToFork, forkTip);
-    await syncCodexEntries(forkChatId, userId);
-    if (inherited) {
-      info(`fork adoption: inherited codex from ${ancestorChatId.slice(0, 8)} into ${forkChatId.slice(0, 8)}`);
-    }
-    await markCodexAdopted(forkChatId, userId);
-    return true;
-  } catch (err) {
-    warn(`fork codex adoption failed for ${forkChatId.slice(0, 8)}: ${describeError(err)}`);
-    forkAnomalyCb?.(userId, t("backend.fork.adoptForkCodex.memoriaCouldnTCarryTheCodexInto", { shortErrorText: shortErrorText(err) }));
-    return false;
-  }
-}
-async function markShelfAdopted(forkChatId, userId) {
-  await editChatMetadata(forkChatId, userId, t("updates.forkGone"), (md) => {
-    md[FORK_ADOPTED_FLAG] = forkChatId;
-  });
-}
-async function markCodexAdopted(forkChatId, userId) {
-  await editChatMetadata(forkChatId, userId, t("backend.fork.markCodexAdopted.forkChatVanishedWhileRecordingCodexAdoption"), (md) => {
-    md[CODEX_ADOPTED_FLAG] = forkChatId;
-  });
-}
-async function findAncestorBook(startChatId, userId) {
-  const seen = new Set;
-  let cur = startChatId;
-  let hops = 0;
-  while (cur && hops < MAX_ANCESTRY_HOPS) {
-    const chatId = cur;
-    if (seen.has(chatId))
-      break;
-    seen.add(chatId);
-    hops++;
-    let chat;
-    try {
-      chat = await spindle.chats.get(chatId, userId);
-    } catch {
-      return "fault";
-    }
-    if (!chat)
-      return null;
-    let bookId;
-    try {
-      bookId = await findBookForChat(chatId, userId);
-    } catch {
-      return "fault";
-    }
-    if (bookId)
-      return { chatId, bookId };
-    const meta = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
-    cur = forkParent(meta, chatId);
-  }
-  return null;
-}
-async function cloneShelfForFork(forkChatId, forkChatName, parentChatId, userId) {
-  const parentEntries = await listLmbEntries(parentChatId, userId);
-  const [forkMsgs, inheritedIds] = await Promise.all([
-    spindle.chat.getMessages(forkChatId),
-    inheritedMessageIds(parentChatId, forkChatId, userId)
-  ]);
-  const forkIdxById = new Map(forkMsgs.map((m) => [m.id, m.index_in_chat]));
-  const remap = (msgIds) => {
-    const ids = [];
-    let first = Number.POSITIVE_INFINITY;
-    let last = -1;
-    for (const id of msgIds) {
-      const forkId = inheritedIds.get(id);
-      if (forkId === undefined)
-        continue;
-      const idx = forkIdxById.get(forkId);
-      if (idx === undefined)
-        continue;
-      ids.push(forkId);
-      if (idx < first)
-        first = idx;
-      if (idx > last)
-        last = idx;
-    }
-    return {
-      ids,
-      first: first === Number.POSITIVE_INFINITY ? undefined : first,
-      last: last === -1 ? undefined : last
-    };
-  };
-  const forkTransform = (entry, ctx) => {
-    if (entry.meta.ghost) {
-      recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: parentChatId, entryId: entry.raw.id, mode: "ghost", outcome: "skipped" });
-      return null;
-    }
-    if (entry.meta.isRoot) {
-      return {
-        msgIds: entry.meta.msgIds.slice(),
-        firstMsgIdx: entry.meta.firstMsgIdx,
-        lastMsgIdx: entry.meta.lastMsgIdx,
-        extra: { chatId: forkChatId }
-      };
-    }
-    const { ids, first, last } = remap(entry.meta.msgIds);
-    if (ids.length !== entry.meta.msgIds.length) {
-      recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: parentChatId, entryId: entry.raw.id, outcome: "skipped", reason: "missing", numbers: { sourceCount: entry.meta.msgIds.length, selected: ids.length } });
-      return null;
-    }
-    if (entry.meta.tier === 1) {
-      if (ids.length === 0)
-        return null;
-      return { msgIds: ids, firstMsgIdx: first, lastMsgIdx: last, extra: { chatId: forkChatId } };
-    }
-    const survived = (entry.meta.sourceChapterEntryIds ?? []).map((oldId) => ctx.idMap.get(oldId)).filter((x) => typeof x === "string");
-    if (survived.length !== (entry.meta.sourceChapterEntryIds ?? []).length)
-      return null;
-    if (ids.length === 0 && survived.length === 0)
-      return null;
-    let firstIdx = first;
-    let lastIdx = last;
-    if (firstIdx === undefined || lastIdx === undefined) {
-      for (const oldId of entry.meta.sourceChapterEntryIds ?? []) {
-        const cm = ctx.clonedMeta.get(oldId);
-        if (!cm)
-          continue;
-        if (cm.firstMsgIdx !== undefined)
-          firstIdx = firstIdx === undefined ? cm.firstMsgIdx : Math.min(firstIdx, cm.firstMsgIdx);
-        if (cm.lastMsgIdx !== undefined)
-          lastIdx = lastIdx === undefined ? cm.lastMsgIdx : Math.max(lastIdx, cm.lastMsgIdx);
-      }
-    }
-    return { msgIds: ids, firstMsgIdx: firstIdx, lastMsgIdx: lastIdx, extra: { chatId: forkChatId } };
-  };
-  const newBook = await spindle.world_books.create({
-    name: await managedBookName(forkChatId, forkChatName, userId),
-    description: t("backend.fork.newBook.memoriaSShelfForThisChatChapters"),
-    metadata: {
-      lumibooks_chat_id: forkChatId,
-      lumibooks_created_at: Date.now(),
-      lumibooks_forked_from: parentChatId
-    }
-  }, userId);
-  let cloned = 0;
-  try {
-    const idMap = await copyLmbEntries(newBook.id, parentEntries, userId, forkTransform);
-    cloned = idMap.size;
-    recordDiagnostic(userId, {
-      event: "fork",
-      chatId: forkChatId,
-      relatedChatId: parentChatId,
-      outcome: "success",
-      numbers: { sourceCount: parentEntries.length, selected: cloned },
-      messages: forkMsgs.map((m, position) => ({ id: m.id, index: m.index_in_chat, position })),
-      entries: parentEntries.flatMap((e) => {
-        const id = idMap.get(e.raw.id);
-        return id ? [{ id, tier: e.meta.tier, sources: [e.raw.id], sourceEntryCount: 1, sourceCount: e.meta.msgIds.length }] : [];
-      })
-    });
-    await rebindForkShelf(forkChatId, newBook.id, userId);
-  } catch (err) {
-    await spindle.world_books.delete(newBook.id, userId).catch(() => {});
-    throw err;
-  }
-  invalidateBookCache(userId, forkChatId);
-  try {
-    const settings = await loadSettings(userId);
-    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    const desiredHidden = profile ? profile.hideCoveredMessages : true;
-    await resyncVisibility(forkChatId, userId, desiredHidden);
-  } catch (err) {
-    warn(`fork adoption: visibility resync failed: ${describeError(err)}`);
-  }
-  info(`adopted fork ${forkChatId.slice(0, 8)} from ${parentChatId.slice(0, 8)} (${cloned} entries cloned)`);
-}
-async function rebindForkShelf(forkChatId, newBookId, userId) {
-  await editChatMetadata(forkChatId, userId, t("updates.forkGone"), (metadata) => {
-    const inheritedBookId = typeof metadata["lumibooks_book_id"] === "string" ? metadata["lumibooks_book_id"] : null;
-    const existing = Array.isArray(metadata["chat_world_book_ids"]) ? metadata["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
-    const nextBookIds = existing.filter((id) => id !== inheritedBookId && id !== newBookId);
-    nextBookIds.push(newBookId);
-    metadata["chat_world_book_ids"] = nextBookIds;
-    metadata["lumibooks_book_id"] = newBookId;
-    metadata[FORK_ADOPTED_FLAG] = forkChatId;
-  });
-}
-var FORK_ADOPTED_FLAG = "lumibooks_fork_adopted", CODEX_ADOPTED_FLAG = "lumibooks_codex_fork_adopted", MAX_ANCESTRY_HOPS = 100, checked, inflight3, retryAt, RETRY_BACKOFF_MS = 30000, forkAnomalyCb = null;
-var init_fork = __esm(() => {
-  init_i18n();
-  init_world_book();
-  init_book_copy();
-  init_store();
-  init_sync();
-  init_pipeline();
-  init_storage();
-  init_coverage();
-  init_runtime();
-  init_diagnostics();
-  checked = new Set;
-  inflight3 = new Map;
-  retryAt = new Map;
-});
-
-// src/backend/summary-matching.ts
-async function sha256(text) {
-  const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", encoder2.encode(text)));
-  return Array.from(bytes, (n) => n.toString(16).padStart(2, "0")).join("");
-}
-async function hashRawMessages(messages, progress) {
-  const hashes = [];
-  for (let offset = 0;offset < messages.length; offset += 64) {
-    hashes.push(...await Promise.all(messages.slice(offset, offset + 64).map((m) => sha256(JSON.stringify([m.role, m.content])))));
-    progress?.(hashes.length);
-    await new Promise((resolve) => setTimeout(resolve, 0));
-  }
-  return hashes;
-}
-async function makeFingerprint(messages) {
-  return { version: 1, algorithm: "sha256-role-content-v1", contentHash: await sha256(JSON.stringify(messages)), messages };
-}
-async function parseFingerprint(raw) {
-  if (raw === undefined)
-    return null;
-  const v = raw;
-  if (!v || v.version !== 1 || v.algorithm !== "sha256-role-content-v1" || !Array.isArray(v.messages) || v.messages.length > 1e6 || !/^[a-f0-9]{64}$/.test(v.contentHash))
-    throw new Error(t("backend.summaryMatching.parseFingerprint.invalidSummaryMessageFingerprint"));
-  let previous = -1;
-  for (const m of v.messages) {
-    if (!m || !Number.isSafeInteger(m.index) || m.index <= previous || !/^[a-f0-9]{64}$/.test(m.hash))
-      throw new Error(t("backend.summaryMatching.parseFingerprint.invalidSummaryMessageFingerprint"));
-    previous = m.index;
-  }
-  if ((await makeFingerprint(v.messages)).contentHash !== v.contentHash)
-    throw new Error(t("backend.summaryMatching.parseFingerprint.theSummaryMessageFingerprintIsDamaged"));
-  return v;
-}
-function exactMessageMatch(source, hashes) {
-  return source.messages.every((m) => hashes[m.index] === m.hash) ? source.messages.map((m) => m.index) : null;
-}
-function automaticMessageMatch(source, hashes) {
-  const first = [], last = [];
-  let cursor = 0;
-  for (const m of source.messages) {
-    while (cursor < hashes.length && hashes[cursor] !== m.hash)
-      cursor++;
-    if (cursor === hashes.length)
-      return null;
-    first.push(cursor++);
-  }
-  cursor = hashes.length - 1;
-  for (let i = source.messages.length - 1;i >= 0; i--) {
-    while (cursor >= 0 && hashes[cursor] !== source.messages[i].hash)
-      cursor--;
-    if (cursor < 0)
-      return null;
-    last[i] = cursor--;
-  }
-  return first.every((at, i) => at === last[i]) ? first : null;
-}
-var encoder2;
-var init_summary_matching = __esm(() => {
-  init_i18n();
-  encoder2 = new TextEncoder;
-});
-
-// src/backend/summary-backup.ts
-function summaryLorebook(entries, name, fingerprint, coverage) {
-  return {
-    name,
-    description: t("backend.summaryBackup.summaryLorebook.lumiBooksSummariesImportThroughBooksToRestore"),
-    ...fingerprint ? { extensions: { [EXPORT_KEY]: fingerprint } } : {},
-    entries: Object.fromEntries(entries.filter((e) => !e.meta.ghost).map((e, i) => [i, {
-      uid: i,
-      key: e.raw.key ?? [],
-      keysecondary: [],
-      content: e.raw.content,
-      comment: e.raw.comment || e.meta.title || t("backend.summaryBackup.summaryLorebook.summary", { i1: i + 1 }),
-      constant: true,
-      disable: false,
-      position: 0,
-      order: i,
-      displayIndex: i,
-      extensions: { [EXPORT_KEY]: { tier: e.meta.tier, ...coverage ? { messageIndices: coverage.get(e.raw.id) ?? [] } : {} } }
-    }]))
-  };
-}
-async function exportSummaryLorebook(chatId, userId, progress) {
-  const coverage = await buildCoverage(chatId, userId);
-  const entries = coverage.activeEntries.slice().sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-  if (!entries.length)
-    throw new Error(t("backend.summaryBackup.exportSummaryLorebook.thereAreNoActiveSummariesToExport"));
-  progress?.(t("backend.summaryBackup.exportSummaryLorebook.fetchingRawChatMessages"));
-  const messages = await spindle.chat.getMessages(chatId);
-  const positions = new Map(messages.map((m, i) => [m.id, i]));
-  const byEntry = new Map;
-  for (const e of entries) {
-    const ids = new Set(e.meta.msgIds);
-    if ([...ids].some((id) => !positions.has(id)))
-      continue;
-    byEntry.set(e.raw.id, [...ids].flatMap((id) => positions.has(id) ? [positions.get(id)] : []).sort((a, b) => a - b));
-  }
-  for (const [messageId, entryId] of coverage.coveredBy) {
-    const at = positions.get(messageId), indices = byEntry.get(entryId);
-    if (at !== undefined && indices)
-      indices.push(at);
-  }
-  for (const [id, indices] of byEntry)
-    byEntry.set(id, [...new Set(indices)].sort((a, b) => a - b));
-  const indices = [...new Set([...byEntry.values()].flat())].sort((a, b) => a - b);
-  const hashes = await hashRawMessages(indices.map((i) => messages[i]), (done) => progress?.(t("backend.summaryBackup.hashes.hashingRawMessages", { done, length: indices.length })));
-  const fingerprint = await makeFingerprint(indices.map((index, i) => ({ index, hash: hashes[i] })));
-  return summaryLorebook(entries, t("backend.summaryBackup.exportSummaryLorebook.lumiBooksSummaries", { slice: chatId.slice(0, 8) }), fingerprint, byEntry);
-}
-function parseSummaryLorebook(raw) {
-  if (!raw || typeof raw !== "object")
-    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.chooseALorebookJsonFileWithEntries"));
-  const entries = raw.entries;
-  if (!entries || typeof entries !== "object")
-    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.theLorebookHasNoEntries"));
-  const rows = Array.isArray(entries) ? entries : Object.values(entries);
-  if (rows.length > 1e4)
-    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.theLorebookHasMoreThan10000"));
-  const out = [];
-  for (const row of rows) {
-    if (!row || typeof row !== "object")
-      throw new Error(t("backend.summaryBackup.parseSummaryLorebook.invalidLorebookEntry"));
-    const v = row;
-    if (v.disable === true || v.disabled === true || v.enabled === false)
-      continue;
-    if (typeof v.content !== "string")
-      throw new Error(t("backend.summaryBackup.parseSummaryLorebook.everyLorebookEntryNeedsTextContent"));
-    if (!v.content.trim())
-      continue;
-    const tier = v.extensions?.[EXPORT_KEY]?.tier;
-    const messageIndices = v.extensions?.[EXPORT_KEY]?.messageIndices;
-    if (messageIndices !== undefined && (!Array.isArray(messageIndices) || messageIndices.length > 1e6 || messageIndices.some((n) => !Number.isSafeInteger(n) || n < 0)))
-      throw new Error(t("backend.summaryBackup.parseSummaryLorebook.invalidSummaryCoverageIndices"));
-    const keys = v.key ?? v.keys;
-    out.push({
-      content: v.content,
-      comment: typeof v.comment === "string" ? v.comment : typeof v.name === "string" ? v.name : t("backend.summaryBackup.parseSummaryLorebook.importedSummary"),
-      keys: Array.isArray(keys) ? keys.filter((k) => typeof k === "string") : [],
-      tier: Number.isInteger(tier) && tier >= 1 && tier <= 7 ? tier : 1,
-      ...messageIndices !== undefined ? { messageIndices: [...new Set(messageIndices)].sort((a, b) => a - b) } : {}
-    });
-  }
-  if (!out.length)
-    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.theLorebookHasNoEnabledSummaries"));
-  return out;
-}
-async function readSummaryImport(raw) {
-  const rows = parseSummaryLorebook(raw);
-  const fingerprint = await parseFingerprint(raw.extensions?.[EXPORT_KEY]);
-  if (fingerprint) {
-    const indices = new Set(fingerprint.messages.map((m) => m.index));
-    for (const row of rows) {
-      if (!row.messageIndices || row.messageIndices.some((i) => !indices.has(i)))
-        throw new Error(t("backend.summaryBackup.readSummaryImport.theSummaryCoverageDoesNotMatchIts"));
-    }
-    const used = new Set(rows.flatMap((r) => r.messageIndices));
-    return { rows, fingerprint: await makeFingerprint(fingerprint.messages.filter((m) => used.has(m.index))) };
-  }
-  return { rows, fingerprint };
-}
-async function saveImportedSummaries(chatId, userId, rows, links) {
-  await requireForkShelf(chatId, userId);
-  return withCommitMutex(userId, chatId, () => commitImportedSummaries(chatId, userId, rows, links));
-}
-async function commitImportedSummaries(chatId, userId, rows, links) {
-  if (links) {
-    const messages = links.messages;
-    if (links.indices.length !== rows.length || links.indices.some((indices) => indices.some((i) => !Number.isInteger(i) || !messages[i])))
-      throw new Error(t("backend.summaryBackup.commitImportedSummaries.invalidDestinationCoverage"));
-    const claimed = new Set;
-    for (const indices of links.indices) {
-      for (const index of new Set(indices)) {
-        const id = messages[index].id;
-        if (claimed.has(id))
-          throw new Error(t("backend.summaryBackup.commitImportedSummaries.thisImportContainsOverlappingSummaryCoverageResolve"));
-        claimed.add(id);
-      }
-    }
-  }
-  const existing = await listLmbEntries(chatId, userId, true);
-  if (links?.indices.some((indices) => indices.length)) {
-    const coverage = await buildCoverage(chatId, userId, existing, true);
-    const current = new Map((await spindle.chat.getMessages(chatId)).map((m) => [m.id, m]));
-    for (const index of new Set(links.indices.flat())) {
-      const source = links.messages[index], live = current.get(source.id);
-      if (coverage.coveredBy.has(source.id))
-        throw new Error(t("backend.summaryBackup.commitImportedSummaries.someOfTheseMessagesAlreadyHaveSummaries"));
-      if (!live || live.role !== source.role || live.content !== source.content)
-        throw new Error(t("backend.summaryBackup.commitImportedSummaries.theChatChangedWhilePreparingTheImport"));
-    }
-    links = { ...links, messages: links.messages.map((m) => current.get(m.id) ?? m) };
-  }
-  const before = Math.min(0, ...existing.filter((e) => e.meta.isRoot).map((e) => e.meta.firstMsgIdx ?? 0));
-  const book = await ensureBookForChat(chatId, userId);
-  const created = [];
-  try {
-    for (const [i, row] of rows.entries()) {
-      const at = before - rows.length + i;
-      const indices = links?.indices[i] ?? [];
-      const isRoot = indices.length === 0;
-      const comment = isRoot ? row.comment.startsWith("[Root]") ? row.comment : `[Root] ${row.comment}` : row.comment.replace(/^\[Root\]\s*/, "");
-      const entry = await createChapterEntry(book.id, {
-        tier: row.tier,
-        chatId,
-        msgIds: indices.map((index) => links.messages[index].id),
-        sourceChapterEntryIds: [],
-        isRoot,
-        firstMsgIdx: isRoot ? at : links.messages[indices[0]].index_in_chat,
-        lastMsgIdx: isRoot ? at : links.messages[indices.at(-1)].index_in_chat,
-        tokenCountInput: 0,
-        tokenCountOutput: approximateTokensFromChars(row.content.length),
-        model: "",
-        connectionId: "",
-        createdAt: Date.now(),
-        title: row.comment
-      }, row.content, comment, userId, row.keys);
-      created.push(entry.id);
-    }
-  } catch (err) {
-    const rollback = await Promise.allSettled(created.map((id) => deleteEntry(id, userId)));
-    if (rollback.some((r) => r.status === "rejected"))
-      throw new Error(t("backend.summaryBackup.commitImportedSummaries.importFailedAndSomeImportedSummariesCould"), { cause: err });
-    throw err;
-  } finally {
-    invalidateBookCache(userId, chatId);
-  }
-  return created.length;
-}
-var EXPORT_KEY = "lumibooks_summary";
-var init_summary_backup = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_coverage();
-  init_summary_commit();
-  init_fork();
-  init_world_book();
-  init_summary_matching();
-});
-
-// src/backend/summary-transfer.ts
-function getSummaryTransfer(userId, chatId) {
-  return transfers.get(key2(userId, chatId))?.status ?? null;
-}
-function update(userId, transfer, stage, text, extra = {}) {
-  transfer.status = { ...transfer.status, ...extra, stage, text };
-  try {
-    send({ type: "summary_transfer_status", status: transfer.status }, userId);
-  } catch (err) {
-    warn(`summary transfer progress delivery failed: ${describeError(err)}`);
-  }
-}
-async function runSummaryTransfer(userId, chatId, request) {
-  const k = key2(userId, chatId);
-  let transfer = transfers.get(k);
-  if (request.type === "resolve") {
-    if (!transfer || transfer.status.id !== request.id)
-      throw new Error(t("backend.summaryTransfer.runSummaryTransfer.thisImportIsNoLongerAvailableChoose"));
-    if (transfer.running)
-      return false;
-    if (request.choice === "cancel") {
-      transfers.delete(k);
-      send({ type: "summary_transfer_status", status: { ...transfer.status, stage: "cancelled", text: t("backend.summaryTransfer.runSummaryTransfer.importCancelled") } }, userId);
-      return false;
-    }
-    if (!transfer.rows)
-      return false;
-  } else {
-    if (transfer?.running || transfer?.rows) {
-      send({ type: "summary_transfer_status", status: transfer.status }, userId);
-      return false;
-    }
-    transfer = { status: { id: crypto.randomUUID(), chatId, stage: "working", text: t("backend.summaryTransfer.runSummaryTransfer.readingSummaries") }, running: false };
-    if (transfers.size >= 200) {
-      for (const [oldKey, old] of transfers) {
-        if (!old.running && !old.rows)
-          transfers.delete(oldKey);
-        if (transfers.size < 200)
-          break;
-      }
-    }
-    transfers.set(k, transfer);
-  }
-  const t2 = transfer;
-  t2.running = true;
-  let lastProgress = 0;
-  const progress = (text) => {
-    if (Date.now() - lastProgress < 150)
-      return;
-    lastProgress = Date.now();
-    update(userId, t2, "working", text);
-  };
-  update(userId, t2, "working", request.type === "export" ? t("backend.summaryTransfer.runSummaryTransfer.preparingSummaryExport") : t("backend.summaryTransfer.runSummaryTransfer.readingRawChatMessages"));
-  try {
-    if (request.type === "export") {
-      const data = await exportSummaryLorebook(chatId, userId, progress);
-      send({ type: "summary_export_data", chatId, filename: `lumibooks-summaries-${chatId.slice(0, 8)}.json`, content: JSON.stringify(data, null, 2) }, userId);
-      update(userId, t2, "done", t("backend.summaryTransfer.runSummaryTransfer.summaryExportReady"));
-      return false;
-    }
-    if (request.type === "import") {
-      const parsed = await readSummaryImport(request.raw);
-      t2.rows = parsed.rows;
-      t2.fingerprint = parsed.fingerprint;
-    }
-    const rows = t2.rows;
-    const messages = await spindle.chat.getMessages(chatId);
-    const source = t2.fingerprint;
-    t2.status = { ...t2.status, messageCount: messages.length, sourceCount: source?.messages.length ?? 0 };
-    const manual = (text) => {
-      update(userId, t2, "manual", text ?? t("backend.summaryTransfer.manual.upUntilWhichMessageShouldTheseSummaries"), { manualPromptOnly: text === undefined });
-      return false;
-    };
-    if (request.type === "resolve" && request.choice === "specify")
-      return manual();
-    let indices = rows.map(() => []);
-    let importedRows = rows;
-    if (request.type === "resolve" && request.choice === "manual") {
-      if (!Number.isSafeInteger(request.through) || request.through < 0 || request.through > messages.length)
-        return manual(t("backend.summaryTransfer.runSummaryTransfer.enterAWholeMessageNumberFrom0", { length: messages.length }));
-      if (request.through > 0) {
-        importedRows = [{
-          content: rows.map((r) => r.content).join(`
-
-`),
-          comment: rows.length === 1 ? rows[0].comment : t("backend.summaryTransfer.runSummaryTransfer.importedSummaries"),
-          keys: [...new Set(rows.flatMap((r) => r.keys))],
-          tier: Math.max(...rows.map((r) => r.tier))
-        }];
-        indices = [Array.from({ length: request.through }, (_, i) => i)];
-      }
-    } else if (source?.messages.length) {
-      if (messages.length < source.messages.length)
-        return manual();
-      const relocate = request.type === "resolve" && request.choice === "match";
-      const selected = relocate ? messages : source.messages.flatMap((m) => messages[m.index] ? [messages[m.index]] : []);
-      const computed = await hashRawMessages(selected, (done) => progress(t("backend.summaryTransfer.computed.comparingRawMessages", { done, length: selected.length })));
-      const hashes = relocate ? computed : new Array(messages.length);
-      if (!relocate && computed.length === source.messages.length)
-        source.messages.forEach((m, i) => {
-          hashes[m.index] = computed[i];
-        });
-      const matched = exactMessageMatch(source, hashes) ?? (relocate ? automaticMessageMatch(source, hashes) : null);
-      if (!matched) {
-        if (request.type === "resolve" && request.choice === "match")
-          return manual(t("backend.summaryTransfer.runSummaryTransfer.automaticMatchingWasIncompleteOrAmbiguousUp"));
-        update(userId, t2, "mismatch", t("backend.summaryTransfer.runSummaryTransfer.theContentOfThisChatIsDifferent"));
-        return false;
-      }
-      const mapping = new Map(source.messages.map((m, i) => [m.index, matched[i]]));
-      indices = rows.map((r) => (r.messageIndices ?? []).map((i) => mapping.get(i)));
-    }
-    const linkedIds = new Set(indices.flat().map((i) => messages[i].id));
-    if (linkedIds.size) {
-      const coverage = await buildCoverage(chatId, userId);
-      if ([...linkedIds].some((id) => coverage.coveredBy.has(id)))
-        throw new Error(t("backend.summaryTransfer.runSummaryTransfer.someOfTheseMessagesAlreadyHaveSummaries"));
-      const current = await spindle.chat.getMessages(chatId);
-      for (const at of new Set(indices.flat())) {
-        const before = messages[at], now = current[at];
-        if (!now || now.id !== before.id || now.role !== before.role || now.content !== before.content) {
-          t2.status.messageCount = current.length;
-          return manual(t("backend.summaryTransfer.runSummaryTransfer.theChatChangedWhilePreparingTheImport"));
-        }
-      }
-    }
-    update(userId, t2, "working", t("backend.summaryTransfer.runSummaryTransfer.savingImportedSummaries"));
-    await saveImportedSummaries(chatId, userId, importedRows, { messages, indices });
-    t2.rows = undefined;
-    t2.fingerprint = undefined;
-    update(userId, t2, "done", t("backend.summaryTransfer.runSummaryTransfer.importedSummaries2", { length: rows.length, choice: linkedIds.size ? "yes" : "no", size: linkedIds.size ? linkedIds.size : "" }));
-    return true;
-  } catch (err) {
-    update(userId, t2, "error", describeError(err));
-    return false;
-  } finally {
-    t2.running = false;
-  }
-}
-var transfers, key2 = (userId, chatId) => JSON.stringify([userId, chatId]);
-var init_summary_transfer = __esm(() => {
-  init_i18n();
-  init_summary_backup();
-  init_summary_matching();
-  init_runtime();
-  init_coverage();
-  transfers = new Map;
-});
-
-// src/codex-tidy.ts
-function resolveTidyTarget(currentTokens, target) {
-  if (!target || !["tokens", "percent"].includes(target.unit) || !Number.isFinite(target.value) || target.value <= 0 || target.unit === "percent" && target.value >= 100) {
-    throw new Error(t("codexTidy.resolveTidyTarget.enterAPositiveTokenLimitOrA"));
-  }
-  const limit = Math.floor(target.unit === "percent" ? currentTokens * target.value / 100 : target.value);
-  if (limit < 1)
-    throw new Error(t("codexTidy.resolveTidyTarget.theTargetMustBeAtLeastOne"));
-  return { limit, modelTarget: Math.max(1, Math.floor(limit * 0.9)) };
-}
-var init_codex_tidy = __esm(() => {
-  init_i18n();
-});
-
-// src/backend/codex/tokens.ts
-async function countCodexText(text, userId) {
-  if (!text)
-    return { tokens: 0, approximate: false };
-  try {
-    const result = await spindle.tokens.countText(text, { modelSource: "main", userId });
-    if (!Number.isFinite(result.total_tokens) || result.total_tokens < 0)
-      throw new Error(t("backend.codex.tokens.countCodexText.invalidTokenCount"));
-    return { tokens: result.total_tokens, approximate: result.approximate };
-  } catch {
-    return { tokens: approximateTokensFromChars(text.length), approximate: true };
-  }
-}
-async function measureCodexFullness(bundle, userId, fileStates, limits) {
-  const disabledFiles = new Set(CODEX_FILE_KEYS.filter((k) => fileStates[k] === "noInject" || fileStates[k] === "frozen"));
-  const tokens = {};
-  for (const record of renderCodexRecords(bundle, { includeRelations: !disabledFiles.has("relations"), disabledFiles })) {
-    if (disabledFiles.has(record.file) || record.disabled)
-      continue;
-    tokens[record.file] = (tokens[record.file] ?? 0) + approximateTokensFromChars(record.content.length);
-  }
-  return codexFullness(tokens, limits);
-}
-async function measureCodexTokens(bundle, userId, fileStates = {}, forceConstant = false) {
-  const sections = renderCodexFileSections(bundle);
-  const counts = { files: {}, constant: 0, approximate: false };
-  for (const key of CODEX_FILE_KEYS) {
-    const count = await countCodexText(sections[key], userId);
-    counts.files[key] = count.tokens;
-    counts.approximate ||= count.approximate;
-  }
-  const disabledFiles = new Set(CODEX_FILE_KEYS.filter((k) => fileStates[k] === "noInject" || fileStates[k] === "frozen"));
-  const records = renderCodexRecords(bundle, { includeRelations: !disabledFiles.has("relations"), disabledFiles });
-  for (const record of records) {
-    if (disabledFiles.has(record.file) || record.disabled || !(forceConstant || record.constant))
-      continue;
-    const count = await countCodexText(record.content, userId);
-    counts.constant += count.tokens;
-    counts.approximate ||= count.approximate;
-  }
-  return counts;
-}
-var init_tokens = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_schema();
-  init_prompt();
-  init_limits();
 });
 
 // src/backend/codex/agent.ts
@@ -16803,7 +13548,7 @@ var init_agent = __esm(() => {
   init_i18n();
   init_sync();
   init_diagnostics();
-  init_shared();
+  init_profile();
   init_schema();
   init_prompt();
   init_store();
@@ -16828,6 +13573,422 @@ var init_agent = __esm(() => {
     }
   };
   CACHE_EPHEMERAL = { type: "ephemeral" };
+});
+
+// src/backend/codex/callbacks.ts
+function reportCodexFailure(userId, chatId, verb, err) {
+  if (err instanceof CodexContextError || err instanceof CodexValidationError) {
+    cb2?.onToast(userId, "error", err.message);
+    return;
+  }
+  cb2?.onToast(userId, "error", t("backend.codex.index.reportCodexFailure.memoriaCouldnTTheCodex", { verb, shortErrorText: shortErrorText(err) }));
+  if (err instanceof ToolProtocolError)
+    cb2?.onToolsHint?.(userId, chatId);
+}
+function registerCodexCallbacks(c) {
+  cb2 = c;
+}
+var cb2 = null, CONTEXT_ERROR_RE;
+var init_callbacks = __esm(() => {
+  init_i18n();
+  init_feedback();
+  init_agent();
+  CONTEXT_ERROR_RE = /context[ _](?:window|length|size|limit)|maximum context|prompt is too long|too many tokens|max(?:imum)? (?:input )?tokens|token limit|input is too (?:long|large)/i;
+});
+
+// src/backend/codex/tokens.ts
+async function countCodexText(text, userId) {
+  if (!text)
+    return { tokens: 0, approximate: false };
+  try {
+    const result = await spindle.tokens.countText(text, { modelSource: "main", userId });
+    if (!Number.isFinite(result.total_tokens) || result.total_tokens < 0)
+      throw new Error(t("backend.codex.tokens.countCodexText.invalidTokenCount"));
+    return { tokens: result.total_tokens, approximate: result.approximate };
+  } catch {
+    return { tokens: approximateTokensFromChars(text.length), approximate: true };
+  }
+}
+async function measureCodexFullness(bundle, userId, fileStates, limits) {
+  const disabledFiles = new Set(CODEX_FILE_KEYS.filter((k) => fileStates[k] === "noInject" || fileStates[k] === "frozen"));
+  const tokens = {};
+  for (const record of renderCodexRecords(bundle, { includeRelations: !disabledFiles.has("relations"), disabledFiles })) {
+    if (disabledFiles.has(record.file) || record.disabled)
+      continue;
+    tokens[record.file] = (tokens[record.file] ?? 0) + approximateTokensFromChars(record.content.length);
+  }
+  return codexFullness(tokens, limits);
+}
+async function measureCodexTokens(bundle, userId, fileStates = {}, forceConstant = false) {
+  const sections = renderCodexFileSections(bundle);
+  const counts = { files: {}, constant: 0, approximate: false };
+  for (const key of CODEX_FILE_KEYS) {
+    const count = await countCodexText(sections[key], userId);
+    counts.files[key] = count.tokens;
+    counts.approximate ||= count.approximate;
+  }
+  const disabledFiles = new Set(CODEX_FILE_KEYS.filter((k) => fileStates[k] === "noInject" || fileStates[k] === "frozen"));
+  const records = renderCodexRecords(bundle, { includeRelations: !disabledFiles.has("relations"), disabledFiles });
+  for (const record of records) {
+    if (disabledFiles.has(record.file) || record.disabled || !(forceConstant || record.constant))
+      continue;
+    const count = await countCodexText(record.content, userId);
+    counts.constant += count.tokens;
+    counts.approximate ||= count.approximate;
+  }
+  return counts;
+}
+var init_tokens = __esm(() => {
+  init_i18n();
+  init_schema();
+  init_prompt();
+  init_limits();
+});
+
+// src/backend/codex/cache.ts
+function invalidateCodexTokenCounts(userId) {
+  tokenCountEpochs.set(userId, (tokenCountEpochs.get(userId) ?? 0) + 1);
+  for (const [chatId, cached] of fileTokensCache) {
+    if (cached.userId === userId)
+      fileTokensCache.delete(chatId);
+  }
+}
+function getCodexRevision(chatId) {
+  return codexRevisions.get(chatId) ?? 0;
+}
+function invalidateCodexInjectionCache(chatId, contentChanged = true) {
+  if (chatId) {
+    injectionTextCache.delete(chatId);
+    fileTokensCache.delete(chatId);
+    if (contentChanged)
+      codexRevisions.set(chatId, (codexRevisions.get(chatId) ?? 0) + 1);
+    while (codexRevisions.size > INJECTION_CACHE_CAP) {
+      const oldest = codexRevisions.keys().next().value;
+      if (oldest === undefined || oldest === chatId)
+        break;
+      codexRevisions.delete(oldest);
+    }
+  } else {
+    injectionTextCache.clear();
+    fileTokensCache.clear();
+  }
+}
+async function getCodexTokenCounts(chatId, userId, profile) {
+  const epoch = tokenCountEpochs.get(userId) ?? 0;
+  const cached = fileTokensCache.get(chatId);
+  if (cached && cached.userId === userId && cached.activationMode === profile.codexActivationMode && Date.now() - cached.at < INJECTION_CACHE_TTL_MS)
+    return cached.counts;
+  let counts = { files: {}, constant: 0, approximate: false };
+  if (await codexPresence(chatId, userId) === "present") {
+    const cursor = await loadCursor(chatId, userId);
+    const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: cursor.relationsTableMode ?? profile.codexRelationsTable });
+    counts = await measureCodexTokens(bundle, userId, cursor.fileStates, profile.codexActivationMode === "always");
+    if (profile.codexActivationMode === "vector_only")
+      counts.constant = 0;
+    const bookId = await findCodexBookForChat(chatId, userId);
+    if (bookId) {
+      counts.constant = 0;
+      for (const entry of await listAllEntries(bookId, userId)) {
+        if (readEntryMeta(entry)?.chatId !== chatId || entry.disabled || !entry.constant)
+          continue;
+        const count = await countCodexText(entry.content, userId);
+        counts.constant += count.tokens;
+        counts.approximate ||= count.approximate;
+      }
+    }
+    counts.approximate ||= problems.length > 0;
+  }
+  if (epoch === (tokenCountEpochs.get(userId) ?? 0)) {
+    fileTokensCache.set(chatId, { at: Date.now(), userId, activationMode: profile.codexActivationMode, counts });
+  }
+  while (fileTokensCache.size > INJECTION_CACHE_CAP) {
+    const oldest = fileTokensCache.keys().next().value;
+    if (oldest === undefined)
+      break;
+    fileTokensCache.delete(oldest);
+  }
+  return counts;
+}
+async function buildCodexInjectionText(chatId, userId, profile) {
+  if (!profile.codexEnabled)
+    return null;
+  const cached = injectionTextCache.get(chatId);
+  if (cached && Date.now() - cached.at < INJECTION_CACHE_TTL_MS)
+    return cached.text;
+  let exists;
+  try {
+    exists = await codexPresence(chatId, userId) === "present";
+  } catch (err) {
+    warn(`codex injection text skipped, storage fault: ${describeError(err)}`);
+    return null;
+  }
+  let text = null;
+  if (exists) {
+    const cursor = await loadCursor(chatId, userId);
+    const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
+    const { bundle } = await loadCodex(chatId, userId, { relationsTable: diskMode });
+    for (const key of CODEX_FILE_KEYS) {
+      const st = cursor.fileStates[key];
+      if (st === "noInject" || st === "frozen") {
+        bundle[key] = emptyCodexFile(key);
+      }
+    }
+    text = bundleIsEmpty(bundle) ? null : renderCodexForInjection(bundle) || null;
+  }
+  if (injectionTextCache.has(chatId))
+    injectionTextCache.delete(chatId);
+  injectionTextCache.set(chatId, { at: Date.now(), text });
+  while (injectionTextCache.size > INJECTION_CACHE_CAP) {
+    const oldest = injectionTextCache.keys().next().value;
+    if (oldest === undefined)
+      break;
+    injectionTextCache.delete(oldest);
+  }
+  return text;
+}
+async function publishCodexPool(chatId, userId, profile, changedFiles, reason) {
+  try {
+    let presence;
+    try {
+      presence = await codexPresence(chatId, userId);
+    } catch (err) {
+      warn(`codex pool publish skipped, storage fault: ${describeError(err)}`);
+      return;
+    }
+    if (presence === "absent") {
+      publishCodexWiped(chatId, userId);
+      return;
+    }
+    const cursor = await loadCursor(chatId, userId);
+    const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
+    const { bundle } = await loadCodex(chatId, userId, { relationsTable: diskMode });
+    const rendered = await buildCodexInjectionText(chatId, userId, profile);
+    publishCodexSnapshot(userId, chatId, {
+      chatId,
+      userId,
+      files: bundle,
+      fileStates: cursor.fileStates,
+      runs: cursor.runs,
+      updatedAt: Date.now()
+    }, rendered);
+    publishCodexUpdated({ chatId, userId, changedFiles, reason });
+  } catch (err) {
+    warn(`codex pool publish failed: ${describeError(err)}`);
+  }
+}
+var INJECTION_CACHE_TTL_MS = 60000, INJECTION_CACHE_CAP = 200, injectionTextCache, fileTokensCache, tokenCountEpochs, codexRevisions;
+var init_cache = __esm(() => {
+  init_hooks();
+  init_runtime();
+  init_world_book();
+  init_prompt();
+  init_schema();
+  init_store();
+  init_sync();
+  init_tokens();
+  injectionTextCache = new Map;
+  fileTokensCache = new Map;
+  tokenCountEpochs = new Map;
+  codexRevisions = new Map;
+});
+
+// src/backend/shelf/busy.ts
+function capMap(map, cap) {
+  while (map.size > cap) {
+    const oldest = map.keys().next().value;
+    if (oldest === undefined)
+      break;
+    map.delete(oldest);
+  }
+}
+function busyKey(userId, chatId, kind) {
+  return `${userId}::${chatId}::${kind}`;
+}
+function chatKey(userId, chatId) {
+  return `${userId}::${chatId}`;
+}
+function setBusy(userId, chatId, kind, label) {
+  const key = busyKey(userId, chatId, kind);
+  if (inflight.has(key)) {
+    recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "skipped", reason: "busy" });
+    return false;
+  }
+  recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "started" });
+  const entry = { kind, chatId, label, startedAt: Date.now() };
+  inflight.set(key, entry);
+  aborters.set(key, new AbortController);
+  progressState.set(key, { kind, chars: 0, thinkingChars: 0, userId, chatId });
+  streamBufs.delete(key);
+  streamLastPush.delete(key);
+  capMap(streamBufs, STREAM_MAP_CAP);
+  while (streamWatchers.size > STREAM_MAP_CAP) {
+    const oldest = streamWatchers.values().next().value;
+    if (oldest === undefined)
+      break;
+    streamWatchers.delete(oldest);
+  }
+  const list = busyByUser.get(userId) ?? [];
+  list.push(entry);
+  busyByUser.set(userId, list);
+  cb?.onBusyChange(userId, list.slice());
+  ensureHeartbeat();
+  return true;
+}
+function clearBusy(userId, chatId, kind) {
+  const key = busyKey(userId, chatId, kind);
+  recordDiagnostic(userId, { event: "operation", chatId, mode: kind, outcome: "finished", numbers: { durationMs: Date.now() - (inflight.get(key)?.startedAt ?? Date.now()) } });
+  inflight.delete(key);
+  aborters.delete(key);
+  progressState.delete(key);
+  if (streamWatchers.has(key) && streamBufs.has(key))
+    pushStreamText(userId, chatId, kind, false);
+  streamLastPush.delete(key);
+  const fresh = [];
+  for (const k of inflight.keys()) {
+    if (!k.startsWith(`${userId}::`))
+      continue;
+    const found = inflight.get(k);
+    if (found)
+      fresh.push(found);
+  }
+  busyByUser.set(userId, fresh);
+  cb?.onBusyChange(userId, fresh.slice());
+}
+function registerAborter(userId, chatId, kind, controller) {
+  const key = busyKey(userId, chatId, kind);
+  if (aborters.get(key)?.signal.aborted)
+    controller.abort();
+  aborters.set(key, controller);
+}
+function abortBusy(userId, chatId, kind) {
+  const controller = aborters.get(busyKey(userId, chatId, kind));
+  if (!controller)
+    return false;
+  controller.abort();
+  return true;
+}
+function formatElapsed(ms) {
+  const s = Math.floor(ms / 1000);
+  if (s < 60)
+    return `${s}s`;
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${m}m${rem.toString().padStart(2, "0")}s`;
+}
+function formatBusyLabel(state, elapsedMs) {
+  const { idle, writing } = BUSY_PHRASES[state.kind];
+  const tokens = approximateTokensFromChars(state.chars);
+  const thinkTokens = approximateTokensFromChars(state.thinkingChars);
+  const t2 = formatElapsed(elapsedMs);
+  if (tokens === 0 && thinkTokens === 0)
+    return `${idle} (${t2})`;
+  if (tokens === 0 && thinkTokens > 0)
+    return t("backend.pipeline.formatBusyLabel.memoriaIsThinkingT", { thinkTokens, t: t2 });
+  if (thinkTokens > 0)
+    return t("backend.pipeline.formatBusyLabel.tWrittenTThought", { writing, tokens, thinkTokens, t: t2 });
+  return `${writing} (~${tokens}t, ${t2})`;
+}
+function ensureHeartbeat() {
+  if (heartbeatTimer)
+    return;
+  heartbeatTimer = setInterval(() => {
+    if (progressState.size === 0) {
+      if (heartbeatTimer) {
+        clearInterval(heartbeatTimer);
+        heartbeatTimer = null;
+      }
+      return;
+    }
+    const touched = new Set;
+    for (const [key, ps] of progressState) {
+      const entry = inflight.get(key);
+      if (!entry)
+        continue;
+      const elapsed = Date.now() - entry.startedAt;
+      entry.label = formatBusyLabel(ps, elapsed);
+      touched.add(ps.userId);
+    }
+    for (const userId of touched) {
+      const list = busyByUser.get(userId) ?? [];
+      cb?.onBusyChange(userId, list.slice());
+    }
+  }, HEARTBEAT_INTERVAL_MS);
+}
+function appendPart(part, delta) {
+  part.text += delta;
+  if (part.text.length <= STREAM_BUF_CAP + STREAM_TRIM_STEP)
+    return;
+  const drop = part.text.length - STREAM_BUF_CAP;
+  part.text = part.text.slice(drop);
+  part.start += drop;
+}
+function pushStreamText(userId, chatId, kind, running, restart = false) {
+  const { content, thinking } = streamBufs.get(busyKey(userId, chatId, kind)) ?? { content: emptyPart(), thinking: emptyPart() };
+  const reset = restart || content.sent < content.start || thinking.sent < thinking.start;
+  const take = (part) => {
+    const at = reset ? part.start : part.sent;
+    part.sent = part.start + part.text.length;
+    return { at, text: part.text.slice(at - part.start) };
+  };
+  const c = take(content), t = take(thinking);
+  cb?.onStreamText(userId, chatId, kind, { content: c.text, thinking: t.text, at: { content: c.at, thinking: t.at }, reset, running });
+}
+function appendStreamText(userId, chatId, kind, deltaKind, delta) {
+  const key = busyKey(userId, chatId, kind);
+  if (!inflight.has(key))
+    return;
+  const buf = streamBufs.get(key) ?? { content: emptyPart(), thinking: emptyPart() };
+  appendPart(deltaKind === "text" ? buf.content : buf.thinking, delta);
+  streamBufs.set(key, buf);
+  if (!streamWatchers.has(key))
+    return;
+  const now = Date.now();
+  if (now - (streamLastPush.get(key) ?? 0) < STREAM_PUSH_INTERVAL_MS)
+    return;
+  streamLastPush.set(key, now);
+  pushStreamText(userId, chatId, kind, true);
+}
+function setStreamWatcher(userId, chatId, kind, on) {
+  const key = busyKey(userId, chatId, kind);
+  if (!on) {
+    streamWatchers.delete(key);
+    return;
+  }
+  streamWatchers.add(key);
+  pushStreamText(userId, chatId, kind, inflight.has(key), true);
+}
+function updateProgressNumbers(userId, chatId, kind, chars, thinkingChars) {
+  const ps = progressState.get(busyKey(userId, chatId, kind));
+  if (!ps)
+    return;
+  ps.chars = chars;
+  ps.thinkingChars = thinkingChars;
+}
+function getBusy(userId) {
+  return (busyByUser.get(userId) ?? []).slice();
+}
+var inflight, busyByUser, aborters, progressState, heartbeatTimer = null, HEARTBEAT_INTERVAL_MS = 1000, BUSY_PHRASES, streamBufs, streamWatchers, streamLastPush, STREAM_PUSH_INTERVAL_MS = 350, STREAM_MAP_CAP = 50, STREAM_BUF_CAP = 200000, STREAM_TRIM_STEP = 20000, emptyPart = () => ({ text: "", start: 0, sent: 0 });
+var init_busy = __esm(() => {
+  init_i18n();
+  init_diagnostics();
+  init_feedback();
+  inflight = new Map;
+  busyByUser = new Map;
+  aborters = new Map;
+  progressState = new Map;
+  BUSY_PHRASES = {
+    chapter: { idle: t("backend.pipeline.busyPhrases.memoriaIsFilingAChapter"), writing: t("backend.pipeline.busyPhrases.memoriaIsWritingAChapter") },
+    arc: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingAnArc"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingAnArc") },
+    volume: { idle: t("backend.pipeline.busyPhrases.memoriaIsPressingAVolume"), writing: t("backend.pipeline.busyPhrases.memoriaIsPressingAVolume") },
+    series: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingASeries"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingASeries") },
+    saga: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingASaga"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingASaga") },
+    library: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingALibrary"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingALibrary") },
+    universe: { idle: t("backend.pipeline.busyPhrases.memoriaIsBindingAUniverse"), writing: t("backend.pipeline.busyPhrases.memoriaIsBindingAUniverse") },
+    codex: { idle: t("backend.pipeline.busyPhrases.memoriaIsUpdatingTheCodex"), writing: t("backend.pipeline.busyPhrases.memoriaIsUpdatingTheCodex") }
+  };
+  streamBufs = new Map;
+  streamWatchers = new Set;
+  streamLastPush = new Map;
 });
 
 // src/backend/codex/backup.ts
@@ -16951,30 +14112,1170 @@ async function applyCodexBackup(chatId, userId, parsed, restoreCursor) {
 var CODEX_BACKUP_KIND = "lumibooks.codex.backup", CODEX_BACKUP_VERSION = 1, UNDO_DIR = "codex-undo";
 var init_backup = __esm(() => {
   init_i18n();
-  init_shared();
+  init_codex_files();
   init_runtime();
   init_schema();
   init_store();
 });
 
-// src/backend/codex/index.ts
-function reportCodexFailure(userId, chatId, verb, err) {
-  if (err instanceof CodexContextError || err instanceof CodexValidationError) {
-    cb2?.onToast(userId, "error", err.message);
-    return;
+// src/backend/codex/repair.ts
+async function saveChangedFiles(chatId, userId, before, after, changed, reason) {
+  await snapshotCodexForUndo(chatId, userId, reason, true);
+  const survivingRecords = new Set(renderCodexRecords(after, { includeRelations: true }).map((record) => record.record));
+  const removedRecords = renderCodexRecords(before, { includeRelations: true }).map((record) => record.record).filter((record) => !survivingRecords.has(record));
+  let discardedBefore;
+  if (removedRecords.length) {
+    await withCursorLock(chatId, userId, async () => {
+      const cursor = await loadCursor(chatId, userId);
+      discardedBefore = cursor.discardedRecords;
+      cursor.discardedRecords = [...new Set([...cursor.discardedRecords ?? [], ...removedRecords])];
+      await saveCursor(chatId, cursor, userId);
+    });
   }
-  cb2?.onToast(userId, "error", t("backend.codex.index.reportCodexFailure.memoriaCouldnTTheCodex", { verb, shortErrorText: shortErrorText(err) }));
-  if (err instanceof ToolProtocolError)
-    cb2?.onToolsHint?.(userId, chatId);
+  const attempted = [];
+  try {
+    for (const file of changed) {
+      attempted.push(file);
+      await saveCodexFile(chatId, file, after[file], userId);
+    }
+  } catch (error) {
+    for (const file of attempted.reverse()) {
+      try {
+        await saveCodexFile(chatId, file, before[file], userId);
+      } catch (rollbackError) {
+        warn(`Codex reference cleanup rollback failed for ${file}: ${describeError(rollbackError)}`);
+      }
+    }
+    if (removedRecords.length) {
+      try {
+        await withCursorLock(chatId, userId, async () => {
+          const cursor = await loadCursor(chatId, userId);
+          if (discardedBefore)
+            cursor.discardedRecords = discardedBefore;
+          else
+            delete cursor.discardedRecords;
+          await saveCursor(chatId, cursor, userId);
+        });
+      } catch (rollbackError) {
+        warn(`Codex deletion intent rollback failed: ${describeError(rollbackError)}`);
+      }
+    }
+    throw error;
+  }
 }
+async function repairCodexReferences(chatId, userId, fallbackMode) {
+  const cursor = await loadCursor(chatId, userId);
+  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: cursor.relationsTableMode ?? fallbackMode });
+  if (problems.length)
+    throw new Error(t("codexRepair.unreadable", { files: problems.map((p) => `${p.file}.json`).join(", ") }));
+  const before = structuredClone(bundle);
+  const changed = pruneDanglingReferences(bundle);
+  const remaining = checkIntegrity(bundle);
+  if (remaining.length)
+    throw new Error(remaining.join(`
+`));
+  if (!changed.length)
+    return [];
+  await saveChangedFiles(chatId, userId, before, bundle, changed, "repair references");
+  return changed;
+}
+async function saveCodexEdit(chatId, userId, file, value, relationsTable) {
+  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable });
+  if (file !== "characters" && file !== "locations" && file !== "things") {
+    if (!problems.length) {
+      const after = { ...bundle, [file]: value };
+      const surviving = new Set(renderCodexRecords(after, { includeRelations: true }).map((r) => r.record));
+      if (renderCodexRecords(bundle, { includeRelations: true }).some((r) => r.file === file && !surviving.has(r.record))) {
+        await saveChangedFiles(chatId, userId, bundle, after, [file], "delete record");
+        return [file];
+      }
+    }
+    await saveCodexFile(chatId, file, value, userId);
+    return [file];
+  }
+  const kept = new Set(value.entities.map((entity) => entity.id));
+  const removed = new Set(bundle[file].entities.filter((entity) => !kept.has(entity.id)).map((entity) => entity.id));
+  if (!removed.size) {
+    await saveCodexFile(chatId, file, value, userId);
+    return [file];
+  }
+  if (problems.length)
+    throw new Error(t("codexRepair.unreadable", { files: problems.map((p) => `${p.file}.json`).join(", ") }));
+  const before = structuredClone(bundle);
+  bundle[file] = value;
+  const changed = [...pruneDanglingReferences(bundle, removed), file];
+  await saveChangedFiles(chatId, userId, before, bundle, changed, "delete entity");
+  return changed;
+}
+var init_repair2 = __esm(() => {
+  init_i18n();
+  init_backup();
+  init_schema();
+  init_store();
+  init_runtime();
+  init_prompt();
+});
+
+// src/backend/lumiagent/docs.ts
+var DOCS_SURFACE = "lumibooks_docs", DOCS_HINT = 'LumiBooks guide: list_external({surface_id:"lumibooks_docs"}), then read_external({surface_id:"lumibooks_docs",item_id:<topic>}). Fetch the relevant topic before advising or editing. Codex records: lumi_books.codex; inspect the target chat first; edited lorebook fields stay authoritative.', AGENT_DOCS;
+var init_docs = __esm(() => {
+  AGENT_DOCS = [
+    { id: "overview", label: "Setup, navigation, lessons and scope", text: `LumiBooks preserves long chats with chronological summaries (Books) and structured story facts (Codex). Each chat has managed lorebooks; settings/profiles and lesson progress are per user. Home > Actions lets you select Books, Codex, both or off per chat or character. Chat overrides character, then profile. Global off and lesson gates still apply. Enable the extension, open a chat, choose a writing connection in Tuning > Connection, then configure Books/Codex. Summaries and Codex updates make additional model calls and consume tokens.
+Home: coverage/spine and token breakdown, last actual prompt or Simulate next prompt, readiness, manual filing, pending previews, failures, live output Watch/Hide and Abort. Click spine entries to inspect the shelf. Books: Shelf, manual compression, continuity/transfers and maintenance. Codex: records, relationship views and Manage. Tuning: profiles, Connection, Settings (Books/Codex), Prompts. About/Academy: guides, diagnostics and Memoria's interactive Books/Codex lessons, quizzes, replay/section reset and diploma. Lessons use practice data; the offered skip opens the gated feature but leaves a reminder. Codex runs remain gated until its course is completed or skipped.
+Guide topics are read-only and need no focused character/chat. Only Codex lorebook records are editable via this bridge; other actions below are UI workflows, not LumiAgent tools. Read agent for exact external calls. Never edit coverage IDs, managed metadata or storage paths to simulate a UI action.` },
+    { id: "summaries", label: "Automatic/manual filing, tiers and previews", text: `Books compresses oldest eligible raw history into Chapter; Chapters into Arc; then Volume, Series, Saga, Library, Universe. Higher tiers supersede their source summaries. Lag protects the newest messages/tokens; Window is one filing batch of older eligible content. Both readiness conditions must hold. Summary targets are a percentage of input or fixed output tokens, not guaranteed exact model output.
+Home File chapter files one eligible window; File all drains ready chapters; Bind arc/Bind all consolidate ready Chapters. Books manual picker selects source messages and Compress; arc/volume/higher pickers bind selected active lower-tier entries or ready batches. Automatic Books, Chapter, Arc and higher-tier switches/cadences are in Tuning > Settings > Books. Arcs trigger by chapter count, tokens or manual; higher tiers use entries/tokens, batch, lag and target. Excluded messages are skipped; source gaps/changes are validated at save.
+With memory previews enabled, generated summaries wait on Home: edit title/content then Save, or Discard. Until saved they do not replace history. Retry on a failure retries its original work; inspect whether generation or saving failed. Abort cancels current work; Watch shows output/thinking, not proof it was saved.
+Extra Codex context can prepare staged/ghost Chapters ahead of normal lag. They feed Codex but do not yet cover/hide history; automatic promotion waits for eligibility. File ghost now promotes just that draft early after checking its sources. Stale ghosts are rebuilt/dropped. Turning that mode off cleans up staging. Manual compression is still allowed with staging off.` },
+    { id: "shelf", label: "Injection, edit, regenerate, release and repair", text: `Saved active summaries replace their covered raw messages at their history position in the assembled prompt. Original messages are retained. Higher tiers replace lower tiers; superseded entries remain on the shelf. Root memories precede this chat's own history. The managed summary world-book entries are host-disabled intentionally: LumiBooks injects them itself; enabling them manually can duplicate content.
+Shelf: inspect tier, source range, title/comment, prose and token counts; edit title/content, regenerate from sources, delete, or Release. Release detaches an entry from LumiBooks and preserves it as an ordinary lorebook entry; it no longer counts as managed coverage. Deleting/releasing adjusts parent/source links and unhides newly uncovered messages. A ghost must be shelved before release. Do not delete lower tiers merely because they are superseded; they support hierarchy/recovery.
+Hide covered messages controls native context visibility; summary recall decides which filed memories enter the prompt. Turning recall to keyword/vector does not unfile or unhide source history, so a non-recalled summary can leave those facts absent. Exclude/include messages through the Books picker for material that should not be summarized.
+Maintenance: Re-hide covered reapplies exclusion flags; Resync visibility releases messages no longer covered. Wipe Books removes the managed shelf and restores uncovered history. Rebuild Books wipes then re-summarizes, costing model calls. Preserve an export before replacement operations. Disable LumiBooks through its own switch for normal visibility cleanup.` },
+    { id: "transfer", label: "Summary import/export, continuity and forks", text: `Books > summary export/import: export active summaries with source-message fingerprints as lorebook JSON; import into the intended chat. Matching raw history can restore coverage. On mismatch, Attempt matching or Let me specify; manual coverage asks how many messages from the start are covered (1-based count; 0 means inherited context only). Inspect source history and exported summary scope before choosing; a wrong endpoint hides unrelated messages. Hide collapses the progress panel, not the operation; reopen it to resolve prompts. Cancel import stops an unresolved import. Import does not invent missing raw history.
+Books > Advanced > Move to another installation exports settings, lessons, active summaries and Codex data for one or all chats. Import chats in Lumiverse first. Restore preferences separately, then select the matching source in each destination chat. Exact message content is required. Existing collections are skipped. Check connections and RegEx selections on the new device.
+Continuity: Rebase seeds an empty target shelf from another chat's active memories as inherited roots. Rebuild from replaces existing target memories with that source. Detach root removes inherited memories, not local summaries. These are copies, not continuously linked books; source changes do not update the target automatically.
+Native chat forks remap copied message identities and adopt compatible summary/Codex state; avoid editing managed IDs to force compatibility. Check coverage after changed/deleted/swiped history or importing unrelated chats. Codex uses separate Adopt/backup/restore controls (codex_manage), not summary import.
+Exports and diagnostics may contain story text. Summaries are lossy; exporting them is not a raw-chat backup.` },
+    { id: "codex", label: "Records, editing, file states and update modes", text: `Codex files: characters, locations, things (entities); relations; timeline; threads; world (lore); knowledge (secrets/who knows what). It records story developments; character/lore material is reference, not automatically an event that happened. UI provides entity cards, searchable records, relationship graph/table and editable structured files. Preserve entity IDs and typed links; deleting an entity removes structural references/invalid relations while retaining timeline events and knowledge facts. Lorebook text/activation edits stay authoritative across model updates; structured records still drive graph/indexing.
+Each category cycles On (update+inject), No inject (update only), Frozen (neither). Frozen files can become stale. Re-enable and Refresh to catch up missed context; merely clearing a stale marker acknowledges the gap. Entity cards can add/edit/delete records, exclude injection, lock an entire entity or individual fields, and edit typed extra fields (text/number/list/boolean); locks preserve values against model updates. Relations Table is optional; without it relations live on entity sheets.
+Automatic updates obey Codex lag/window (messages/tokens); message windows also trigger at the token breakpoint. Manual-only disables scheduled runs. The Home backlog includes lagged turns. Edits spanning multiple indexed windows pause automatic replay. Update to review changed story facts or choose Keep current Codex for cosmetic edits only. Optional Codex timeout applies per round, with zero for unlimited. Update now consumes backlog up to the newest available message. Slow processes regular windows; Fast/Ultra process larger catch-up batches with different context strategies; inspect the mode chooser and budget, since faster reading may lose detail. Tidy compresses existing records; it is not missed-story catch-up.
+Extra context supplies relevant character/lore and story-so-far summaries, with its own lore budget and summary count. Thorough mode requests extra verification. Structured tool calls are opt-in; strict JSON works without them. Batch/sequential changes requested delivery, not which records must be handled.` },
+    { id: "codex_manage", label: "Tidy, rebuild, repair, backup, restore and Undo", text: `Codex > Manage: Update now catches up; Refresh catches up re-enabled stale files; rebuild selected files re-reads story for those categories. Full Rebuild starts the Codex over from available history, while Wipe removes it. Clear stale flags acknowledges missed updates without recovering them. Choose slow/fast/ultra when offered; all model-backed actions cost calls.
+Tidy works on all or selected categories and targets a percentage reduction or fixed tokens; review the resolved target. It rewrites existing records, not the chat. Repair dangling references is deterministic: prune links to missing entities and invalid relationships without rebuilding facts or resetting the reading cursor; deleted entities are not recreated.
+Edit structured JSON through Codex's editor with schema validation; failed saves leave an error. Explicit deletion removes the mirror. Pruned hand-edited rows stay disabled for recovery while absent from Codex. If the graph and lorebook disagree, check user-owned lorebook overrides before rebuilding.
+Backup exports files and cursor/state; Restore validates and replaces the target Codex. Undo restores the single preceding saved Codex snapshot (check its reason/time), not an unlimited history or raw chat rollback. Adopt copies another chat's Codex into the target as inherited context; inspect target/source before replacing. Keep an external backup before destructive changes, as later actions replace the Undo slot.
+These operations do not repair a Books shelf or raw chat. Busy work is serialized per chat; wait or Abort before editing/rebuilding. A completed model response alone does not prove validation/save succeeded.` },
+    { id: "recall", label: "Summary/Codex recall, placement and token limits", text: `Summary recall is account-wide under Tuning > Settings > Books > Everywhere: Constant (default), Keywords, Vector + keywords. It selects active unsuperseded summaries for in-place injection; filing/coverage stays unchanged. Codex recall is per profile: Always, Keywords (default), Vector + keywords, Vector only. In ordinary Codex modes timeline/threads are constant; Vector only makes every enabled entry semantic-only, clearing constant and keyword paths.
+Vector recall needs a tested embedding connection and lorebook vectorization enabled in Lumiverse. Indexing is queued on mode changes/new edits; Vector + keywords retains keyword matching while vectors are unavailable. Vector only has no fallback. Disabled/no-inject/frozen records stay out. Lumiverse controls retrieval budgets; a token count on the Codex file is not the total activated prompt cost.
+Codex placement: lorebook before or after main, at history depth (0=newest edge), or after history. Summary placement remains at source history positions. Prefer specific keywords/aliases; participant names shared by many secrets over-activate them. User-edited content, keywords and activation fields survive sync; reset_overrides returns a record to generated fields.
+Each Codex category defaults to a 10,000-token injection limit (0=unlimited). Above 85% the update prompt asks for compression; above 100% least-updated/oldest eligible records are omitted from activation until it fits, protecting the six largest. Those six can keep a category over limit; this is not a guarantee of fitting the model context. Inspect the cut warning and reduce content/targets as needed.` },
+    { id: "profiles", label: "Connections, samplers, cadence and global settings", text: `Tuning profile picker: create, copy, rename, select or delete profiles; the active profile is user-wide, not a per-chat model preset. Connection pane has separate Books and Codex connections/sampler overrides. Default/blank connection choices follow the displayed resolved fallback; inspect it before starting expensive work. Controls cover temperature, top-p, top-k, output/input token budgets, frequency/presence penalties. Blank samplers use LumiBooks defaults, not necessarily connection defaults. Provider limits still apply.
+Books Settings: lag/window units+values, Chapter/Arc targets, arc trigger/batch/lag, Volume through Universe enable/batch/lag/targets; auto-filing switches; previous memories context; hide covered messages; preview-before-save; retries; first-token timeout; outgoing/incoming regex hooks. Automation needs a full eligible window outside lag; manual pickers are available for chosen ranges.
+Codex Settings: enable/manual-only, independent lag/window/token breakpoint, lore percentage/token cap (0 token cap=unlimited), story-so-far count, Relations Table, recall/placement/depth, Thorough, Extra context, tool-calling, batch/sequential delivery, per-category token limits. Cache Friendly locks coordinated settings; read cache.
+Everywhere: summary recall, managed lorebook names follow chat names, automation toasts, context relief, diagnostics logging. Turn name-following off before renaming managed books. Reset profile settings restores defaults; inspect scope before accepting. Language follows the extension/host locale; diagnostic and lesson controls are separate from story settings.` },
+    { id: "prompts", label: "Prompt presets, templates, regex and dry runs", text: `Tuning > Prompts has separate Chapter, Arc, Volume, Series, Saga, Library, Universe and Codex categories. Select a built-in or create/edit/save/delete a custom preset. Higher summary tiers without their own selection use Volume's preset. Import STMB preset JSON into Chapter/Arc. Prompt role can be system/user/assistant per category. Keep required placeholders and output schema; the target directive/output parser still constrains results.
+Codex presets hold directives plus per-template overrides for update/verify/tidy/refresh/rebuild/catch-up, schema, protocol and repair notes. Changing the preset swaps that prompt set; blank overrides use built-ins. Strict JSON is default; opt-in tools require a model/route that emits actual tool calls. If it narrates instead, use the offered JSON fallback; suppressing its hint does not add tool support.
+Books outgoing regex transforms Memoria's input before she reads; incoming regex transforms generated text before parsing/saving. Select existing Lumiverse regex scripts and preserve their intended order; bad transforms can break JSON or remove facts. These hooks are not the main chat's display regex.
+Dry run for Chapter/Arc/higher/Codex previews assembled messages and diagnostics without calling the writing model or saving a summary. Home Simulate instead previews the next chat prompt through the host. Neither proves a subsequent model response will validate. Memoria persona and short-comment rules can be customized; they affect narrator/comment behavior, not permission to invent story facts.` },
+    { id: "cache", label: "Cache Friendly coordination and context relief", text: `Home > Actions > Cache Friendly requires LumiCache available and the Codex lesson gate open. It coordinates Chapter promotion and Codex publication at summary windows, preserving your Summary lag/window and making Codex follow them. It forces auto Chapters, Codex+Extra context, no preview staging UI, constant summary/Codex recall and lorebook-before placement; Relations Table is off and timeline/threads frozen. Locked controls reflect these enforced values. Turning it off restores saved pre-mode settings (new profiles fall back to defaults for forced fields).
+Background ghost generation prepares context without injecting it. At a ready window, Codex catches up, Chapters promote, Codex entries sync and a cache epoch allows LumiCache to accept the intentional prefix change. If Codex fails, a warning can accompany Chapter promotion; do not claim both succeeded. Higher-tier binding can publish another epoch. Manual edits/filing/restore may intentionally break the cache and prompt for confirmation. Provider hits remain outside LumiBooks' control; use LumiCache evidence.
+Context relief (Everywhere) detects a prompt at 90% of known context or host history clipping after generation. Once per active profile it permanently reduces summary lags by 30%, summary output targets by 33% and Codex token limits by 33%, with floors; it does not compound each turn. It does not shrink fixed host instructions or guarantee fit. Disable the switch to prevent future automatic adjustment; review changed values manually if restoring them.` },
+    { id: "diagnostics", label: "Failures, recovery, counts and integration hooks", text: `No filing: verify enabled state, writing connection, automation, lag/window readiness, exclusions, busy work and lesson gates. No Codex: enable it, complete/skip its course, check manual-only and backlog. Bad tool output: choose JSON fallback. First-token timeout/retry settings handle provider failures; fix credentials/model/budgets before repeated expensive retries.
+"Summary sources changed": chat/swipe/entry coverage changed after selection/generation; refresh, inspect current sources, reselect and Compress. "Chat history wasn't found": an earlier prompt transform lost history metadata; preserve __isChatHistory/source IDs/indexes through that transform, then inspect the assembled prompt. Do not guess identities by array position. Visibility mismatch: Re-hide covered/Resync visibility. Missing/dangling Codex links: Repair references; a rebuild may overwrite unrelated generated facts.
+Home token breakdown uses the actual last fire when available or explicit simulation; shelf token counts describe saved prose, source tokens describe input, and Codex constant tokens omit conditionally activated entries. Approximate counts and empty/error data are not exact context measurements. Watch/Abort and Retry are on Home; About diagnostics can capture/export/clear local evidence, with debug/local logging switches. Review exports for story content before sharing.
+Extension hooks (not LumiAgent tools): lumi_books.codex.<chatId> parsed snapshot and .rendered text; codex_updated change event; latest_chapter/arc/volume summaries; cache_epoch.<chatId> for LumiCache. Endpoints may be absent until activity, wiped Codex publishes null, and consumers must respect noInject/frozen states. Missing bridge permissions: grant the host-reported characters/chats/world_books permissions on both extensions and refresh discovery.` },
+    { id: "agent", label: "Exact LumiAgent calls and editable fields", text: `Docs: list_external({surface_id:"lumibooks_docs"}); read_external({surface_id:"lumibooks_docs",item_id:<returned topic id>}); field omitted or "text". Fetch only relevant topics. Docs cannot be edited; there is no all-docs auto-injection.
+Codex: list_external({surface_id:"lumi_books.codex"}) returns record IDs with chatId/bookId in brief; select the intended chat explicitly from those results, since this is a global surface. read_external({surface_id:"lumi_books.codex",item_id:<record id>}) reads fields; add field to read just one. Read before edit_external (text replacement) or update_external (whole field value). Use exact discovered IDs, never infer record identity from a name alone.
+Writable fields: content/comment:string; key/keysecondary:string[]; constant/vectorized/disabled:boolean; position/depth:nonnegative integer; role:"system"|"user"|"assistant". Lorebook overrides survive model/profile sync, subject to enforced recall/file-state policy. Preserve story facts when refining text or activation. For vector-only recall set constant=false, vectorized=true, key=[], keysecondary=[]; this requires working host embeddings.
+Controls via update_external: field="repair_references",value=true on any record repairs that record's chat without rebuilding facts and records a Codex Undo snapshot; field="reset_overrides",value=true restores generated fields on that record. Read those control fields first if the tool requires it. Missing/deleted/out-of-book records fail; busy Codex must finish before writes.
+The bridge does not expose settings, summary filing, backups, arbitrary Codex JSON, deletion or a general action dispatcher. Use documented UI workflows for those; do not claim an action ran because its instructions were returned. Mutations follow LumiAgent's normal change-approval handling.` }
+  ];
+});
+
+// src/backend/lumiagent/bridge.ts
+async function handleLumiAgentCodex(request, changed) {
+  if (request.op === "describe")
+    return manifest;
+  if (request.surfaceId === DOCS_SURFACE) {
+    if (request.op === "list_items")
+      return { items: AGENT_DOCS.map(({ id, label }) => ({ id, label })), total: AGENT_DOCS.length };
+    if (request.op === "read_item") {
+      if (request.field !== undefined && request.field !== "text")
+        throw new Error("Read a whole LumiBooks topic or field text");
+      const topic = AGENT_DOCS.find((topic) => topic.id === request.itemId);
+      if (!topic)
+        throw new Error("Unknown LumiBooks topic. List lumibooks_docs first");
+      return { value: topic.text };
+    }
+    if (request.op === "write_field")
+      return { ok: false, error: "LumiBooks documentation is read-only" };
+    throw new Error("Unknown LumiBooks documentation operation");
+  }
+  const userId = request.userId;
+  if (typeof userId !== "string" || !userId)
+    throw new Error("Missing userId");
+  if (request.op === "system_prompt")
+    return { text: DOCS_HINT };
+  if (request.op === "check_read" || request.op === "check_write")
+    return { ok: true };
+  if (request.surfaceId !== SURFACE)
+    throw new Error("Unknown Codex surface");
+  if (request.op === "list_items") {
+    const items = [];
+    for (const chatId of await listCodexChatIds(userId)) {
+      const chat = await spindle.chats.get(chatId, userId);
+      if (!chat || typeof request.characterId === "string" && chat.character_id !== request.characterId)
+        continue;
+      const bookId = await findCodexBookForChat(chatId, userId);
+      if (!bookId)
+        continue;
+      for (const entry of await listAllEntries(bookId, userId)) {
+        if (readEntryMeta(entry)?.chatId !== chatId)
+          continue;
+        items.push({ id: entry.id, label: `${chat.name || chatId} / ${entry.comment}`, brief: { chatId, bookId, key: entry.key, constant: entry.constant, vectorized: entry.vectorized, disabled: entry.disabled } });
+      }
+    }
+    return { items, total: items.length };
+  }
+  if (typeof request.itemId !== "string")
+    throw new Error("Missing record ID");
+  const entry = await spindle.world_books.entries.get(request.itemId, userId);
+  const meta = entry && readEntryMeta(entry);
+  if (!entry || !meta || !await spindle.chats.get(meta.chatId, userId))
+    throw new Error("Codex record not found");
+  if (await findCodexBookForChat(meta.chatId, userId) !== entry.world_book_id)
+    throw new Error("Record is outside this chat's Codex book");
+  const field = request.field;
+  const controls = ["repair_references", "reset_overrides"];
+  if (request.op === "read_item") {
+    const value = { ...Object.fromEntries(EDITABLE_CODEX_FIELDS.map((key) => [key, entry[key]])), repair_references: false, reset_overrides: false };
+    if (field !== undefined && (typeof field !== "string" || !Object.hasOwn(value, field)))
+      throw new Error("Unknown Codex field");
+    return { value: typeof field === "string" ? value[field] : value, meta: { chatId: meta.chatId, file: meta.file, record: meta.record } };
+  }
+  if (request.op !== "write_field" || typeof field !== "string")
+    throw new Error("Unknown Codex operation");
+  if (!EDITABLE_CODEX_FIELDS.includes(field) && !controls.includes(field))
+    throw new Error("Unknown Codex field");
+  const value = request.value;
+  if (["key", "keysecondary"].includes(field)) {
+    if (!Array.isArray(value) || !value.every((v) => typeof v === "string"))
+      throw new Error("Keywords must be a string array");
+  } else if (["constant", "vectorized", "disabled", ...controls].includes(field)) {
+    if (typeof value !== "boolean")
+      throw new Error("Expected a boolean");
+  } else if (["position", "depth"].includes(field)) {
+    if (!Number.isInteger(value) || value < 0)
+      throw new Error("Expected a nonnegative integer");
+  } else if (typeof value !== "string")
+    throw new Error("Expected text");
+  if (field === "role" && !["system", "user", "assistant"].includes(value))
+    throw new Error("Invalid role");
+  if (!setBusy(userId, meta.chatId, "codex", t("codexLorebook.agentBusy")))
+    throw new Error("Codex is busy; retry after its current update");
+  try {
+    if (field === "repair_references") {
+      if (value)
+        await repairCodexReferences(meta.chatId, userId, true);
+    } else if (field === "reset_overrides") {
+      if (value)
+        await spindle.world_books.entries.update(entry.id, { extensions: { ...entry.extensions, [CODEX_ENTRY_EXTENSION_KEY]: {
+          ...meta,
+          overrides: {},
+          applied: Object.fromEntries(EDITABLE_CODEX_FIELDS.map((key) => [key, entry[key]]))
+        } } }, userId);
+    } else {
+      await spindle.world_books.entries.update(entry.id, { [field]: value }, userId);
+    }
+    await syncCodexEntries(meta.chatId, userId);
+    changed(userId, meta.chatId);
+    return { ok: true };
+  } finally {
+    clearBusy(userId, meta.chatId, "codex");
+  }
+}
+function registerLumiAgentCodex(changed, account) {
+  spindle.rpcPool.handle("lumi_books.phoneline", async (ctx) => {
+    if (ctx.requesterExtensionId !== "lumiagent")
+      throw new Error("Unauthorized Codex caller");
+    const request = await spindle.rpcPool.read("lumiagent.phoneline_request");
+    if (!request || typeof request !== "object")
+      throw new Error("Invalid Codex request");
+    if (request.op !== "describe" && request.userId !== account)
+      throw new Error("Codex request belongs to another account");
+    return handleLumiAgentCodex(request, changed);
+  }, { requires: ["characters", "chats", "world_books"] });
+}
+var SURFACE = "lumi_books.codex", manifest;
+var init_bridge = __esm(() => {
+  init_i18n();
+  init_entry_meta();
+  init_busy();
+  init_world_book();
+  init_store();
+  init_sync();
+  init_repair2();
+  init_lorebook_edits();
+  init_docs();
+  manifest = {
+    extension: { id: "lumi_books", name: "LumiBooks" },
+    surfaces: [
+      {
+        id: SURFACE,
+        label: "Codex lorebook records",
+        scope: "global",
+        description: "Editable Codex lorebook records grouped by chat. Read lumibooks_docs topic agent before editing; user-owned fields survive sync."
+      },
+      { id: DOCS_SURFACE, label: "LumiBooks guide", scope: "global", description: "Read-only LLM docs. list_external for topics; read_external by topic ID. Books, Codex, settings, prompts, cache, transfers and recovery." }
+    ]
+  };
+});
+
+// src/shared/state-patch.ts
+function describeSent(state, hash) {
+  const values = new Map;
+  for (const [key, value] of Object.entries(state))
+    if (!isList(key) && value !== undefined)
+      values.set(key, hash(JSON.stringify(value)));
+  const rows = Object.fromEntries(LIST_KEYS.map((key) => [key, {
+    ids: rowsOf(state, key).map((row) => String(row[LISTS[key]])),
+    hashes: rowsOf(state, key).map((row) => hash(JSON.stringify(row)))
+  }]));
+  return { values, rows };
+}
+function diffState(before, after, state) {
+  const patch = { set: {}, unset: [...before.values.keys()].filter((key) => !after.values.has(key)), rows: {} };
+  for (const [key, value] of after.values)
+    if (before.values.get(key) !== value)
+      patch.set[key] = state[key];
+  for (const key of LIST_KEYS) {
+    const old = before.rows[key], now = after.rows[key], rows = rowsOf(state, key);
+    const shared = Math.min(old.ids.length, now.ids.length);
+    let at = 0, tail = 0;
+    while (at < shared && old.ids[at] === now.ids[at])
+      at++;
+    while (tail < shared - at && old.ids.at(-1 - tail) === now.ids.at(-1 - tail))
+      tail++;
+    const remove = old.ids.length - at - tail, added = now.ids.length - at - tail;
+    const update = [];
+    for (let i = 0;i < now.ids.length; i++) {
+      if (i >= at && i < at + added)
+        continue;
+      if (now.hashes[i] !== old.hashes[i < at ? i : i - added + remove])
+        update.push([i, rows[i]]);
+    }
+    if (remove || added || update.length)
+      patch.rows[key] = { at, remove, insert: rows.slice(at, at + added), update };
+  }
+  return patch;
+}
+var LISTS, LIST_KEYS, isList = (key) => key in LISTS, rowsOf = (state, key) => state[key];
+var init_state_patch = __esm(() => {
+  LISTS = { messages: "id", messageRuns: "from", chapters: "entryId", arcs: "entryId", volumes: "entryId", higherBooks: "entryId" };
+  LIST_KEYS = Object.keys(LISTS);
+});
+
+// src/backend/panel/push-queue.ts
+function createPushQueue(build, debounceMs) {
+  const queues = new Map;
+  async function flush(userId, queue) {
+    queue.timer = undefined;
+    if (queue.running)
+      return;
+    queue.running = true;
+    try {
+      while (queue.waiting.length && !queue.timer) {
+        const waiting = queue.waiting.splice(0);
+        try {
+          await build(userId, queue.chatId);
+        } finally {
+          for (const done of waiting)
+            done();
+        }
+      }
+    } finally {
+      queue.running = false;
+      if (!queue.waiting.length)
+        queues.delete(userId);
+    }
+  }
+  return (userId, chatId) => new Promise((resolve) => {
+    const queue = queues.get(userId) ?? { chatId: null, waiting: [], running: false };
+    queues.set(userId, queue);
+    queue.chatId = chatId ?? null;
+    queue.waiting.push(resolve);
+    clearTimeout(queue.timer);
+    queue.timer = setTimeout(() => void flush(userId, queue), debounceMs);
+  });
+}
+
+// src/backend/panel/shown.ts
+function shownFor(userId, chatId) {
+  const current = shown.get(userId);
+  return current && current.chatId === chatId ? current : NOTHING_SHOWN;
+}
+function forgetShown(userId) {
+  shown.delete(userId);
+}
+function addShown(userId, chatId, want) {
+  const before = shownFor(userId, chatId);
+  const messages = ROWS[Math.max(ROWS.indexOf(before.messages), ROWS.indexOf(want.messages))];
+  const ids = Array.isArray(want.entries) ? want.entries.filter((id) => typeof id === "string") : [];
+  const entries = new Set([...before.entries, ...ids]);
+  if (messages === before.messages && entries.size === before.entries.size)
+    return false;
+  shown.set(userId, { chatId, messages, entries });
+  return true;
+}
+var ROWS, NOTHING_SHOWN, shown;
+var init_shown = __esm(() => {
+  ROWS = ["none", "open", "all"];
+  NOTHING_SHOWN = { messages: "none", entries: new Set };
+  shown = new Map;
+});
+
+// src/backend/host/messages.ts
+function readMessages(chatId, options = {}) {
+  return spindle.chat.getMessages(chatId, { ...options, light: true, includeExtra: false });
+}
+
+// src/backend/rules/binding.ts
+function summaryBindingRule(profile, tier) {
+  if (tier === 2)
+    return {
+      unit: profile.arcTrigger === "chapters" ? "entries" : profile.arcTrigger,
+      batch: profile.arcTrigger === "tokens" ? profile.arcAfterTokens : profile.arcAfterChapters,
+      lag: profile.arcTrigger === "tokens" ? profile.arcLagTokens : profile.arcLagChapters
+    };
+  return profile.higherTiers[tier];
+}
+function summaryRuns(entries, tier) {
+  const ordered = entries.filter((e) => !e.meta.ghost && !e.raw.disabled).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+  const runs = [];
+  let current = [];
+  for (const entry of ordered) {
+    if (entry.meta.tier === tier)
+      current.push(entry);
+    else if (current.length) {
+      runs.push({ entries: current, closed: entry.meta.tier > tier });
+      current = [];
+    }
+  }
+  if (current.length)
+    runs.push({ entries: current, closed: false });
+  return runs;
+}
+function assertContiguousBinding(entries, selected) {
+  if (!selected.length)
+    throw new SummaryTimelineError;
+  const ids = new Set(selected.map((e) => e.raw.id));
+  for (const run of summaryRuns(entries, selected[0].meta.tier)) {
+    const positions = run.entries.flatMap((e, i) => ids.has(e.raw.id) ? [i] : []);
+    if (positions.length === selected.length && positions.at(-1) - positions[0] + 1 === selected.length)
+      return;
+  }
+  throw new SummaryTimelineError;
+}
+function selectBindingBatch(entries, tier, rule, closedOnly = false) {
+  if (rule.unit === "manual" && !closedOnly)
+    return [];
+  const runs = summaryRuns(entries, tier);
+  const ordered = runs.flatMap((run) => run.entries);
+  const size = (e) => rule.unit === "tokens" ? approximateTokensFromChars(e.raw.content.length) : 1;
+  let cutoff = ordered.length, reserved = 0;
+  while (cutoff > 0 && reserved < rule.lag)
+    reserved += size(ordered[--cutoff]);
+  const eligible = new Set(ordered.slice(0, cutoff).map((e) => e.raw.id));
+  for (const run of runs) {
+    if (closedOnly && !run.closed)
+      continue;
+    const selected = [];
+    let count = 0;
+    for (const entry of run.entries) {
+      if (!run.closed && !eligible.has(entry.raw.id))
+        break;
+      selected.push(entry);
+      count += size(entry);
+      if (count >= Math.max(1, rule.batch))
+        return selected;
+    }
+    if (run.closed)
+      return selected;
+  }
+  return [];
+}
+function countBindingBacklog(entries, tier, rule) {
+  let remaining = entries, count = 0;
+  for (;; ) {
+    const batch = selectBindingBatch(remaining, tier, rule);
+    if (!batch.length)
+      return count;
+    const used = new Set(batch.map((e) => e.raw.id));
+    remaining = remaining.filter((e) => !used.has(e.raw.id));
+    count++;
+  }
+}
+var SummaryTimelineError;
+var init_binding = __esm(() => {
+  init_i18n();
+  SummaryTimelineError = class SummaryTimelineError extends Error {
+    constructor() {
+      super(t("backend.binding.messages.selectConsecutiveSummariesWithoutCrossingAnotherSummary"));
+      this.name = "SummaryTimelineError";
+    }
+  };
+});
+
+// src/backend/rules/coverage.ts
+function withLiveMessageRanges(entries, messages) {
+  const indexes = new Map(messages.map((m) => [m.id, m.index_in_chat]));
+  return entries.map((entry) => {
+    if (entry.meta.isRoot)
+      return entry;
+    let first = Infinity, last = -Infinity;
+    for (const id of entry.meta.msgIds) {
+      const index = indexes.get(id);
+      if (index === undefined)
+        continue;
+      first = Math.min(first, index);
+      last = Math.max(last, index);
+    }
+    if (!Number.isFinite(first))
+      return entry;
+    return { ...entry, meta: { ...entry.meta, firstMsgIdx: first, lastMsgIdx: last } };
+  });
+}
+function coverageOf(allEntries, includeGhosts = false, selectedEntryIds) {
+  const realCoverage = includeGhosts ? coverageOf(allEntries) : undefined;
+  const entries = allEntries.filter((e) => (!selectedEntryIds || selectedEntryIds.has(e.raw.id)) && (!e.raw.disabled || includeGhosts && e.meta.ghost === true && !e.meta.msgIds.some((id) => realCoverage.coveredBy.has(id))));
+  const chapters = entries.filter((e) => e.meta.tier === 1);
+  const arcs = entries.filter((e) => e.meta.tier === 2);
+  const volumes = entries.filter((e) => e.meta.tier === 3);
+  const byId = new Map(allEntries.map((e) => [e.raw.id, e]));
+  const superseded = new Set;
+  const visitSources = (entry, seen, fn) => {
+    for (const id of entry.meta.sourceChapterEntryIds ?? []) {
+      if (seen.has(id))
+        continue;
+      seen.add(id);
+      const source = byId.get(id);
+      if (!source || source.meta.tier >= entry.meta.tier)
+        continue;
+      fn(source);
+      visitSources(source, seen, fn);
+    }
+  };
+  for (const entry of entries)
+    visitSources(entry, new Set([entry.raw.id]), (source) => superseded.add(source.raw.id));
+  const activeEntries = entries.filter((e) => !superseded.has(e.raw.id)).sort((a, b) => b.meta.tier - a.meta.tier);
+  const coveredBy = new Map;
+  for (const entry of activeEntries) {
+    const cover = (source) => {
+      for (const id of source.meta.msgIds)
+        if (!coveredBy.has(id))
+          coveredBy.set(id, entry.raw.id);
+    };
+    cover(entry);
+    visitSources(entry, new Set([entry.raw.id]), cover);
+  }
+  return { coveredBy, activeEntries, volumes, arcs, chapters };
+}
+
+// src/backend/shelf/coverage.ts
+async function buildCoverage(chatId, userId, preloadedEntries, includeGhosts = false, selectedEntryIds) {
+  return coverageOf(preloadedEntries ?? await listLmbEntries(chatId, userId), includeGhosts, selectedEntryIds);
+}
+var init_coverage = __esm(() => {
+  init_world_book();
+});
+
+// src/backend/rules/window.ts
+function computeCoverageStats(messages, coverage, profile) {
+  const totalMessages = messages.length;
+  let coveredMessages = 0;
+  let approxUncoveredTokens = 0;
+  for (const m of messages) {
+    if (coverage.coveredBy.has(m.id)) {
+      coveredMessages++;
+    } else {
+      approxUncoveredTokens += approximateTokensFromChars((m.content || "").length);
+    }
+  }
+  const uncoveredMessages = totalMessages - coveredMessages;
+  const lagSatisfied = countCompressibleEligible(messages, coverage, profile) > 0;
+  const windowAvailable = selectUncoveredChapterWindow(messages, coverage, profile).length > 0;
+  return {
+    totalMessages,
+    coveredMessages,
+    uncoveredMessages,
+    approxUncoveredTokens,
+    lagSatisfied,
+    windowAvailable
+  };
+}
+function countCompressibleEligible(messages, coverage, profile) {
+  const compressible = trimLagFromTail(messages, profile).filter((m) => !coverage.coveredBy.has(m.id));
+  return sizeEligible(compressible, profile.windowUnit, profile);
+}
+function ghostsToFile(entries, messages, real, profile) {
+  const pastLag = new Set(trimLagFromTail(messages, profile).map((m) => m.id));
+  const live = new Set(messages.map((m) => m.id));
+  const coveredBy = new Map(real.coveredBy);
+  const due = [];
+  const pending = entries.filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled && e.meta.msgIds.length > 0 && e.meta.msgIds.every((id) => live.has(id)));
+  const free = (e) => !due.includes(e) && !e.meta.msgIds.some((id) => coveredBy.has(id));
+  const take = (e) => {
+    due.push(e);
+    for (const id of e.meta.msgIds)
+      coveredBy.set(id, e.raw.id);
+  };
+  for (const e of pending)
+    if (free(e) && e.meta.msgIds.every((id) => pastLag.has(id)))
+      take(e);
+  for (;; ) {
+    const window = new Set(selectUncoveredChapterWindow(messages, { ...real, coveredBy }, profile).map((m) => m.id));
+    const next = pending.find((e) => free(e) && e.meta.msgIds.some((id) => window.has(id)));
+    if (!next)
+      return due;
+    take(next);
+  }
+}
+function trimLagFromTail(uncoveredTail, profile) {
+  if (uncoveredTail.length === 0)
+    return [];
+  if (profile.lagValue <= 0)
+    return uncoveredTail.slice();
+  if (profile.lagUnit === "messages") {
+    let counted = 0;
+    let cutoffIdx = uncoveredTail.length;
+    for (let i = uncoveredTail.length - 1;i >= 0; i--) {
+      if (isEligibleForCount(uncoveredTail[i], profile)) {
+        counted++;
+        if (counted >= profile.lagValue) {
+          cutoffIdx = i;
+          break;
+        }
+      }
+    }
+    if (counted < profile.lagValue)
+      return [];
+    return uncoveredTail.slice(0, cutoffIdx);
+  }
+  let lagged = 0;
+  let cutoffIdx = 0;
+  for (let i = uncoveredTail.length - 1;i >= 0; i--) {
+    if (isEligibleForCount(uncoveredTail[i], profile)) {
+      lagged += approximateTokensFromChars((uncoveredTail[i].content || "").length);
+    }
+    cutoffIdx = i;
+    if (lagged >= profile.lagValue)
+      break;
+  }
+  if (lagged < profile.lagValue)
+    return [];
+  return uncoveredTail.slice(0, cutoffIdx);
+}
+function selectUncoveredChapterWindow(messages, coverage, effProfile, allowPartial = false) {
+  const kept = trimLagFromTail(messages, effProfile);
+  const closesRun = (m) => coverage.coveredBy.has(m.id) || isExcluded(m);
+  let i = 0;
+  while (i < kept.length) {
+    while (i < kept.length && closesRun(kept[i]))
+      i++;
+    if (i >= kept.length)
+      return [];
+    const run = [];
+    let bounded = false;
+    while (i < kept.length) {
+      const m = kept[i];
+      if (closesRun(m)) {
+        bounded = true;
+        break;
+      }
+      run.push(m);
+      i++;
+    }
+    if (i === kept.length && messages[i] && closesRun(messages[i]))
+      bounded = true;
+    const runSize = sizeEligible(run, effProfile.windowUnit, effProfile);
+    if (!allowPartial && !bounded && runSize < effProfile.windowValue)
+      return [];
+    if (runSize === 0)
+      continue;
+    const window = selectNextChapterWindow(run, { ...effProfile, lagValue: 0 });
+    if (window.length > 0)
+      return window;
+  }
+  return [];
+}
+function liveEndPosition(msgIds, storedLastMsgIdx, posById) {
+  let end = -1;
+  for (const id of msgIds) {
+    const p = posById.get(id);
+    if (typeof p === "number" && p > end)
+      end = p;
+  }
+  if (end !== -1)
+    return end;
+  return typeof storedLastMsgIdx === "number" ? storedLastMsgIdx : Number.MAX_SAFE_INTEGER;
+}
+function selectNextChapterWindow(uncoveredTail, profile) {
+  const compressible = trimLagFromTail(uncoveredTail, profile);
+  if (compressible.length === 0)
+    return [];
+  if (profile.windowUnit === "messages") {
+    const out = [];
+    let counted = 0;
+    for (const m of compressible) {
+      if (isExcluded(m)) {
+        if (out.length > 0)
+          break;
+        continue;
+      }
+      out.push(m);
+      if (isEligibleForCount(m, profile)) {
+        counted++;
+        if (counted >= profile.windowValue)
+          break;
+      }
+    }
+    return out;
+  }
+  return takeUntilTokens(compressible, profile.windowValue, profile);
+}
+function takeUntilTokens(messages, maxTokens, profile) {
+  const out = [];
+  let acc = 0;
+  for (const m of messages) {
+    if (isExcluded(m)) {
+      if (out.length > 0)
+        break;
+      continue;
+    }
+    out.push(m);
+    if (isEligibleForCount(m, profile)) {
+      acc += approximateTokensFromChars((m.content || "").length);
+    }
+    if (acc >= maxTokens)
+      break;
+  }
+  return out;
+}
+function selectedChapterRuns(messages, ids) {
+  const selected = new Set(ids);
+  const runs = [];
+  let current = [];
+  for (const message of messages) {
+    if (isExcluded(message)) {
+      if (current.length)
+        runs.push(current);
+      current = [];
+    } else if (selected.has(message.id))
+      current.push(message.id);
+  }
+  if (current.length)
+    runs.push(current);
+  return runs;
+}
+var init_window = __esm(() => {
+  init_messages();
+});
+
+// src/backend/shelf/failures.ts
+function getLastFailure(userId, chatId) {
+  return failureByChat.get(chatKey(userId, chatId)) ?? null;
+}
+function clearLastFailure(userId, chatId) {
+  failureByChat.delete(chatKey(userId, chatId));
+}
+async function runWithRetry(attempts, fn, onRetry) {
+  let lastErr = null;
+  const tries = Math.max(1, attempts);
+  for (let i = 0;i < tries; i++) {
+    try {
+      const v = await fn();
+      return { ok: true, value: v };
+    } catch (err) {
+      lastErr = err;
+      if (err instanceof FatalSummarizerError || err instanceof AbortedSummarizerError) {
+        return { ok: false, err, retries: i };
+      }
+      if (i < tries - 1)
+        onRetry(i + 1, err);
+    }
+  }
+  return { ok: false, err: lastErr, retries: tries - 1 };
+}
+function recordFailure(userId, chatId, kind, retries, err, selection, phase = "generation") {
+  recordDiagnostic(userId, { event: "failure", chatId, mode: kind, outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: retries }, replacesEntryId: selection?.replacesEntryId });
+  const key = chatKey(userId, chatId);
+  if (failureByChat.has(key))
+    failureByChat.delete(key);
+  failureByChat.set(key, {
+    kind,
+    message: describeError(err),
+    retriedTimes: retries,
+    phase,
+    at: Date.now(),
+    ...selection
+  });
+  capMap(failureByChat, FAILURE_MAP_CAP);
+}
+var failureByChat, FAILURE_MAP_CAP = 500;
+var init_failures = __esm(() => {
+  init_diagnostics();
+  init_runtime();
+  init_summarizer();
+  init_busy();
+  failureByChat = new Map;
+});
+
+// src/backend/shelf/sources.ts
+async function captureReplacement(chatId, userId, entryId, sourceIds) {
+  if (!entryId)
+    return;
+  const entry = (await listLmbEntries(chatId, userId, true)).find((e) => e.raw.id === entryId);
+  if (!entry)
+    throw changedSources();
+  const expected = new Set(entry.meta.tier === 1 ? entry.meta.msgIds : entry.meta.sourceChapterEntryIds ?? []);
+  if (expected.size !== new Set(sourceIds).size || sourceIds.some((id) => !expected.has(id)))
+    throw changedSources();
+  return replacementSource(entry);
+}
+function copyReplacement(from, to) {
+  const source = replacementSources.get(from);
+  if (source)
+    replacementSources.set(to, source);
+}
+async function assertReplacementActive(entries, replacesEntryId, chatId, userId, result) {
+  if (!replacesEntryId)
+    return;
+  const coverage = await buildCoverage(chatId, userId, entries);
+  const target = coverage.activeEntries.find((e) => e.raw.id === replacesEntryId);
+  if (!target || replacementSources.get(result) !== replacementSource(target))
+    throw changedSources();
+}
+async function listTimelineEntries(chatId, userId, fresh = false) {
+  const [entries, messages] = await Promise.all([
+    listLmbEntries(chatId, userId, fresh),
+    readMessages(chatId)
+  ]);
+  return withLiveMessageRanges(entries, messages);
+}
+async function nextSceneNumber(chatId, tier, userId) {
+  const entries = await listLmbEntries(chatId, userId).catch(() => []);
+  let max = 0;
+  for (const e of entries) {
+    if (e.meta.tier !== tier)
+      continue;
+    if (e.meta.isRoot)
+      continue;
+    const n = e.meta.sceneNumber;
+    if (typeof n === "number" && n > max)
+      max = n;
+  }
+  return max + 1;
+}
+function deriveTitle(result, firstMsg, lastMsg) {
+  if (result.title && result.title.trim())
+    return t("backend.pipeline.deriveTitle.msgs", { trim: result.title.trim(), firstMsg, lastMsg });
+  const firstLine = (result.content.split(/\n+/, 1)[0] || "").trim();
+  const firstSentence = firstLine.split(/(?<=[.!?])\s/, 1)[0] || firstLine;
+  const trimmed = firstSentence.slice(0, 60).trim();
+  if (trimmed)
+    return t("backend.pipeline.deriveTitle.msgs2", { trimmed, choice: trimmed.length === 60 ? "yes" : "no", firstMsg, lastMsg });
+  return t("backend.pipeline.deriveTitle.compressedMsgs", { firstMsg, lastMsg });
+}
+var replacementSources, changedSources = () => Object.assign(new Error(t("backend.pipeline.changedSources.summarySourcesChangedDiscardThisResultAnd")), { name: "SummarySourcesChangedError" }), messageSource = (m) => msgSig(m.role, m.content || ""), entrySource = (e) => msgSig("summary", JSON.stringify([e.raw.content, e.meta.tier, e.meta.msgIds, e.meta.sourceChapterEntryIds, e.meta.isRoot])), replacementSource = (e) => msgSig("replacement", JSON.stringify([entrySource(e), e.raw.comment, e.raw.key]));
+var init_sources = __esm(() => {
+  init_i18n();
+  init_store();
+  init_coverage();
+  init_world_book();
+  replacementSources = new WeakMap;
+});
+
+// src/backend/shelf/previews.ts
+function getPendingPreviews(userId, chatId) {
+  return (previewsByChat.get(chatKey(userId, chatId)) ?? []).slice();
+}
+function findPendingPreview(userId, chatId, draftId) {
+  return (previewsByChat.get(chatKey(userId, chatId)) ?? []).find((p) => p.draftId === draftId) ?? null;
+}
+function dropPendingPreview(userId, chatId, draftId) {
+  recordDiagnostic(userId, { event: "preview", chatId, entryId: draftId, outcome: "removed" });
+  const list = previewsByChat.get(chatKey(userId, chatId)) ?? [];
+  previewsByChat.set(chatKey(userId, chatId), list.filter((p) => p.draftId !== draftId));
+}
+function patchPendingPreview(userId, chatId, draftId, patch) {
+  const key = chatKey(userId, chatId);
+  const list = previewsByChat.get(key) ?? [];
+  const idx = list.findIndex((p) => p.draftId === draftId);
+  if (idx === -1)
+    return;
+  const old = list[idx];
+  list[idx] = {
+    ...old,
+    title: patch.title !== undefined ? patch.title : old.title,
+    content: patch.content !== undefined ? patch.content : old.content
+  };
+  const sources = previewSources.get(old);
+  if (sources)
+    previewSources.set(list[idx], sources);
+  copyReplacement(old, list[idx]);
+  previewsByChat.set(key, list);
+}
+function pushPreview(userId, chatId, preview) {
+  recordDiagnostic(userId, { event: "preview", chatId, entryId: preview.draftId, replacesEntryId: preview.replacesEntryId, mode: preview.kind, outcome: "created", numbers: { sourceCount: preview.sourceMessageIds.length, first: preview.firstMsgIdx, last: preview.lastMsgIdx } });
+  const key = chatKey(userId, chatId);
+  const existing = previewsByChat.get(key);
+  if (existing) {
+    previewsByChat.delete(key);
+    existing.push(preview);
+    previewsByChat.set(key, existing);
+  } else {
+    previewsByChat.set(key, [preview]);
+  }
+  capMap(previewsByChat, PREVIEW_MAP_CAP);
+}
+function makePreview(kind, chatId, window, result, firstIdx, lastIdx, replacesEntryId) {
+  const preview = {
+    kind,
+    draftId: `draft_${kind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+    title: result.title || t("backend.pipeline.preview.chapterMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }),
+    content: result.content,
+    shortComment: result.shortComment,
+    keywords: result.keywords ?? [],
+    sourceMessageIds: window.map((m) => m.id),
+    model: result.model,
+    connectionId: result.connectionId,
+    tokenCountInput: result.usagePromptTokens || 0,
+    tokenCountOutput: result.usageCompletionTokens || 0,
+    firstMsgIdx: firstIdx,
+    lastMsgIdx: lastIdx,
+    presetKey: result.presetKey,
+    replacesEntryId
+  };
+  previewSources.set(preview, window.map(messageSource));
+  copyReplacement(result, preview);
+  return preview;
+}
+function makeGroupPreview(kind, selected, result, firstIdx, lastIdx, replacesEntryId) {
+  const preview = {
+    kind,
+    draftId: `draft_${kind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+    title: result.title || t("backend.pipeline.preview.msgs", { indexOf: TIER_NAMES[TIER_KINDS.indexOf(kind)], firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }),
+    content: result.content,
+    shortComment: result.shortComment,
+    keywords: result.keywords ?? [],
+    sourceMessageIds: selected.flatMap((c) => c.meta.msgIds),
+    sourceChapterEntryIds: selected.map((c) => c.raw.id),
+    model: result.model,
+    connectionId: result.connectionId,
+    tokenCountInput: result.usagePromptTokens || 0,
+    tokenCountOutput: result.usageCompletionTokens || 0,
+    firstMsgIdx: firstIdx,
+    lastMsgIdx: lastIdx,
+    presetKey: result.presetKey,
+    replacesEntryId
+  };
+  previewSources.set(preview, selected.map(entrySource));
+  copyReplacement(result, preview);
+  return preview;
+}
+var previewsByChat, previewSources, PREVIEW_MAP_CAP = 500;
+var init_previews = __esm(() => {
+  init_i18n();
+  init_tiers();
+  init_diagnostics();
+  init_busy();
+  init_sources();
+  previewsByChat = new Map;
+  previewSources = new WeakMap;
+});
+
+// src/backend/codex/context.ts
 function effectiveLoreLimitTokens(profile) {
   if (profile.codexLoreLimitUnit === "tokens")
     return profile.codexLoreLimitTokens;
   return Math.max(1, Math.floor(codexMaxInputTokens(profile) * profile.codexLoreLimitPercent / 100));
 }
-function registerCodexCallbacks(c) {
-  cb2 = c;
+async function activatedLoreText(chatId, userId, limitTokens) {
+  const activated = await spindle.world_books.getActivated(chatId, userId).catch(() => null);
+  if (!activated || activated.length === 0)
+    return null;
+  const ourBookId = await findBookForChat(chatId, userId).catch(() => null);
+  const bookIds = new Set;
+  for (const a of activated) {
+    if (a.bookId && a.bookId !== ourBookId)
+      bookIds.add(a.bookId);
+  }
+  if (bookIds.size === 0)
+    return null;
+  const entryById = new Map;
+  for (const bookId of bookIds) {
+    for (const entry of await listAllEntries(bookId, userId).catch(() => [])) {
+      entryById.set(entry.id, entry);
+    }
+  }
+  const capChars = limitTokens > 0 ? limitTokens * 4 : Number.POSITIVE_INFINITY;
+  const parts = [];
+  let used = 0;
+  let skipped = false;
+  for (const a of activated) {
+    if (!a.bookId || a.bookId === ourBookId)
+      continue;
+    const entry = entryById.get(a.id);
+    if (!entry)
+      continue;
+    const ext = entry.extensions || {};
+    if (ext[EXTENSION_KEY])
+      continue;
+    if (ext[CODEX_ENTRY_EXTENSION_KEY])
+      continue;
+    const content = (entry.content || "").trim();
+    if (!content)
+      continue;
+    const label = (entry.comment || "").trim();
+    const block = label ? `[${label}]
+${content}` : content;
+    if (used + block.length > capChars) {
+      skipped = true;
+      continue;
+    }
+    parts.push(block);
+    used += block.length;
+  }
+  if (skipped)
+    parts.push(LORE_OMITTED_MARKER);
+  if (parts.length === 0)
+    return null;
+  return parts.join(`
+
+`);
 }
+async function storySoFarText(chatId, userId, profile, chunkFirstIdx, posById) {
+  if (!profile.codexExtraContext || profile.codexStorySoFarCount <= 0)
+    return null;
+  const entries = await listLmbEntries(chatId, userId).catch(() => []);
+  const prior = entries.filter((e) => e.meta.tier === 1 && !e.meta.isRoot && liveEndPosition(e.meta.msgIds, e.meta.lastMsgIdx, posById) < chunkFirstIdx).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0)).slice(-profile.codexStorySoFarCount);
+  if (prior.length === 0)
+    return null;
+  return prior.map((c) => c.raw.content || "").filter(Boolean).join(`
+
+`);
+}
+function liveSpan(e, posById) {
+  let start = Number.MAX_SAFE_INTEGER;
+  let end = -1;
+  for (const id of e.meta.msgIds) {
+    const p = posById.get(id);
+    if (p === undefined)
+      continue;
+    if (p < start)
+      start = p;
+    if (p > end)
+      end = p;
+  }
+  return { start, end };
+}
+function entryBlock(e) {
+  const head = (e.raw.comment || "").trim();
+  const text = (e.raw.content || "").trim();
+  return head ? `[${head}]
+${text}` : text;
+}
+function nextSummaryBatch(plan, chapters, profile) {
+  const posById = new Map(plan.messages.map((m, i) => [m.id, i]));
+  const spans = chapters.map((e) => ({ e, ...liveSpan(e, posById) })).filter((s) => s.end >= plan.startPos && s.start !== Number.MAX_SAFE_INTEGER).sort((a, b) => a.start - b.start || a.end - b.end);
+  if (spans.length === 0)
+    return null;
+  const budget = Math.max(4000, profile.codexTokenBreakpoint);
+  const blocks = [];
+  let used = 0;
+  let pos = plan.startPos;
+  let endIdx = -1;
+  for (const s of spans) {
+    if (s.end < pos)
+      continue;
+    if (s.start > pos) {
+      let gapEnd = s.start - 1;
+      if (blocks.length === 0) {
+        let acc = 0;
+        for (let i = pos;i < s.start; i++) {
+          acc += approximateTokensFromChars((plan.messages[i].content || "").length);
+          if (acc >= budget && i < s.start - 1) {
+            gapEnd = i;
+            break;
+          }
+        }
+      }
+      const gapText = renderTranscript(plan.messages.slice(pos, gapEnd + 1), true, pos);
+      if (gapText.trim()) {
+        const gapTokens = approximateTokensFromChars(gapText.length);
+        if (blocks.length > 0 && used + gapTokens > budget)
+          break;
+        blocks.push(`RAW TURNS (no chapter covers messages ${pos + 1}-${gapEnd + 1} of ${plan.messages.length}):
+${gapText}`);
+        used += gapTokens;
+      }
+      pos = gapEnd + 1;
+      endIdx = Math.max(endIdx, gapEnd);
+      if (gapEnd < s.start - 1)
+        break;
+      if (used >= budget)
+        break;
+    }
+    const block = entryBlock(s.e);
+    const tokens = approximateTokensFromChars(block.length);
+    if (blocks.length > 0 && used + tokens > budget)
+      break;
+    blocks.push(block);
+    used += tokens;
+    pos = Math.max(pos, s.end + 1);
+    endIdx = Math.max(endIdx, s.end);
+    if (used >= budget)
+      break;
+  }
+  if (endIdx < plan.startPos || blocks.length === 0)
+    return null;
+  return { endIdx, blocks };
+}
+async function activeStoryContext(chatId, userId, messages) {
+  const entries = await listLmbEntries(chatId, userId);
+  const coverage = await buildCoverage(chatId, userId, entries, true);
+  const posById = new Map(messages.map((m, i) => [m.id, i]));
+  const items = coverage.activeEntries.map((e) => {
+    const s = liveSpan(e, posById);
+    return { pos: s.start !== Number.MAX_SAFE_INTEGER ? s.start : e.meta.firstMsgIdx ?? 0, text: entryBlock(e) };
+  }).filter((b) => b.text);
+  let lastCovered = -1;
+  for (let i = 0;i < messages.length; i++) {
+    if (coverage.coveredBy.has(messages[i].id))
+      lastCovered = i;
+  }
+  const tailStart = lastCovered + 1;
+  let runStart = -1;
+  let runHasContent = false;
+  const flushRun = (endIdx) => {
+    if (runStart !== -1 && runHasContent) {
+      const text = renderTranscript(messages.slice(runStart, endIdx + 1), true, runStart);
+      if (text.trim()) {
+        items.push({ pos: runStart, text: `RAW TURNS (no summary covers messages ${runStart + 1}-${endIdx + 1}):
+${text}` });
+      }
+    }
+    runStart = -1;
+    runHasContent = false;
+  };
+  for (let i = 0;i < tailStart; i++) {
+    const m = messages[i];
+    if (coverage.coveredBy.has(m.id)) {
+      flushRun(i - 1);
+      continue;
+    }
+    if (runStart === -1)
+      runStart = i;
+    if ((m.content || "").trim() && !isExcluded(m))
+      runHasContent = true;
+  }
+  flushRun(tailStart - 1);
+  const books = items.sort((a, b) => a.pos - b.pos).map((b) => b.text);
+  const tailText = tailStart < messages.length ? renderTranscript(messages.slice(tailStart), true, tailStart) : "";
+  return { books, tailTranscript: tailText.trim() ? tailText : null };
+}
+var LORE_OMITTED_MARKER = "[...more lore omitted for size...]";
+var init_context = __esm(() => {
+  init_entry_meta();
+  init_coverage();
+  init_messages();
+  init_window();
+  init_summarizer();
+  init_world_book();
+  init_agent();
+});
+
+// src/backend/codex/window.ts
 function nonEmpty(m) {
   return !!(m.content || "").trim();
 }
@@ -17021,39 +15322,14 @@ function windowReached(compressible, profile) {
     return true;
   return false;
 }
-function recordContents(bundle) {
-  return new Map(renderCodexRecords(bundle, { includeRelations: true }).map((record) => [record.record, record.content]));
-}
-async function syncEntriesGuarded(chatId, userId, relationsTableFallback) {
-  if (heldSyncs.has(`${userId}::${chatId}`))
-    return;
-  try {
-    await syncCodexEntries(chatId, userId, relationsTableFallback);
-  } catch (err) {
-    warn(`codex entry sync failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
-    cb2?.onToast(userId, "error", t("backend.codex.index.syncEntriesGuarded.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
-  }
-}
-async function ensureCodexEntriesSynced(chatId, userId, profile) {
-  if (!profile.codexEnabled)
-    return;
-  const key = `${userId}::${chatId}`;
-  if (entriesEnsured.has(key))
-    return;
-  if (entriesEnsured.size >= ENTRIES_ENSURED_CAP)
-    entriesEnsured.clear();
-  entriesEnsured.add(key);
-  try {
-    await syncCodexEntries(chatId, userId, profile.codexRelationsTable);
-  } catch (err) {
-    entriesEnsured.delete(key);
-    warn(`codex entry ensure-sync failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
-    cb2?.onToast(userId, "error", t("backend.codex.index.ensureCodexEntriesSynced.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
-  }
-}
+var init_window2 = __esm(() => {
+  init_messages();
+});
+
+// src/backend/codex/plan.ts
 async function planRun(chatId, userId, lagUnit, lagValue) {
   await alignCacheFileStates(chatId, userId, (await loadSettings(userId)).cacheFriendly);
-  const messages = await spindle.chat.getMessages(chatId);
+  const messages = await readMessages(chatId);
   const cursor = await refreshCodexExclusions(chatId, userId, messages);
   const byId = new Map(messages.map((m) => [m.id, m]));
   const posById = new Map(messages.map((m, i) => [m.id, i]));
@@ -17123,71 +15399,6 @@ async function planRun(chatId, userId, lagUnit, lagValue) {
   const compressible = trimLag(tail, lagUnit, lagValue);
   return { messages, cursor, startPos, compressible, reconcile, rewound: divergedAt >= 0 };
 }
-async function activatedLoreText(chatId, userId, limitTokens) {
-  const activated = await spindle.world_books.getActivated(chatId, userId).catch(() => null);
-  if (!activated || activated.length === 0)
-    return null;
-  const ourBookId = await findBookForChat(chatId, userId).catch(() => null);
-  const bookIds = new Set;
-  for (const a of activated) {
-    if (a.bookId && a.bookId !== ourBookId)
-      bookIds.add(a.bookId);
-  }
-  if (bookIds.size === 0)
-    return null;
-  const entryById = new Map;
-  for (const bookId of bookIds) {
-    for (const entry of await listAllEntries(bookId, userId).catch(() => [])) {
-      entryById.set(entry.id, entry);
-    }
-  }
-  const capChars = limitTokens > 0 ? limitTokens * 4 : Number.POSITIVE_INFINITY;
-  const parts = [];
-  let used = 0;
-  let skipped = false;
-  for (const a of activated) {
-    if (!a.bookId || a.bookId === ourBookId)
-      continue;
-    const entry = entryById.get(a.id);
-    if (!entry)
-      continue;
-    const ext = entry.extensions || {};
-    if (ext[EXTENSION_KEY])
-      continue;
-    if (ext[CODEX_ENTRY_EXTENSION_KEY])
-      continue;
-    const content = (entry.content || "").trim();
-    if (!content)
-      continue;
-    const label = (entry.comment || "").trim();
-    const block = label ? `[${label}]
-${content}` : content;
-    if (used + block.length > capChars) {
-      skipped = true;
-      continue;
-    }
-    parts.push(block);
-    used += block.length;
-  }
-  if (skipped)
-    parts.push(LORE_OMITTED_MARKER);
-  if (parts.length === 0)
-    return null;
-  return parts.join(`
-
-`);
-}
-async function storySoFarText(chatId, userId, profile, chunkFirstIdx, posById) {
-  if (!profile.codexExtraContext || profile.codexStorySoFarCount <= 0)
-    return null;
-  const entries = await listLmbEntries(chatId, userId).catch(() => []);
-  const prior = entries.filter((e) => e.meta.tier === 1 && !e.meta.isRoot && liveEndPosition(e.meta.msgIds, e.meta.lastMsgIdx, posById) < chunkFirstIdx).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0)).slice(-profile.codexStorySoFarCount);
-  if (prior.length === 0)
-    return null;
-  return prior.map((c) => c.raw.content || "").filter(Boolean).join(`
-
-`);
-}
 function needsReplayReview(plan, profile) {
   if (!plan.rewound || !plan.cursor.reconcileUntilMsgId)
     return false;
@@ -17212,13 +15423,24 @@ function editedHistory(cursor, messages) {
 async function acceptHistoryEdits(chatId, userId, version) {
   await withCursorLock(chatId, userId, async () => {
     const cursor = await loadCursor(chatId, userId);
-    const edit = editedHistory(cursor, await spindle.chat.getMessages(chatId));
+    const edit = editedHistory(cursor, await readMessages(chatId));
     if (!edit || edit.version !== version)
       throw new Error(t("updates.changedAgain"));
     await snapshotCodexForUndo(chatId, userId, "accept history edits", true);
     await saveCursor(chatId, { ...cursor, consumedSigs: edit.sigs }, userId);
   });
 }
+var init_plan = __esm(() => {
+  init_i18n();
+  init_messages();
+  init_storage();
+  init_backup();
+  init_cache_states();
+  init_store();
+  init_window2();
+});
+
+// src/backend/codex/status.ts
 async function getCodexStatus(chatId, userId, profile) {
   const exists = await codexPresence(chatId, userId) === "present";
   if (!profile.codexEnabled && !exists)
@@ -17366,6 +15588,2906 @@ async function dryRunCodex(chatId, profile, settings, userId) {
     diagnostics
   };
 }
+async function getCodexPanelState(chatId, userId) {
+  const exists = await codexExists(chatId, userId);
+  if (!exists)
+    return { fileStates: {}, staleFiles: [], refreshPending: [] };
+  const cursor = await loadCursor(chatId, userId);
+  const staleFiles = [];
+  for (const [file, st] of Object.entries(cursor.fileStates)) {
+    if (st !== "frozen")
+      continue;
+    const at = cursor.frozenAtRuns[file];
+    if (typeof at === "number" && cursor.runs > at)
+      staleFiles.push(file);
+  }
+  return { fileStates: cursor.fileStates, staleFiles, refreshPending: cursor.refreshPending };
+}
+var init_status = __esm(() => {
+  init_i18n();
+  init_profile();
+  init_runtime();
+  init_summarizer();
+  init_agent();
+  init_context();
+  init_plan();
+  init_prompt();
+  init_schema();
+  init_store();
+  init_tokens();
+  init_window2();
+});
+
+// src/shared/lessons.ts
+function emptyLessonCourse() {
+  return {
+    status: "todo",
+    section: 0,
+    step: 0,
+    answers: {},
+    attempts: 0,
+    bestWrong: null,
+    lastWrong: null,
+    lastTotal: null,
+    grade: null,
+    startedAt: null,
+    completedAt: null,
+    signedName: null
+  };
+}
+function makeDefaultLessons(freshInstall) {
+  return { version: 1, freshInstall, booksSealSkipped: false, codexSealSkipped: false, books: emptyLessonCourse(), codex: emptyLessonCourse() };
+}
+function unlockedLessons() {
+  const done = () => ({ ...emptyLessonCourse(), status: "done" });
+  return { version: 1, freshInstall: false, booksSealSkipped: false, codexSealSkipped: false, books: done(), codex: done() };
+}
+function codexLessonGated(lessons) {
+  return lessons.codex.status !== "done" && !lessons.codexSealSkipped;
+}
+function normalizeLessonAnswers(raw) {
+  const out = {};
+  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+    for (const [k, v] of Object.entries(raw)) {
+      if (v === "gold" || v === "silver" || v === "skip")
+        out[k] = v;
+    }
+  }
+  return out;
+}
+function normalizeLessonCourse(raw) {
+  const base = emptyLessonCourse();
+  if (!raw || typeof raw !== "object")
+    return base;
+  const v = raw;
+  const status = v.status === "done" || v.status === "in_progress" ? v.status : "todo";
+  const grade = v.grade === "gilded" || v.grade === "silver" || v.grade === "bronze" || v.grade === "apprentice" ? v.grade : null;
+  return {
+    status,
+    revision: typeof v.revision === "number" && Number.isSafeInteger(v.revision) ? Math.max(0, v.revision) : 0,
+    deliveryIds: Array.isArray(v.deliveryIds) ? v.deliveryIds.filter((id) => typeof id === "string").slice(-128) : [],
+    section: clampInt(v.section, 0, 100, 0),
+    step: clampInt(v.step, 0, 1000, 0),
+    answers: normalizeLessonAnswers(v.answers),
+    attempts: clampInt(v.attempts, 0, 1e4, 0),
+    bestWrong: typeof v.bestWrong === "number" && Number.isFinite(v.bestWrong) ? v.bestWrong : null,
+    lastWrong: typeof v.lastWrong === "number" && Number.isFinite(v.lastWrong) ? v.lastWrong : null,
+    lastTotal: typeof v.lastTotal === "number" && Number.isFinite(v.lastTotal) && v.lastTotal > 0 ? Math.round(v.lastTotal) : null,
+    grade,
+    startedAt: typeof v.startedAt === "number" ? v.startedAt : null,
+    completedAt: typeof v.completedAt === "number" ? v.completedAt : null,
+    signedName: typeof v.signedName === "string" && v.signedName.trim() ? v.signedName.trim().slice(0, 60) : null
+  };
+}
+function normalizeLessons(raw) {
+  const v = raw && typeof raw === "object" ? raw : {};
+  return {
+    version: 1,
+    freshInstall: v.freshInstall === true,
+    booksSealSkipped: v.booksSealSkipped === true,
+    codexSealSkipped: v.codexSealSkipped === true,
+    books: normalizeLessonCourse(v.books),
+    codex: normalizeLessonCourse(v.codex)
+  };
+}
+var LESSONS_PATH = "lessons.json", LESSON_GRADE_LABEL;
+var init_lessons = __esm(() => {
+  init_i18n();
+  LESSON_GRADE_LABEL = {
+    gilded: t("shared.lessonGradeLabel.gilded"),
+    silver: t("shared.lessonGradeLabel.silver"),
+    bronze: t("shared.lessonGradeLabel.bronze"),
+    apprentice: t("shared.lessonGradeLabel.apprentice")
+  };
+});
+
+// src/backend/host/lessons.ts
+function registerLessonsAnomalyCallback(cb) {
+  anomalyCb = cb;
+}
+function withLessonsLock(userId, fn) {
+  const prev = writeLocks2.get(userId) ?? Promise.resolve();
+  const next = prev.then(fn, fn);
+  writeLocks2.set(userId, next.catch(() => {}));
+  return next;
+}
+async function ensureLessons(userId) {
+  const cached = cache.get(userId);
+  if (cached)
+    return cached;
+  const running = inflight2.get(userId);
+  if (running)
+    return running;
+  const p = (async () => {
+    const state = await loadFromDisk(userId);
+    cache.set(userId, state);
+    return state;
+  })().finally(() => inflight2.delete(userId));
+  inflight2.set(userId, p);
+  return p;
+}
+async function loadFromDisk(userId) {
+  let exists;
+  try {
+    exists = await spindle.userStorage.exists(LESSONS_PATH, userId);
+  } catch (err) {
+    error(`lessons: exists() failed, unlocking as a precaution: ${describeError(err)}`);
+    anomalyCb?.(userId, t("backend.lessons.loadFromDisk.memoriaCouldnTReadHerLessonRegister", { describeError: describeError(err) }));
+    failOpenUsers.add(userId);
+    return unlockedLessons();
+  }
+  if (!exists) {
+    const fresh = await isFreshInstall(userId);
+    const state = makeDefaultLessons(fresh);
+    failOpenUsers.delete(userId);
+    await spindle.userStorage.setJson(LESSONS_PATH, state, { indent: 0, userId }).catch((err) => warn(`lessons: initial save failed: ${describeError(err)}`));
+    await applyGateFlags(userId, fresh).catch((err) => warn(`lessons: gate flag init failed: ${describeError(err)}`));
+    return state;
+  }
+  try {
+    const raw = await spindle.userStorage.read(LESSONS_PATH, userId);
+    failOpenUsers.delete(userId);
+    return normalizeLessons(JSON.parse(raw));
+  } catch (err) {
+    error(`lessons: file unreadable, unlocking as a precaution: ${describeError(err)}`);
+    anomalyCb?.(userId, t("backend.lessons.loadFromDisk.memoriaCouldnTReadHerLessonRegister", { describeError: describeError(err) }));
+    failOpenUsers.add(userId);
+    return unlockedLessons();
+  }
+}
+async function isFreshInstall(userId) {
+  try {
+    return !await spindle.userStorage.exists(SETTINGS_PATH, userId);
+  } catch {
+    return false;
+  }
+}
+async function applyGateFlags(userId, freshInstall) {
+  await mutateSettings(userId, (cur) => ({
+    ...cur,
+    profiles: cur.profiles.map((p) => ({
+      ...p,
+      codexEnabled: false,
+      ...freshInstall ? { autoCreate: false } : {}
+    }))
+  }));
+}
+async function tryReadRealLessons(userId) {
+  try {
+    const exists = await spindle.userStorage.exists(LESSONS_PATH, userId);
+    if (!exists)
+      return null;
+    const raw = await spindle.userStorage.read(LESSONS_PATH, userId);
+    return normalizeLessons(JSON.parse(raw));
+  } catch {
+    return null;
+  }
+}
+async function mutateLessons(userId, fn, delivery) {
+  return withLessonsLock(userId, async () => {
+    let cur = await ensureLessons(userId);
+    if (failOpenUsers.has(userId)) {
+      const real = await tryReadRealLessons(userId);
+      if (real) {
+        failOpenUsers.delete(userId);
+        cur = real;
+      }
+    }
+    if (delivery && cur[delivery.course].deliveryIds?.includes(delivery.id))
+      return cur;
+    const next = { ...fn(cur) };
+    for (const course of ["books", "codex"]) {
+      if (next[course] !== cur[course] || delivery?.course === course) {
+        next[course] = {
+          ...next[course],
+          revision: (cur[course].revision ?? 0) + 1,
+          deliveryIds: delivery?.course === course ? [...cur[course].deliveryIds ?? [], delivery.id].slice(-128) : cur[course].deliveryIds
+        };
+      }
+    }
+    if (failOpenUsers.has(userId)) {
+      if (delivery)
+        throw new Error("Lesson progress has not been saved yet; the lesson register is unavailable");
+      cache.set(userId, next);
+      warn(`lessons: register still unreadable for ${userId.slice(0, 6)}, keeping the change in memory only`);
+      anomalyCb?.(userId, t("backend.lessons.mutateLessons.memoriaCouldnTReadHerLessonRegister"));
+      return next;
+    }
+    await spindle.userStorage.setJson(LESSONS_PATH, next, { indent: 0, userId });
+    cache.set(userId, next);
+    return next;
+  });
+}
+function restoreLessons(userId, raw) {
+  return mutateLessons(userId, () => normalizeLessons(raw));
+}
+function patchLessonCourse(userId, course, patch, deliveryId) {
+  return mutateLessons(userId, (cur) => {
+    const prev = cur[course];
+    return {
+      ...cur,
+      [course]: {
+        ...prev,
+        ...patch,
+        status: prev.status === "done" ? "done" : patch.status ?? prev.status,
+        answers: patch.answers ? { ...prev.answers, ...patch.answers } : prev.answers
+      }
+    };
+  }, deliveryId ? { id: deliveryId, course } : undefined);
+}
+function completeLessonCourse(userId, course, wrong, total, grade, signedName, answers, deliveryId) {
+  return mutateLessons(userId, (cur) => {
+    const prev = cur[course];
+    const bestWrong = prev.bestWrong === null ? wrong : Math.min(prev.bestWrong, wrong);
+    return {
+      ...cur,
+      [course]: {
+        ...prev,
+        status: "done",
+        answers: answers ? { ...prev.answers, ...answers } : prev.answers,
+        attempts: prev.attempts + 1,
+        lastWrong: wrong,
+        lastTotal: total > 0 ? total : null,
+        bestWrong,
+        grade,
+        completedAt: Date.now(),
+        signedName: signedName?.trim() ? signedName.trim().slice(0, 60) : prev.signedName,
+        startedAt: prev.startedAt ?? Date.now()
+      }
+    };
+  }, deliveryId ? { id: deliveryId, course } : undefined);
+}
+function resetLessonCourse(userId, course, mode, section, answerIds, deliveryId) {
+  return mutateLessons(userId, (cur) => {
+    const prev = cur[course];
+    const wasDone = prev.status === "done" || prev.completedAt !== null && prev.grade !== null;
+    const status = wasDone ? "done" : "in_progress";
+    let next;
+    if (mode === "course") {
+      next = {
+        ...prev,
+        status,
+        section: 0,
+        step: 0,
+        answers: {},
+        lastWrong: wasDone ? prev.lastWrong : null,
+        startedAt: Date.now()
+      };
+    } else {
+      const answers = { ...prev.answers };
+      for (const id of answerIds ?? [])
+        delete answers[id];
+      next = {
+        ...prev,
+        status,
+        section: typeof section === "number" && section >= 0 ? section : prev.section,
+        step: 0,
+        answers
+      };
+    }
+    return { ...cur, [course]: next };
+  }, deliveryId ? { id: deliveryId, course } : undefined);
+}
+function skipCourseSeal(userId, course, deliveryId) {
+  return mutateLessons(userId, (cur) => {
+    if (course === "codex" ? cur.codexSealSkipped : cur.booksSealSkipped)
+      return cur;
+    return course === "codex" ? { ...cur, codexSealSkipped: true } : { ...cur, booksSealSkipped: true };
+  }, deliveryId ? { id: deliveryId, course } : undefined);
+}
+async function applyLessonDelivery(userId, delivery) {
+  if (delivery.ownerUserId !== userId || typeof delivery.id !== "string" || !delivery.id || delivery.id.length > 200)
+    throw new Error("Invalid lesson delivery identity");
+  const msg = delivery.message;
+  if (!msg || !["lesson_patch", "lesson_complete", "lesson_reset", "lesson_seal_skip"].includes(msg.type))
+    throw new Error("Invalid lesson delivery");
+  const course = msg.course ?? (msg.type === "lesson_seal_skip" ? "books" : undefined);
+  if (course !== "books" && course !== "codex")
+    throw new Error("Unknown lesson course");
+  if (msg.type === "lesson_patch")
+    return patchLessonCourse(userId, course, msg.patch, delivery.id);
+  if (msg.type === "lesson_complete") {
+    const grade = ["gilded", "silver", "bronze", "apprentice"].includes(msg.grade) ? msg.grade : "apprentice";
+    return completeLessonCourse(userId, course, Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0, Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0, grade, msg.signedName, msg.answers, delivery.id);
+  }
+  if (msg.type === "lesson_reset")
+    return resetLessonCourse(userId, course, msg.mode, msg.section, msg.answerIds, delivery.id);
+  return skipCourseSeal(userId, course, delivery.id);
+}
+function effectiveProfile(profile, lessons) {
+  if (!codexLessonGated(lessons))
+    return profile;
+  if (!profile.codexEnabled)
+    return profile;
+  return { ...profile, codexEnabled: false };
+}
+function codexGated(lessons) {
+  return codexLessonGated(lessons);
+}
+var cache, inflight2, writeLocks2, failOpenUsers, anomalyCb = null;
+var init_lessons2 = __esm(() => {
+  init_i18n();
+  init_lessons();
+  init_settings();
+  init_storage();
+  init_runtime();
+  cache = new Map;
+  inflight2 = new Map;
+  writeLocks2 = new Map;
+  failOpenUsers = new Set;
+});
+
+// src/backend/chat/book-copy.ts
+async function copyLmbEntries(targetBookId, sourceEntries, userId, transform) {
+  const createdIds = [];
+  try {
+    return await copyEntries(targetBookId, sourceEntries, userId, transform, createdIds);
+  } catch (err) {
+    for (const id of createdIds.reverse()) {
+      try {
+        await spindle.world_books.entries.delete(id, userId);
+      } catch (cleanupError) {
+        warn(`copy rollback could not delete an entry: ${describeError(cleanupError)}`);
+        try {
+          await spindle.world_books.entries.update(id, { disabled: true }, userId);
+        } catch (disableError) {
+          warn(`copy rollback could not disable an entry: ${describeError(disableError)}`);
+        }
+      }
+    }
+    throw err;
+  }
+}
+async function copyEntries(targetBookId, sourceEntries, userId, transform, createdIds) {
+  const idMap = new Map;
+  const clonedMeta = new Map;
+  const ctx = { idMap, clonedMeta };
+  const chapters = sourceEntries.filter((e) => e.meta.tier === 1);
+  const groups = [2, 3, 4, 5, 6, 7].map((tier) => sourceEntries.filter((e) => e.meta.tier === tier));
+  for (const ch of chapters) {
+    const o = transform(ch, ctx);
+    if (!o)
+      continue;
+    const meta = {
+      ...ch.meta,
+      msgIds: o.msgIds,
+      firstMsgIdx: o.firstMsgIdx,
+      lastMsgIdx: o.lastMsgIdx,
+      supersededByEntryId: null,
+      ...o.extra
+    };
+    const created = await createClone(targetBookId, ch.raw, meta, userId, o.comment);
+    createdIds.push(created.id);
+    idMap.set(ch.raw.id, created.id);
+    clonedMeta.set(ch.raw.id, meta);
+  }
+  for (const group of groups) {
+    for (const entry of group) {
+      const o = transform(entry, ctx);
+      if (!o)
+        continue;
+      const sourceChapterEntryIds = (entry.meta.sourceChapterEntryIds ?? []).map((oldId) => idMap.get(oldId)).filter((x) => typeof x === "string");
+      const meta = {
+        ...entry.meta,
+        msgIds: o.msgIds,
+        sourceChapterEntryIds,
+        firstMsgIdx: o.firstMsgIdx,
+        lastMsgIdx: o.lastMsgIdx,
+        supersededByEntryId: null,
+        ...o.extra
+      };
+      const created = await createClone(targetBookId, entry.raw, meta, userId, o.comment);
+      createdIds.push(created.id);
+      idMap.set(entry.raw.id, created.id);
+      clonedMeta.set(entry.raw.id, meta);
+    }
+  }
+  for (const src of sourceEntries) {
+    const newId = idMap.get(src.raw.id);
+    if (!newId)
+      continue;
+    const oldSuperId = src.meta.supersededByEntryId;
+    if (!oldSuperId)
+      continue;
+    const newSuperId = idMap.get(oldSuperId);
+    if (!newSuperId)
+      continue;
+    const baseMeta = clonedMeta.get(src.raw.id);
+    if (!baseMeta)
+      continue;
+    const ext = src.raw.extensions || {};
+    try {
+      await spindle.world_books.entries.update(newId, { extensions: { ...ext, [EXTENSION_KEY]: { ...baseMeta, supersededByEntryId: newSuperId } } }, userId);
+    } catch (err) {
+      warn(`copyLmbEntries: failed to re-point entry ${newId.slice(0, 8)}: ${describeError(err)}`);
+    }
+  }
+  return idMap;
+}
+async function createClone(bookId, source, meta, userId, commentOverride) {
+  const ext = source.extensions || {};
+  return spindle.world_books.entries.create(bookId, {
+    content: source.content,
+    comment: commentOverride ?? source.comment,
+    disabled: source.disabled,
+    ...activationFlags((await loadSettings(userId)).summaryActivationMode),
+    key: source.key ?? [],
+    keysecondary: source.keysecondary ?? [],
+    extensions: { ...ext, [EXTENSION_KEY]: meta }
+  }, userId);
+}
+var init_book_copy = __esm(() => {
+  init_entry_meta();
+  init_storage();
+  init_runtime();
+});
+
+// src/backend/shelf/visibility.ts
+async function syncHiddenForCoveredMessages(chatId, messages, coverage, userId, desiredHidden) {
+  const toFlip = [];
+  for (const m of messages) {
+    if (isExcluded(m))
+      continue;
+    const isCovered = coverage.coveredBy.has(m.id);
+    if (!isCovered)
+      continue;
+    const currentlyHidden = isHidden(m);
+    if (desiredHidden && !currentlyHidden)
+      toFlip.push(m.id);
+    else if (!desiredHidden && currentlyHidden)
+      toFlip.push(m.id);
+  }
+  await setHidden(chatId, toFlip, desiredHidden);
+}
+async function setHidden(chatId, ids, hidden) {
+  const failures = [];
+  const CHUNK = 500;
+  for (let i = 0;i < ids.length; i += CHUNK) {
+    const slice = ids.slice(i, i + CHUNK);
+    try {
+      await spindle.chat.setMessagesHidden(chatId, slice, hidden);
+      const last = slice.at(-1);
+      if (typeof spindle.chat.isMessageHidden === "function" && await spindle.chat.isMessageHidden(chatId, last) !== hidden) {
+        await spindle.chat.setMessageHidden(chatId, last, hidden);
+      }
+    } catch {
+      for (const id of slice) {
+        try {
+          await spindle.chat.setMessageHidden(chatId, id, hidden);
+        } catch (err) {
+          failures.push(err);
+        }
+      }
+    }
+  }
+  if (failures.length)
+    throw new AggregateError(failures, t("backend.coverage.setHidden.couldNotUpdateVisibilityForMessagesRun", { length: failures.length }));
+}
+function pickOrphanedHiddenIds(messages, coverage) {
+  const out = [];
+  for (const m of messages) {
+    if (isExcluded(m))
+      continue;
+    const currentlyHidden = isHidden(m);
+    if (!currentlyHidden)
+      continue;
+    if (coverage.coveredBy.has(m.id))
+      continue;
+    out.push(m.id);
+  }
+  return out;
+}
+async function unhideCoveredMessages(chatId, msgIds, userId) {
+  await setHidden(chatId, msgIds, false);
+}
+async function resyncVisibility(chatId, userId, desiredHiddenForCovered) {
+  return withCommitMutex(userId, chatId, async () => {
+    const messages = await readMessages(chatId);
+    const entries = await listLmbEntries(chatId, userId, true);
+    const coverage = await buildCoverage(chatId, userId, entries);
+    const orphanedHidden = pickOrphanedHiddenIds(messages, coverage);
+    let hiddenBefore = 0;
+    let unhiddenAfter = 0;
+    if (orphanedHidden.length > 0) {
+      await unhideCoveredMessages(chatId, orphanedHidden, userId);
+      unhiddenAfter = orphanedHidden.length;
+    }
+    for (const m of messages) {
+      if (isExcluded(m))
+        continue;
+      if (!coverage.coveredBy.has(m.id))
+        continue;
+      const currentlyHidden = isHidden(m);
+      if (currentlyHidden !== desiredHiddenForCovered)
+        hiddenBefore++;
+    }
+    if (hiddenBefore > 0) {
+      await syncHiddenForCoveredMessages(chatId, messages, coverage, userId, desiredHiddenForCovered);
+    }
+    return { unhidden: unhiddenAfter + (desiredHiddenForCovered ? 0 : hiddenBefore), hidden: desiredHiddenForCovered ? hiddenBefore : 0 };
+  });
+}
+var init_visibility = __esm(() => {
+  init_i18n();
+  init_world_book();
+  init_messages();
+  init_commit_lock();
+  init_coverage();
+});
+
+// src/backend/chat/scope.ts
+async function chatScope(userId, chatId, settings) {
+  const scopes = settings.scopes;
+  const lookup = scopes && !scopes["chat:" + chatId] && Object.keys(scopes).some((k) => k.startsWith("character:"));
+  const characterId = lookup ? (await spindle.chats.get(chatId, userId))?.character_id : null;
+  return memoryScope(settings, chatId, characterId);
+}
+async function chatPolicy(userId, chatId, settings) {
+  const current = settings ?? await loadSettings(userId);
+  const scope = await chatScope(userId, chatId, current);
+  const raw = current.profiles.find((p) => p.id === current.activeProfileId);
+  const profile = raw ? effectiveProfile({ ...raw, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
+  return { settings: current, profile, ...scope, hideCovered: scope.books && (profile?.hideCoveredMessages ?? true) };
+}
+async function syncScopeVisibility(userId, chatId) {
+  await withCommitMutex(userId, chatId, async () => {
+    const { hideCovered } = await chatPolicy(userId, chatId);
+    const coverage = await buildCoverage(chatId, userId);
+    if (!coverage.coveredBy.size)
+      return;
+    const messages = await readMessages(chatId);
+    await syncHiddenForCoveredMessages(chatId, messages, coverage, userId, hideCovered);
+  });
+}
+var init_scope = __esm(() => {
+  init_settings();
+  init_lessons2();
+  init_storage();
+  init_coverage();
+  init_visibility();
+  init_commit_lock();
+});
+
+// src/backend/chat/fork.ts
+function registerForkAnomalyCallback(cb) {
+  forkAnomalyCb = cb;
+}
+function key(userId, chatId) {
+  return `${userId}::${chatId}`;
+}
+function forkParent(metadata, chatId) {
+  const parent = metadata?.["branched_from"];
+  return typeof parent === "string" && parent.trim() && parent !== chatId ? parent : null;
+}
+async function inheritedMessageIds(ancestorId, forkId, userId) {
+  let currentId = forkId;
+  let currentMessages = await readMessages(currentId);
+  let mapped = new Map(currentMessages.map((m) => [m.id, m.id]));
+  const seen = new Set;
+  while (currentId !== ancestorId) {
+    if (seen.has(currentId) || seen.size >= MAX_ANCESTRY_HOPS)
+      throw new Error(t("backend.fork.inheritedMessageIds.forkAncestryCouldNotBeResolved"));
+    seen.add(currentId);
+    const chat = await spindle.chats.get(currentId, userId);
+    const metadata = chat?.metadata;
+    const parentId = metadata?.["branched_from"];
+    const branchAt = metadata?.["branch_at_message"];
+    if (typeof parentId !== "string")
+      throw new Error(t("backend.fork.inheritedMessageIds.forkAncestryIsIncomplete"));
+    const parentMessages = await readMessages(parentId);
+    const boundary = parentMessages.find((m) => m.id === branchAt)?.index_in_chat;
+    if (boundary === undefined)
+      return new Map;
+    const parentByIndex = new Map(parentMessages.map((m) => [m.index_in_chat, m]));
+    const next = new Map;
+    for (const message of currentMessages) {
+      if (message.index_in_chat > boundary)
+        continue;
+      const targetId = mapped.get(message.id);
+      const source = parentByIndex.get(message.index_in_chat);
+      if (targetId && source && source.role === message.role && source.content === message.content)
+        next.set(source.id, targetId);
+    }
+    mapped = next;
+    currentId = parentId;
+    currentMessages = parentMessages;
+  }
+  return mapped;
+}
+async function ensureForkAdoption(chatId, userId) {
+  const k = key(userId, chatId);
+  if (checked.has(k))
+    return;
+  const nextTry = retryAt.get(k);
+  if (nextTry && Date.now() < nextTry)
+    return;
+  const existing = inflight3.get(k);
+  if (existing)
+    return existing;
+  const p = (async () => {
+    try {
+      const settled = await doForkAdoption(chatId, userId);
+      if (settled) {
+        if (checked.size > 5000)
+          checked.clear();
+        checked.add(k);
+        retryAt.delete(k);
+      } else {
+        if (retryAt.size > 1000)
+          retryAt.clear();
+        retryAt.set(k, Date.now() + RETRY_BACKOFF_MS);
+      }
+    } catch (err) {
+      if (retryAt.size > 1000)
+        retryAt.clear();
+      retryAt.set(k, Date.now() + RETRY_BACKOFF_MS);
+      recordDiagnostic(userId, { event: "fork", chatId, outcome: "failed", reason: "adoption" });
+      warn(`fork adoption failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
+    } finally {
+      inflight3.delete(k);
+    }
+  })();
+  inflight3.set(k, p);
+  return p;
+}
+async function forkShelfPending(chatId, userId) {
+  if (checked.has(key(userId, chatId)))
+    return false;
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  const md = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+  if (!forkParent(md, chatId))
+    return false;
+  const flag = md?.[FORK_ADOPTED_FLAG];
+  if (flag === chatId)
+    return false;
+  if (flag === true) {
+    return await findBookForChat(chatId, userId).catch(() => null) === null;
+  }
+  return true;
+}
+async function requireForkShelf(chatId, userId) {
+  await ensureForkAdoption(chatId, userId);
+  if (await forkShelfPending(chatId, userId))
+    throw new Error(t("backend.fork.requireForkShelf.forkInheritanceIsStillPendingRetryAfter"));
+}
+async function forkCodexPending(chatId, userId) {
+  if (checked.has(key(userId, chatId)))
+    return false;
+  const chat = await spindle.chats.get(chatId, userId).catch(() => null);
+  const md = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+  if (!forkParent(md, chatId))
+    return false;
+  const flag = md?.[CODEX_ADOPTED_FLAG];
+  if (flag === chatId)
+    return false;
+  if (flag === true) {
+    return await codexPresence(chatId, userId).catch(() => "absent") !== "present";
+  }
+  return true;
+}
+async function doForkAdoption(forkChatId, userId) {
+  const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
+  if (!chat)
+    return false;
+  const meta = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+  const branchedFrom = forkParent(meta, forkChatId);
+  if (!branchedFrom)
+    return true;
+  if (!await spindle.chats.get(branchedFrom, userId)) {
+    for (const bookId of Array.isArray(meta?.["chat_world_book_ids"]) ? meta["chat_world_book_ids"] : []) {
+      if (typeof bookId !== "string")
+        continue;
+      const book = await spindle.world_books.get(bookId, userId);
+      const owner = book && (codexBookChatTag(book) ?? book.metadata?.["lumibooks_chat_id"]);
+      if (owner && owner !== forkChatId)
+        await unbindBookFromChat(forkChatId, bookId, userId);
+    }
+    await markShelfAdopted(forkChatId, userId);
+    await markCodexAdopted(forkChatId, userId);
+    return true;
+  }
+  recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: branchedFrom, outcome: "started", reason: "adoption" });
+  let shelfSettled = true;
+  if (meta?.[FORK_ADOPTED_FLAG] !== forkChatId) {
+    const owned = await findBookForChat(forkChatId, userId).catch(() => null);
+    if (!owned) {
+      const ancestor = await findAncestorBook(branchedFrom, userId);
+      if (ancestor === "fault") {
+        shelfSettled = false;
+      } else if (ancestor) {
+        try {
+          await cloneShelfForFork(forkChatId, chat.name ?? null, ancestor.chatId, userId);
+        } catch (err) {
+          shelfSettled = false;
+          warn(`fork shelf adoption failed for ${forkChatId.slice(0, 8)}: ${describeError(err)}`);
+          forkAnomalyCb?.(userId, t("backend.fork.doForkAdoption.memoriaCouldnTCarryTheShelfInto", { shortErrorText: shortErrorText(err) }));
+        }
+      } else {
+        await markShelfAdopted(forkChatId, userId).catch(() => {});
+      }
+    } else {
+      await markShelfAdopted(forkChatId, userId).catch(() => {});
+    }
+  }
+  const codexSettled = await adoptForkCodex(forkChatId, branchedFrom, userId);
+  recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: branchedFrom, outcome: shelfSettled && codexSettled ? "success" : "pending", reason: "adoption" });
+  return shelfSettled && codexSettled;
+}
+async function adoptForkCodex(forkChatId, branchedFrom, userId) {
+  try {
+    const chat = await spindle.chats.get(forkChatId, userId).catch(() => null);
+    if (!chat)
+      return false;
+    const md = chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+    const flag = md?.[CODEX_ADOPTED_FLAG];
+    if (flag === forkChatId)
+      return true;
+    if (flag === true && await codexPresence(forkChatId, userId) === "present") {
+      await markCodexAdopted(forkChatId, userId);
+      return true;
+    }
+    const attached = Array.isArray(md?.["chat_world_book_ids"]) ? md["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
+    for (const bookId of attached) {
+      const book = await spindle.world_books.get(bookId, userId);
+      if (!book)
+        continue;
+      const tag = codexBookChatTag(book);
+      if (tag && tag !== forkChatId) {
+        await unbindBookFromChat(forkChatId, bookId, userId);
+      }
+    }
+    let ancestorChatId = null;
+    {
+      const seen = new Set([forkChatId]);
+      let cur = branchedFrom;
+      let hops = 0;
+      while (cur && hops < MAX_ANCESTRY_HOPS) {
+        const cid = cur;
+        if (seen.has(cid))
+          break;
+        seen.add(cid);
+        hops++;
+        const ancChat = await spindle.chats.get(cid, userId);
+        if (!ancChat)
+          break;
+        if (await codexPresence(cid, userId) === "present") {
+          ancestorChatId = cid;
+          break;
+        }
+        const ancMeta = ancChat && ancChat.metadata && typeof ancChat.metadata === "object" ? ancChat.metadata : null;
+        cur = forkParent(ancMeta, cid);
+      }
+    }
+    if (!ancestorChatId) {
+      await markCodexAdopted(forkChatId, userId);
+      return true;
+    }
+    if (getBusy(userId).some((b) => b.kind === "codex" && (b.chatId === ancestorChatId || b.chatId === forkChatId))) {
+      return false;
+    }
+    const [forkMsgs, inheritedIds] = await Promise.all([
+      readMessages(forkChatId),
+      inheritedMessageIds(ancestorChatId, forkChatId, userId)
+    ]);
+    const remapToFork = (ancestorMsgId) => inheritedIds.get(ancestorMsgId) ?? null;
+    let forkTip = null;
+    let tipIdx = -1;
+    for (const m of forkMsgs) {
+      if (m.index_in_chat > tipIdx) {
+        tipIdx = m.index_in_chat;
+        forkTip = m.id;
+      }
+    }
+    const inherited = await inheritCodex(ancestorChatId, forkChatId, userId, remapToFork, forkTip);
+    await syncCodexEntries(forkChatId, userId);
+    if (inherited) {
+      info(`fork adoption: inherited codex from ${ancestorChatId.slice(0, 8)} into ${forkChatId.slice(0, 8)}`);
+    }
+    await markCodexAdopted(forkChatId, userId);
+    return true;
+  } catch (err) {
+    warn(`fork codex adoption failed for ${forkChatId.slice(0, 8)}: ${describeError(err)}`);
+    forkAnomalyCb?.(userId, t("backend.fork.adoptForkCodex.memoriaCouldnTCarryTheCodexInto", { shortErrorText: shortErrorText(err) }));
+    return false;
+  }
+}
+async function markShelfAdopted(forkChatId, userId) {
+  await editChatMetadata(forkChatId, userId, t("updates.forkGone"), (md) => {
+    md[FORK_ADOPTED_FLAG] = forkChatId;
+  });
+}
+async function markCodexAdopted(forkChatId, userId) {
+  await editChatMetadata(forkChatId, userId, t("backend.fork.markCodexAdopted.forkChatVanishedWhileRecordingCodexAdoption"), (md) => {
+    md[CODEX_ADOPTED_FLAG] = forkChatId;
+  });
+}
+async function findAncestorBook(startChatId, userId) {
+  const seen = new Set;
+  let cur = startChatId;
+  let hops = 0;
+  while (cur && hops < MAX_ANCESTRY_HOPS) {
+    const chatId = cur;
+    if (seen.has(chatId))
+      break;
+    seen.add(chatId);
+    hops++;
+    let chat;
+    try {
+      chat = await spindle.chats.get(chatId, userId);
+    } catch {
+      return "fault";
+    }
+    if (!chat)
+      return null;
+    let bookId;
+    try {
+      bookId = await findBookForChat(chatId, userId);
+    } catch {
+      return "fault";
+    }
+    if (bookId)
+      return { chatId, bookId };
+    const meta = chat && chat.metadata && typeof chat.metadata === "object" ? chat.metadata : null;
+    cur = forkParent(meta, chatId);
+  }
+  return null;
+}
+async function cloneShelfForFork(forkChatId, forkChatName, parentChatId, userId) {
+  const parentEntries = await listLmbEntries(parentChatId, userId);
+  const [forkMsgs, inheritedIds] = await Promise.all([
+    readMessages(forkChatId),
+    inheritedMessageIds(parentChatId, forkChatId, userId)
+  ]);
+  const forkIdxById = new Map(forkMsgs.map((m) => [m.id, m.index_in_chat]));
+  const remap = (msgIds) => {
+    const ids = [];
+    let first = Number.POSITIVE_INFINITY;
+    let last = -1;
+    for (const id of msgIds) {
+      const forkId = inheritedIds.get(id);
+      if (forkId === undefined)
+        continue;
+      const idx = forkIdxById.get(forkId);
+      if (idx === undefined)
+        continue;
+      ids.push(forkId);
+      if (idx < first)
+        first = idx;
+      if (idx > last)
+        last = idx;
+    }
+    return {
+      ids,
+      first: first === Number.POSITIVE_INFINITY ? undefined : first,
+      last: last === -1 ? undefined : last
+    };
+  };
+  const forkTransform = (entry, ctx) => {
+    if (entry.meta.ghost) {
+      recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: parentChatId, entryId: entry.raw.id, mode: "ghost", outcome: "skipped" });
+      return null;
+    }
+    if (entry.meta.isRoot) {
+      return {
+        msgIds: entry.meta.msgIds.slice(),
+        firstMsgIdx: entry.meta.firstMsgIdx,
+        lastMsgIdx: entry.meta.lastMsgIdx,
+        extra: { chatId: forkChatId }
+      };
+    }
+    const { ids, first, last } = remap(entry.meta.msgIds);
+    if (ids.length !== entry.meta.msgIds.length) {
+      recordDiagnostic(userId, { event: "fork", chatId: forkChatId, relatedChatId: parentChatId, entryId: entry.raw.id, outcome: "skipped", reason: "missing", numbers: { sourceCount: entry.meta.msgIds.length, selected: ids.length } });
+      return null;
+    }
+    if (entry.meta.tier === 1) {
+      if (ids.length === 0)
+        return null;
+      return { msgIds: ids, firstMsgIdx: first, lastMsgIdx: last, extra: { chatId: forkChatId } };
+    }
+    const survived = (entry.meta.sourceChapterEntryIds ?? []).map((oldId) => ctx.idMap.get(oldId)).filter((x) => typeof x === "string");
+    if (survived.length !== (entry.meta.sourceChapterEntryIds ?? []).length)
+      return null;
+    if (ids.length === 0 && survived.length === 0)
+      return null;
+    let firstIdx = first;
+    let lastIdx = last;
+    if (firstIdx === undefined || lastIdx === undefined) {
+      for (const oldId of entry.meta.sourceChapterEntryIds ?? []) {
+        const cm = ctx.clonedMeta.get(oldId);
+        if (!cm)
+          continue;
+        if (cm.firstMsgIdx !== undefined)
+          firstIdx = firstIdx === undefined ? cm.firstMsgIdx : Math.min(firstIdx, cm.firstMsgIdx);
+        if (cm.lastMsgIdx !== undefined)
+          lastIdx = lastIdx === undefined ? cm.lastMsgIdx : Math.max(lastIdx, cm.lastMsgIdx);
+      }
+    }
+    return { msgIds: ids, firstMsgIdx: firstIdx, lastMsgIdx: lastIdx, extra: { chatId: forkChatId } };
+  };
+  const newBook = await spindle.world_books.create({
+    name: await managedBookName(forkChatId, forkChatName, userId),
+    description: t("backend.fork.newBook.memoriaSShelfForThisChatChapters"),
+    metadata: {
+      lumibooks_chat_id: forkChatId,
+      lumibooks_created_at: Date.now(),
+      lumibooks_forked_from: parentChatId
+    }
+  }, userId);
+  let cloned = 0;
+  try {
+    const idMap = await copyLmbEntries(newBook.id, parentEntries, userId, forkTransform);
+    cloned = idMap.size;
+    recordDiagnostic(userId, {
+      event: "fork",
+      chatId: forkChatId,
+      relatedChatId: parentChatId,
+      outcome: "success",
+      numbers: { sourceCount: parentEntries.length, selected: cloned },
+      messages: forkMsgs.map((m, position) => ({ id: m.id, index: m.index_in_chat, position })),
+      entries: parentEntries.flatMap((e) => {
+        const id = idMap.get(e.raw.id);
+        return id ? [{ id, tier: e.meta.tier, sources: [e.raw.id], sourceEntryCount: 1, sourceCount: e.meta.msgIds.length }] : [];
+      })
+    });
+    await rebindForkShelf(forkChatId, newBook.id, userId);
+  } catch (err) {
+    await spindle.world_books.delete(newBook.id, userId).catch(() => {});
+    throw err;
+  }
+  invalidateBookCache(userId, forkChatId);
+  try {
+    await resyncVisibility(forkChatId, userId, (await chatPolicy(userId, forkChatId)).hideCovered);
+  } catch (err) {
+    warn(`fork adoption: visibility resync failed: ${describeError(err)}`);
+  }
+  info(`adopted fork ${forkChatId.slice(0, 8)} from ${parentChatId.slice(0, 8)} (${cloned} entries cloned)`);
+}
+async function rebindForkShelf(forkChatId, newBookId, userId) {
+  await editChatMetadata(forkChatId, userId, t("updates.forkGone"), (metadata) => {
+    const inheritedBookId = typeof metadata["lumibooks_book_id"] === "string" ? metadata["lumibooks_book_id"] : null;
+    const existing = Array.isArray(metadata["chat_world_book_ids"]) ? metadata["chat_world_book_ids"].filter((x) => typeof x === "string") : [];
+    const nextBookIds = existing.filter((id) => id !== inheritedBookId && id !== newBookId);
+    nextBookIds.push(newBookId);
+    metadata["chat_world_book_ids"] = nextBookIds;
+    metadata["lumibooks_book_id"] = newBookId;
+    metadata[FORK_ADOPTED_FLAG] = forkChatId;
+  });
+}
+var FORK_ADOPTED_FLAG = "lumibooks_fork_adopted", CODEX_ADOPTED_FLAG = "lumibooks_codex_fork_adopted", MAX_ANCESTRY_HOPS = 100, checked, inflight3, retryAt, RETRY_BACKOFF_MS = 30000, forkAnomalyCb = null;
+var init_fork = __esm(() => {
+  init_i18n();
+  init_world_book();
+  init_book_copy();
+  init_store();
+  init_sync();
+  init_busy();
+  init_feedback();
+  init_scope();
+  init_visibility();
+  init_runtime();
+  init_diagnostics();
+  checked = new Set;
+  inflight3 = new Map;
+  retryAt = new Map;
+});
+
+// src/backend/host/lumicache.ts
+async function lumiCacheAvailable(refreshUser) {
+  const retry = !refreshUser || !checkedAccounts.has(refreshUser);
+  if (refreshUser)
+    checkedAccounts.add(refreshUser);
+  for (let attempt = 0;; attempt++) {
+    try {
+      await spindle.rpcPool.read(LUMICACHE_STATUS);
+      return true;
+    } catch (err) {
+      if (!describeError(err).includes('Shared RPC endpoint "lumicache.status" is not registered'))
+        throw err;
+      if (!retry || attempt === 3)
+        return false;
+      await new Promise((resolve) => setTimeout(resolve, 100));
+    }
+  }
+}
+var LUMICACHE_STATUS = "lumicache.status", checkedAccounts;
+var init_lumicache = __esm(() => {
+  init_runtime();
+  checkedAccounts = new Set;
+});
+
+// src/shared/message-runs.ts
+function messageRuns(messages) {
+  const runs = [];
+  messages.forEach((m, from) => {
+    const entryId = m.covered && !m.excluded ? m.coveredByEntryId : null;
+    const last = runs.at(-1);
+    if (last && last.entryId === entryId && last.excluded === m.excluded) {
+      last.count++;
+      last.tokens += m.approxTokens;
+    } else
+      runs.push({ from, count: 1, entryId, excluded: m.excluded, tokens: m.approxTokens });
+  });
+  return runs;
+}
+
+// src/backend/panel/view.ts
+async function listCodexSources(chatId, userId) {
+  const cached = codexSourcesCache.get(userId);
+  const all = cached && Date.now() - cached.at < CODEX_SOURCES_TTL_MS ? cached.data : await (async () => {
+    const ids = await listCodexChatIds(userId);
+    const out = [];
+    for (const id of ids) {
+      const chat = await spindle.chats.get(id, userId).catch(() => null);
+      if (!chat)
+        continue;
+      out.push({ chatId: id, chatName: chat.name?.trim() || id.slice(0, 8), entryCount: 0 });
+    }
+    out.sort((a, b) => a.chatName.localeCompare(b.chatName));
+    if (codexSourcesCache.size > 200)
+      codexSourcesCache.clear();
+    codexSourcesCache.set(userId, { at: Date.now(), data: out });
+    return out;
+  })();
+  return all.filter((s) => s.chatId !== chatId);
+}
+function panelMeta({ tier, title, shortComment, model, firstMsgIdx, lastMsgIdx, supersededByEntryId }) {
+  return { tier, title, shortComment, model, firstMsgIdx, lastMsgIdx, supersededByEntryId };
+}
+async function buildState(userId, requestedChatId, shownIn = () => NOTHING_SHOWN) {
+  const settings = await loadSettings(userId);
+  const activeProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? settings.profiles[0];
+  const lessons = await ensureLessons(userId);
+  let chat;
+  if (requestedChatId) {
+    chat = await spindle.chats.get(requestedChatId, userId).catch(() => null);
+  } else {
+    chat = await spindle.chats.getActive(userId).catch(() => null);
+  }
+  const scope = memoryScope(settings, chat?.id ?? "", chat?.character_id);
+  const codexProfile = effectiveProfile({ ...activeProfile, codexEnabled: scope.codex }, lessons);
+  const [connectionsRaw, rootCandidatesRaw] = await Promise.all([
+    listConnections(userId),
+    listRootCandidates(userId).catch(() => [])
+  ]);
+  const connections = connectionsRaw.map((c) => ({
+    id: c.id,
+    name: c.name,
+    provider: c.provider,
+    model: c.model,
+    isDefault: c.is_default,
+    hasApiKey: c.has_api_key
+  }));
+  const allRootCandidates = rootCandidatesRaw.map((c) => ({
+    chatId: c.chatId,
+    chatName: c.chatName,
+    entryCount: c.entryCount
+  }));
+  const resolved = await resolveConnection(activeProfile, userId).catch(() => null);
+  const lumiCache = await lumiCacheAvailable(userId).catch((err) => {
+    warn(`LumiCache status read failed: ${describeError(err)}`);
+    return false;
+  });
+  const baseState = {
+    userId,
+    activeChatId: null,
+    activeChatName: null,
+    activeCharacterId: null,
+    activeCharacterName: null,
+    settings,
+    activeProfile,
+    chapters: [],
+    arcs: [],
+    volumes: [],
+    higherBooks: [],
+    bookId: null,
+    bookName: null,
+    connections,
+    resolvedSidecarConnectionId: resolved?.id ?? null,
+    coverage: {
+      totalMessages: 0,
+      coveredMessages: 0,
+      uncoveredMessages: 0,
+      approxUncoveredTokens: 0,
+      lagSatisfied: false,
+      windowAvailable: false
+    },
+    busy: getBusy(userId),
+    lastFailure: null,
+    messages: [],
+    messageRows: "none",
+    messageRuns: [],
+    newestMessageId: null,
+    customPresets: settings.customPresets,
+    pendingPreviews: [],
+    backlogChapters: 0,
+    backlogArcs: 0,
+    rootOrigin: null,
+    rootOriginName: null,
+    rootEntryCount: 0,
+    availableRoots: allRootCandidates,
+    codexExists: false,
+    codexBacklog: 0,
+    codexBacklogPasses: 0,
+    codexLastRunAt: null,
+    codexUndoAt: null,
+    codexUndoReason: null,
+    codexSources: [],
+    codexRootOrigin: null,
+    codexRootOriginName: null,
+    codexInjectedTokens: 0,
+    codexFileStates: {},
+    codexStaleFiles: [],
+    codexRefreshPending: [],
+    codexFileTokens: {},
+    codexTokensApproximate: true,
+    codexTokensError: null,
+    codexRevision: 0,
+    lessons,
+    lumiCacheAvailable: lumiCache
+  };
+  if (!chat)
+    return baseState;
+  if (settings.enabled) {
+    await ensureForkAdoption(chat.id, userId).catch(() => {});
+    await reassertChatBinding(chat.id, userId).catch(() => {});
+  }
+  const bookId = await findBookForChat(chat.id, userId);
+  const bookName = bookId !== null ? (await spindle.world_books.get(bookId, userId).catch(() => null))?.name ?? null : null;
+  const messages = await readMessages(chat.id);
+  const entries = withLiveMessageRanges(await listLmbEntries(chat.id, userId), messages);
+  const coverage = await buildCoverage(chat.id, userId, entries);
+  const backlogCoverage = await buildCoverage(chat.id, userId, entries, true);
+  const stats = computeCoverageStats(messages, coverage, activeProfile);
+  const compressibleSize = countCompressibleEligible(messages, backlogCoverage, activeProfile);
+  const windowDenom = Math.max(1, activeProfile.windowValue);
+  const backlogChapters = Math.max(0, Math.floor(compressibleSize / windowDenom));
+  const backlogArcs = countBindingBacklog(coverage.activeEntries, 1, summaryBindingRule(activeProfile, 2));
+  const activeIds = new Set(coverage.activeEntries.map((e) => e.raw.id));
+  const shown = shownIn(chat.id);
+  const chapters = [];
+  const arcs = [];
+  const volumes = [];
+  const higherBooks = [];
+  for (const e of entries) {
+    const view = {
+      entryId: e.raw.id,
+      comment: e.raw.comment || "",
+      content: shown.entries.has(e.raw.id) ? e.raw.content || "" : undefined,
+      meta: panelMeta(e.meta),
+      messageCount: e.meta.msgIds.length,
+      active: activeIds.has(e.raw.id),
+      contentTokens: approximateTokensFromChars((e.raw.content || "").length),
+      sourceTokensInput: e.meta.tokenCountInput || 0,
+      isRoot: !!e.meta.isRoot,
+      isGhost: e.meta.ghost === true
+    };
+    (e.meta.tier > 3 ? higherBooks : e.meta.tier === 3 ? volumes : e.meta.tier === 2 ? arcs : chapters).push(view);
+  }
+  chapters.sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+  arcs.sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+  volumes.sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+  const stagedIds = new Set(backlogCoverage.activeEntries.filter((e) => e.meta.ghost && e.raw.disabled).flatMap((e) => e.meta.msgIds));
+  const messageStubs = messages.map((m) => {
+    const covered = coverage.coveredBy.get(m.id) ?? null;
+    const hidden = isHidden(m);
+    const excluded = !!(m.metadata?.["lmb_excluded"] === true);
+    const preview = (m.content || "").slice(0, 220).replace(/\s+/g, " ").trim();
+    const charCount = (m.content || "").length;
+    return {
+      id: m.id,
+      role: m.role,
+      preview,
+      charCount,
+      approxTokens: approximateTokensFromChars(charCount),
+      hidden,
+      covered: !!covered,
+      staged: stagedIds.has(m.id),
+      coveredByEntryId: covered,
+      indexInChat: m.index_in_chat,
+      excluded
+    };
+  });
+  let characterName = null;
+  if (chat.character_id) {
+    try {
+      const character = await spindle.characters.get(chat.character_id, userId);
+      characterName = character?.name ?? null;
+    } catch (_) {}
+  }
+  const codexStatus = await getCodexStatus(chat.id, userId, codexProfile).catch((err) => {
+    warn(`codex status failed: ${describeError(err)}`);
+    return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0, unavailable: true, replayPaused: false };
+  });
+  const codexPanel = await getCodexPanelState(chat.id, userId).catch(() => ({ fileStates: {}, staleFiles: [], refreshPending: [] }));
+  const undo = await codexUndoInfo(chat.id, userId).catch(() => null);
+  const codexSources = codexStatus.exists ? [] : await listCodexSources(chat.id, userId).catch(() => []);
+  const codexCursor = codexStatus.exists ? await loadCursor(chat.id, userId).catch(() => null) : null;
+  const codexRootOrigin = codexCursor?.rootOrigin ?? null;
+  const codexRootOriginName = codexRootOrigin ? (await spindle.chats.get(codexRootOrigin, userId).catch(() => null))?.name?.trim() || codexRootOrigin.slice(0, 8) : null;
+  let codexTokensError = null;
+  const codexCounts = await getCodexTokenCounts(chat.id, userId, codexProfile).catch((err) => {
+    codexTokensError = describeError(err);
+    warn(`codex token count failed for ${chat.id}: ${codexTokensError}`);
+    return { files: {}, constant: 0, approximate: true };
+  });
+  const codexFileTokens = codexCounts.files;
+  const codexInjectedTokens = settings.enabled && codexProfile.codexEnabled ? codexCounts.constant : 0;
+  const rootEntries = entries.filter((e) => e.meta.isRoot);
+  const rootOrigin = rootEntries.find((e) => e.meta.rootOrigin)?.meta.rootOrigin ?? null;
+  const rootOriginName = rootOrigin ? allRootCandidates.find((c) => c.chatId === rootOrigin)?.chatName ?? rootOrigin.slice(0, 8) : null;
+  return {
+    ...baseState,
+    activeChatId: chat.id,
+    activeChatName: chat.name,
+    activeCharacterId: chat.character_id,
+    activeCharacterName: characterName,
+    chapters,
+    arcs,
+    volumes,
+    higherBooks,
+    bookId,
+    bookName,
+    coverage: stats,
+    lastFailure: getLastFailure(userId, chat.id),
+    messages: shown.messages === "all" ? messageStubs : shown.messages === "open" ? messageStubs.filter((m) => !m.covered) : [],
+    messageRows: shown.messages,
+    messageRuns: messageRuns(messageStubs),
+    newestMessageId: messages.at(-1)?.id ?? null,
+    pendingPreviews: getPendingPreviews(userId, chat.id),
+    backlogChapters,
+    backlogArcs,
+    rootOrigin,
+    rootOriginName,
+    rootEntryCount: rootEntries.length,
+    availableRoots: allRootCandidates.filter((c) => c.chatId !== chat.id),
+    codexExists: codexStatus.exists,
+    codexBacklog: codexStatus.backlog,
+    codexReplayPaused: codexStatus.replayPaused,
+    codexEditVersion: "editVersion" in codexStatus ? codexStatus.editVersion : undefined,
+    codexStatusUnavailable: codexStatus.unavailable,
+    codexBacklogPasses: codexStatus.backlogPasses,
+    codexLastRunAt: codexStatus.lastRunAt,
+    codexUndoAt: undo?.savedAt ?? null,
+    codexUndoReason: undo?.reason ?? null,
+    codexSources,
+    codexRootOrigin,
+    codexRootOriginName,
+    codexInjectedTokens,
+    codexFileStates: codexPanel.fileStates,
+    codexStaleFiles: codexPanel.staleFiles,
+    codexRefreshPending: codexPanel.refreshPending,
+    codexFileTokens,
+    codexTokensApproximate: codexCounts.approximate,
+    codexTokensError,
+    codexRevision: getCodexRevision(chat.id)
+  };
+}
+var CODEX_SOURCES_TTL_MS = 8000, codexSourcesCache;
+var init_view = __esm(() => {
+  init_messages();
+  init_binding();
+  init_storage();
+  init_coverage();
+  init_window();
+  init_settings();
+  init_world_book();
+  init_summarizer();
+  init_busy();
+  init_failures();
+  init_previews();
+  init_cache();
+  init_status();
+  init_backup();
+  init_store();
+  init_lessons2();
+  init_fork();
+  init_runtime();
+  init_lumicache();
+  init_shown();
+  codexSourcesCache = new Map;
+});
+
+// src/backend/shelf/matching.ts
+async function sha256(text) {
+  const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", encoder2.encode(text)));
+  return Array.from(bytes, (n) => n.toString(16).padStart(2, "0")).join("");
+}
+async function hashRawMessages(messages, progress) {
+  const hashes = [];
+  for (let offset = 0;offset < messages.length; offset += 64) {
+    hashes.push(...await Promise.all(messages.slice(offset, offset + 64).map((m) => sha256(JSON.stringify([m.role, m.content])))));
+    progress?.(hashes.length);
+    await new Promise((resolve) => setTimeout(resolve, 0));
+  }
+  return hashes;
+}
+async function makeFingerprint(messages) {
+  return { version: 1, algorithm: "sha256-role-content-v1", contentHash: await sha256(JSON.stringify(messages)), messages };
+}
+async function parseFingerprint(raw) {
+  if (raw === undefined)
+    return null;
+  const v = raw;
+  if (!v || v.version !== 1 || v.algorithm !== "sha256-role-content-v1" || !Array.isArray(v.messages) || v.messages.length > 1e6 || !/^[a-f0-9]{64}$/.test(v.contentHash))
+    throw new Error(t("backend.summaryMatching.parseFingerprint.invalidSummaryMessageFingerprint"));
+  let previous = -1;
+  for (const m of v.messages) {
+    if (!m || !Number.isSafeInteger(m.index) || m.index <= previous || !/^[a-f0-9]{64}$/.test(m.hash))
+      throw new Error(t("backend.summaryMatching.parseFingerprint.invalidSummaryMessageFingerprint"));
+    previous = m.index;
+  }
+  if ((await makeFingerprint(v.messages)).contentHash !== v.contentHash)
+    throw new Error(t("backend.summaryMatching.parseFingerprint.theSummaryMessageFingerprintIsDamaged"));
+  return v;
+}
+function exactMessageMatch(source, hashes) {
+  return source.messages.every((m) => hashes[m.index] === m.hash) ? source.messages.map((m) => m.index) : null;
+}
+function automaticMessageMatch(source, hashes) {
+  const first = [], last = [];
+  let cursor = 0;
+  for (const m of source.messages) {
+    while (cursor < hashes.length && hashes[cursor] !== m.hash)
+      cursor++;
+    if (cursor === hashes.length)
+      return null;
+    first.push(cursor++);
+  }
+  cursor = hashes.length - 1;
+  for (let i = source.messages.length - 1;i >= 0; i--) {
+    while (cursor >= 0 && hashes[cursor] !== source.messages[i].hash)
+      cursor--;
+    if (cursor < 0)
+      return null;
+    last[i] = cursor--;
+  }
+  return first.every((at, i) => at === last[i]) ? first : null;
+}
+var encoder2;
+var init_matching = __esm(() => {
+  init_i18n();
+  encoder2 = new TextEncoder;
+});
+
+// src/backend/shelf/backup.ts
+function summaryLorebook(entries, name, fingerprint, coverage) {
+  return {
+    name,
+    description: t("backend.summaryBackup.summaryLorebook.lumiBooksSummariesImportThroughBooksToRestore"),
+    ...fingerprint ? { extensions: { [EXPORT_KEY]: fingerprint } } : {},
+    entries: Object.fromEntries(entries.filter((e) => !e.meta.ghost).map((e, i) => [i, {
+      uid: i,
+      key: e.raw.key ?? [],
+      keysecondary: [],
+      content: e.raw.content,
+      comment: e.raw.comment || e.meta.title || t("backend.summaryBackup.summaryLorebook.summary", { i1: i + 1 }),
+      constant: true,
+      disable: false,
+      position: 0,
+      order: i,
+      displayIndex: i,
+      extensions: { [EXPORT_KEY]: { tier: e.meta.tier, ...coverage ? { messageIndices: coverage.get(e.raw.id) ?? [] } : {} } }
+    }]))
+  };
+}
+async function exportSummaryLorebook(chatId, userId, progress) {
+  const coverage = await buildCoverage(chatId, userId);
+  const entries = coverage.activeEntries.slice().sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+  if (!entries.length)
+    throw new Error(t("backend.summaryBackup.exportSummaryLorebook.thereAreNoActiveSummariesToExport"));
+  progress?.(t("backend.summaryBackup.exportSummaryLorebook.fetchingRawChatMessages"));
+  const messages = await readMessages(chatId);
+  const positions = new Map(messages.map((m, i) => [m.id, i]));
+  const byEntry = new Map;
+  for (const e of entries) {
+    const ids = new Set(e.meta.msgIds);
+    if ([...ids].some((id) => !positions.has(id)))
+      continue;
+    byEntry.set(e.raw.id, [...ids].flatMap((id) => positions.has(id) ? [positions.get(id)] : []).sort((a, b) => a - b));
+  }
+  for (const [messageId, entryId] of coverage.coveredBy) {
+    const at = positions.get(messageId), indices = byEntry.get(entryId);
+    if (at !== undefined && indices)
+      indices.push(at);
+  }
+  for (const [id, indices] of byEntry)
+    byEntry.set(id, [...new Set(indices)].sort((a, b) => a - b));
+  const indices = [...new Set([...byEntry.values()].flat())].sort((a, b) => a - b);
+  const hashes = await hashRawMessages(indices.map((i) => messages[i]), (done) => progress?.(t("backend.summaryBackup.hashes.hashingRawMessages", { done, length: indices.length })));
+  const fingerprint = await makeFingerprint(indices.map((index, i) => ({ index, hash: hashes[i] })));
+  return summaryLorebook(entries, t("backend.summaryBackup.exportSummaryLorebook.lumiBooksSummaries", { slice: chatId.slice(0, 8) }), fingerprint, byEntry);
+}
+function parseSummaryLorebook(raw) {
+  if (!raw || typeof raw !== "object")
+    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.chooseALorebookJsonFileWithEntries"));
+  const entries = raw.entries;
+  if (!entries || typeof entries !== "object")
+    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.theLorebookHasNoEntries"));
+  const rows = Array.isArray(entries) ? entries : Object.values(entries);
+  if (rows.length > 1e4)
+    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.theLorebookHasMoreThan10000"));
+  const out = [];
+  for (const row of rows) {
+    if (!row || typeof row !== "object")
+      throw new Error(t("backend.summaryBackup.parseSummaryLorebook.invalidLorebookEntry"));
+    const v = row;
+    if (v.disable === true || v.disabled === true || v.enabled === false)
+      continue;
+    if (typeof v.content !== "string")
+      throw new Error(t("backend.summaryBackup.parseSummaryLorebook.everyLorebookEntryNeedsTextContent"));
+    if (!v.content.trim())
+      continue;
+    const tier = v.extensions?.[EXPORT_KEY]?.tier;
+    const messageIndices = v.extensions?.[EXPORT_KEY]?.messageIndices;
+    if (messageIndices !== undefined && (!Array.isArray(messageIndices) || messageIndices.length > 1e6 || messageIndices.some((n) => !Number.isSafeInteger(n) || n < 0)))
+      throw new Error(t("backend.summaryBackup.parseSummaryLorebook.invalidSummaryCoverageIndices"));
+    const keys = v.key ?? v.keys;
+    out.push({
+      content: v.content,
+      comment: typeof v.comment === "string" ? v.comment : typeof v.name === "string" ? v.name : t("backend.summaryBackup.parseSummaryLorebook.importedSummary"),
+      keys: Array.isArray(keys) ? keys.filter((k) => typeof k === "string") : [],
+      tier: Number.isInteger(tier) && tier >= 1 && tier <= 7 ? tier : 1,
+      ...messageIndices !== undefined ? { messageIndices: [...new Set(messageIndices)].sort((a, b) => a - b) } : {}
+    });
+  }
+  if (!out.length)
+    throw new Error(t("backend.summaryBackup.parseSummaryLorebook.theLorebookHasNoEnabledSummaries"));
+  return out;
+}
+async function readSummaryImport(raw) {
+  const rows = parseSummaryLorebook(raw);
+  const fingerprint = await parseFingerprint(raw.extensions?.[EXPORT_KEY]);
+  if (fingerprint) {
+    const indices = new Set(fingerprint.messages.map((m) => m.index));
+    for (const row of rows) {
+      if (!row.messageIndices || row.messageIndices.some((i) => !indices.has(i)))
+        throw new Error(t("backend.summaryBackup.readSummaryImport.theSummaryCoverageDoesNotMatchIts"));
+    }
+    const used = new Set(rows.flatMap((r) => r.messageIndices));
+    return { rows, fingerprint: await makeFingerprint(fingerprint.messages.filter((m) => used.has(m.index))) };
+  }
+  return { rows, fingerprint };
+}
+async function saveImportedSummaries(chatId, userId, rows, links) {
+  await requireForkShelf(chatId, userId);
+  return withCommitMutex(userId, chatId, () => commitImportedSummaries(chatId, userId, rows, links));
+}
+async function commitImportedSummaries(chatId, userId, rows, links) {
+  if (links) {
+    const messages = links.messages;
+    if (links.indices.length !== rows.length || links.indices.some((indices) => indices.some((i) => !Number.isInteger(i) || !messages[i])))
+      throw new Error(t("backend.summaryBackup.commitImportedSummaries.invalidDestinationCoverage"));
+    const claimed = new Set;
+    for (const indices of links.indices) {
+      for (const index of new Set(indices)) {
+        const id = messages[index].id;
+        if (claimed.has(id))
+          throw new Error(t("backend.summaryBackup.commitImportedSummaries.thisImportContainsOverlappingSummaryCoverageResolve"));
+        claimed.add(id);
+      }
+    }
+  }
+  const existing = await listLmbEntries(chatId, userId, true);
+  if (links?.indices.some((indices) => indices.length)) {
+    const coverage = await buildCoverage(chatId, userId, existing, true);
+    const current = new Map((await readMessages(chatId)).map((m) => [m.id, m]));
+    for (const index of new Set(links.indices.flat())) {
+      const source = links.messages[index], live = current.get(source.id);
+      if (coverage.coveredBy.has(source.id))
+        throw new Error(t("backend.summaryBackup.commitImportedSummaries.someOfTheseMessagesAlreadyHaveSummaries"));
+      if (!live || live.role !== source.role || live.content !== source.content)
+        throw new Error(t("backend.summaryBackup.commitImportedSummaries.theChatChangedWhilePreparingTheImport"));
+    }
+    links = { ...links, messages: links.messages.map((m) => current.get(m.id) ?? m) };
+  }
+  const before = Math.min(0, ...existing.filter((e) => e.meta.isRoot).map((e) => e.meta.firstMsgIdx ?? 0));
+  const book = await ensureBookForChat(chatId, userId);
+  const created = [];
+  try {
+    for (const [i, row] of rows.entries()) {
+      const at = before - rows.length + i;
+      const indices = links?.indices[i] ?? [];
+      const isRoot = indices.length === 0;
+      const comment = isRoot ? row.comment.startsWith("[Root]") ? row.comment : `[Root] ${row.comment}` : row.comment.replace(/^\[Root\]\s*/, "");
+      const entry = await createChapterEntry(book.id, {
+        tier: row.tier,
+        chatId,
+        msgIds: indices.map((index) => links.messages[index].id),
+        sourceChapterEntryIds: [],
+        isRoot,
+        firstMsgIdx: isRoot ? at : links.messages[indices[0]].index_in_chat,
+        lastMsgIdx: isRoot ? at : links.messages[indices.at(-1)].index_in_chat,
+        tokenCountInput: 0,
+        tokenCountOutput: approximateTokensFromChars(row.content.length),
+        model: "",
+        connectionId: "",
+        createdAt: Date.now(),
+        title: row.comment
+      }, row.content, comment, userId, row.keys);
+      created.push(entry.id);
+    }
+  } catch (err) {
+    const rollback = await Promise.allSettled(created.map((id) => deleteEntry(id, userId)));
+    if (rollback.some((r) => r.status === "rejected"))
+      throw new Error(t("backend.summaryBackup.commitImportedSummaries.importFailedAndSomeImportedSummariesCould"), { cause: err });
+    throw err;
+  } finally {
+    invalidateBookCache(userId, chatId);
+  }
+  return created.length;
+}
+var EXPORT_KEY = "lumibooks_summary";
+var init_backup2 = __esm(() => {
+  init_i18n();
+  init_coverage();
+  init_commit_lock();
+  init_fork();
+  init_world_book();
+  init_matching();
+});
+
+// src/backend/shelf/transfer.ts
+function getSummaryTransfer(userId, chatId) {
+  return transfers.get(key2(userId, chatId))?.status ?? null;
+}
+function update(userId, transfer, stage, text, extra = {}) {
+  transfer.status = { ...transfer.status, ...extra, stage, text };
+  try {
+    send({ type: "summary_transfer_status", status: transfer.status }, userId);
+  } catch (err) {
+    warn(`summary transfer progress delivery failed: ${describeError(err)}`);
+  }
+}
+async function runSummaryTransfer(userId, chatId, request) {
+  const k = key2(userId, chatId);
+  let transfer = transfers.get(k);
+  if (request.type === "resolve") {
+    if (!transfer || transfer.status.id !== request.id)
+      throw new Error(t("backend.summaryTransfer.runSummaryTransfer.thisImportIsNoLongerAvailableChoose"));
+    if (transfer.running)
+      return false;
+    if (request.choice === "cancel") {
+      transfers.delete(k);
+      send({ type: "summary_transfer_status", status: { ...transfer.status, stage: "cancelled", text: t("backend.summaryTransfer.runSummaryTransfer.importCancelled") } }, userId);
+      return false;
+    }
+    if (!transfer.rows)
+      return false;
+  } else {
+    if (transfer?.running || transfer?.rows) {
+      send({ type: "summary_transfer_status", status: transfer.status }, userId);
+      return false;
+    }
+    transfer = { status: { id: crypto.randomUUID(), chatId, stage: "working", text: t("backend.summaryTransfer.runSummaryTransfer.readingSummaries") }, running: false };
+    if (transfers.size >= 200) {
+      for (const [oldKey, old] of transfers) {
+        if (!old.running && !old.rows)
+          transfers.delete(oldKey);
+        if (transfers.size < 200)
+          break;
+      }
+    }
+    transfers.set(k, transfer);
+  }
+  const t2 = transfer;
+  t2.running = true;
+  let lastProgress = 0;
+  const progress = (text) => {
+    if (Date.now() - lastProgress < 150)
+      return;
+    lastProgress = Date.now();
+    update(userId, t2, "working", text);
+  };
+  update(userId, t2, "working", request.type === "export" ? t("backend.summaryTransfer.runSummaryTransfer.preparingSummaryExport") : t("backend.summaryTransfer.runSummaryTransfer.readingRawChatMessages"));
+  try {
+    if (request.type === "export") {
+      const data = await exportSummaryLorebook(chatId, userId, progress);
+      send({ type: "summary_export_data", chatId, filename: `lumibooks-summaries-${chatId.slice(0, 8)}.json`, content: JSON.stringify(data, null, 2) }, userId);
+      update(userId, t2, "done", t("backend.summaryTransfer.runSummaryTransfer.summaryExportReady"));
+      return false;
+    }
+    if (request.type === "import") {
+      const parsed = await readSummaryImport(request.raw);
+      t2.rows = parsed.rows;
+      t2.fingerprint = parsed.fingerprint;
+    }
+    const rows = t2.rows;
+    const messages = await readMessages(chatId);
+    const source = t2.fingerprint;
+    t2.status = { ...t2.status, messageCount: messages.length, sourceCount: source?.messages.length ?? 0 };
+    const manual = (text) => {
+      update(userId, t2, "manual", text ?? t("backend.summaryTransfer.manual.upUntilWhichMessageShouldTheseSummaries"), { manualPromptOnly: text === undefined });
+      return false;
+    };
+    if (request.type === "resolve" && request.choice === "specify")
+      return manual();
+    let indices = rows.map(() => []);
+    let importedRows = rows;
+    if (request.type === "resolve" && request.choice === "manual") {
+      if (!Number.isSafeInteger(request.through) || request.through < 0 || request.through > messages.length)
+        return manual(t("backend.summaryTransfer.runSummaryTransfer.enterAWholeMessageNumberFrom0", { length: messages.length }));
+      if (request.through > 0) {
+        importedRows = [{
+          content: rows.map((r) => r.content).join(`
+
+`),
+          comment: rows.length === 1 ? rows[0].comment : t("backend.summaryTransfer.runSummaryTransfer.importedSummaries"),
+          keys: [...new Set(rows.flatMap((r) => r.keys))],
+          tier: Math.max(...rows.map((r) => r.tier))
+        }];
+        indices = [Array.from({ length: request.through }, (_, i) => i)];
+      }
+    } else if (source?.messages.length) {
+      if (messages.length < source.messages.length)
+        return manual();
+      const relocate = request.type === "resolve" && request.choice === "match";
+      const selected = relocate ? messages : source.messages.flatMap((m) => messages[m.index] ? [messages[m.index]] : []);
+      const computed = await hashRawMessages(selected, (done) => progress(t("backend.summaryTransfer.computed.comparingRawMessages", { done, length: selected.length })));
+      const hashes = relocate ? computed : new Array(messages.length);
+      if (!relocate && computed.length === source.messages.length)
+        source.messages.forEach((m, i) => {
+          hashes[m.index] = computed[i];
+        });
+      const matched = exactMessageMatch(source, hashes) ?? (relocate ? automaticMessageMatch(source, hashes) : null);
+      if (!matched) {
+        if (request.type === "resolve" && request.choice === "match")
+          return manual(t("backend.summaryTransfer.runSummaryTransfer.automaticMatchingWasIncompleteOrAmbiguousUp"));
+        update(userId, t2, "mismatch", t("backend.summaryTransfer.runSummaryTransfer.theContentOfThisChatIsDifferent"));
+        return false;
+      }
+      const mapping = new Map(source.messages.map((m, i) => [m.index, matched[i]]));
+      indices = rows.map((r) => (r.messageIndices ?? []).map((i) => mapping.get(i)));
+    }
+    const linkedIds = new Set(indices.flat().map((i) => messages[i].id));
+    if (linkedIds.size) {
+      const coverage = await buildCoverage(chatId, userId);
+      if ([...linkedIds].some((id) => coverage.coveredBy.has(id)))
+        throw new Error(t("backend.summaryTransfer.runSummaryTransfer.someOfTheseMessagesAlreadyHaveSummaries"));
+      const current = await readMessages(chatId);
+      for (const at of new Set(indices.flat())) {
+        const before = messages[at], now = current[at];
+        if (!now || now.id !== before.id || now.role !== before.role || now.content !== before.content) {
+          t2.status.messageCount = current.length;
+          return manual(t("backend.summaryTransfer.runSummaryTransfer.theChatChangedWhilePreparingTheImport"));
+        }
+      }
+    }
+    update(userId, t2, "working", t("backend.summaryTransfer.runSummaryTransfer.savingImportedSummaries"));
+    await saveImportedSummaries(chatId, userId, importedRows, { messages, indices });
+    t2.rows = undefined;
+    t2.fingerprint = undefined;
+    update(userId, t2, "done", t("backend.summaryTransfer.runSummaryTransfer.importedSummaries2", { length: rows.length, choice: linkedIds.size ? "yes" : "no", size: linkedIds.size ? linkedIds.size : "" }));
+    return true;
+  } catch (err) {
+    update(userId, t2, "error", describeError(err));
+    return false;
+  } finally {
+    t2.running = false;
+  }
+}
+var transfers, key2 = (userId, chatId) => JSON.stringify([userId, chatId]);
+var init_transfer = __esm(() => {
+  init_i18n();
+  init_backup2();
+  init_matching();
+  init_runtime();
+  init_coverage();
+  transfers = new Map;
+});
+
+// src/backend/panel/push.ts
+function sendState(userId, state) {
+  const previous = sentStates.get(userId);
+  const rev = `${BOOT_ID}:${++stateSerial}`;
+  const sent = describeSent(state, (text) => Bun.hash(text).toString(36));
+  sentStates.set(userId, { rev, sent });
+  if (previous)
+    send({ type: "state_patch", base: previous.rev, rev, patch: diffState(previous.sent, sent, state) }, userId);
+  else
+    send({ type: "state", state, rev }, userId);
+}
+async function doPushState(userId, chatId) {
+  const saveAcks = { boot: BOOT_ID, sessions: Object.fromEntries(profileSaveAcks.get(userId) ?? []) };
+  try {
+    if (chatId) {
+      const active = await spindle.chats.getActive(userId).catch(() => null);
+      if (active && active.id !== chatId)
+        return;
+    }
+    const state = await buildState(userId, chatId, (id) => shownFor(userId, id));
+    if (chatId) {
+      const active = await spindle.chats.getActive(userId).catch(() => null);
+      if (active && active.id !== chatId)
+        return;
+    }
+    sendState(userId, { ...state, profileSaveAcks: saveAcks });
+    if (state.activeChatId) {
+      const status = getSummaryTransfer(userId, state.activeChatId);
+      if (status)
+        send({ type: "summary_transfer_status", status }, userId);
+    }
+  } catch (err) {
+    error(`pushState failed: ${describeError(err)}`);
+    send({ type: "state_error", text: t("backend.index.doPushState.lumiBooksStateRefreshFailed", { describeError: describeError(err) }) }, userId);
+  }
+}
+var PUSH_DEBOUNCE_MS = 30, profileSaveAcks, BOOT_ID, sentStates, stateSerial = 0, pushState;
+var init_push = __esm(() => {
+  init_i18n();
+  init_state_patch();
+  init_runtime();
+  init_shown();
+  init_view();
+  init_transfer();
+  profileSaveAcks = new Map;
+  BOOT_ID = crypto.randomUUID();
+  sentStates = new Map;
+  pushState = createPushQueue(doPushState, PUSH_DEBOUNCE_MS);
+});
+
+// src/backend/accounts.ts
+import { AsyncLocalStorage as AsyncLocalStorage2 } from "async_hooks";
+function activateRpc(account) {
+  if (!account || rpcAccounts.has(account))
+    return;
+  registerHookEndpoints(account);
+  registerLumiAgentCodex(AsyncLocalStorage2.bind((_userId, chatId) => {
+    invalidateCodexInjectionCache(chatId);
+    pushState(account, chatId);
+  }), account);
+  rpcAccounts.add(account);
+  loadSettings(account).catch((err) => warn(`cache mode initialization failed: ${describeError(err)}`));
+}
+var rpcAccounts;
+var init_accounts = __esm(() => {
+  init_cache();
+  init_bridge();
+  init_hooks();
+  init_push();
+  init_runtime();
+  init_storage();
+  rpcAccounts = new Set;
+});
+
+// src/backend/shelf/entry-settings.ts
+function ensureChatEntrySettings(userId, chatId) {
+  const key = keyFor(userId, chatId);
+  const run = (queues2.get(key) ?? Promise.resolve()).then(() => {
+    return;
+  }, () => {
+    return;
+  }).then(() => reconcile(userId, chatId, key));
+  queues2.set(key, run);
+  const clear = () => {
+    if (queues2.get(key) === run)
+      queues2.delete(key);
+  };
+  run.then(clear, clear);
+  return run;
+}
+function forgetChatEntrySettings(userId, chatId) {
+  known.delete(keyFor(userId, chatId));
+}
+async function reconcile(userId, chatId, key) {
+  const settings = await loadSettings(userId);
+  const codexStamp = codexSettingsStamp(settings);
+  const stamp = `${settings.summaryActivationMode}
+${codexStamp}`;
+  if (known.get(key) === stamp)
+    return { summaryFailed: 0, codexError: null };
+  const { failed } = await applySummaryActivation(chatId, userId);
+  let codexError = null;
+  try {
+    if (await readCodexSettingsStamp(chatId, userId) !== codexStamp) {
+      await syncCodexChatSettings(chatId, userId);
+      invalidateCodexInjectionCache(chatId, false);
+    }
+  } catch (err) {
+    codexError = describeError(err);
+  }
+  if (failed === 0 && codexError === null)
+    remember(key, stamp);
+  return { summaryFailed: failed, codexError };
+}
+function remember(key, stamp) {
+  known.delete(key);
+  known.set(key, stamp);
+  while (known.size > KNOWN_CAP) {
+    const oldest = known.keys().next().value;
+    if (oldest === undefined)
+      break;
+    known.delete(oldest);
+  }
+}
+var KNOWN_CAP = 5000, known, queues2, keyFor = (userId, chatId) => `${userId}
+${chatId}`;
+var init_entry_settings = __esm(() => {
+  init_storage();
+  init_runtime();
+  init_world_book();
+  init_sync();
+  init_cache();
+  known = new Map;
+  queues2 = new Map;
+});
+
+// src/backend/codex/mirror.ts
+function recordContents(bundle) {
+  return new Map(renderCodexRecords(bundle, { includeRelations: true }).map((record) => [record.record, record.content]));
+}
+async function syncEntriesGuarded(chatId, userId, relationsTableFallback) {
+  if (heldSyncs.has(`${userId}::${chatId}`))
+    return;
+  try {
+    await syncCodexEntries(chatId, userId, relationsTableFallback);
+  } catch (err) {
+    warn(`codex entry sync failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
+    cb2?.onToast(userId, "error", t("backend.codex.index.syncEntriesGuarded.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
+  }
+}
+async function ensureCodexEntriesSynced(chatId, userId, profile) {
+  if (!profile.codexEnabled)
+    return;
+  const key = `${userId}::${chatId}`;
+  if (entriesEnsured.has(key))
+    return;
+  if (entriesEnsured.size >= ENTRIES_ENSURED_CAP)
+    entriesEnsured.clear();
+  entriesEnsured.add(key);
+  try {
+    await syncCodexEntries(chatId, userId, profile.codexRelationsTable);
+  } catch (err) {
+    entriesEnsured.delete(key);
+    warn(`codex entry ensure-sync failed for ${chatId.slice(0, 8)}: ${describeError(err)}`);
+    cb2?.onToast(userId, "error", t("backend.codex.index.ensureCodexEntriesSynced.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
+  }
+}
+var heldSyncs, entriesEnsured, ENTRIES_ENSURED_CAP = 5000;
+var init_mirror = __esm(() => {
+  init_i18n();
+  init_runtime();
+  init_feedback();
+  init_callbacks();
+  init_prompt();
+  init_sync();
+  heldSyncs = new Set;
+  entriesEnsured = new Set;
+});
+
+// src/backend/shelf/bind.ts
+async function createArcFromChapters(chatId, chapterEntryIds, profile, settings, userId, opts = {}) {
+  if (!setBusy(userId, chatId, "arc", t("backend.pipeline.createArcFromChapters.memoriaIsBindingAnArc")))
+    return null;
+  try {
+    const entries = await listTimelineEntries(chatId, userId, true);
+    const entriesForSelection = opts.replacesEntryId ? entries.filter((e) => e.raw.id !== opts.replacesEntryId) : entries;
+    const coverage = await buildCoverage(chatId, userId, entriesForSelection);
+    const wanted = new Set(chapterEntryIds);
+    const chapters = coverage.activeEntries.filter((e) => e.meta.tier === 1 && wanted.has(e.raw.id)).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+    if (chapters.length !== wanted.size)
+      throw changedSources();
+    if (chapters.length === 0)
+      return null;
+    assertContiguousBinding(coverage.activeEntries, chapters);
+    return await runArc(chatId, profile, settings, userId, chapters, opts);
+  } finally {
+    clearBusy(userId, chatId, "arc");
+  }
+}
+async function runArc(chatId, profile, settings, userId, selected, opts = {}) {
+  const { replacesEntryId } = opts;
+  const replacement = await captureReplacement(chatId, userId, replacesEntryId, selected.map((e) => e.raw.id));
+  const automation = opts.automation === true;
+  nyaaToast(userId, "arc_fire", automation);
+  recordDiagnostic(userId, { event: "context", chatId, mode: "arc", replacesEntryId, flags: { automation, regeneration: !!replacesEntryId }, numbers: { selected: selected.length }, entries: diagnosticEntries(selected) });
+  const totalTurns = selected.reduce((acc, c) => acc + c.meta.msgIds.length, 0);
+  const provisionalSceneNumber = await nextSceneNumber(chatId, 2, userId);
+  const opener = buildArcHeader(provisionalSceneNumber, selected.length, totalTurns);
+  const outcome = await runWithRetry(profile.retryCount + 1, async () => {
+    const controller = new AbortController;
+    registerAborter(userId, chatId, "arc", controller);
+    try {
+      return await summarizeArc(profile, settings.customPresets, chatId, selected, userId, opener, {
+        externalSignal: controller.signal,
+        onProgress: (chars, thinking) => updateProgressNumbers(userId, chatId, "arc", chars, thinking),
+        onDelta: (kind, delta) => appendStreamText(userId, chatId, "arc", kind, delta)
+      });
+    } finally {
+      aborters.delete(busyKey(userId, chatId, "arc"));
+    }
+  }, (n, err) => {
+    recordDiagnostic(userId, { event: "retry", chatId, mode: "arc", outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: n } });
+    warn(`arc attempt ${n} failed: ${describeError(err)}`);
+    nyaaToast(userId, "retry", automation);
+  });
+  if (!outcome.ok) {
+    if (outcome.err instanceof AbortedSummarizerError) {
+      cb?.onToast(userId, "info", t("backend.pipeline.runArc.memoriaSetsThePenDown"));
+      cb?.onStateChange(userId, chatId);
+      return null;
+    }
+    recordFailure(userId, chatId, "arc", outcome.retries, outcome.err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId });
+    failToast(userId, "arc", outcome.err);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+  clearLastFailure(userId, chatId);
+  const result = outcome.value;
+  if (replacement)
+    replacementSources.set(result, replacement);
+  const firstIdxs = selected.map((c) => c.meta.firstMsgIdx).filter((n) => typeof n === "number");
+  const lastIdxs = selected.map((c) => c.meta.lastMsgIdx).filter((n) => typeof n === "number");
+  const firstIdx = firstIdxs.length ? Math.min(...firstIdxs) : 0;
+  const lastIdx = lastIdxs.length ? Math.max(...lastIdxs) : firstIdx;
+  if (profile.showMemoryPreviews) {
+    const draft = makeGroupPreview("arc", selected, result, firstIdx, lastIdx, replacesEntryId);
+    pushPreview(userId, chatId, draft);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+  try {
+    const entryId = await commitArc(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, automation);
+    nyaaToast(userId, "arc_success", automation);
+    return entryId;
+  } catch (err) {
+    warn(`commitArc failed: ${describeError(err)}`);
+    recordFailure(userId, chatId, "arc", 0, err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId }, "save");
+    failToast(userId, "arc", err);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+}
+async function commitArc(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, automation = false) {
+  return withCommitMutex(userId, chatId, async () => {
+    const freshEntries = await listTimelineEntries(chatId, userId, true);
+    await assertReplacementActive(freshEntries, replacesEntryId, chatId, userId, result);
+    const entriesForCoverage = replacesEntryId ? freshEntries.filter((e) => e.raw.id !== replacesEntryId) : freshEntries;
+    const freshCoverage = await buildCoverage(chatId, userId, entriesForCoverage);
+    const stillActive = new Set(freshCoverage.activeEntries.filter((e) => e.meta.tier === 1).map((e) => e.raw.id));
+    const filtered = selected.filter((c) => stillActive.has(c.raw.id));
+    if (filtered.length === 0) {
+      throw new Error(t("backend.pipeline.commitArc.allSourceChaptersWereAlreadyBoundBy"));
+    }
+    if (filtered.length < selected.length) {
+      throw changedSources();
+    }
+    const freshById = new Map(freshEntries.map((e) => [e.raw.id, e]));
+    if (selected.some((e) => entrySource(e) !== entrySource(freshById.get(e.raw.id))))
+      throw changedSources();
+    selected = selected.map((e) => freshById.get(e.raw.id));
+    const liveFirst = selected.flatMap((e) => e.meta.firstMsgIdx === undefined ? [] : [e.meta.firstMsgIdx]);
+    const liveLast = selected.flatMap((e) => e.meta.lastMsgIdx === undefined ? [] : [e.meta.lastMsgIdx]);
+    firstIdx = liveFirst.length ? Math.min(...liveFirst) : 0;
+    lastIdx = liveLast.length ? Math.max(...liveLast) : firstIdx;
+    assertContiguousBinding(freshCoverage.activeEntries, selected);
+    const book = await ensureBookForChat(chatId, userId);
+    const replacedArc = replacesEntryId ? freshEntries.find((e) => e.raw.id === replacesEntryId) : undefined;
+    const sceneNumber = typeof replacedArc?.meta.sceneNumber === "number" ? replacedArc.meta.sceneNumber : await nextSceneNumber(chatId, 2, userId);
+    const msgIds = selected.flatMap((c) => c.meta.msgIds);
+    const sourceChapterEntryIds = selected.map((c) => c.raw.id);
+    const isRootArc = selected.length > 0 && selected.every((c) => c.meta.isRoot);
+    const rootOrigin = isRootArc ? selected.find((c) => c.meta.rootOrigin)?.meta.rootOrigin : undefined;
+    if (!isRootArc && selected.some((c) => c.meta.isRoot)) {
+      const own = selected.filter((c) => !c.meta.isRoot);
+      const fs = own.map((c) => c.meta.firstMsgIdx).filter((n) => typeof n === "number");
+      const ls = own.map((c) => c.meta.lastMsgIdx).filter((n) => typeof n === "number");
+      if (fs.length)
+        firstIdx = Math.min(...fs);
+      else if (firstIdx < 0)
+        firstIdx = 0;
+      if (ls.length)
+        lastIdx = Math.max(...ls);
+      else if (lastIdx < firstIdx)
+        lastIdx = firstIdx;
+    }
+    const arcTitle = isRootArc ? result.title?.trim() || t("backend.pipeline.arcTitle.inheritedArc") : deriveTitle(result, firstIdx + 1, lastIdx + 1);
+    const meta = {
+      tier: 2,
+      chatId,
+      msgIds,
+      sourceChapterEntryIds,
+      firstMsgIdx: firstIdx,
+      lastMsgIdx: lastIdx,
+      tokenCountInput: selected.reduce((a, c) => a + c.meta.tokenCountOutput, 0),
+      tokenCountOutput: result.usageCompletionTokens || approximateTokensFromChars(result.content.length),
+      model: result.model,
+      connectionId: result.connectionId,
+      createdAt: Date.now(),
+      title: arcTitle,
+      shortComment: result.shortComment,
+      presetKey: result.presetKey,
+      sceneNumber,
+      rawOutput: result.rawOutput,
+      ...isRootArc ? { isRoot: true, rootOrigin } : {}
+    };
+    const baseComment = meta.title ?? t("backend.pipeline.baseComment.arcMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 });
+    const comment = t("backend.pipeline.comment.arc", { choice: isRootArc ? "yes" : "no", sceneNumber, baseComment });
+    const arcOpener = buildArcHeader(sceneNumber, sourceChapterEntryIds.length, msgIds.length);
+    const finalArcContent = `${arcOpener}
+
+${result.content}`;
+    const arcEntry = await createChapterEntry(book.id, meta, finalArcContent, comment, userId, result.keywords ?? [], false, replacedArc);
+    const failedSupersedes = [];
+    for (const ch of selected) {
+      try {
+        await patchEntryMeta(ch, { supersededByEntryId: arcEntry.id }, userId);
+      } catch (err) {
+        failedSupersedes.push(ch.raw.id);
+        warn(`failed to mark chapter ${ch.raw.id} superseded by arc ${arcEntry.id}: ${describeError(err)}`);
+      }
+    }
+    if (failedSupersedes.length > 0) {
+      cb?.onToast(userId, "warn", t("backend.pipeline.commitArc.theArcSavedButChapterCouldnT", { length: failedSupersedes.length }), automation);
+    }
+    recordDiagnostic(userId, { event: "commit", chatId, entryId: arcEntry.id, replacesEntryId, outcome: "success", entries: diagnosticEntries([{ raw: arcEntry, meta }]) });
+    invalidateBookCache(userId, chatId);
+    publishArcCreated(userId, {
+      chatId,
+      arcEntryId: arcEntry.id,
+      bookId: book.id,
+      sourceChapterEntryIds: selected.map((c) => c.raw.id),
+      sourceMessageIds: msgIds,
+      summaryText: finalArcContent,
+      model: result.model,
+      title: meta.title
+    });
+    cb?.onStateChange(userId, chatId);
+    return arcEntry.id;
+  });
+}
+function createVolumeFromArcs(chatId, ids, profile, settings, userId, opts = {}) {
+  return createHigherFromEntries(3, chatId, ids, profile, settings, userId, opts);
+}
+async function createHigherFromEntries(tier, chatId, arcEntryIds, profile, settings, userId, opts = {}) {
+  const kind = TIER_KINDS[tier - 1];
+  if (!setBusy(userId, chatId, kind, t("backend.pipeline.createHigherFromEntries.memoriaIsBindingA", { kind })))
+    return null;
+  try {
+    const entries = await listTimelineEntries(chatId, userId, true);
+    const entriesForSelection = opts.replacesEntryId ? entries.filter((e) => e.raw.id !== opts.replacesEntryId) : entries;
+    const coverage = await buildCoverage(chatId, userId, entriesForSelection);
+    const wanted = new Set(arcEntryIds);
+    const arcs = coverage.activeEntries.filter((e) => e.meta.tier === tier - 1 && wanted.has(e.raw.id)).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+    if (arcs.length !== wanted.size)
+      throw changedSources();
+    if (arcs.length === 0)
+      return null;
+    assertContiguousBinding(coverage.activeEntries, arcs);
+    return await runVolume(chatId, profile, settings, userId, arcs, opts.replacesEntryId, tier, opts.automation);
+  } finally {
+    clearBusy(userId, chatId, kind);
+  }
+}
+async function runVolume(chatId, profile, settings, userId, selected, replacesEntryId, tier = 3, automation = false) {
+  const replacement = await captureReplacement(chatId, userId, replacesEntryId, selected.map((e) => e.raw.id));
+  const kind = TIER_KINDS[tier - 1];
+  const config = profile.higherTiers[tier];
+  if (tier > 3)
+    profile = { ...profile, volumeTargetUnit: config.targetUnit, volumeTargetPercent: config.targetPercent, volumeTargetTokens: config.targetTokens };
+  nyaaToast(userId, "volume_fire", automation);
+  recordDiagnostic(userId, { event: "context", chatId, mode: TIER_KINDS[tier - 1], replacesEntryId, flags: { automation, regeneration: !!replacesEntryId }, numbers: { selected: selected.length }, entries: diagnosticEntries(selected) });
+  const totalTurns = selected.reduce((acc, a) => acc + a.meta.msgIds.length, 0);
+  const provisionalSceneNumber = await nextSceneNumber(chatId, tier, userId);
+  const opener = tierHeader(tier, provisionalSceneNumber, selected.length, totalTurns);
+  const outcome = await runWithRetry(profile.retryCount + 1, async () => {
+    const controller = new AbortController;
+    registerAborter(userId, chatId, kind, controller);
+    try {
+      return await summarizeVolume(profile, settings.customPresets, chatId, selected, userId, opener, {
+        externalSignal: controller.signal,
+        onProgress: (chars, thinking) => updateProgressNumbers(userId, chatId, kind, chars, thinking),
+        onDelta: (deltaKind, delta) => appendStreamText(userId, chatId, kind, deltaKind, delta)
+      }, tier);
+    } finally {
+      aborters.delete(busyKey(userId, chatId, kind));
+    }
+  }, (n, err) => {
+    recordDiagnostic(userId, { event: "retry", chatId, mode: TIER_KINDS[tier - 1], outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: n } });
+    warn(`volume attempt ${n} failed: ${describeError(err)}`);
+    nyaaToast(userId, "retry", automation);
+  });
+  if (!outcome.ok) {
+    if (outcome.err instanceof AbortedSummarizerError) {
+      cb?.onToast(userId, "info", t("backend.pipeline.runVolume.memoriaSetsThePenDown"));
+      cb?.onStateChange(userId, chatId);
+      return null;
+    }
+    recordFailure(userId, chatId, kind, outcome.retries, outcome.err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId });
+    failToast(userId, kind, outcome.err);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+  clearLastFailure(userId, chatId);
+  const result = outcome.value;
+  if (replacement)
+    replacementSources.set(result, replacement);
+  const firstIdxs = selected.map((a) => a.meta.firstMsgIdx).filter((n) => typeof n === "number");
+  const lastIdxs = selected.map((a) => a.meta.lastMsgIdx).filter((n) => typeof n === "number");
+  const firstIdx = firstIdxs.length ? Math.min(...firstIdxs) : 0;
+  const lastIdx = lastIdxs.length ? Math.max(...lastIdxs) : firstIdx;
+  if (profile.showMemoryPreviews) {
+    const draft = makeGroupPreview(kind, selected, result, firstIdx, lastIdx, replacesEntryId);
+    pushPreview(userId, chatId, draft);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+  try {
+    const entryId = await commitVolume(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, tier);
+    nyaaToast(userId, "volume_success", automation);
+    return entryId;
+  } catch (err) {
+    warn(`commitVolume failed: ${describeError(err)}`);
+    recordFailure(userId, chatId, kind, 0, err, { sourceEntryIds: selected.map((e) => e.raw.id), replacesEntryId }, "save");
+    failToast(userId, kind, err);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+}
+async function commitVolume(chatId, userId, selected, result, firstIdx, lastIdx, replacesEntryId, tier = 3) {
+  return withCommitMutex(userId, chatId, async () => {
+    const freshEntries = await listTimelineEntries(chatId, userId, true);
+    await assertReplacementActive(freshEntries, replacesEntryId, chatId, userId, result);
+    const entriesForCoverage = replacesEntryId ? freshEntries.filter((e) => e.raw.id !== replacesEntryId) : freshEntries;
+    const freshCoverage = await buildCoverage(chatId, userId, entriesForCoverage);
+    const stillActive = new Set(freshCoverage.activeEntries.filter((e) => e.meta.tier === tier - 1).map((e) => e.raw.id));
+    const filtered = selected.filter((a) => stillActive.has(a.raw.id));
+    if (filtered.length === 0) {
+      throw new Error(t("backend.pipeline.commitVolume.allSourceArcsWereAlreadyBoundBy"));
+    }
+    if (filtered.length < selected.length) {
+      throw changedSources();
+    }
+    const freshById = new Map(freshEntries.map((e) => [e.raw.id, e]));
+    if (selected.some((e) => entrySource(e) !== entrySource(freshById.get(e.raw.id))))
+      throw changedSources();
+    selected = selected.map((e) => freshById.get(e.raw.id));
+    const liveFirst = selected.flatMap((e) => e.meta.firstMsgIdx === undefined ? [] : [e.meta.firstMsgIdx]);
+    const liveLast = selected.flatMap((e) => e.meta.lastMsgIdx === undefined ? [] : [e.meta.lastMsgIdx]);
+    firstIdx = liveFirst.length ? Math.min(...liveFirst) : 0;
+    lastIdx = liveLast.length ? Math.max(...liveLast) : firstIdx;
+    const book = await ensureBookForChat(chatId, userId);
+    assertContiguousBinding(freshCoverage.activeEntries, selected);
+    const replacedVolume = replacesEntryId ? freshEntries.find((e) => e.raw.id === replacesEntryId) : undefined;
+    const sceneNumber = typeof replacedVolume?.meta.sceneNumber === "number" ? replacedVolume.meta.sceneNumber : await nextSceneNumber(chatId, tier, userId);
+    const msgIds = selected.flatMap((a) => a.meta.msgIds);
+    const sourceArcEntryIds = selected.map((a) => a.raw.id);
+    const isRootVolume = selected.length > 0 && selected.every((a) => a.meta.isRoot);
+    const rootOrigin = isRootVolume ? selected.find((a) => a.meta.rootOrigin)?.meta.rootOrigin : undefined;
+    if (!isRootVolume && selected.some((a) => a.meta.isRoot)) {
+      const own = selected.filter((a) => !a.meta.isRoot);
+      const fs = own.map((a) => a.meta.firstMsgIdx).filter((n) => typeof n === "number");
+      const ls = own.map((a) => a.meta.lastMsgIdx).filter((n) => typeof n === "number");
+      if (fs.length)
+        firstIdx = Math.min(...fs);
+      else if (firstIdx < 0)
+        firstIdx = 0;
+      if (ls.length)
+        lastIdx = Math.max(...ls);
+      else if (lastIdx < firstIdx)
+        lastIdx = firstIdx;
+    }
+    const volumeTitle = isRootVolume ? result.title?.trim() || t("backend.pipeline.volumeTitle.inheritedVolume") : deriveTitle(result, firstIdx + 1, lastIdx + 1);
+    const meta = {
+      tier,
+      chatId,
+      msgIds,
+      sourceChapterEntryIds: sourceArcEntryIds,
+      firstMsgIdx: firstIdx,
+      lastMsgIdx: lastIdx,
+      tokenCountInput: selected.reduce((a, e) => a + approximateTokensFromChars(e.raw.content.length), 0),
+      tokenCountOutput: result.usageCompletionTokens || approximateTokensFromChars(result.content.length),
+      model: result.model,
+      connectionId: result.connectionId,
+      createdAt: Date.now(),
+      title: volumeTitle,
+      shortComment: result.shortComment,
+      presetKey: result.presetKey,
+      sceneNumber,
+      rawOutput: result.rawOutput,
+      ...isRootVolume ? { isRoot: true, rootOrigin } : {}
+    };
+    const baseComment = meta.title ?? t("backend.pipeline.baseComment.volumeMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 });
+    const comment = `${isRootVolume ? "[Root] " : ""}${TIER_NAMES[tier - 1]} #${sceneNumber} - ${baseComment}`;
+    const volumeOpener = tierHeader(tier, sceneNumber, sourceArcEntryIds.length, msgIds.length);
+    const finalVolumeContent = `${volumeOpener}
+
+${result.content}`;
+    const volumeEntry = await createChapterEntry(book.id, meta, finalVolumeContent, comment, userId, result.keywords ?? [], false, replacedVolume);
+    const failedSupersedes = [];
+    for (const arc of selected) {
+      try {
+        await patchEntryMeta(arc, { supersededByEntryId: volumeEntry.id }, userId);
+      } catch (err) {
+        failedSupersedes.push(arc.raw.id);
+        warn(`failed to mark arc ${arc.raw.id} superseded by volume ${volumeEntry.id}: ${describeError(err)}`);
+      }
+    }
+    if (failedSupersedes.length > 0) {
+      cb?.onToast(userId, "warn", t("backend.pipeline.commitVolume.theVolumeSavedButArcCouldnT", { length: failedSupersedes.length }));
+    }
+    recordDiagnostic(userId, { event: "commit", chatId, entryId: volumeEntry.id, replacesEntryId, outcome: "success", entries: diagnosticEntries([{ raw: volumeEntry, meta }]) });
+    invalidateBookCache(userId, chatId);
+    if (tier === 3)
+      publishVolumeCreated(userId, {
+        chatId,
+        volumeEntryId: volumeEntry.id,
+        bookId: book.id,
+        sourceArcEntryIds,
+        sourceMessageIds: msgIds,
+        summaryText: finalVolumeContent,
+        model: result.model,
+        title: meta.title
+      });
+    cb?.onStateChange(userId, chatId);
+    return volumeEntry.id;
+  });
+}
+var init_bind = __esm(() => {
+  init_i18n();
+  init_tiers();
+  init_binding();
+  init_coverage();
+  init_diagnostics();
+  init_hooks();
+  init_runtime();
+  init_summarizer();
+  init_commit_lock();
+  init_world_book();
+  init_busy();
+  init_failures();
+  init_feedback();
+  init_previews();
+  init_sources();
+});
+
+// src/backend/shelf/ghosts.ts
+function recordFreedGhostNumber(userId, chatId, msgIds, sceneNumber) {
+  const key = chatKey(userId, chatId);
+  const list = freedGhostNumbers.get(key) ?? [];
+  freedGhostNumbers.delete(key);
+  list.push({ ids: new Set(msgIds), sceneNumber });
+  freedGhostNumbers.set(key, list.slice(-FREED_NUMBERS_CAP));
+  capMap(freedGhostNumbers, FREED_MAP_CAP);
+}
+function takeFreedGhostNumber(userId, chatId, windowIds) {
+  const key = chatKey(userId, chatId);
+  const list = freedGhostNumbers.get(key);
+  if (!list)
+    return null;
+  const idx = list.findIndex((f) => {
+    for (const id of windowIds)
+      if (f.ids.has(id))
+        return true;
+    return false;
+  });
+  if (idx === -1)
+    return null;
+  const n = list[idx].sceneNumber;
+  list.splice(idx, 1);
+  if (list.length === 0)
+    freedGhostNumbers.delete(key);
+  return n;
+}
+function extraContextActive(profile) {
+  return profile.codexEnabled && profile.codexExtraContext;
+}
+async function sweepStaleGhosts(chatId, userId) {
+  return withCommitMutex(userId, chatId, async () => {
+    const entries = await listLmbEntries(chatId, userId, true);
+    const ghosts = entries.filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled);
+    if (ghosts.length === 0)
+      return 0;
+    const messages = await readMessages(chatId);
+    const byId = new Map(messages.map((m) => [m.id, m]));
+    let dropped = 0;
+    for (const g of ghosts) {
+      if (!ghostSourcesChanged(g, byId))
+        continue;
+      try {
+        await deleteEntry(g.raw.id, userId);
+        recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "removed", reason: "stale" });
+        if (typeof g.meta.sceneNumber === "number") {
+          recordFreedGhostNumber(userId, chatId, g.meta.msgIds, g.meta.sceneNumber);
+        }
+        dropped++;
+      } catch (err) {
+        warn(`ghost sweep: failed to delete stale ghost ${g.raw.id}: ${describeError(err)}`);
+      }
+    }
+    if (dropped > 0) {
+      invalidateBookCache(userId, chatId);
+      cb?.onStateChange(userId, chatId);
+    }
+    return dropped;
+  });
+}
+function ghostSourcesChanged(ghost, messages) {
+  const sigs = ghost.meta.msgSigs;
+  const haveSigs = sigs?.length === ghost.meta.msgIds.length;
+  return ghost.meta.msgIds.some((id, i) => {
+    const message = messages.get(id);
+    return !message || isExcluded(message) || haveSigs && messageSource(message) !== sigs[i];
+  });
+}
+async function promoteGhostChapters(chatId, profile, userId, automation = false, onlyEntryId) {
+  if (onlyEntryId !== undefined)
+    await requireForkShelf(chatId, userId);
+  return withCommitMutex(userId, chatId, async () => {
+    const entries = await listLmbEntries(chatId, userId, true);
+    const ghosts = entries.filter((e) => (onlyEntryId === undefined || e.raw.id === onlyEntryId) && e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled).sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
+    if (ghosts.length === 0)
+      return 0;
+    const messages = await readMessages(chatId);
+    const byId = new Map(messages.map((m) => [m.id, m]));
+    const realCoverage = await buildCoverage(chatId, userId, entries);
+    const due = new Set(ghostsToFile(ghosts.filter((g) => !ghostSourcesChanged(g, byId)), messages, realCoverage, profile));
+    const promoted = [];
+    let failure = null;
+    let zombies = 0;
+    for (const g of ghosts) {
+      if (g.meta.msgIds.length === 0)
+        continue;
+      const stale = ghostSourcesChanged(g, byId);
+      if (stale || g.meta.msgIds.some((id) => realCoverage.coveredBy.has(id))) {
+        if (onlyEntryId !== undefined)
+          return 0;
+        try {
+          await deleteEntry(g.raw.id, userId);
+          recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "removed", reason: stale ? "stale" : "coverage_changed" });
+          if (typeof g.meta.sceneNumber === "number") {
+            recordFreedGhostNumber(userId, chatId, g.meta.msgIds, g.meta.sceneNumber);
+          }
+          zombies++;
+        } catch (err) {
+          warn(`ghost promotion: failed to delete invalid ghost ${g.raw.id}: ${describeError(err)}`);
+        }
+        continue;
+      }
+      if (!due.has(g) && onlyEntryId === undefined)
+        continue;
+      try {
+        await promoteGhostEntry(g, userId);
+        for (const id of g.meta.msgIds)
+          realCoverage.coveredBy.set(id, g.raw.id);
+        recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "success", numbers: { lag: profile.lagValue, sourceCount: g.meta.msgIds.length } });
+        promoted.push(g);
+      } catch (err) {
+        failure ??= err;
+        warn(`ghost promotion failed for ${g.raw.id}: ${describeError(err)}`);
+        recordDiagnostic(userId, { event: "ghost", chatId, entryId: g.raw.id, outcome: "failed", reason: diagnosticErrorReason(err) });
+      }
+    }
+    if (failure)
+      failToast(userId, "chapter", failure);
+    if (zombies > 0) {
+      invalidateBookCache(userId, chatId);
+      if (promoted.length === 0)
+        cb?.onStateChange(userId, chatId);
+    }
+    if (promoted.length === 0)
+      return 0;
+    invalidateBookCache(userId, chatId);
+    if (profile.hideCoveredMessages) {
+      const coveredBy = new Map;
+      for (const g of promoted) {
+        for (const id of g.meta.msgIds)
+          coveredBy.set(id, g.raw.id);
+      }
+      await syncHiddenForCoveredMessages(chatId, messages, { coveredBy, activeEntries: [], volumes: [], arcs: [], chapters: [] }, userId, true).catch((err) => warn(`ghost promotion hide failed: ${describeError(err)}`));
+    }
+    for (const g of promoted) {
+      publishChapterCreated(userId, {
+        chatId,
+        chapterEntryId: g.raw.id,
+        bookId: g.raw.world_book_id,
+        sourceMessageIds: g.meta.msgIds,
+        summaryText: g.raw.content || "",
+        model: g.meta.model,
+        title: g.meta.title
+      });
+    }
+    cb?.onToast(userId, "success", t("backend.pipeline.promoteGhostChapters.memoriaShelvedGhostChapter", { length: promoted.length }), automation);
+    cb?.onStateChange(userId, chatId);
+    return promoted.length;
+  });
+}
+async function hasPromotableGhost(chatId, profile, userId) {
+  const entries = await listLmbEntries(chatId, userId, true);
+  if (!entries.some((e) => e.meta.ghost === true))
+    return false;
+  return ghostsToFile(entries, await readMessages(chatId), await buildCoverage(chatId, userId, entries), profile).length > 0;
+}
+async function cleanupGhostsAfterModeOff(chatId, profile, userId) {
+  const entries = await listLmbEntries(chatId, userId);
+  if (!entries.some((e) => e.meta.tier === 1 && e.meta.ghost === true))
+    return;
+  await sweepStaleGhosts(chatId, userId);
+  await promoteGhostChapters(chatId, profile, userId, true);
+  await withCommitMutex(userId, chatId, async () => {
+    const current = await listLmbEntries(chatId, userId, true);
+    const due = new Set(ghostsToFile(current, await readMessages(chatId), await buildCoverage(chatId, userId, current), profile));
+    const remaining = current.filter((e) => e.meta.tier === 1 && e.meta.ghost === true && e.raw.disabled && !due.has(e));
+    for (const g of remaining) {
+      await deleteEntry(g.raw.id, userId).catch((err) => warn(`mode-off ghost cleanup failed for ${g.raw.id}: ${describeError(err)}`));
+    }
+    if (remaining.length > 0) {
+      invalidateBookCache(userId, chatId);
+      cb?.onStateChange(userId, chatId);
+    }
+  });
+}
+var freedGhostNumbers, FREED_NUMBERS_CAP = 20, FREED_MAP_CAP = 200;
+var init_ghosts = __esm(() => {
+  init_i18n();
+  init_coverage();
+  init_window();
+  init_messages();
+  init_visibility();
+  init_diagnostics();
+  init_fork();
+  init_hooks();
+  init_runtime();
+  init_commit_lock();
+  init_world_book();
+  init_busy();
+  init_feedback();
+  init_sources();
+  freedGhostNumbers = new Map;
+});
+
+// src/backend/shelf/chapter.ts
+async function createChapterAuto(chatId, profile, settings, userId, automation = false, ghost = false, manual = false) {
+  if (automation && !ghost && getPendingPreviews(userId, chatId).some((p) => p.kind === "chapter")) {
+    recordDiagnostic(userId, { event: "automation", chatId, step: "chapters", outcome: "skipped", reason: "preview" });
+    return null;
+  }
+  if (!setBusy(userId, chatId, "chapter", t("backend.pipeline.createChapterAuto.memoriaIsFilingAChapter")))
+    return null;
+  try {
+    await requireForkShelf(chatId, userId);
+    if (ghost) {
+      const { profile: liveProfile } = await chatPolicy(userId, chatId);
+      if (!liveProfile || !extraContextActive(liveProfile)) {
+        recordDiagnostic(userId, { event: "automation", chatId, step: "chapters", mode: "ghost", outcome: "skipped", reason: "stale" });
+        return null;
+      }
+    }
+    const messages = await readMessages(chatId);
+    if (!messages || messages.length === 0) {
+      recordDiagnostic(userId, { event: "automation", chatId, step: "chapters", outcome: "skipped", reason: "empty" });
+      return null;
+    }
+    const effProfile = ghost ? { ...profile, lagUnit: profile.codexLagUnit, lagValue: profile.codexLagValue } : profile;
+    const includeGhosts = ghost || extraContextActive(profile);
+    const coverage = await buildCoverage(chatId, userId, undefined, includeGhosts);
+    const window = selectUncoveredChapterWindow(messages, coverage, effProfile, manual && !ghost);
+    recordSelection(userId, chatId, effProfile, messages, coverage, window, ghost ? "ghost" : manual ? "manual" : "automatic");
+    if (window.length === 0)
+      return null;
+    return await runChapter(chatId, profile, settings, userId, messages, window, { automation, ghost });
+  } finally {
+    clearBusy(userId, chatId, "chapter");
+  }
+}
+async function createChapterFromRange(chatId, messageIds, profile, settings, userId, opts = {}) {
+  if (!setBusy(userId, chatId, "chapter", t("backend.pipeline.createChapterFromRange.memoriaIsFilingAChapter")))
+    return null;
+  try {
+    await requireForkShelf(chatId, userId);
+    const messages = await readMessages(chatId);
+    const set = new Set(messageIds);
+    const liveIds = new Set(messages.map((m) => m.id));
+    const window = messages.filter((m) => set.has(m.id) && !isExcluded(m));
+    if (window.length !== set.size)
+      throw changedSources();
+    const entries = await listLmbEntries(chatId, userId, true);
+    const coverage = await buildCoverage(chatId, userId, entries, extraContextActive(profile));
+    const realCoverage = await buildCoverage(chatId, userId, entries.filter((e) => e.raw.id !== opts.replacesEntryId));
+    if (window.some((m) => realCoverage.coveredBy.has(m.id))) {
+      throw new Error(t("backend.pipeline.createChapterFromRange.alreadyFiled"));
+    }
+    recordSelection(userId, chatId, profile, messages, coverage, window, opts.replacesEntryId ? "regenerate" : "selected", opts.replacesEntryId);
+    recordDiagnostic(userId, { event: "action", chatId, mode: opts.replacesEntryId ? "regenerate" : "selected", numbers: { requested: messageIds.length, selected: window.length, missing: messageIds.filter((id) => !liveIds.has(id)).length } });
+    if (window.length === 0)
+      return null;
+    return await runChapter(chatId, profile, settings, userId, messages, window, { replacesEntryId: opts.replacesEntryId });
+  } finally {
+    clearBusy(userId, chatId, "chapter");
+  }
+}
+function selectPreviousChapters(coverage, messages, window, count, replacesEntryId) {
+  if (count <= 0)
+    return [];
+  const positions = new Map(messages.map((m, i) => [m.id, i]));
+  const first = positions.get(window[0].id);
+  const end = (e) => e.meta.isRoot ? e.meta.lastMsgIdx ?? -1 : liveEndPosition(e.meta.msgIds, undefined, positions);
+  return coverage.activeEntries.filter((e) => e.meta.tier === 1 && e.raw.id !== replacesEntryId && end(e) < first).sort((a, b) => end(a) - end(b)).slice(-count);
+}
+async function runChapter(chatId, profile, settings, userId, allMessages, window, opts = {}) {
+  const { replacesEntryId } = opts;
+  const replacement = await captureReplacement(chatId, userId, replacesEntryId, window.map((m) => m.id));
+  const automation = opts.automation === true;
+  const ghost = opts.ghost === true;
+  const retrySelection = ghost ? undefined : { sourceMessageIds: window.map((m) => m.id), replacesEntryId };
+  nyaaToast(userId, "fire", automation);
+  const entries = await listLmbEntries(chatId, userId);
+  const coverage = await buildCoverage(chatId, userId, entries, ghost || extraContextActive(profile));
+  const previousMemories = selectPreviousChapters(coverage, allMessages, window, profile.previousMemoriesCount, replacesEntryId);
+  recordDiagnostic(userId, {
+    event: "context",
+    chatId,
+    replacesEntryId,
+    mode: "chapter",
+    flags: { automation, ghost, regeneration: !!replacesEntryId },
+    messageScope: "selected",
+    numbers: { previous: previousMemories.length, selected: window.length },
+    messages: window.map((m) => ({ id: m.id, index: m.index_in_chat })),
+    entries: diagnosticEntries(previousMemories)
+  });
+  const provisionalSceneNumber = await nextSceneNumber(chatId, 1, userId);
+  const opener = buildChapterHeader(provisionalSceneNumber, window.length);
+  const outcome = await runWithRetry(profile.retryCount + 1, async () => {
+    const controller = new AbortController;
+    registerAborter(userId, chatId, "chapter", controller);
+    try {
+      return await summarizeChapter(profile, settings.customPresets, chatId, window, previousMemories, userId, opener, {
+        externalSignal: controller.signal,
+        onProgress: (chars, thinking) => updateProgressNumbers(userId, chatId, "chapter", chars, thinking),
+        onDelta: (kind, delta) => appendStreamText(userId, chatId, "chapter", kind, delta)
+      });
+    } finally {
+      aborters.delete(busyKey(userId, chatId, "chapter"));
+    }
+  }, (n, err) => {
+    recordDiagnostic(userId, { event: "retry", chatId, mode: "chapter", outcome: "failed", reason: diagnosticErrorReason(err), numbers: { attempt: n } });
+    warn(`chapter attempt ${n} failed: ${describeError(err)}`);
+    nyaaToast(userId, "retry", automation);
+  });
+  if (!outcome.ok) {
+    if (outcome.err instanceof AbortedSummarizerError) {
+      cb?.onToast(userId, "info", t("backend.pipeline.runChapter.memoriaSetsThePenDown"));
+      cb?.onStateChange(userId, chatId);
+      return null;
+    }
+    recordFailure(userId, chatId, "chapter", outcome.retries, outcome.err, retrySelection);
+    failToast(userId, "chapter", outcome.err);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+  clearLastFailure(userId, chatId);
+  const result = outcome.value;
+  if (replacement)
+    replacementSources.set(result, replacement);
+  const firstIdx = window[0].index_in_chat;
+  const lastIdx = window[window.length - 1].index_in_chat;
+  if (profile.showMemoryPreviews && !ghost) {
+    const draft = makePreview("chapter", chatId, window, result, firstIdx, lastIdx, replacesEntryId);
+    pushPreview(userId, chatId, draft);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+  try {
+    const entryId = await commitChapter(chatId, profile, userId, window, result, firstIdx, lastIdx, allMessages, false, replacesEntryId, ghost);
+    nyaaToast(userId, "success", automation);
+    return entryId;
+  } catch (err) {
+    warn(`commitChapter failed: ${describeError(err)}`);
+    recordFailure(userId, chatId, "chapter", 0, err, retrySelection, "save");
+    failToast(userId, "chapter", err);
+    cb?.onStateChange(userId, chatId);
+    return null;
+  }
+}
+async function commitChapter(chatId, profile, userId, window, result, firstIdx, lastIdx, allMessages, fromPreview, replacesEntryId, ghost = false) {
+  return withCommitMutex(userId, chatId, async () => {
+    if (ghost) {
+      const { profile: liveProfile } = await chatPolicy(userId, chatId);
+      if (!liveProfile || !extraContextActive(liveProfile)) {
+        throw new Error(t("backend.pipeline.commitChapter.extraContextModeWasTurnedOffWhile"));
+      }
+    }
+    const liveMessages = await readMessages(chatId);
+    const liveById = new Map(liveMessages.map((m) => [m.id, m]));
+    if (window.some((m) => {
+      const live = liveById.get(m.id);
+      return !live || isExcluded(live) || messageSource(live) !== messageSource(m);
+    }))
+      throw changedSources();
+    window = window.map((m) => liveById.get(m.id));
+    allMessages = liveMessages;
+    firstIdx = window[0].index_in_chat;
+    lastIdx = window[window.length - 1].index_in_chat;
+    const freshEntries = await listLmbEntries(chatId, userId, true);
+    await assertReplacementActive(freshEntries, replacesEntryId, chatId, userId, result);
+    const entriesForCoverage = replacesEntryId ? freshEntries.filter((e) => e.raw.id !== replacesEntryId) : freshEntries;
+    const freshCoverage = await buildCoverage(chatId, userId, entriesForCoverage, ghost);
+    const validWindow = window.filter((m) => !freshCoverage.coveredBy.has(m.id));
+    if (validWindow.length === 0) {
+      const ghostById = new Map(freshEntries.map((e) => [e.raw.id, e.meta.ghost === true]));
+      const allGhost = window.every((m) => ghostById.get(freshCoverage.coveredBy.get(m.id) ?? "") === true);
+      throw new Error(allGhost ? t("backend.pipeline.commitChapter.thoseMessagesAreAlreadyStagedAsA") : t("backend.pipeline.commitChapter.allMessagesInThisWindowWereJust"));
+    }
+    if (validWindow.length < window.length) {
+      recordDiagnostic(userId, { event: "commit", chatId, mode: "chapter", outcome: "pending", reason: "coverage_changed", numbers: { requested: window.length, selected: validWindow.length } });
+      throw changedSources();
+    }
+    const book = await ensureBookForChat(chatId, userId);
+    const replacedEntry = replacesEntryId ? freshEntries.find((e) => e.raw.id === replacesEntryId) : undefined;
+    let sceneNumber;
+    let freedTaken = null;
+    if (typeof replacedEntry?.meta.sceneNumber === "number") {
+      sceneNumber = replacedEntry.meta.sceneNumber;
+    } else {
+      freedTaken = ghost ? takeFreedGhostNumber(userId, chatId, new Set(window.map((m) => m.id))) : null;
+      sceneNumber = freedTaken ?? await nextSceneNumber(chatId, 1, userId);
+    }
+    const title = fromPreview ? result.title?.trim() || t("backend.pipeline.title.chapterMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }) : deriveTitle(result, firstIdx + 1, lastIdx + 1);
+    const msgIds = window.map((m) => m.id);
+    const meta = {
+      tier: 1,
+      chatId,
+      msgIds,
+      firstMsgIdx: firstIdx >= 0 ? firstIdx : undefined,
+      lastMsgIdx: lastIdx >= 0 ? lastIdx : undefined,
+      tokenCountInput: window.reduce((acc, m) => acc + approximateTokensFromChars((m.content || "").length), 0),
+      tokenCountOutput: result.usageCompletionTokens || approximateTokensFromChars(result.content.length),
+      model: result.model,
+      connectionId: result.connectionId,
+      createdAt: Date.now(),
+      title,
+      shortComment: result.shortComment,
+      presetKey: result.presetKey,
+      sceneNumber,
+      rawOutput: result.rawOutput,
+      ...ghost ? { ghost: true, msgSigs: window.map((m) => msgSig(m.role, m.content || "")) } : {}
+    };
+    const baseComment = meta.title ?? t("backend.pipeline.baseComment.chapterMsgs", { firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 });
+    const comment = `#${sceneNumber} - ${baseComment}`;
+    const opener = buildChapterHeader(sceneNumber, msgIds.length);
+    const finalContent = `${opener}
+
+${result.content}`;
+    let entry;
+    try {
+      entry = await createChapterEntry(book.id, meta, finalContent, comment, userId, result.keywords ?? [], ghost, replacedEntry);
+    } catch (err) {
+      if (freedTaken !== null)
+        recordFreedGhostNumber(userId, chatId, msgIds, freedTaken);
+      throw err;
+    }
+    recordDiagnostic(userId, { event: "commit", chatId, entryId: entry.id, replacesEntryId, outcome: "success", entries: diagnosticEntries([{ raw: entry, meta }]) });
+    if (!ghost) {
+      const selectedIds = new Set(msgIds);
+      for (const staged of freshEntries) {
+        if (staged.meta.tier !== 1 || !staged.meta.ghost || !staged.raw.disabled || !staged.meta.msgIds.some((id) => selectedIds.has(id)))
+          continue;
+        try {
+          await deleteEntry(staged.raw.id, userId);
+          recordDiagnostic(userId, { event: "ghost", chatId, entryId: staged.raw.id, outcome: "removed", reason: "coverage_changed" });
+          const remaining = staged.meta.msgIds.filter((id) => !selectedIds.has(id));
+          if (remaining.length && typeof staged.meta.sceneNumber === "number") {
+            recordFreedGhostNumber(userId, chatId, remaining, staged.meta.sceneNumber);
+          }
+        } catch (err) {
+          warn(`failed to remove replaced ghost ${staged.raw.id}: ${describeError(err)}`);
+        }
+      }
+    }
+    invalidateBookCache(userId, chatId);
+    if (profile.hideCoveredMessages && !ghost) {
+      try {
+        await syncHiddenForCoveredMessages(chatId, allMessages, {
+          coveredBy: new Map(window.map((m) => [m.id, entry.id])),
+          activeEntries: [],
+          volumes: [],
+          arcs: [],
+          chapters: []
+        }, userId, true);
+      } catch (err) {
+        cb?.onToast(userId, "warn", t("updates.visibility"));
+        warn(`setMessagesHidden failed: ${describeError(err)}`);
+      }
+    }
+    if (!ghost) {
+      publishChapterCreated(userId, {
+        chatId,
+        chapterEntryId: entry.id,
+        bookId: book.id,
+        sourceMessageIds: meta.msgIds,
+        summaryText: finalContent,
+        model: result.model,
+        title: meta.title
+      });
+    }
+    cb?.onStateChange(userId, chatId);
+    return entry.id;
+  });
+}
+var init_chapter = __esm(() => {
+  init_i18n();
+  init_tiers();
+  init_store();
+  init_coverage();
+  init_messages();
+  init_window();
+  init_visibility();
+  init_diagnostics();
+  init_fork();
+  init_hooks();
+  init_runtime();
+  init_scope();
+  init_summarizer();
+  init_commit_lock();
+  init_world_book();
+  init_busy();
+  init_failures();
+  init_feedback();
+  init_ghosts();
+  init_previews();
+  init_sources();
+});
+
+// src/backend/shelf/drain.ts
+async function drainChapterBacklog(chatId, profile, settings, userId, automation = false, ghost = false) {
+  let made = 0;
+  for (let i = 0;i < CHAPTER_BACKLOG_CAP; i++) {
+    const created = await createChapterAuto(chatId, profile, settings, userId, automation, ghost).catch((err) => {
+      warn(`${ghost ? "ghost " : ""}createChapterAuto failed: ${describeError(err)}`);
+      recordDiagnostic(userId, { event: "automation", chatId, step: "chapters", mode: ghost ? "ghost" : "chapter", outcome: "failed", reason: diagnosticErrorReason(err) });
+      return null;
+    });
+    if (!created)
+      break;
+    made++;
+  }
+  return made;
+}
+function drainGhostBacklog(chatId, profile, settings, userId, automation = false) {
+  return drainChapterBacklog(chatId, profile, settings, userId, automation, true);
+}
+async function drainArcBacklog(chatId, profile, settings, userId, automation = false) {
+  return drainSummaryBacklog(2, chatId, profile, settings, userId, automation);
+}
+async function maybeRunPipeline(chatId, profile, settings, userId, failed = (step) => (err) => warn(`${step} failed: ${describeError(err)}`)) {
+  const promote = () => promoteGhostChapters(chatId, profile, userId, true).catch(failed("promotion"));
+  if (extraContextActive(profile)) {
+    await sweepStaleGhosts(chatId, userId).catch(failed("sweep"));
+    await promote();
+  } else {
+    await cleanupGhostsAfterModeOff(chatId, profile, userId).catch(failed("sweep"));
+  }
+  const skip = (step, reason) => void recordDiagnostic(userId, { event: "automation", chatId, step, outcome: "skipped", reason });
+  if (!profile.autoCreate)
+    return skip("chapters", "automation_off");
+  await ensureForkAdoption(chatId, userId).catch(failed("adoption"));
+  if (await forkShelfPending(chatId, userId).catch((err) => {
+    failed("adoption")(err);
+    return false;
+  }))
+    return skip("adoption", "adoption");
+  if (!profile.autoCreateChapter)
+    skip("chapters", "automation_off");
+  if (profile.autoCreateChapter) {
+    if (extraContextActive(profile)) {
+      if (await drainGhostBacklog(chatId, profile, settings, userId, true) > 0)
+        await promote();
+    } else {
+      await drainChapterBacklog(chatId, profile, settings, userId, true);
+    }
+  }
+  await maybeRunArcCheck(chatId, profile, settings, userId, true);
+}
+async function maybeRunArcCheck(chatId, profile, settings, userId, automation = false) {
+  if (!profile.autoCreate)
+    return;
+  if (profile.autoCreateArc && profile.arcTrigger !== "manual") {
+    await drainArcBacklog(chatId, profile, settings, userId, automation);
+  }
+  for (const tier of HIGHER_TIERS) {
+    if (profile.higherTiers[tier].enabled)
+      await drainHigherBacklog(tier, chatId, profile, settings, userId, automation);
+  }
+}
+async function drainHigherBacklog(tier, chatId, profile, settings, userId, automation = false) {
+  return drainSummaryBacklog(tier, chatId, profile, settings, userId, automation);
+}
+async function createSummaryAuto(tier, chatId, profile, settings, userId, automation, closedOnly = false) {
+  if (getPendingPreviews(userId, chatId).some((p) => p.kind === TIER_KINDS[tier - 1]))
+    return null;
+  const coverage = await buildCoverage(chatId, userId, await listTimelineEntries(chatId, userId));
+  const sourceTier = tier - 1;
+  const batch = selectBindingBatch(coverage.activeEntries, sourceTier, summaryBindingRule(profile, tier), closedOnly);
+  if (!batch.length)
+    return null;
+  const ids = batch.map((e) => e.raw.id);
+  return tier === 2 ? createArcFromChapters(chatId, ids, profile, settings, userId, { automation }) : createHigherFromEntries(tier, chatId, ids, profile, settings, userId, { automation });
+}
+async function drainSummaryBacklog(tier, chatId, profile, settings, userId, automation, closedOnly = false) {
+  let made = 0;
+  for (let i = 0;i < 100; i++) {
+    const created = await createSummaryAuto(tier, chatId, profile, settings, userId, automation, closedOnly);
+    if (!created)
+      break;
+    made++;
+  }
+  return made;
+}
+async function repairSummaryTimeline(chatId, profile, settings, userId) {
+  let made = 0;
+  for (const tier of [2, ...HIGHER_TIERS]) {
+    const before = getLastFailure(userId, chatId);
+    made += await drainSummaryBacklog(tier, chatId, profile, settings, userId, true, true);
+    const failure = getLastFailure(userId, chatId);
+    if (failure && failure !== before)
+      break;
+  }
+  return made;
+}
+function resumeSummaryBinding(chatId, userId) {
+  const key = `${userId}::${chatId}`;
+  const running = summaryResumes.get(key);
+  if (running)
+    return running;
+  const run = (async () => {
+    const { settings, profile, books } = await chatPolicy(userId, chatId);
+    if (!books || !profile)
+      return;
+    await ensureForkAdoption(chatId, userId);
+    if (await forkShelfPending(chatId, userId))
+      return;
+    if (getBusy(userId).some((entry) => entry.chatId === chatId))
+      return;
+    const before = getLastFailure(userId, chatId);
+    await repairSummaryTimeline(chatId, profile, settings, userId);
+    const failure = getLastFailure(userId, chatId);
+    if (failure && failure !== before)
+      return;
+    await maybeRunArcCheck(chatId, profile, settings, userId, true);
+  })().finally(() => summaryResumes.delete(key));
+  summaryResumes.set(key, run);
+  return run;
+}
+var CHAPTER_BACKLOG_CAP = 500, summaryResumes;
+var init_drain = __esm(() => {
+  init_tiers();
+  init_binding();
+  init_coverage();
+  init_diagnostics();
+  init_fork();
+  init_runtime();
+  init_scope();
+  init_bind();
+  init_busy();
+  init_chapter();
+  init_failures();
+  init_ghosts();
+  init_previews();
+  init_sources();
+  summaryResumes = new Map;
+});
+
+// src/backend/codex/run.ts
 async function runChunk(chatId, userId, profile, plan, chunk, automation, externalSignal, progress, buildUserText, wantLore = false) {
   const prevMode = plan.cursor.relationsTableMode;
   const diskMode = prevMode ?? profile.codexRelationsTable;
@@ -17472,7 +18594,7 @@ async function runChunk(chatId, userId, profile, plan, chunk, automation, extern
   }
   cb2?.onStateChange(userId, chatId);
 }
-async function drain(chatId, userId, profile, lagValue, requireWindow, automation) {
+async function drain(chatId, userId, profile, lagValue, requireWindow, automation, undo = true) {
   if (!setBusy(userId, chatId, "codex", t("backend.codex.index.drain.memoriaIsUpdatingTheCodex")))
     return null;
   const controller = new AbortController;
@@ -17499,8 +18621,8 @@ async function drain(chatId, userId, profile, lagValue, requireWindow, automatio
         break;
       }
       prevStartPos = plan.startPos;
-      if (automation && runs === 0)
-        await snapshotCodexForUndo(chatId, userId, t("backend.codex.index.maybeRunCodex.automaticUpdate"));
+      if (undo && runs === 0)
+        await snapshotCodexForUndo(chatId, userId, automation ? t("backend.codex.index.maybeRunCodex.automaticUpdate") : "update");
       const chunk = takeWindow(plan.compressible, profile.codexWindowUnit, profile.codexWindowValue, profile.codexTokenBreakpoint);
       await runChunk(chatId, userId, profile, plan, chunk, automation, controller.signal, progress);
       runs++;
@@ -17545,7 +18667,7 @@ async function maybeRunCodex(chatId, profile, settings, userId) {
     reportCodexFailure(userId, chatId, "update", err);
   }
 }
-async function runCodexNow(chatId, profile, userId, mode = "slow", settings = null) {
+async function runCodexNow(chatId, profile, userId, mode = "slow", settings = null, undo = true) {
   if (getBusy(userId).some((b) => b.kind === "codex" && b.chatId === chatId)) {
     cb2?.onToast(userId, "warn", t("backend.codex.index.runCodexNow.memoriaIsAlreadyUpdatingTheCodex"));
     return;
@@ -17556,14 +18678,14 @@ async function runCodexNow(chatId, profile, userId, mode = "slow", settings = nu
   }
   await ensureCodexEntriesSynced(chatId, userId, profile);
   try {
-    const runs = mode === "slow" ? await drain(chatId, userId, profile, 0, false, false) : await catchupCodex(chatId, profile, settings, userId, mode);
+    const runs = mode === "slow" ? await drain(chatId, userId, profile, 0, false, false, undo) : await catchupCodex(chatId, profile, settings, userId, mode, undo);
     if (runs === 0) {
       const cursor = await loadCursor(chatId, userId).catch(() => null);
       if (cursor && CODEX_FILE_KEYS.every((k) => cursor.fileStates[k] === "frozen")) {
         cb2?.onToast(userId, "info", t("backend.codex.index.runCodexNow.everyCodexRecordIsFrozenUnfreezeOne"));
         return;
       }
-      const swept = await maybeReconcileSweep(chatId, profile, userId);
+      const swept = await maybeReconcileSweep(chatId, profile, userId, undo);
       if (!swept)
         cb2?.onToast(userId, "info", t("backend.codex.index.runCodexNow.theCodexIsAlreadyCaughtUp"));
     }
@@ -17579,126 +18701,7 @@ async function runCodexNow(chatId, profile, userId, mode = "slow", settings = nu
     }
   }
 }
-function liveSpan(e, posById) {
-  let start = Number.MAX_SAFE_INTEGER;
-  let end = -1;
-  for (const id of e.meta.msgIds) {
-    const p = posById.get(id);
-    if (p === undefined)
-      continue;
-    if (p < start)
-      start = p;
-    if (p > end)
-      end = p;
-  }
-  return { start, end };
-}
-function entryBlock(e) {
-  const head = (e.raw.comment || "").trim();
-  const text = (e.raw.content || "").trim();
-  return head ? `[${head}]
-${text}` : text;
-}
-function nextSummaryBatch(plan, chapters, profile) {
-  const posById = new Map(plan.messages.map((m, i) => [m.id, i]));
-  const spans = chapters.map((e) => ({ e, ...liveSpan(e, posById) })).filter((s) => s.end >= plan.startPos && s.start !== Number.MAX_SAFE_INTEGER).sort((a, b) => a.start - b.start || a.end - b.end);
-  if (spans.length === 0)
-    return null;
-  const budget = Math.max(4000, profile.codexTokenBreakpoint);
-  const blocks = [];
-  let used = 0;
-  let pos = plan.startPos;
-  let endIdx = -1;
-  for (const s of spans) {
-    if (s.end < pos)
-      continue;
-    if (s.start > pos) {
-      let gapEnd = s.start - 1;
-      if (blocks.length === 0) {
-        let acc = 0;
-        for (let i = pos;i < s.start; i++) {
-          acc += approximateTokensFromChars((plan.messages[i].content || "").length);
-          if (acc >= budget && i < s.start - 1) {
-            gapEnd = i;
-            break;
-          }
-        }
-      }
-      const gapText = renderTranscript(plan.messages.slice(pos, gapEnd + 1), true, pos);
-      if (gapText.trim()) {
-        const gapTokens = approximateTokensFromChars(gapText.length);
-        if (blocks.length > 0 && used + gapTokens > budget)
-          break;
-        blocks.push(`RAW TURNS (no chapter covers messages ${pos + 1}-${gapEnd + 1} of ${plan.messages.length}):
-${gapText}`);
-        used += gapTokens;
-      }
-      pos = gapEnd + 1;
-      endIdx = Math.max(endIdx, gapEnd);
-      if (gapEnd < s.start - 1)
-        break;
-      if (used >= budget)
-        break;
-    }
-    const block = entryBlock(s.e);
-    const tokens = approximateTokensFromChars(block.length);
-    if (blocks.length > 0 && used + tokens > budget)
-      break;
-    blocks.push(block);
-    used += tokens;
-    pos = Math.max(pos, s.end + 1);
-    endIdx = Math.max(endIdx, s.end);
-    if (used >= budget)
-      break;
-  }
-  if (endIdx < plan.startPos || blocks.length === 0)
-    return null;
-  return { endIdx, blocks };
-}
-async function activeStoryContext(chatId, userId, messages) {
-  const entries = await listLmbEntries(chatId, userId);
-  const coverage = await buildCoverage(chatId, userId, entries, true);
-  const posById = new Map(messages.map((m, i) => [m.id, i]));
-  const items = coverage.activeEntries.map((e) => {
-    const s = liveSpan(e, posById);
-    return { pos: s.start !== Number.MAX_SAFE_INTEGER ? s.start : e.meta.firstMsgIdx ?? 0, text: entryBlock(e) };
-  }).filter((b) => b.text);
-  let lastCovered = -1;
-  for (let i = 0;i < messages.length; i++) {
-    if (coverage.coveredBy.has(messages[i].id))
-      lastCovered = i;
-  }
-  const tailStart = lastCovered + 1;
-  let runStart = -1;
-  let runHasContent = false;
-  const flushRun = (endIdx) => {
-    if (runStart !== -1 && runHasContent) {
-      const text = renderTranscript(messages.slice(runStart, endIdx + 1), true, runStart);
-      if (text.trim()) {
-        items.push({ pos: runStart, text: `RAW TURNS (no summary covers messages ${runStart + 1}-${endIdx + 1}):
-${text}` });
-      }
-    }
-    runStart = -1;
-    runHasContent = false;
-  };
-  for (let i = 0;i < tailStart; i++) {
-    const m = messages[i];
-    if (coverage.coveredBy.has(m.id)) {
-      flushRun(i - 1);
-      continue;
-    }
-    if (runStart === -1)
-      runStart = i;
-    if ((m.content || "").trim() && !isExcluded(m))
-      runHasContent = true;
-  }
-  flushRun(tailStart - 1);
-  const books = items.sort((a, b) => a.pos - b.pos).map((b) => b.text);
-  const tailText = tailStart < messages.length ? renderTranscript(messages.slice(tailStart), true, tailStart) : "";
-  return { books, tailTranscript: tailText.trim() ? tailText : null };
-}
-async function catchupCodex(chatId, profile, settings, userId, mode) {
+async function catchupCodex(chatId, profile, settings, userId, mode, undo) {
   if (!setBusy(userId, chatId, "codex", t("backend.codex.index.catchupCodex.memoriaIsCatchingUpTheCodex", { choice: mode === "ultra" ? "yes" : "no" }))) {
     cb2?.onToast(userId, "warn", t("backend.codex.index.catchupCodex.memoriaIsAlreadyWorkingOnTheCodex"));
     return null;
@@ -17712,13 +18715,18 @@ async function catchupCodex(chatId, profile, settings, userId, mode) {
     }, { once: true });
     const shelfPending = await forkShelfPending(chatId, userId).catch(() => false);
     if (settings && profile.autoCreate && !profile.showMemoryPreviews && !shelfPending) {
-      await drainChapterBacklog(chatId, profile, settings, userId, true);
+      if (profile.autoCreateChapter)
+        await drainChapterBacklog(chatId, profile, settings, userId, true);
       await maybeRunArcCheck(chatId, profile, settings, userId, true);
     }
     if (controller.signal.aborted)
       throw new AbortedSummarizerError;
     const progress = { chars: 0, thinking: 0 };
     let runs = 0;
+    const saveUndo = async () => {
+      if (undo && runs === 0)
+        await snapshotCodexForUndo(chatId, userId, "update");
+    };
     if (mode === "fast") {
       const entries = await listLmbEntries(chatId, userId);
       const coverage = await buildCoverage(chatId, userId, entries, true);
@@ -17739,6 +18747,7 @@ async function catchupCodex(chatId, profile, settings, userId, mode) {
         const batch = nextSummaryBatch(plan, coverage.chapters, profile);
         if (!batch)
           break;
+        await saveUndo();
         await runChunk(chatId, userId, profile, plan, plan.messages.slice(plan.startPos, batch.endIdx + 1), false, controller.signal, progress, (ctx, bundle, notes, label) => buildCodexSummaryCatchupMessage(ctx, bundle, batch.blocks, label, notes));
         runs++;
       }
@@ -17748,6 +18757,7 @@ async function catchupCodex(chatId, profile, settings, userId, mode) {
       return runs;
     if (CODEX_FILE_KEYS.every((k) => plan.cursor.fileStates[k] === "frozen"))
       return runs;
+    await saveUndo();
     if (mode === "ultra") {
       const { books, tailTranscript } = await activeStoryContext(chatId, userId, plan.messages);
       await runChunk(chatId, userId, profile, plan, plan.messages.slice(plan.startPos), false, controller.signal, progress, (ctx, bundle, notes, label, lore) => buildCodexUltraMessage(ctx, bundle, books, tailTranscript, label, notes, lore), true);
@@ -17759,7 +18769,7 @@ async function catchupCodex(chatId, profile, settings, userId, mode) {
     clearBusy(userId, chatId, "codex");
   }
 }
-async function maybeReconcileSweep(chatId, profile, userId) {
+async function maybeReconcileSweep(chatId, profile, userId, undo) {
   const plan = await planRun(chatId, userId, profile.codexLagUnit, 0);
   if (plan.compressible.length > 0 || !plan.reconcile)
     return false;
@@ -17774,6 +18784,8 @@ async function maybeReconcileSweep(chatId, profile, userId) {
   const controller = new AbortController;
   registerAborter(userId, chatId, "codex", controller);
   try {
+    if (undo)
+      await snapshotCodexForUndo(chatId, userId, "update");
     const diskMode = plan.cursor.relationsTableMode ?? profile.codexRelationsTable;
     const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: diskMode });
     const { books, tailTranscript } = await activeStoryContext(chatId, userId, plan.messages);
@@ -17838,160 +18850,6 @@ async function maybeReconcileSweep(chatId, profile, userId) {
     clearBusy(userId, chatId, "codex");
   }
 }
-function invalidateCodexTokenCounts(userId) {
-  tokenCountEpochs.set(userId, (tokenCountEpochs.get(userId) ?? 0) + 1);
-  for (const [chatId, cached] of fileTokensCache) {
-    if (cached.userId === userId)
-      fileTokensCache.delete(chatId);
-  }
-}
-function getCodexRevision(chatId) {
-  return codexRevisions.get(chatId) ?? 0;
-}
-function invalidateCodexInjectionCache(chatId, contentChanged = true) {
-  if (chatId) {
-    injectionTextCache.delete(chatId);
-    fileTokensCache.delete(chatId);
-    if (contentChanged)
-      codexRevisions.set(chatId, (codexRevisions.get(chatId) ?? 0) + 1);
-    while (codexRevisions.size > INJECTION_CACHE_CAP) {
-      const oldest = codexRevisions.keys().next().value;
-      if (oldest === undefined || oldest === chatId)
-        break;
-      codexRevisions.delete(oldest);
-    }
-  } else {
-    injectionTextCache.clear();
-    fileTokensCache.clear();
-  }
-}
-async function getCodexTokenCounts(chatId, userId, profile) {
-  const epoch = tokenCountEpochs.get(userId) ?? 0;
-  const cached = fileTokensCache.get(chatId);
-  if (cached && cached.userId === userId && cached.activationMode === profile.codexActivationMode && Date.now() - cached.at < INJECTION_CACHE_TTL_MS)
-    return cached.counts;
-  let counts = { files: {}, constant: 0, approximate: false };
-  if (await codexPresence(chatId, userId) === "present") {
-    const cursor = await loadCursor(chatId, userId);
-    const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: cursor.relationsTableMode ?? profile.codexRelationsTable });
-    counts = await measureCodexTokens(bundle, userId, cursor.fileStates, profile.codexActivationMode === "always");
-    if (profile.codexActivationMode === "vector_only")
-      counts.constant = 0;
-    const bookId = await findCodexBookForChat(chatId, userId);
-    if (bookId) {
-      counts.constant = 0;
-      for (const entry of await listAllEntries(bookId, userId)) {
-        if (readEntryMeta(entry)?.chatId !== chatId || entry.disabled || !entry.constant)
-          continue;
-        const count = await countCodexText(entry.content, userId);
-        counts.constant += count.tokens;
-        counts.approximate ||= count.approximate;
-      }
-    }
-    counts.approximate ||= problems.length > 0;
-  }
-  if (epoch === (tokenCountEpochs.get(userId) ?? 0)) {
-    fileTokensCache.set(chatId, { at: Date.now(), userId, activationMode: profile.codexActivationMode, counts });
-  }
-  while (fileTokensCache.size > INJECTION_CACHE_CAP) {
-    const oldest = fileTokensCache.keys().next().value;
-    if (oldest === undefined)
-      break;
-    fileTokensCache.delete(oldest);
-  }
-  return counts;
-}
-async function buildCodexInjectionText(chatId, userId, profile) {
-  if (!profile.codexEnabled)
-    return null;
-  const cached = injectionTextCache.get(chatId);
-  if (cached && Date.now() - cached.at < INJECTION_CACHE_TTL_MS)
-    return cached.text;
-  let exists;
-  try {
-    exists = await codexPresence(chatId, userId) === "present";
-  } catch (err) {
-    warn(`codex injection text skipped, storage fault: ${describeError(err)}`);
-    return null;
-  }
-  let text = null;
-  if (exists) {
-    const cursor = await loadCursor(chatId, userId);
-    const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
-    const { bundle } = await loadCodex(chatId, userId, { relationsTable: diskMode });
-    for (const key of CODEX_FILE_KEYS) {
-      const st = cursor.fileStates[key];
-      if (st === "noInject" || st === "frozen") {
-        bundle[key] = emptyCodexFile(key);
-      }
-    }
-    text = bundleIsEmpty(bundle) ? null : renderCodexForInjection(bundle) || null;
-  }
-  if (injectionTextCache.has(chatId))
-    injectionTextCache.delete(chatId);
-  injectionTextCache.set(chatId, { at: Date.now(), text });
-  while (injectionTextCache.size > INJECTION_CACHE_CAP) {
-    const oldest = injectionTextCache.keys().next().value;
-    if (oldest === undefined)
-      break;
-    injectionTextCache.delete(oldest);
-  }
-  return text;
-}
-async function publishCodexPool(chatId, userId, profile, changedFiles, reason) {
-  try {
-    let presence;
-    try {
-      presence = await codexPresence(chatId, userId);
-    } catch (err) {
-      warn(`codex pool publish skipped, storage fault: ${describeError(err)}`);
-      return;
-    }
-    if (presence === "absent") {
-      publishCodexWiped(chatId, userId);
-      return;
-    }
-    const cursor = await loadCursor(chatId, userId);
-    const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
-    const { bundle } = await loadCodex(chatId, userId, { relationsTable: diskMode });
-    const rendered = await buildCodexInjectionText(chatId, userId, profile);
-    publishCodexSnapshot(userId, chatId, {
-      chatId,
-      userId,
-      files: bundle,
-      fileStates: cursor.fileStates,
-      runs: cursor.runs,
-      updatedAt: Date.now()
-    }, rendered);
-    publishCodexUpdated({ chatId, userId, changedFiles, reason });
-  } catch (err) {
-    warn(`codex pool publish failed: ${describeError(err)}`);
-  }
-}
-async function getCodexPanelState(chatId, userId) {
-  const exists = await codexExists(chatId, userId);
-  if (!exists)
-    return { fileStates: {}, staleFiles: [], refreshPending: [] };
-  const cursor = await loadCursor(chatId, userId);
-  const staleFiles = [];
-  for (const [file, st] of Object.entries(cursor.fileStates)) {
-    if (st !== "frozen")
-      continue;
-    const at = cursor.frozenAtRuns[file];
-    if (typeof at === "number" && cursor.runs > at)
-      staleFiles.push(file);
-  }
-  return { fileStates: cursor.fileStates, staleFiles, refreshPending: cursor.refreshPending };
-}
-async function setCodexFileState(chatId, userId, file, state, relationsTableFallback) {
-  await withCursorLock(chatId, userId, async () => {
-    const cursor = await loadCursor(chatId, userId);
-    applyCodexFileState(cursor, file, state);
-    await saveCursor(chatId, cursor, userId);
-  });
-  invalidateCodexInjectionCache(chatId, false);
-  await syncEntriesGuarded(chatId, userId, relationsTableFallback);
-}
 async function rebuildCodex(chatId, profile, userId, mode = "slow", settings = null) {
   if (!setBusy(userId, chatId, "codex", t("backend.codex.index.rebuildCodex.memoriaIsClearingTheCodexForA"))) {
     cb2?.onToast(userId, "warn", t("backend.codex.index.rebuildCodex.memoriaIsAlreadyWorkingOnTheCodex"));
@@ -18040,7 +18898,1019 @@ async function rebuildCodex(chatId, profile, userId, mode = "slow", settings = n
   } finally {
     clearBusy(userId, chatId, "codex");
   }
-  await runCodexNow(chatId, profile, userId, mode, settings);
+  await runCodexNow(chatId, profile, userId, mode, settings, false);
+}
+var CATCHUP_PASS_CAP = 200;
+var init_run = __esm(() => {
+  init_i18n();
+  init_coverage();
+  init_messages();
+  init_fork();
+  init_hooks();
+  init_runtime();
+  init_busy();
+  init_drain();
+  init_feedback();
+  init_storage();
+  init_summarizer();
+  init_world_book();
+  init_agent();
+  init_backup();
+  init_cache();
+  init_callbacks();
+  init_context();
+  init_limits();
+  init_mirror();
+  init_plan();
+  init_prompt();
+  init_schema();
+  init_store();
+  init_sync();
+  init_tokens();
+  init_window2();
+});
+
+// src/backend/automation/cache-window.ts
+async function bindingCount(chatId, userId) {
+  return (await listLmbEntries(chatId, userId, true)).filter((entry) => entry.meta.tier >= 2).length;
+}
+async function liveSummaryIds(chatId, userId) {
+  return (await listLmbEntries(chatId, userId, true)).filter((entry) => !entry.raw.disabled).map((entry) => entry.raw.id).join();
+}
+async function runSummaryWindow(chatId, profile, settings, userId) {
+  const before = await liveSummaryIds(chatId, userId);
+  try {
+    await maybeRunPipeline(chatId, profile, settings, userId);
+  } finally {
+    if (await liveSummaryIds(chatId, userId) !== before)
+      bumpCacheEpoch(chatId, userId);
+  }
+}
+async function runCacheFriendlyWindow(chatId, profile, settings, userId, onToast) {
+  const key = `${userId}::${chatId}`;
+  const skip = (step, reason) => void recordDiagnostic(userId, { event: "automation", chatId, step, outcome: "skipped", reason });
+  if (running.has(key))
+    return skip("cache_window", "busy");
+  running.add(key);
+  try {
+    if (!profile.codexEnabled)
+      return await runSummaryWindow(chatId, profile, settings, userId);
+    await ensureForkAdoption(chatId, userId);
+    if (await forkShelfPending(chatId, userId) || await forkCodexPending(chatId, userId))
+      return skip("adoption", "adoption");
+    await ensureCodexEntriesSynced(chatId, userId, profile);
+    await sweepStaleGhosts(chatId, userId);
+    await drainGhostBacklog(chatId, profile, settings, userId, true);
+    if (!await hasPromotableGhost(chatId, profile, userId))
+      return skip("promotion", "no_window");
+    try {
+      await drainCodexForCacheWindow(chatId, userId, profile);
+    } catch (err) {
+      warn(`cache window codex run failed: ${describeError(err)}`);
+      reportCodexWindowFailure(userId, chatId, err);
+      onToast("warn", t("backend.cacheFriendly.codexMissedThisWindow"));
+    }
+    await promoteGhostChapters(chatId, profile, userId, true);
+    await syncCodexEntries(chatId, userId, profile.codexRelationsTable);
+    bumpCacheEpoch(chatId, userId);
+    const before = await bindingCount(chatId, userId);
+    await maybeRunArcCheck(chatId, profile, settings, userId, true);
+    if (await bindingCount(chatId, userId) !== before)
+      bumpCacheEpoch(chatId, userId);
+  } finally {
+    running.delete(key);
+  }
+}
+async function filedMessageChanged(chatId, messageId, userId, deleted) {
+  const cursor = await loadCursor(chatId, userId);
+  const consumed = cursor.consumedSigs.find((record) => record.id === messageId);
+  if (deleted) {
+    if (consumed)
+      return true;
+    const entries = await listLmbEntries(chatId, userId);
+    return entries.some((entry) => entry.meta.ghost !== true && entry.meta.msgIds.includes(messageId));
+  }
+  if (!consumed)
+    return false;
+  const live = (await readMessages(chatId)).find((message) => message.id === messageId);
+  return !!live && msgSig(live.role, live.content || "") !== consumed.sig;
+}
+var running;
+var init_cache_window = __esm(() => {
+  init_i18n();
+  init_mirror();
+  init_run();
+  init_store();
+  init_sync();
+  init_fork();
+  init_hooks();
+  init_diagnostics();
+  init_world_book();
+  init_runtime();
+  init_drain();
+  init_ghosts();
+  running = new Set;
+});
+
+// src/backend/automation/filing-check.ts
+function createCheckQueue(run, onQueued) {
+  const active = new Map;
+  const settled = new Set;
+  const keyOf = (userId, chatId) => JSON.stringify([userId, chatId]);
+  return {
+    check(userId, chatId, settles = true) {
+      const key = keyOf(userId, chatId);
+      const current = active.get(key);
+      if (current) {
+        current.again = true;
+        current.settles ||= settles;
+        onQueued(userId, chatId);
+        return current.done;
+      }
+      const entry = { again: false, settles, done: Promise.resolve() };
+      active.set(key, entry);
+      entry.done = (async () => {
+        try {
+          let ok;
+          do {
+            entry.again = false;
+            ok = await run(userId, chatId);
+          } while (entry.again);
+          if (ok && entry.settles)
+            settled.add(key);
+        } finally {
+          active.delete(key);
+        }
+      })();
+      return entry.done;
+    },
+    newTurn: (userId, chatId) => !settled.delete(keyOf(userId, chatId))
+  };
+}
+function createFilingCheck(deps) {
+  const log = (userId, chatId, outcome, extra = {}) => void recordDiagnostic(userId, { event: "automation", chatId, outcome, ...extra });
+  const fail = (userId, chatId, step, err) => {
+    warn(`filing check ${step} failed: ${describeError(err)}`);
+    log(userId, chatId, "failed", { step, reason: diagnosticErrorReason(err) });
+    deps.notify(userId, "error", t("backend.filingCheck.failed", { error: shortErrorText(err) }));
+  };
+  onSlowCommit((userId, chatId) => log(userId, chatId, "pending", { step: "lock", reason: "busy" }));
+  const queue = createCheckQueue(async (userId, chatId) => {
+    const startedAt = Date.now();
+    let ok = true;
+    const failed = (step) => (err) => {
+      ok = false;
+      fail(userId, chatId, step, err);
+    };
+    try {
+      await ensureUserFolders(userId).catch(failed("folders"));
+      const { settings, profile, books } = await chatPolicy(userId, chatId);
+      if (!settings.enabled) {
+        log(userId, chatId, "skipped", { reason: "disabled" });
+        return ok;
+      }
+      if (!profile) {
+        log(userId, chatId, "skipped", { reason: "profile" });
+        return ok;
+      }
+      log(userId, chatId, "started", { flags: {
+        books,
+        codex: profile.codexEnabled,
+        cacheFriendly: settings.cacheFriendly,
+        extraContext: profile.codexEnabled && profile.codexExtraContext,
+        automation: profile.autoCreate
+      } });
+      if (!books)
+        log(userId, chatId, "skipped", { step: "chapters", reason: "scope" });
+      else {
+        await reassertChatBinding(chatId, userId).catch(failed("binding"));
+        await deps.syncEntrySettings(userId, chatId);
+        if (settings.cacheFriendly) {
+          await runCacheFriendlyWindow(chatId, profile, settings, userId, (tone, text) => deps.notify(userId, tone, text)).catch(failed("cache_window"));
+        } else {
+          await maybeRunPipeline(chatId, profile, settings, userId, failed).catch(failed("chapters"));
+        }
+      }
+    } catch (err) {
+      failed("settings")(err);
+    }
+    log(userId, chatId, "finished", { numbers: { durationMs: Date.now() - startedAt } });
+    return ok;
+  }, (userId, chatId) => log(userId, chatId, "pending", { reason: "busy" }));
+  return {
+    check: queue.check,
+    newTurn: queue.newTurn,
+    async codex(userId, chatId) {
+      try {
+        const { settings, profile, books } = await chatPolicy(userId, chatId);
+        if (!settings.enabled || !profile?.codexEnabled || settings.cacheFriendly && books)
+          return;
+        await maybeRunCodex(chatId, profile, settings, userId);
+      } catch (err) {
+        fail(userId, chatId, "codex", err);
+      }
+    }
+  };
+}
+var init_filing_check = __esm(() => {
+  init_i18n();
+  init_cache_window();
+  init_run();
+  init_diagnostics();
+  init_drain();
+  init_feedback();
+  init_runtime();
+  init_scope();
+  init_commit_lock();
+  init_world_book();
+});
+
+// src/backend/automation/filing.ts
+async function syncChatEntrySettings(userId, chatId) {
+  if (!chatId)
+    return;
+  try {
+    const { summaryFailed, codexError } = await ensureChatEntrySettings(userId, chatId);
+    if (summaryFailed)
+      await notify(userId, "warn", t("backend.entrySettings.summaryFailed", { failed: summaryFailed }));
+    if (codexError) {
+      warn(`Codex settings sync failed for ${chatId}: ${codexError}`);
+      await notify(userId, "warn", t("backend.entrySettings.codexFailed", { error: codexError }));
+    }
+  } catch (err) {
+    warn(`entry settings sync failed for ${chatId}: ${describeError(err)}`);
+    await notify(userId, "error", t("backend.entrySettings.failed", { error: shortErrorText(err) }));
+  }
+}
+var filing;
+var init_filing = __esm(() => {
+  init_i18n();
+  init_entry_settings();
+  init_filing_check();
+  init_notify();
+  init_runtime();
+  init_feedback();
+  filing = createFilingCheck({
+    notify: (userId, tone, text) => void notify(userId, tone, text),
+    syncEntrySettings: syncChatEntrySettings
+  });
+});
+
+// src/backend/events/chat.ts
+async function resumeActiveSummaryBinding(userId, chatId) {
+  const chat = chatId ? await spindle.chats.get(chatId, userId) : await spindle.chats.getActive(userId);
+  if (chat) {
+    const settings = await loadSettings(userId);
+    if (settings.scopes)
+      await syncScopeVisibility(userId, chat.id);
+    await resumeSummaryBinding(chat.id, userId);
+  }
+}
+async function warnIfFiledMessageChanged(chatId, messageId, userId, deleted) {
+  if (!messageId || !(await loadSettings(userId)).cacheFriendly)
+    return;
+  if (await filedMessageChanged(chatId, messageId, userId, deleted)) {
+    await notify(userId, "warn", t("backend.cacheFriendly.filedMessageChanged"));
+  }
+}
+function scheduleStatusRefresh(userId, chatId) {
+  clearTimeout(statusTimers.get(userId));
+  statusTimers.set(userId, setTimeout(() => {
+    statusTimers.delete(userId);
+    pushState(userId, chatId);
+  }, 750));
+}
+function registerChatEvents() {
+  spindle.on("MESSAGE_SENT", async (payload, userId) => {
+    activateRpc(userId);
+    const p = payload;
+    if (!p?.chatId)
+      return;
+    if (!userId)
+      return;
+    recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.message?.id, outcome: "created" });
+    if (p.message?.is_user && filing.newTurn(userId, p.chatId))
+      filing.check(userId, p.chatId, false);
+    syncChatEntrySettings(userId, p.chatId);
+    scheduleStatusRefresh(userId, p.chatId);
+  });
+  spindle.on("CHAT_SWITCHED", async (payload, userId) => {
+    activateRpc(userId);
+    const p = payload;
+    if (!userId)
+      return;
+    invalidateConnectionsCache(userId);
+    await pushState(userId, p?.chatId ?? null);
+    await syncChatEntrySettings(userId, p?.chatId);
+    await pushState(userId, p?.chatId ?? null);
+    await resumeActiveSummaryBinding(userId, p?.chatId).catch((err) => notify(userId, "error", t("backend.index.messages.summaryRepairFailed", { describeError: describeError(err) })));
+    await pushState(userId, p?.chatId ?? null);
+  });
+  spindle.on("CHAT_DELETED", async (payload, userId) => {
+    const p = payload;
+    if (!p?.id)
+      return;
+    if (!userId)
+      return;
+    forgetChatEntrySettings(userId, p.id);
+    try {
+      if (await codexPresence(p.id, userId) !== "absent")
+        await retireCodexChat(p.id, userId);
+    } catch (err) {
+      warn(`retiring deleted chat ${p.id} failed: ${describeError(err)}`);
+    }
+  });
+  spindle.on("MESSAGE_DELETED", async (payload, userId) => {
+    const p = payload;
+    if (!p?.chatId)
+      return;
+    if (!userId)
+      return;
+    recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "removed" });
+    invalidateBookCache(userId, p.chatId);
+    await warnIfFiledMessageChanged(p.chatId, p.messageId, userId, true).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
+    await pushState(userId, p.chatId);
+  });
+  spindle.on("MESSAGE_EDITED", async (payload, userId) => {
+    const p = payload;
+    if (!p?.chatId)
+      return;
+    if (!userId)
+      return;
+    scheduleStatusRefresh(userId, p.chatId);
+    await warnIfFiledMessageChanged(p.chatId, p.message?.id, userId, false).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
+  });
+}
+var statusTimers;
+var init_chat = __esm(() => {
+  init_i18n();
+  init_accounts();
+  init_filing();
+  init_cache_window();
+  init_store();
+  init_sync();
+  init_diagnostics();
+  init_entry_settings();
+  init_notify();
+  init_push();
+  init_runtime();
+  init_scope();
+  init_drain();
+  init_storage();
+  init_summarizer();
+  init_world_book();
+  statusTimers = new Map;
+});
+
+// src/backend/events/connection.ts
+async function forgetRegexScripts(userId, ids) {
+  if (!ids.size)
+    return;
+  const keep = (id) => !ids.has(id);
+  await mutateSettings(userId, (cur) => ({ ...cur, profiles: cur.profiles.map((p) => ({
+    ...p,
+    regexOutgoingScriptIds: p.regexOutgoingScriptIds.filter(keep),
+    regexIncomingScriptIds: p.regexIncomingScriptIds.filter(keep)
+  })) }));
+  await pushState(userId);
+}
+function registerConnectionEvents() {
+  spindle.on("REGEX_SCRIPT_CHANGED", (_payload, hostUserId) => {
+    if (hostUserId)
+      invalidateRegexCache(hostUserId);
+  });
+  spindle.on("REGEX_SCRIPT_DELETED", async (payload, hostUserId) => {
+    if (!hostUserId)
+      return;
+    invalidateRegexCache(hostUserId);
+    const id = payload?.id;
+    if (typeof id === "string")
+      await forgetRegexScripts(hostUserId, new Set([id])).catch((err) => warn("Regex cleanup failed " + describeError(err)));
+  });
+  spindle.on("CONNECTION_PROFILE_LOADED", (_payload, hostUserId) => {
+    if (hostUserId) {
+      invalidateConnectionsCache(hostUserId);
+      invalidateCodexTokenCounts(hostUserId);
+    }
+  });
+  spindle.on("MAIN_API_CHANGED", (_payload, hostUserId) => {
+    if (hostUserId) {
+      invalidateConnectionsCache(hostUserId);
+      invalidateCodexTokenCounts(hostUserId);
+    }
+  });
+}
+var init_connection = __esm(() => {
+  init_cache();
+  init_push();
+  init_regex();
+  init_runtime();
+  init_storage();
+  init_summarizer();
+});
+
+// src/shared/context-relief.ts
+function applyContextRelief(profile) {
+  const lag = (value) => shrink(value, CONTEXT_RELIEF_LAG);
+  const percent = (value, floor) => shrink(value, CONTEXT_RELIEF_TARGET, floor);
+  const tokens = (value) => shrink(value, CONTEXT_RELIEF_TARGET, 50);
+  const relieved = {
+    ...profile,
+    contextReliefApplied: true,
+    lagValue: lag(profile.lagValue),
+    arcLagChapters: lag(profile.arcLagChapters),
+    arcLagTokens: lag(profile.arcLagTokens),
+    chapterTargetPercent: percent(profile.chapterTargetPercent, 2),
+    chapterTargetTokens: tokens(profile.chapterTargetTokens),
+    arcTargetPercent: percent(profile.arcTargetPercent, 5),
+    arcTargetTokens: tokens(profile.arcTargetTokens),
+    volumeTargetPercent: percent(profile.volumeTargetPercent, 5),
+    volumeTargetTokens: tokens(profile.volumeTargetTokens),
+    higherTiers: Object.fromEntries(HIGHER_TIERS.map((tier) => {
+      const value = profile.higherTiers[tier];
+      return [tier, { ...value, lag: lag(value.lag), targetPercent: percent(value.targetPercent, 5), targetTokens: tokens(value.targetTokens) }];
+    })),
+    codexTokenLimits: Object.fromEntries(CODEX_FILE_KEYS.map((key) => [key, shrink(profile.codexTokenLimits[key], CONTEXT_RELIEF_TARGET)]))
+  };
+  return profile.cacheFriendlySnapshot ? applyCacheFriendly(relieved) : relieved;
+}
+var CONTEXT_RELIEF_THRESHOLD = 0.9, CONTEXT_RELIEF_LAG = 0.7, CONTEXT_RELIEF_TARGET = 0.67, shrink = (value, factor, floor = 0) => value <= floor ? value : Math.max(floor, Math.round(value * factor));
+var init_context_relief = __esm(() => {
+  init_cache_friendly();
+  init_codex_files();
+  init_tiers();
+});
+
+// src/backend/chat/context-relief.ts
+function rememberContextStats(generationId, stats) {
+  if (generationId && stats)
+    statsByGeneration.set(generationId, stats);
+}
+function takeContextStats(generationId) {
+  if (!generationId)
+    return;
+  const stats = statsByGeneration.get(generationId);
+  statsByGeneration.delete(generationId);
+  return stats;
+}
+function contextIsFull(stats, promptTokens) {
+  if (!stats?.enabled || !stats.maxContext || stats.maxContext <= 0)
+    return false;
+  if ((stats.messagesDropped ?? 0) > 0)
+    return true;
+  const assembled = (stats.fixedTokens ?? 0) + (stats.chatHistoryTokensAfter ?? 0);
+  return Math.max(promptTokens ?? 0, assembled) / stats.maxContext >= CONTEXT_RELIEF_THRESHOLD;
+}
+async function relieveContext(userId, warn, maxContext = null) {
+  const needed = (settings) => settings.contextRelief && settings.profiles.some((p) => p.id === settings.activeProfileId && !p.contextReliefApplied);
+  if (!needed(await loadSettings(userId)))
+    return null;
+  let applied = false;
+  const next = await mutateSettings(userId, (current) => {
+    if (!needed(current))
+      return current;
+    applied = true;
+    return { ...current, profiles: current.profiles.map((p) => p.id === current.activeProfileId ? { ...applyContextRelief(p), contextReliefMaxContext: maxContext } : p) };
+  });
+  if (!applied)
+    return null;
+  warn(t("backend.contextRelief.applied"));
+  if (!next.cacheFriendly)
+    warn(t("backend.contextRelief.advice"));
+  return next;
+}
+async function releaseContextRelief(userId, maxContext) {
+  if (!maxContext || maxContext <= 0)
+    return false;
+  const stale = (settings) => settings.profiles.some((p) => p.id === settings.activeProfileId && p.contextReliefApplied && p.contextReliefMaxContext !== maxContext);
+  if (!stale(await loadSettings(userId)))
+    return false;
+  let released = false;
+  await mutateSettings(userId, (current) => {
+    if (!stale(current))
+      return current;
+    return { ...current, profiles: current.profiles.map((p) => {
+      if (p.id !== current.activeProfileId)
+        return p;
+      if (p.contextReliefMaxContext === null)
+        return { ...p, contextReliefMaxContext: maxContext };
+      released = true;
+      return { ...p, contextReliefApplied: false, contextReliefMaxContext: null };
+    }) };
+  });
+  return released;
+}
+var statsByGeneration;
+var init_context_relief2 = __esm(() => {
+  init_i18n();
+  init_context_relief();
+  init_storage();
+  statsByGeneration = new Map;
+});
+
+// src/backend/events/generation.ts
+async function updateContextRelief(userId, chatId, stats, promptTokens) {
+  try {
+    if (!(await loadSettings(userId)).enabled)
+      return;
+    await releaseContextRelief(userId, stats?.maxContext);
+    if (!contextIsFull(stats, promptTokens))
+      return;
+    if (!await relieveContext(userId, (text) => void notify(userId, "warn", text), stats?.maxContext ?? null))
+      return;
+    await syncChatEntrySettings(userId, chatId);
+    await pushState(userId, chatId);
+  } catch (err) {
+    warn(`context relief failed: ${describeError(err)}`);
+    recordDiagnostic(userId, { event: "automation", chatId, step: "relief", outcome: "failed", reason: diagnosticErrorReason(err) });
+    notify(userId, "error", t("backend.contextRelief.failed", { error: shortErrorText(err) }));
+  }
+}
+function registerGenerationEvents() {
+  spindle.on("GENERATION_STARTED", (payload, user) => {
+    activateRpc(user);
+    const chatId = payload?.chatId;
+    if (user && chatId)
+      recordDiagnostic(user, { event: "generation", chatId, outcome: "started" });
+  });
+  onHostEvent("GENERATION_IN_PROGRESS", (payload) => {
+    const p = payload;
+    rememberContextStats(p?.generationId, p?.contextClipStats);
+  });
+  spindle.on("GENERATION_STOPPED", (payload, userId) => {
+    activateRpc(userId);
+    takeContextStats(payload?.generationId);
+    if (!userId || !payload?.chatId)
+      return;
+    recordDiagnostic(userId, { event: "generation", chatId: payload.chatId, outcome: "stopped" });
+    filing.check(userId, payload.chatId);
+  });
+  spindle.on("GENERATION_ENDED", async (payload, userId) => {
+    activateRpc(userId);
+    const p = payload;
+    const contextStats = takeContextStats(p?.generationId);
+    if (!p?.chatId || !userId)
+      return;
+    recordDiagnostic(userId, { event: "generation", chatId: p.chatId, outcome: p.error ? "failed" : "finished", flags: { saved: !!p.messageId } });
+    if (!p.error)
+      await updateContextRelief(userId, p.chatId, contextStats, p.usage?.prompt_tokens);
+    scheduleStatusRefresh(userId, p.chatId);
+    await filing.check(userId, p.chatId);
+    if (!p.error)
+      await filing.codex(userId, p.chatId);
+  });
+}
+var onHostEvent;
+var init_generation = __esm(() => {
+  init_i18n();
+  init_accounts();
+  init_filing();
+  init_context_relief2();
+  init_diagnostics();
+  init_notify();
+  init_push();
+  init_runtime();
+  init_feedback();
+  init_storage();
+  init_chat();
+  onHostEvent = spindle.on;
+});
+
+// src/backend/events/lorebook.ts
+async function handleExternalEntryDeletion(userId, bookId, isBookDeletion) {
+  const chatId = isBookDeletion ? findCachedChatIdForBook(userId, bookId) : await findChatIdForBook(userId, bookId).catch(() => null);
+  if (isBookDeletion)
+    invalidateAllBookCacheEntriesForBook(userId, bookId);
+  if (!chatId)
+    return;
+  if (!isBookDeletion)
+    invalidateBookCache(userId, chatId);
+  try {
+    const { unhidden } = await resyncVisibility(chatId, userId, (await chatPolicy(userId, chatId)).hideCovered);
+    if (unhidden > 0) {
+      await notify(userId, "info", t("backend.index.handleExternalEntryDeletion.memoriaUnhidMessageAfterAnExternalLorebook", { unhidden }));
+    }
+  } catch (err) {
+    warn(`external deletion resync failed: ${describeError(err)}`);
+  }
+  await pushState(userId, chatId);
+}
+function registerLorebookEvents() {
+  spindle.on("WORLD_BOOK_ENTRY_DELETED", async (payload, hostUserId) => {
+    if (!hostUserId)
+      return;
+    const p = payload;
+    if (!p?.worldBookId)
+      return;
+    await handleExternalEntryDeletion(hostUserId, p.worldBookId, false);
+  });
+  spindle.on("WORLD_BOOK_DELETED", async (payload, hostUserId) => {
+    if (!hostUserId)
+      return;
+    const p = payload;
+    if (!p?.id)
+      return;
+    await handleExternalEntryDeletion(hostUserId, p.id, true);
+  });
+}
+var init_lorebook = __esm(() => {
+  init_i18n();
+  init_visibility();
+  init_notify();
+  init_push();
+  init_runtime();
+  init_scope();
+  init_world_book();
+});
+
+// src/backend/interceptors/injection.ts
+function registerInjectionAnomalyCallback(cb) {
+  injectionAnomalyCb = cb;
+}
+function isAssembledHistory(lm) {
+  return lm["__isChatHistory"] === true;
+}
+function sourceMessageId(lm) {
+  const v = lm["sourceMessageId"];
+  return typeof v === "string" && v ? v : undefined;
+}
+function sourceIndexInChat(lm) {
+  const v = lm["sourceIndexInChat"];
+  return typeof v === "number" && Number.isFinite(v) ? v : undefined;
+}
+function sourceMessageMetadata(lm) {
+  const record = lm;
+  if (!Object.prototype.hasOwnProperty.call(record, "sourceMessageMetadata"))
+    return;
+  const value = record["sourceMessageMetadata"];
+  return value && typeof value === "object" ? value : {};
+}
+function orderEntries(coverage, msgIdToIdx) {
+  const ordered = [];
+  for (const entry of coverage.activeEntries) {
+    let firstIdx = Number.POSITIVE_INFINITY;
+    let lastIdx = -1;
+    for (const msgId of entry.meta.msgIds) {
+      const idx = msgIdToIdx.get(msgId);
+      if (typeof idx !== "number")
+        continue;
+      if (idx < firstIdx)
+        firstIdx = idx;
+      if (idx > lastIdx)
+        lastIdx = idx;
+    }
+    const haveIdx = firstIdx !== Number.POSITIVE_INFINITY;
+    const resolvedFirst = haveIdx ? firstIdx : typeof entry.meta.firstMsgIdx === "number" ? entry.meta.firstMsgIdx : 0;
+    const resolvedLast = haveIdx ? lastIdx : typeof entry.meta.lastMsgIdx === "number" ? entry.meta.lastMsgIdx : resolvedFirst;
+    const tierName = TIER_NAMES[entry.meta.tier - 1];
+    const label = entry.raw.comment || (haveIdx ? t("backend.injection.label.msgs", { tierName, firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }) : tierName);
+    ordered.push({ entry, label, firstIdx: resolvedFirst, lastIdx: resolvedLast, emitted: false });
+  }
+  ordered.sort((a, b) => a.firstIdx - b.firstIdx);
+  return ordered;
+}
+async function getLegacyActivated(chatId, userId) {
+  const key = `${userId}:${chatId}`;
+  let pending = legacyActivationInflight.get(key);
+  if (!pending) {
+    const raw = spindle.world_books.getActivated(chatId, userId).catch(() => null);
+    pending = new Promise((resolve) => {
+      const timer = setTimeout(() => {
+        if (legacyActivationInflight.get(key) === pending) {
+          legacyActivationInflight.delete(key);
+        }
+        resolve(null);
+      }, LEGACY_ACTIVATION_WAIT_MS);
+      raw.then((value) => {
+        clearTimeout(timer);
+        resolve(value);
+        if (legacyActivationInflight.get(key) === pending) {
+          legacyActivationInflight.delete(key);
+        }
+      });
+    });
+    legacyActivationInflight.set(key, pending);
+  }
+  return await pending;
+}
+async function buildInjection(chatId, llmMessages, userId, context = { worldInfoActivationCapture: false }) {
+  let activated = null;
+  let attachedBookIds = null;
+  let allEntries;
+  if (context.capturedWorldInfo === undefined && !context.worldInfoActivationCapture) {
+    [activated, allEntries, attachedBookIds] = await Promise.all([
+      getLegacyActivated(chatId, userId),
+      listLmbEntries(chatId, userId),
+      getChatAttachedBookIds(chatId, userId).catch(() => null)
+    ]);
+  } else {
+    allEntries = await listLmbEntries(chatId, userId);
+  }
+  if (allEntries.length === 0)
+    return null;
+  let entriesForCoverage;
+  if (context.capturedWorldInfo !== undefined) {
+    const capturedIds = new Set(context.capturedWorldInfo.map((entry) => entry.id));
+    entriesForCoverage = allEntries.filter((entry) => capturedIds.has(entry.raw.id));
+  } else if (context.worldInfoActivationCapture) {
+    entriesForCoverage = allEntries.filter((entry) => !entry.raw.disabled);
+  } else {
+    const ourBookId = allEntries[0].raw.world_book_id;
+    const activatedIds = activated ? new Set(activated.map((a) => a.id)) : null;
+    const anyOursActivated = !!activatedIds && allEntries.some((e) => activatedIds.has(e.raw.id));
+    const hostScanningOurBook = anyOursActivated || !!attachedBookIds && attachedBookIds.includes(ourBookId);
+    entriesForCoverage = activatedIds && hostScanningOurBook ? allEntries.filter((e) => activatedIds.has(e.raw.id)) : allEntries.filter((e) => !e.raw.disabled);
+  }
+  const coverage = await buildCoverage(chatId, userId, allEntries, false, new Set(entriesForCoverage.map((entry) => entry.raw.id)));
+  recordDiagnostic(userId, { event: "injection", chatId, outcome: coverage.activeEntries.length ? "started" : "skipped", numbers: { input: llmMessages.length, entries: coverage.activeEntries.length }, entries: diagnosticEntries(coverage.activeEntries, undefined, false) });
+  if (coverage.activeEntries.length === 0)
+    return null;
+  const historyMsgs = llmMessages.filter(isAssembledHistory);
+  let chatSnapshot;
+  if (historyMsgs.length === 0) {
+    let chatMessages = null;
+    try {
+      chatMessages = await readMessages(chatId);
+    } catch (err) {
+      error(`injection: getMessages failed while verifying an empty history, skipping injection: ${describeError(err)}`);
+      injectionAnomalyCb?.(userId, t("backend.injection.buildInjection.memoriaCouldnTReadTheChatAnd"));
+      return null;
+    }
+    const hasVisibleMessage = !!chatMessages?.some((m) => !isHidden(m));
+    if (hasVisibleMessage) {
+      error(`injection: no "__isChatHistory" messages on ${llmMessages.length} assembled message(s) despite ` + `visible chat messages. Possible causes: the host clipped history to fit max context, another ` + `extension reshaped the prompt first, or the active preset has no chat-history block. Skipping injection.`);
+      injectionAnomalyCb?.(userId, t("backend.injection.buildInjection.memoriaCouldnTFindTheChatHistory"));
+      return null;
+    }
+    chatSnapshot = chatMessages;
+  }
+  const plan = [];
+  let missingIdx = false;
+  for (const m of historyMsgs) {
+    const id = sourceMessageId(m);
+    if (id === undefined) {
+      error(`injection: a "__isChatHistory" message is missing sourceMessageId. Host identity contract ` + `looks inconsistent, skipping injection.`);
+      return null;
+    }
+    const idx = sourceIndexInChat(m);
+    if (idx === undefined)
+      missingIdx = true;
+    plan.push({
+      id,
+      idx,
+      covered: coverage.coveredBy.has(id),
+      metadata: sourceMessageMetadata(m)
+    });
+  }
+  let msgIdToIdx;
+  const needsMetadata = plan.some((item) => item.covered && item.metadata === undefined);
+  const assembledIds = new Set(plan.map((item) => item.id));
+  const needsSourceIndexes = coverage.activeEntries.some((entry) => !entry.meta.isRoot && entry.meta.msgIds.some((id) => !assembledIds.has(id)));
+  if (chatSnapshot || missingIdx || needsMetadata || needsSourceIndexes) {
+    let chatMessages;
+    try {
+      chatMessages = chatSnapshot ?? await readMessages(chatId);
+    } catch (err) {
+      error(`injection: getMessages failed on the slow path, skipping injection: ${describeError(err)}`);
+      injectionAnomalyCb?.(userId, t("backend.injection.buildInjection.memoriaCouldnTReadTheChatAnd"));
+      return null;
+    }
+    msgIdToIdx = new Map(chatMessages.map((m) => [m.id, m.index_in_chat]));
+    const byId = new Map(chatMessages.map((m) => [m.id, m]));
+    for (const p of plan) {
+      const idx = msgIdToIdx.get(p.id);
+      if (idx === undefined) {
+        error(`injection: sourceMessageId "${p.id}" is not in the chat, skipping injection.`);
+        return null;
+      }
+      p.idx = idx;
+      if (p.covered) {
+        p.metadata = byId.get(p.id)?.metadata ?? {};
+      }
+    }
+  } else {
+    msgIdToIdx = new Map(plan.map((p) => [p.id, p.idx]));
+  }
+  for (const item of plan) {
+    if (item.covered && item.metadata?.["lmb_excluded"] === true) {
+      item.covered = false;
+    }
+  }
+  const ordered = orderEntries(coverage, msgIdToIdx);
+  if (ordered.length === 0)
+    return null;
+  const out = [];
+  const injectedLabels = new Map;
+  const flushAt = (index, beforePos) => {
+    const block = [];
+    for (const o of ordered) {
+      if (o.emitted || o.lastIdx >= beforePos)
+        continue;
+      o.emitted = true;
+      const msg = { role: "assistant", content: formatEntryForInjection(o.entry), __lumibooksSummary: o.label };
+      injectedLabels.set(msg, o.label);
+      block.push(msg);
+    }
+    if (block.length)
+      out.splice(index, 0, ...block);
+  };
+  let hp = 0;
+  let histEnd = -1;
+  for (const lm of llmMessages) {
+    if (!isAssembledHistory(lm)) {
+      out.push(lm);
+      continue;
+    }
+    const p = plan[hp++];
+    flushAt(out.length, p.idx);
+    if (!p.covered)
+      out.push(lm);
+    histEnd = out.length;
+  }
+  let fallbackPos = 0;
+  while (fallbackPos < out.length && out[fallbackPos].role === "system")
+    fallbackPos++;
+  flushAt(histEnd < 0 ? fallbackPos : histEnd, Number.POSITIVE_INFINITY);
+  if (injectedLabels.size === 0)
+    return null;
+  const breakdown = [];
+  for (let i = 0;i < out.length; i++) {
+    const label = injectedLabels.get(out[i]);
+    if (label !== undefined)
+      breakdown.push({ messageIndex: i, name: label });
+  }
+  recordDiagnostic(userId, {
+    event: "injection",
+    chatId,
+    outcome: "success",
+    messageScope: "assembled",
+    numbers: { input: llmMessages.length, output: out.length, selected: breakdown.length, covered: plan.filter((p) => p.covered).length },
+    messages: plan.map((p) => ({ id: p.id, index: p.idx, coveredBy: coverage.coveredBy.get(p.id), excluded: p.metadata?.lmb_excluded === true }))
+  });
+  return { messages: out, breakdown };
+}
+function formatEntryForInjection(entry) {
+  return entry.raw.content;
+}
+var injectionAnomalyCb = null, LEGACY_ACTIVATION_WAIT_MS = 240000, legacyActivationInflight;
+var init_injection = __esm(() => {
+  init_messages();
+  init_i18n();
+  init_diagnostics();
+  init_tiers();
+  init_coverage();
+  init_world_book();
+  init_runtime();
+  legacyActivationInflight = new Map;
+});
+
+// src/backend/interceptors/prompt.ts
+function registerPrompt() {
+  spindle.registerInterceptor(async (messages, context) => {
+    try {
+      const interceptorContext = context && typeof context === "object" ? context : null;
+      const chatId = interceptorContext && typeof interceptorContext["chatId"] === "string" ? interceptorContext["chatId"] : null;
+      if (!chatId)
+        return messages;
+      const capturedValue = interceptorContext?.["capturedWorldInfo"];
+      const capturedWorldInfo = Array.isArray(capturedValue) ? capturedValue.flatMap((value) => value && typeof value === "object" && typeof value.id === "string" ? [{ id: value.id }] : []) : undefined;
+      const contracts = spindle.contracts;
+      const worldInfoActivationCapture = (contracts?.["worldInfoActivationCapture"] ?? 0) >= 1;
+      const userId = typeof interceptorContext?.userId === "string" ? interceptorContext.userId : undefined;
+      activateRpc(userId);
+      if (!userId)
+        return messages;
+      const settings = await loadSettings(userId);
+      if (!(await chatScope(userId, chatId, settings)).books)
+        return messages;
+      const result = await buildInjection(chatId, messages, userId, {
+        capturedWorldInfo,
+        worldInfoActivationCapture
+      });
+      if (!result)
+        return messages;
+      return { messages: result.messages, breakdown: result.breakdown };
+    } catch (err) {
+      warn(`interceptor failed: ${describeError(err)}`);
+      return messages;
+    }
+  }, 40);
+}
+var init_prompt2 = __esm(() => {
+  init_accounts();
+  init_injection();
+  init_runtime();
+  init_scope();
+  init_storage();
+});
+
+// src/backend/interceptors/world-info.ts
+function registerWorldInfo() {
+  spindle.registerWorldInfoInterceptor(async (ctx) => {
+    const lmbIds = [];
+    const disabledIds = [];
+    const codexIds = [];
+    for (const entry of ctx.entries) {
+      const ext = entry.extensions;
+      if (!ext)
+        continue;
+      if (ext[EXTENSION_KEY]) {
+        lmbIds.push(entry.id);
+        disabledIds.push(entry.id);
+      } else if (ext[CODEX_ENTRY_EXTENSION_KEY]) {
+        if (readEntryMeta(entry)?.retired)
+          disabledIds.push(entry.id);
+        else
+          codexIds.push(entry.id);
+      }
+    }
+    if (codexIds.length > 0) {
+      const userId = ctx.userId;
+      activateRpc(userId);
+      if (userId) {
+        let gateTimer;
+        const gate = (async () => {
+          const settings = await loadSettings(userId);
+          const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? null;
+          const scope = await chatScope(userId, ctx.chatId, settings);
+          const profile = rawProfile ? effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
+          if (!settings.enabled || !profile || !profile.codexEnabled)
+            return { off: true, cut: [] };
+          return { off: false, cut: codexActivationCuts(ctx.entries, ctx.messages, ctx.activationSettings?.globalScanDepth ?? null, profile) };
+        })();
+        gate.catch(() => {});
+        const deadline = new Promise((resolve) => {
+          gateTimer = setTimeout(() => resolve("timeout"), CODEX_GATE_TIMEOUT_MS);
+        });
+        try {
+          const off = await Promise.race([gate, deadline]);
+          if (off === "timeout") {
+            warn("world-info codex gate timed out, leaving codex entries active this turn");
+          } else if (off.off) {
+            disabledIds.push(...codexIds);
+          } else {
+            disabledIds.push(...off.cut);
+            if (off.cut.length) {
+              const cutIds = new Set(off.cut);
+              const records = ctx.entries.flatMap((entry) => {
+                const meta = cutIds.has(entry.id) ? readEntryMeta(entry) : null;
+                return meta ? [meta.record] : [];
+              });
+              warnOnNewCodexCuts(userId, ctx.chatId, records);
+            }
+          }
+        } catch (err) {
+          warn(`world-info codex gate failed, leaving codex entries active: ${describeError(err)}`);
+        } finally {
+          if (gateTimer)
+            clearTimeout(gateTimer);
+        }
+      }
+    }
+    if (disabledIds.length === 0)
+      return;
+    const contracts = spindle.contracts;
+    return {
+      disabled: disabledIds,
+      ...lmbIds.length > 0 && (contracts?.["worldInfoActivationCapture"] ?? 0) >= 1 ? { captured: lmbIds } : {}
+    };
+  }, 90);
+}
+var CODEX_GATE_TIMEOUT_MS = 9000;
+var init_world_info = __esm(() => {
+  init_entry_meta();
+  init_accounts();
+  init_sync();
+  init_lessons2();
+  init_cut_notice();
+  init_runtime();
+  init_scope();
+  init_storage();
+});
+
+// src/shared/codex-tidy.ts
+function resolveTidyTarget(currentTokens, target) {
+  if (!target || !["tokens", "percent"].includes(target.unit) || !Number.isFinite(target.value) || target.value <= 0 || target.unit === "percent" && target.value >= 100) {
+    throw new Error(t("codexTidy.resolveTidyTarget.enterAPositiveTokenLimitOrA"));
+  }
+  const limit = Math.floor(target.unit === "percent" ? currentTokens * target.value / 100 : target.value);
+  if (limit < 1)
+    throw new Error(t("codexTidy.resolveTidyTarget.theTargetMustBeAtLeastOne"));
+  return { limit, modelTarget: Math.max(1, Math.floor(limit * 0.9)) };
+}
+var init_codex_tidy = __esm(() => {
+  init_i18n();
+});
+
+// src/backend/codex/upkeep.ts
+async function setCodexFileState(chatId, userId, file, state, relationsTableFallback) {
+  await withCursorLock(chatId, userId, async () => {
+    const cursor = await loadCursor(chatId, userId);
+    applyCodexFileState(cursor, file, state);
+    await saveCursor(chatId, cursor, userId);
+  });
+  invalidateCodexInjectionCache(chatId, false);
+  await syncEntriesGuarded(chatId, userId, relationsTableFallback);
 }
 async function runCodexTidy(chatId, profile, userId, only, target) {
   if (!setBusy(userId, chatId, "codex", t("backend.codex.index.runCodexTidy.memoriaIsTidyingTheCodex"))) {
@@ -18169,9 +20039,10 @@ async function refreshCodexFiles(chatId, profile, userId) {
       cb2?.onToast(userId, "info", t("backend.codex.index.refreshCodexFiles.noReEnabledRecordsAreWaitingFor"));
       return;
     }
+    await snapshotCodexForUndo(chatId, userId, "catch-up");
     const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
     const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: diskMode });
-    const messages = await spindle.chat.getMessages(chatId);
+    const messages = await readMessages(chatId);
     const { books, tailTranscript } = await activeStoryContext(chatId, userId, messages);
     const lore = await activatedLoreText(chatId, userId, effectiveLoreLimitTokens(profile));
     const notes = {
@@ -18261,9 +20132,10 @@ async function rebuildCodexFiles(chatId, profile, userId, only) {
       cb2?.onToast(userId, "info", t("backend.codex.index.rebuildCodexFiles.thoseRecordsAreFrozenUnfreezeThemFirst"));
       return;
     }
+    await snapshotCodexForUndo(chatId, userId, t("backend.index.messages.rebuildFiles"));
     const diskMode = cursor.relationsTableMode ?? profile.codexRelationsTable;
     const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: diskMode });
-    const messages = await spindle.chat.getMessages(chatId);
+    const messages = await readMessages(chatId);
     const { books, tailTranscript } = await activeStoryContext(chatId, userId, messages);
     const lore = await activatedLoreText(chatId, userId, effectiveLoreLimitTokens(profile));
     const notes = {
@@ -18313,168 +20185,691 @@ async function rebuildCodexFiles(chatId, profile, userId, only) {
     clearBusy(userId, chatId, "codex");
   }
 }
-var cb2 = null, heldSyncs, entriesEnsured, ENTRIES_ENSURED_CAP = 5000, LORE_OMITTED_MARKER = "[...more lore omitted for size...]", CONTEXT_ERROR_RE, CATCHUP_PASS_CAP = 200, INJECTION_CACHE_TTL_MS = 60000, INJECTION_CACHE_CAP = 200, injectionTextCache, fileTokensCache, tokenCountEpochs, codexRevisions;
+var init_upkeep = __esm(() => {
+  init_codex_tidy();
+  init_i18n();
+  init_runtime();
+  init_busy();
+  init_storage();
+  init_summarizer();
+  init_agent();
+  init_backup();
+  init_cache();
+  init_callbacks();
+  init_context();
+  init_mirror();
+  init_prompt();
+  init_schema();
+  init_store();
+  init_tokens();
+});
+
+// src/backend/panel/codex-files.ts
+function confirmCodexFiles(userId, have) {
+  if (!have || sent.get(userId)?.rev !== have)
+    sent.delete(userId);
+}
+async function sendCodexFiles(userId, chatId, saved) {
+  const files = await readCodexFilesRaw(chatId, userId);
+  const last = sent.get(userId);
+  const base = last?.chatId === chatId ? last : undefined;
+  const hashes = new Map(Object.entries(files).map(([file, text]) => [file, Bun.hash(text).toString(36)]));
+  const changed = base ? Object.fromEntries(Object.entries(files).filter(([file]) => base.hashes.get(file) !== hashes.get(file))) : files;
+  const rev = `${BOOT_ID2}:${++serial2}`;
+  sent.set(userId, { chatId, rev, hashes });
+  send({ type: "codex_files", chatId, files: changed, base: base?.rev, rev, revision: getCodexRevision(chatId), savedFile: saved?.file, savedSeq: saved?.seq }, userId);
+}
+var sent, BOOT_ID2, serial2 = 0;
+var init_codex_files2 = __esm(() => {
+  init_cache();
+  init_store();
+  init_runtime();
+  sent = new Map;
+  BOOT_ID2 = crypto.randomUUID();
+});
+
+// src/backend/messages/codex.ts
+var codexHandlers;
 var init_codex = __esm(() => {
   init_i18n();
-  init_codex_tidy();
-  init_tokens();
-  init_prompt();
-  init_limits();
-  init_cache_states();
-  init_shared();
-  init_coverage();
-  init_store();
-  init_schema();
-  init_agent();
-  init_prompt();
-  init_storage();
-  init_sync();
+  init_codex_files();
   init_backup();
-  init_summarizer();
-  init_pipeline();
-  init_world_book();
-  init_hooks();
-  init_fork();
-  init_runtime();
-  heldSyncs = new Set;
-  entriesEnsured = new Set;
-  CONTEXT_ERROR_RE = /context[ _](?:window|length|size|limit)|maximum context|prompt is too long|too many tokens|max(?:imum)? (?:input )?tokens|token limit|input is too (?:long|large)/i;
-  injectionTextCache = new Map;
-  fileTokensCache = new Map;
-  tokenCountEpochs = new Map;
-  codexRevisions = new Map;
-});
-
-// src/backend/entry-settings.ts
-function ensureChatEntrySettings(userId, chatId) {
-  const key = keyFor(userId, chatId);
-  const run = (queues2.get(key) ?? Promise.resolve()).then(() => {
-    return;
-  }, () => {
-    return;
-  }).then(() => reconcile(userId, chatId, key));
-  queues2.set(key, run);
-  const clear = () => {
-    if (queues2.get(key) === run)
-      queues2.delete(key);
-  };
-  run.then(clear, clear);
-  return run;
-}
-function forgetChatEntrySettings(userId, chatId) {
-  known.delete(keyFor(userId, chatId));
-}
-async function reconcile(userId, chatId, key) {
-  const settings = await loadSettings(userId);
-  const codexStamp = codexSettingsStamp(settings);
-  const stamp = `${settings.summaryActivationMode}
-${codexStamp}`;
-  if (known.get(key) === stamp)
-    return { summaryFailed: 0, codexError: null };
-  const { failed } = await applySummaryActivation(chatId, userId);
-  let codexError = null;
-  try {
-    if (await readCodexSettingsStamp(chatId, userId) !== codexStamp) {
-      await syncCodexChatSettings(chatId, userId);
-      invalidateCodexInjectionCache(chatId, false);
-    }
-  } catch (err) {
-    codexError = describeError(err);
-  }
-  if (failed === 0 && codexError === null)
-    remember(key, stamp);
-  return { summaryFailed: failed, codexError };
-}
-function remember(key, stamp) {
-  known.delete(key);
-  known.set(key, stamp);
-  while (known.size > KNOWN_CAP) {
-    const oldest = known.keys().next().value;
-    if (oldest === undefined)
-      break;
-    known.delete(oldest);
-  }
-}
-var KNOWN_CAP = 5000, known, queues2, keyFor = (userId, chatId) => `${userId}
-${chatId}`;
-var init_entry_settings = __esm(() => {
-  init_storage();
-  init_runtime();
-  init_world_book();
+  init_plan();
+  init_status();
+  init_cache();
+  init_run();
+  init_upkeep();
+  init_repair2();
+  init_schema();
+  init_store();
   init_sync();
-  init_codex();
-  known = new Map;
-  queues2 = new Map;
-});
-
-// src/backend/context-relief.ts
-function rememberContextStats(generationId, stats) {
-  if (generationId && stats)
-    statsByGeneration.set(generationId, stats);
-}
-function takeContextStats(generationId) {
-  if (!generationId)
-    return;
-  const stats = statsByGeneration.get(generationId);
-  statsByGeneration.delete(generationId);
-  return stats;
-}
-function contextIsFull(stats, promptTokens) {
-  if (!stats?.enabled || !stats.maxContext || stats.maxContext <= 0)
-    return false;
-  if ((stats.messagesDropped ?? 0) > 0)
-    return true;
-  const assembled = (stats.fixedTokens ?? 0) + (stats.chatHistoryTokensAfter ?? 0);
-  return Math.max(promptTokens ?? 0, assembled) / stats.maxContext >= CONTEXT_RELIEF_THRESHOLD;
-}
-async function relieveContext(userId, warn, maxContext = null) {
-  const needed = (settings) => settings.contextRelief && settings.profiles.some((p) => p.id === settings.activeProfileId && !p.contextReliefApplied);
-  if (!needed(await loadSettings(userId)))
-    return null;
-  let applied = false;
-  const next = await mutateSettings(userId, (current) => {
-    if (!needed(current))
-      return current;
-    applied = true;
-    return { ...current, profiles: current.profiles.map((p) => p.id === current.activeProfileId ? { ...applyContextRelief(p), contextReliefMaxContext: maxContext } : p) };
-  });
-  if (!applied)
-    return null;
-  warn(t("backend.contextRelief.applied"));
-  if (!next.cacheFriendly)
-    warn(t("backend.contextRelief.advice"));
-  return next;
-}
-async function releaseContextRelief(userId, maxContext) {
-  if (!maxContext || maxContext <= 0)
-    return false;
-  const stale = (settings) => settings.profiles.some((p) => p.id === settings.activeProfileId && p.contextReliefApplied && p.contextReliefMaxContext !== maxContext);
-  if (!stale(await loadSettings(userId)))
-    return false;
-  let released = false;
-  await mutateSettings(userId, (current) => {
-    if (!stale(current))
-      return current;
-    return { ...current, profiles: current.profiles.map((p) => {
-      if (p.id !== current.activeProfileId)
-        return p;
-      if (p.contextReliefMaxContext === null)
-        return { ...p, contextReliefMaxContext: maxContext };
-      released = true;
-      return { ...p, contextReliefApplied: false, contextReliefMaxContext: null };
-    }) };
-  });
-  return released;
-}
-var statsByGeneration;
-var init_context_relief = __esm(() => {
-  init_i18n();
-  init_shared();
+  init_hooks();
+  init_notify();
+  init_lessons2();
+  init_codex_files2();
+  init_push();
+  init_runtime();
+  init_scope();
+  init_busy();
+  init_feedback();
   init_storage();
-  statsByGeneration = new Map;
+  codexHandlers = {
+    async dry_run_codex(msg, userId) {
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      try {
+        const result = await dryRunCodex(msg.chatId, profile, cur, userId);
+        send({ type: "dry_run_result", kind: "codex", messages: result.messages, diagnostics: result.diagnostics }, userId);
+      } catch (err) {
+        const text = describeError(err);
+        warn(`dry_run_codex failed: ${text}`);
+        await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
+      }
+    },
+    async codex_accept_edits(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("updates.keep")))
+        return;
+      try {
+        await acceptHistoryEdits(msg.chatId, userId, msg.version);
+      } finally {
+        clearBusy(userId, msg.chatId, "codex");
+        await pushState(userId, msg.chatId);
+      }
+    },
+    async codex_update_now(msg, userId) {
+      if (codexGated(await ensureLessons(userId))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
+        return;
+      }
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      if (!(await chatScope(userId, msg.chatId, cur)).codex) {
+        await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
+        return;
+      }
+      const scope = await chatScope(userId, msg.chatId, cur);
+      await runCodexNow(msg.chatId, { ...profile, codexEnabled: true, autoCreate: profile.autoCreate && scope.books }, userId, msg.mode ?? "slow", cur);
+      await pushState(userId, msg.chatId);
+    },
+    async codex_clear_stale(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("backend.index.messages.acceptingCurrentCodexRecords")))
+        return;
+      try {
+        await snapshotCodexForUndo(msg.chatId, userId, t("backend.index.messages.clearStaleTags"));
+        await clearCodexStaleFlags(msg.chatId, userId);
+      } finally {
+        clearBusy(userId, msg.chatId, "codex");
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async codex_read(msg, userId) {
+      confirmCodexFiles(userId, msg.have);
+      await sendCodexFiles(userId, msg.chatId);
+    },
+    async codex_backup(msg, userId) {
+      const backup = await buildCodexBackup(msg.chatId, userId);
+      const stamp = new Date(backup.savedAt).toISOString().replace(/[:.]/g, "-").slice(0, 19);
+      send({
+        type: "codex_backup_data",
+        chatId: msg.chatId,
+        filename: `lumibooks-codex-${msg.chatId.slice(0, 8)}-${stamp}.json`,
+        content: JSON.stringify(backup, null, 2)
+      }, userId);
+    },
+    async codex_restore(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("backend.codex.index.drain.memoriaIsUpdatingTheCodex"))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexRestoreAgain"));
+        return;
+      }
+      try {
+        const cur = await loadSettings(userId);
+        const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+        const profileMode = profile ? profile.codexRelationsTable : true;
+        const cursor = await loadCursor(msg.chatId, userId);
+        const parsedBackup = parseCodexBackup(msg.raw, cursor.relationsTableMode ?? profileMode);
+        if ("error" in parsedBackup) {
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTRestoreThatBackup", { error: parsedBackup.error }));
+          return;
+        }
+        await applyCodexBackup(msg.chatId, userId, parsedBackup);
+        invalidateCodexInjectionCache(msg.chatId);
+        const restoredFiles = parsedBackup.values.map((v) => v.key);
+        if (profile)
+          await publishCodexPool(msg.chatId, userId, profile, restoredFiles, "edit");
+        try {
+          await syncCodexEntries(msg.chatId, userId, parsedBackup.relationsTableMode ?? profileMode);
+        } catch (err) {
+          warn(`codex_restore entry sync failed: ${describeError(err)}`);
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
+        }
+        await notify(userId, "success", t("backend.index.messages.memoriaRestoredCodexFile", { length: restoredFiles.length }));
+        await sendCodexFiles(userId, msg.chatId);
+      } finally {
+        clearBusy(userId, msg.chatId, "codex");
+        await pushState(userId, msg.chatId);
+      }
+    },
+    async codex_adopt(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("backend.codex.index.drain.memoriaIsUpdatingTheCodex"))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
+        return;
+      }
+      try {
+        const outcome = await adoptCodexFrom(msg.sourceChatId, msg.chatId, userId).catch((err) => {
+          warn(`codex adopt failed: ${describeError(err)}`);
+          return err instanceof Error ? err : new Error(String(err));
+        });
+        if (outcome instanceof Error) {
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTCarryThatCodexOver", { shortErrorText: shortErrorText(outcome) }));
+          return;
+        }
+        if (outcome !== "ok") {
+          const text = outcome === "has_own" ? t("backend.index.text.thisChatAlreadyHasACodexWipe") : outcome === "no_source" ? t("backend.index.text.thatChatHasNoCodexToCarry") : t("backend.index.text.memoriaCanTCarryACodexOnto");
+          await notify(userId, "warn", text);
+          return;
+        }
+        invalidateCodexInjectionCache(msg.chatId);
+        const adoptSettings = await loadSettings(userId);
+        const adoptProfile = adoptSettings.profiles.find((p) => p.id === adoptSettings.activeProfileId);
+        if (adoptProfile)
+          await publishCodexPool(msg.chatId, userId, adoptProfile, [...CODEX_FILE_KEYS], "edit");
+        try {
+          await syncCodexEntries(msg.chatId, userId, adoptProfile?.codexRelationsTable);
+        } catch (err) {
+          warn(`codex_adopt entry sync failed: ${describeError(err)}`);
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
+        }
+        await notify(userId, "success", t("backend.index.messages.memoriaCarriedTheCodexOverSheWill"));
+        await sendCodexFiles(userId, msg.chatId);
+      } finally {
+        clearBusy(userId, msg.chatId, "codex");
+        await pushState(userId, msg.chatId);
+      }
+    },
+    async codex_undo(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("backend.codex.index.drain.memoriaIsUpdatingTheCodex"))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
+        return;
+      }
+      try {
+        const snap = await readCodexUndo(msg.chatId, userId);
+        if (!snap) {
+          await notify(userId, "warn", t("backend.index.messages.memoriaHasNoCodexSnapshotToUndo"));
+          return;
+        }
+        const cur = await loadSettings(userId);
+        const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+        const profileMode = profile ? profile.codexRelationsTable : true;
+        const parsedSnap = parseCodexBackup(snap, profileMode);
+        if ("error" in parsedSnap) {
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTUndo", { error: parsedSnap.error }));
+          return;
+        }
+        await applyCodexBackup(msg.chatId, userId, parsedSnap, snap.cursor);
+        invalidateCodexInjectionCache(msg.chatId);
+        await clearCodexUndo(msg.chatId, userId);
+        const undoneFiles = parsedSnap.values.map((v) => v.key);
+        if (profile)
+          await publishCodexPool(msg.chatId, userId, profile, undoneFiles, "edit");
+        try {
+          await syncCodexEntries(msg.chatId, userId, parsedSnap.relationsTableMode ?? profileMode);
+        } catch (err) {
+          warn(`codex_undo entry sync failed: ${describeError(err)}`);
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
+        }
+        await notify(userId, "success", t("backend.index.messages.memoriaRolledTheCodexBack"));
+        await sendCodexFiles(userId, msg.chatId);
+      } finally {
+        clearBusy(userId, msg.chatId, "codex");
+        await pushState(userId, msg.chatId);
+      }
+    },
+    async codex_write_file(msg, userId) {
+      if (!isCodexFileKey(msg.file)) {
+        send({ type: "error", text: t("backend.index.messages.unknownCodexFile", { file: msg.file }) }, userId);
+        return;
+      }
+      if (!setBusy(userId, msg.chatId, "codex", t("codexRepair.saving"))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexSaveAgain"));
+        return;
+      }
+      try {
+        const cur = await loadSettings(userId);
+        const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+        const profileMode = profile ? profile.codexRelationsTable : true;
+        const cursor = await loadCursor(msg.chatId, userId);
+        const relationsTable = cursor.relationsTableMode ?? profileMode;
+        let parsed;
+        try {
+          parsed = JSON.parse(msg.content);
+        } catch (err) {
+          await notify(userId, "error", t("backend.index.messages.thatIsNotValidJson", { describeError: describeError(err) }));
+          return;
+        }
+        const result = validateCodexFile(msg.file, parsed, { relationsTable });
+        if (!result.ok) {
+          const extra = result.errors.length > 1 ? t("backend.index.extra.more", { length1: result.errors.length - 1 }) : "";
+          await notify(userId, "error", t("backend.index.messages.validationFailed", { errors0: result.errors[0], extra }));
+          return;
+        }
+        const changedFiles = await saveCodexEdit(msg.chatId, userId, msg.file, result.value, relationsTable);
+        invalidateCodexInjectionCache(msg.chatId);
+        await withCursorLock(msg.chatId, userId, async () => {
+          const cur = await loadCursor(msg.chatId, userId);
+          if (cur.relationsTableMode === null) {
+            cur.relationsTableMode = relationsTable;
+            await saveCursor(msg.chatId, cur, userId);
+          }
+        });
+        if (profile)
+          await publishCodexPool(msg.chatId, userId, profile, changedFiles, "edit");
+        try {
+          await syncCodexEntries(msg.chatId, userId, relationsTable);
+        } catch (err) {
+          warn(`codex_write_file entry sync failed: ${describeError(err)}`);
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
+        }
+        const { bundle, problems } = await loadCodex(msg.chatId, userId, { relationsTable });
+        if (problems.length > 0) {
+          const names = problems.map((p) => `${p.file}.json`).join(", ");
+          await notify(userId, "warn", t("backend.index.messages.savedButCouldNotBeReadSo", { names }));
+        } else {
+          const dangling = checkIntegrity(bundle);
+          if (dangling.length > 0) {
+            await notify(userId, "warn", t("backend.index.messages.savedWithDanglingReferenceToFixIn", { length: dangling.length }));
+          } else {
+            await notify(userId, "success", t("backend.index.messages.memoriaSavedJson", { file: msg.file }));
+          }
+        }
+      } finally {
+        invalidateCodexInjectionCache(msg.chatId);
+        clearBusy(userId, msg.chatId, "codex");
+      }
+      await sendCodexFiles(userId, msg.chatId, { file: msg.file, seq: msg.seq });
+      if ((await loadSettings(userId)).cacheFriendly)
+        await notify(userId, "warn", t("backend.cacheFriendly.handEditBreaksCache"));
+      await pushState(userId, msg.chatId);
+    },
+    async codex_reset(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("backend.index.messages.memoriaIsClearingTheCodex"))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
+        return;
+      }
+      try {
+        await snapshotCodexForUndo(msg.chatId, userId, "wipe");
+        const failed = await deleteCodex(msg.chatId, userId);
+        invalidateCodexInjectionCache(msg.chatId);
+        if (failed.length > 0) {
+          await notify(userId, "error", t("backend.index.messages.memoriaCouldnTClearCodexFileTry", { length: failed.length }));
+        } else {
+          publishCodexWiped(msg.chatId, userId);
+          let entriesCleared = true;
+          try {
+            await wipeCodexEntries(msg.chatId, userId);
+          } catch (err) {
+            entriesCleared = false;
+            warn(`codex_reset entry wipe failed: ${describeError(err)}`);
+            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTClearTheCodexLorebook", { shortErrorText: shortErrorText(err) }));
+          }
+          if (entriesCleared) {
+            await notify(userId, "info", t("backend.index.messages.memoriaClearedTheCodexForThisChat"));
+          }
+        }
+      } finally {
+        clearBusy(userId, msg.chatId, "codex");
+      }
+      await sendCodexFiles(userId, msg.chatId);
+      await pushState(userId, msg.chatId);
+    },
+    async codex_rebuild(msg, userId) {
+      if (codexGated(await ensureLessons(userId))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
+        return;
+      }
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      const scope = await chatScope(userId, msg.chatId, cur);
+      if (!scope.codex) {
+        await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
+        return;
+      }
+      if (getBusy(userId).some((b) => b.kind === "codex" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
+        return;
+      }
+      await snapshotCodexForUndo(msg.chatId, userId, "rebuild");
+      await rebuildCodex(msg.chatId, { ...profile, codexEnabled: true, autoCreate: profile.autoCreate && scope.books }, userId, msg.mode ?? "slow", cur);
+      await sendCodexFiles(userId, msg.chatId);
+      await pushState(userId, msg.chatId);
+    },
+    async codex_repair_references(msg, userId) {
+      if (!setBusy(userId, msg.chatId, "codex", t("codexRepair.busy")))
+        return;
+      try {
+        const settings = await loadSettings(userId);
+        const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+        if (!profile)
+          return;
+        const changed = await repairCodexReferences(msg.chatId, userId, profile.codexRelationsTable);
+        if (changed.length) {
+          invalidateCodexInjectionCache(msg.chatId);
+          await publishCodexPool(msg.chatId, userId, profile, changed, "edit");
+          await syncCodexEntries(msg.chatId, userId, profile.codexRelationsTable);
+        }
+        await notify(userId, "success", changed.length ? t("codexRepair.success") : t("codexRepair.noChanges"));
+      } finally {
+        invalidateCodexInjectionCache(msg.chatId);
+        clearBusy(userId, msg.chatId, "codex");
+        await sendCodexFiles(userId, msg.chatId);
+        await pushState(userId, msg.chatId);
+      }
+    },
+    async codex_tidy(msg, userId) {
+      if (codexGated(await ensureLessons(userId))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
+        return;
+      }
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      if (!(await chatScope(userId, msg.chatId, cur)).codex) {
+        await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
+        return;
+      }
+      const files = Array.isArray(msg.files) ? msg.files.filter(isCodexFileKey) : undefined;
+      await runCodexTidy(msg.chatId, profile, userId, files && files.length ? files : undefined, msg.target);
+      await pushState(userId, msg.chatId);
+    },
+    async codex_rebuild_files(msg, userId) {
+      if (codexGated(await ensureLessons(userId))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
+        return;
+      }
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      if (!(await chatScope(userId, msg.chatId, cur)).codex) {
+        await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
+        return;
+      }
+      const files = Array.isArray(msg.files) ? msg.files.filter(isCodexFileKey) : [];
+      if (files.length === 0)
+        return;
+      await rebuildCodexFiles(msg.chatId, profile, userId, files);
+      await sendCodexFiles(userId, msg.chatId);
+      await pushState(userId, msg.chatId);
+    },
+    async codex_refresh(msg, userId) {
+      if (codexGated(await ensureLessons(userId))) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
+        return;
+      }
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (!profile.codexEnabled) {
+        await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
+        return;
+      }
+      await refreshCodexFiles(msg.chatId, profile, userId);
+      await sendCodexFiles(userId, msg.chatId);
+      await pushState(userId, msg.chatId);
+    },
+    async codex_set_file_state(msg, userId) {
+      if (!isCodexFileKey(msg.file)) {
+        send({ type: "error", text: t("backend.index.messages.unknownCodexFile", { file: msg.file }) }, userId);
+        return;
+      }
+      let profile = null;
+      try {
+        const cur = await loadSettings(userId);
+        if (cur.cacheFriendly && cacheFriendlyFileLocked(msg.file)) {
+          throw new Error(t("backend.cacheFriendly.fileLocked"));
+        }
+        profile = cur.profiles.find((p) => p.id === cur.activeProfileId) ?? null;
+        await setCodexFileState(msg.chatId, userId, msg.file, msg.state, profile?.codexRelationsTable);
+      } catch (err) {
+        if (msg.seq !== undefined)
+          send({ type: "codex_file_state_saved", chatId: msg.chatId, file: msg.file, state: msg.state, seq: msg.seq, error: describeError(err) }, userId);
+        throw err;
+      }
+      if (msg.seq !== undefined)
+        send({ type: "codex_file_state_saved", chatId: msg.chatId, file: msg.file, state: msg.state, seq: msg.seq }, userId);
+      if (profile)
+        await publishCodexPool(msg.chatId, userId, profile, [msg.file], "states");
+      await pushState(userId, msg.chatId);
+    }
+  };
 });
 
-// src/profile-patch.ts
+// src/backend/messages/lessons.ts
+var lessonHandlers;
+var init_lessons3 = __esm(() => {
+  init_lessons2();
+  init_push();
+  init_runtime();
+  lessonHandlers = {
+    async lesson_delivery(msg, userId) {
+      const lessons = await applyLessonDelivery(userId, msg);
+      send({ type: "lesson_saved", id: msg.id, userId, lessons }, userId);
+      if (msg.message.type !== "lesson_patch")
+        await pushState(userId, msg.message.chatId);
+    },
+    async lesson_patch(msg, userId) {
+      if (msg.course !== "books" && msg.course !== "codex")
+        return;
+      await patchLessonCourse(userId, msg.course, msg.patch ?? {});
+    },
+    async lesson_complete(msg, userId) {
+      if (msg.course !== "books" && msg.course !== "codex")
+        return;
+      const grade = msg.grade === "gilded" || msg.grade === "silver" || msg.grade === "bronze" || msg.grade === "apprentice" ? msg.grade : "apprentice";
+      const wrong = typeof msg.wrong === "number" && Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0;
+      const total = typeof msg.total === "number" && Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0;
+      await completeLessonCourse(userId, msg.course, wrong, total, grade, msg.signedName ?? null, msg.answers);
+      await pushState(userId, msg.chatId);
+    },
+    async lesson_reset(msg, userId) {
+      if (msg.course !== "books" && msg.course !== "codex")
+        return;
+      await resetLessonCourse(userId, msg.course, msg.mode === "section" ? "section" : "course", msg.section, msg.answerIds);
+      await pushState(userId, msg.chatId);
+    },
+    async lesson_seal_skip(msg, userId) {
+      await skipCourseSeal(userId, msg.course === "codex" ? "codex" : "books");
+      await pushState(userId, msg.chatId);
+    }
+  };
+});
+
+// src/backend/shelf/snapshot.ts
+async function captureDiagnosticSnapshot(userId, chatId) {
+  try {
+    if ((await loadSettings(userId)).localLogsDisabled)
+      return;
+    if (!await spindle.chats.get(chatId, userId))
+      throw new Error("Snapshot chat unavailable");
+    const [messages, entries] = await Promise.all([readMessages(chatId), listLmbEntries(chatId, userId)]);
+    const coverage = await buildCoverage(chatId, userId, entries, true);
+    const indexes = new Map(messages.map((m) => [m.id, m.index_in_chat]));
+    const owners = new Map;
+    let missingSources = 0, rangeMismatches = 0;
+    for (const e of entries) {
+      if (e.meta.isRoot)
+        continue;
+      const live = e.meta.msgIds.flatMap((id) => indexes.has(id) ? [indexes.get(id)] : []);
+      missingSources += e.meta.msgIds.length - live.length;
+      if (live.length && (Math.min(...live) !== e.meta.firstMsgIdx || Math.max(...live) !== e.meta.lastMsgIdx))
+        rangeMismatches++;
+      if (coverage.activeEntries.includes(e))
+        for (const id of e.meta.msgIds)
+          owners.set(id, (owners.get(id) ?? 0) + 1);
+    }
+    const skipped = Math.max(0, messages.length - SNAPSHOT_MESSAGES);
+    const byEnd = [...entries].sort((a, b) => (a.meta.lastMsgIdx ?? 0) - (b.meta.lastMsgIdx ?? 0)).slice(-SNAPSHOT_ENTRIES);
+    const detailed = new Set(byEnd.filter((e) => e.meta.tier === 1).slice(-SNAPSHOT_SOURCES).map((e) => e.raw.id));
+    const active = new Set(coverage.activeEntries.map((e) => e.raw.id));
+    await recordDiagnostic(userId, {
+      event: "snapshot",
+      chatId,
+      outcome: "success",
+      messageScope: "all",
+      truncated: skipped > 0 || byEnd.length < entries.length || detailed.size < entries.length,
+      numbers: { total: messages.length, entries: entries.length, missingSources, rangeMismatches, overlaps: [...owners.values()].filter((n) => n > 1).length },
+      messages: messages.slice(skipped).map((m, i) => ({ id: m.id, index: m.index_in_chat, position: skipped + i, coveredBy: coverage.coveredBy.get(m.id), excluded: isExcluded(m), hidden: isHidden(m) })),
+      entries: byEnd.flatMap((e) => diagnosticEntries([e], active, detailed.has(e.raw.id) || e.meta.ghost === true))
+    });
+  } catch {
+    await recordDiagnostic(userId, { event: "snapshot", chatId, outcome: "failed", reason: "snapshot_unavailable" });
+  }
+}
+var SNAPSHOT_MESSAGES = 1200, SNAPSHOT_ENTRIES = 1200, SNAPSHOT_SOURCES = 40;
+var init_snapshot = __esm(() => {
+  init_diagnostics();
+  init_world_book();
+  init_messages();
+  init_storage();
+  init_coverage();
+});
+
+// src/shared/prompt-breakdown.ts
+function normalizeBreakdown(raw, chatHistoryTokens = 0) {
+  const entries = Array.isArray(raw["entries"]) ? raw["entries"] : null;
+  if (!entries)
+    return null;
+  const clean = [];
+  for (const e of entries) {
+    if (!e || typeof e !== "object")
+      continue;
+    const tokens = typeof e["tokens"] === "number" ? e["tokens"] : 0;
+    clean.push({
+      name: typeof e["name"] === "string" ? e["name"] : "?",
+      type: typeof e["type"] === "string" ? e["type"] : "utility",
+      tokens,
+      extensionName: typeof e["extensionName"] === "string" ? e["extensionName"] : undefined
+    });
+  }
+  if (chatHistoryTokens > 0 && !clean.some((e) => e.type === "chat_history")) {
+    clean.unshift({ name: t("promptBreakdown.assembledTranscript"), type: "chat_history", tokens: chatHistoryTokens, synthetic: true });
+  }
+  const summed = clean.reduce((a, e) => a + e.tokens, 0);
+  return {
+    entries: clean,
+    totalTokens: typeof raw["totalTokens"] === "number" ? raw["totalTokens"] : summed,
+    maxContext: typeof raw["maxContext"] === "number" ? raw["maxContext"] : 0,
+    model: typeof raw["model"] === "string" ? raw["model"] : undefined,
+    presetName: typeof raw["presetName"] === "string" ? raw["presetName"] : undefined
+  };
+}
+var init_prompt_breakdown = __esm(() => {
+  init_i18n();
+});
+
+// src/backend/shelf/prompt-breakdown.ts
+async function loadPromptBreakdown(request, userId) {
+  const generate = spindle.generate;
+  if (typeof generate.getBreakdown !== "function") {
+    throw new Error(t("backend.promptBreakdown.loadPromptBreakdown.thePromptPanelRequiresALumiverseUpdate"));
+  }
+  if (request.mode === "auto") {
+    const recent = (await readMessages(request.chatId, { tail: 15 })).slice(-15).reverse();
+    for (const message of recent) {
+      const saved = await generate.getBreakdown(message.id, userId);
+      if (!saved)
+        continue;
+      const d = normalizeBreakdown(saved, typeof saved.chatHistoryTokens === "number" ? saved.chatHistoryTokens : 0);
+      if (d)
+        return { d, source: "fire" };
+    }
+  }
+  const preview = await generate.dryRun({ chatId: request.chatId }, userId);
+  const d = normalizeBreakdown({
+    entries: preview.tokenCount?.breakdown ?? [],
+    totalTokens: preview.tokenCount?.total_tokens,
+    maxContext: preview.contextClipStats?.maxContext ?? 0,
+    model: preview.model
+  }, preview.chatHistoryTokens ?? 0);
+  if (!d || d.entries.length === 0)
+    throw new Error(t("backend.promptBreakdown.loadPromptBreakdown.dryRunReturnedNoBreakdown"));
+  return { d, source: "dry" };
+}
+var init_prompt_breakdown2 = __esm(() => {
+  init_i18n();
+  init_prompt_breakdown();
+});
+
+// src/backend/messages/panel.ts
+async function sendFullState(msg, userId) {
+  send({ type: "state_loading" }, userId);
+  if (msg.type === "ready")
+    forgetShown(userId);
+  if (msg.type === "ready" || !msg.have || sentStates.get(userId)?.rev !== msg.have)
+    sentStates.delete(userId);
+  await pushState(userId, msg.chatId);
+  await resumeActiveSummaryBinding(userId, msg.chatId);
+  await pushState(userId, msg.chatId);
+}
+var panelHandlers;
+var init_panel = __esm(() => {
+  init_i18n();
+  init_snapshot();
+  init_diagnostics();
+  init_chat();
+  init_notify();
+  init_push();
+  init_shown();
+  init_world_book();
+  init_prompt_breakdown2();
+  init_runtime();
+  init_busy();
+  panelHandlers = {
+    async prompt_breakdown(msg, userId) {
+      send({ type: "prompt_breakdown", requestId: msg.requestId, chatId: msg.chatId, result: await loadPromptBreakdown(msg, userId) }, userId);
+    },
+    async diagnostics_export(msg, userId) {
+      if (msg.chatId)
+        await captureDiagnosticSnapshot(userId, msg.chatId);
+      const content = await exportDiagnostics(userId);
+      send({ type: "diagnostics_export_data", filename: "lumibooks-diagnostics.json", content }, userId);
+    },
+    async diagnostics_clear(msg, userId) {
+      await clearDiagnostics(userId);
+      await notify(userId, "success", t("backend.index.messages.savedDiagnosticsCleared"));
+    },
+    ready: sendFullState,
+    refresh: sendFullState,
+    async load(msg, userId) {
+      if (addShown(userId, msg.chatId, msg))
+        await pushState(userId, msg.chatId);
+    },
+    async shelf_search(msg, userId) {
+      const query = msg.query.toLowerCase();
+      const entries = await listLmbEntries(msg.chatId, userId);
+      const entryIds = entries.filter((e) => (e.raw.content || "").toLowerCase().includes(query)).map((e) => e.raw.id);
+      send({ type: "shelf_matches", requestId: msg.requestId, entryIds }, userId);
+    },
+    async abort_busy(msg, userId) {
+      const aborted = abortBusy(userId, msg.chatId, msg.kind);
+      if (!aborted) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsNotInTheMiddleOf"));
+      }
+    },
+    async watch_stream(msg, userId) {
+      setStreamWatcher(userId, msg.chatId, msg.kind, msg.on);
+    }
+  };
+});
+
+// src/shared/profile-patch.ts
 function mergeProfilePatch(existing, patch) {
   return {
     ...existing,
@@ -18486,664 +20881,329 @@ function mergeProfilePatch(existing, patch) {
   };
 }
 var init_profile_patch = __esm(() => {
-  init_shared();
+  init_tiers();
 });
 
-// src/backend/injection.ts
-function registerInjectionAnomalyCallback(cb) {
-  injectionAnomalyCb = cb;
-}
-function isAssembledHistory(lm) {
-  return lm["__isChatHistory"] === true;
-}
-function sourceMessageId(lm) {
-  const v = lm["sourceMessageId"];
-  return typeof v === "string" && v ? v : undefined;
-}
-function sourceIndexInChat(lm) {
-  const v = lm["sourceIndexInChat"];
-  return typeof v === "number" && Number.isFinite(v) ? v : undefined;
-}
-function sourceMessageMetadata(lm) {
-  const record = lm;
-  if (!Object.prototype.hasOwnProperty.call(record, "sourceMessageMetadata"))
+// src/backend/messages/settings.ts
+async function cleanupGhostsIfModeOff(userId, chatId, context) {
+  const { profile } = await chatPolicy(userId, chatId);
+  if (!profile || extraContextActive(profile))
     return;
-  const value = record["sourceMessageMetadata"];
-  return value && typeof value === "object" ? value : {};
-}
-function orderEntries(coverage, msgIdToIdx) {
-  const ordered = [];
-  for (const entry of coverage.activeEntries) {
-    let firstIdx = Number.POSITIVE_INFINITY;
-    let lastIdx = -1;
-    for (const msgId of entry.meta.msgIds) {
-      const idx = msgIdToIdx.get(msgId);
-      if (typeof idx !== "number")
-        continue;
-      if (idx < firstIdx)
-        firstIdx = idx;
-      if (idx > lastIdx)
-        lastIdx = idx;
-    }
-    const haveIdx = firstIdx !== Number.POSITIVE_INFINITY;
-    const resolvedFirst = haveIdx ? firstIdx : typeof entry.meta.firstMsgIdx === "number" ? entry.meta.firstMsgIdx : 0;
-    const resolvedLast = haveIdx ? lastIdx : typeof entry.meta.lastMsgIdx === "number" ? entry.meta.lastMsgIdx : resolvedFirst;
-    const tierName = TIER_NAMES[entry.meta.tier - 1];
-    const label = entry.raw.comment || (haveIdx ? t("backend.injection.label.msgs", { tierName, firstIdx1: firstIdx + 1, lastIdx1: lastIdx + 1 }) : tierName);
-    ordered.push({ entry, label, firstIdx: resolvedFirst, lastIdx: resolvedLast, emitted: false });
-  }
-  ordered.sort((a, b) => a.firstIdx - b.firstIdx);
-  return ordered;
-}
-async function getLegacyActivated(chatId, userId) {
-  const key = `${userId}:${chatId}`;
-  let pending = legacyActivationInflight.get(key);
-  if (!pending) {
-    const raw = spindle.world_books.getActivated(chatId, userId).catch(() => null);
-    pending = new Promise((resolve) => {
-      const timer = setTimeout(() => {
-        if (legacyActivationInflight.get(key) === pending) {
-          legacyActivationInflight.delete(key);
-        }
-        resolve(null);
-      }, LEGACY_ACTIVATION_WAIT_MS);
-      raw.then((value) => {
-        clearTimeout(timer);
-        resolve(value);
-        if (legacyActivationInflight.get(key) === pending) {
-          legacyActivationInflight.delete(key);
-        }
-      });
-    });
-    legacyActivationInflight.set(key, pending);
-  }
-  return await pending;
-}
-async function buildInjection(chatId, llmMessages, userId, context = { worldInfoActivationCapture: false }) {
-  let activated = null;
-  let attachedBookIds = null;
-  let allEntries;
-  if (context.capturedWorldInfo === undefined && !context.worldInfoActivationCapture) {
-    [activated, allEntries, attachedBookIds] = await Promise.all([
-      getLegacyActivated(chatId, userId),
-      listLmbEntries(chatId, userId),
-      getChatAttachedBookIds(chatId, userId).catch(() => null)
-    ]);
-  } else {
-    allEntries = await listLmbEntries(chatId, userId);
-  }
-  if (allEntries.length === 0)
-    return null;
-  let entriesForCoverage;
-  if (context.capturedWorldInfo !== undefined) {
-    const capturedIds = new Set(context.capturedWorldInfo.map((entry) => entry.id));
-    entriesForCoverage = allEntries.filter((entry) => capturedIds.has(entry.raw.id));
-  } else if (context.worldInfoActivationCapture) {
-    entriesForCoverage = allEntries.filter((entry) => !entry.raw.disabled);
-  } else {
-    const ourBookId = allEntries[0].raw.world_book_id;
-    const activatedIds = activated ? new Set(activated.map((a) => a.id)) : null;
-    const anyOursActivated = !!activatedIds && allEntries.some((e) => activatedIds.has(e.raw.id));
-    const hostScanningOurBook = anyOursActivated || !!attachedBookIds && attachedBookIds.includes(ourBookId);
-    entriesForCoverage = activatedIds && hostScanningOurBook ? allEntries.filter((e) => activatedIds.has(e.raw.id)) : allEntries.filter((e) => !e.raw.disabled);
-  }
-  const coverage = await buildCoverage(chatId, userId, allEntries, false, new Set(entriesForCoverage.map((entry) => entry.raw.id)));
-  recordDiagnostic(userId, { event: "injection", chatId, outcome: coverage.activeEntries.length ? "started" : "skipped", numbers: { input: llmMessages.length, entries: coverage.activeEntries.length }, entries: diagnosticEntries(coverage.activeEntries, undefined, false) });
-  if (coverage.activeEntries.length === 0)
-    return null;
-  const historyMsgs = llmMessages.filter(isAssembledHistory);
-  let chatSnapshot;
-  if (historyMsgs.length === 0) {
-    let chatMessages = null;
-    try {
-      chatMessages = await spindle.chat.getMessages(chatId);
-    } catch (err) {
-      error(`injection: getMessages failed while verifying an empty history, skipping injection: ${describeError(err)}`);
-      injectionAnomalyCb?.(userId, t("backend.injection.buildInjection.memoriaCouldnTReadTheChatAnd"));
-      return null;
-    }
-    const hasVisibleMessage = !!chatMessages?.some((m) => !(m.extra && m.extra.hidden));
-    if (hasVisibleMessage) {
-      error(`injection: no "__isChatHistory" messages on ${llmMessages.length} assembled message(s) despite ` + `visible chat messages. Possible causes: the host clipped history to fit max context, another ` + `extension reshaped the prompt first, or the active preset has no chat-history block. Skipping injection.`);
-      injectionAnomalyCb?.(userId, t("backend.injection.buildInjection.memoriaCouldnTFindTheChatHistory"));
-      return null;
-    }
-    chatSnapshot = chatMessages;
-  }
-  const plan = [];
-  let missingIdx = false;
-  for (const m of historyMsgs) {
-    const id = sourceMessageId(m);
-    if (id === undefined) {
-      error(`injection: a "__isChatHistory" message is missing sourceMessageId. Host identity contract ` + `looks inconsistent, skipping injection.`);
-      return null;
-    }
-    const idx = sourceIndexInChat(m);
-    if (idx === undefined)
-      missingIdx = true;
-    plan.push({
-      id,
-      idx,
-      covered: coverage.coveredBy.has(id),
-      metadata: sourceMessageMetadata(m)
-    });
-  }
-  let msgIdToIdx;
-  const needsMetadata = plan.some((item) => item.covered && item.metadata === undefined);
-  const assembledIds = new Set(plan.map((item) => item.id));
-  const needsSourceIndexes = coverage.activeEntries.some((entry) => !entry.meta.isRoot && entry.meta.msgIds.some((id) => !assembledIds.has(id)));
-  if (chatSnapshot || missingIdx || needsMetadata || needsSourceIndexes) {
-    let chatMessages;
-    try {
-      chatMessages = chatSnapshot ?? await spindle.chat.getMessages(chatId);
-    } catch (err) {
-      error(`injection: getMessages failed on the slow path, skipping injection: ${describeError(err)}`);
-      injectionAnomalyCb?.(userId, t("backend.injection.buildInjection.memoriaCouldnTReadTheChatAnd"));
-      return null;
-    }
-    msgIdToIdx = new Map(chatMessages.map((m) => [m.id, m.index_in_chat]));
-    const byId = new Map(chatMessages.map((m) => [m.id, m]));
-    for (const p of plan) {
-      const idx = msgIdToIdx.get(p.id);
-      if (idx === undefined) {
-        error(`injection: sourceMessageId "${p.id}" is not in the chat, skipping injection.`);
-        return null;
-      }
-      p.idx = idx;
-      if (p.covered) {
-        p.metadata = byId.get(p.id)?.metadata ?? {};
-      }
-    }
-  } else {
-    msgIdToIdx = new Map(plan.map((p) => [p.id, p.idx]));
-  }
-  for (const item of plan) {
-    if (item.covered && item.metadata?.["lmb_excluded"] === true) {
-      item.covered = false;
-    }
-  }
-  const ordered = orderEntries(coverage, msgIdToIdx);
-  if (ordered.length === 0)
-    return null;
-  const out = [];
-  const injectedLabels = new Map;
-  const flushAt = (index, beforePos) => {
-    const block = [];
-    for (const o of ordered) {
-      if (o.emitted || o.lastIdx >= beforePos)
-        continue;
-      o.emitted = true;
-      const msg = { role: "assistant", content: formatEntryForInjection(o.entry), __lumibooksSummary: o.label };
-      injectedLabels.set(msg, o.label);
-      block.push(msg);
-    }
-    if (block.length)
-      out.splice(index, 0, ...block);
-  };
-  let hp = 0;
-  let histEnd = -1;
-  for (const lm of llmMessages) {
-    if (!isAssembledHistory(lm)) {
-      out.push(lm);
-      continue;
-    }
-    const p = plan[hp++];
-    flushAt(out.length, p.idx);
-    if (!p.covered)
-      out.push(lm);
-    histEnd = out.length;
-  }
-  let fallbackPos = 0;
-  while (fallbackPos < out.length && out[fallbackPos].role === "system")
-    fallbackPos++;
-  flushAt(histEnd < 0 ? fallbackPos : histEnd, Number.POSITIVE_INFINITY);
-  if (injectedLabels.size === 0)
-    return null;
-  const breakdown = [];
-  for (let i = 0;i < out.length; i++) {
-    const label = injectedLabels.get(out[i]);
-    if (label !== undefined)
-      breakdown.push({ messageIndex: i, name: label });
-  }
-  recordDiagnostic(userId, {
-    event: "injection",
-    chatId,
-    outcome: "success",
-    messageScope: "assembled",
-    numbers: { input: llmMessages.length, output: out.length, selected: breakdown.length, covered: plan.filter((p) => p.covered).length },
-    messages: plan.map((p) => ({ id: p.id, index: p.idx, coveredBy: coverage.coveredBy.get(p.id), excluded: p.metadata?.lmb_excluded === true }))
+  await cleanupGhostsAfterModeOff(chatId, profile, userId).catch((err) => {
+    warn(`${context} ghost cleanup failed: ${describeError(err)}`);
+    return notify(userId, "error", t("backend.filingCheck.failed", { error: shortErrorText(err) }));
   });
-  return { messages: out, breakdown };
 }
-function formatEntryForInjection(entry) {
-  return entry.raw.content;
-}
-var injectionAnomalyCb = null, LEGACY_ACTIVATION_WAIT_MS = 240000, legacyActivationInflight;
-var init_injection = __esm(() => {
+var settingsHandlers;
+var init_settings2 = __esm(() => {
   init_i18n();
-  init_diagnostics();
-  init_shared();
-  init_coverage();
-  init_world_book();
+  init_profile_patch();
+  init_categories();
+  init_cache_friendly();
+  init_profile();
+  init_settings();
+  init_filing();
+  init_lumicache();
+  init_connection();
+  init_notify();
+  init_lessons2();
+  init_push();
+  init_presets();
+  init_regex();
   init_runtime();
-  legacyActivationInflight = new Map;
-});
-
-// src/backend/codex/cut-warnings.ts
-function createCodexCutWarning(notify) {
-  const chats = new Map;
-  return (userId, chatId, cut, previousCut = []) => {
-    if (!cut.length && !previousCut.length)
-      return;
-    const key = `${userId}::${chatId}`;
-    let seen = chats.get(key);
-    if (!seen) {
-      if (chats.size >= 500)
-        chats.delete(chats.keys().next().value);
-      seen = new Set;
-    }
-    chats.delete(key);
-    chats.set(key, seen);
-    for (const record of previousCut)
-      seen.add(record);
-    const hasNew = cut.some((record) => !seen.has(record));
-    for (const record of cut)
-      seen.add(record);
-    if (hasNew)
-      notify(userId, chatId);
-  };
-}
-
-// src/backend/cache-friendly.ts
-async function lumiCacheAvailable(refreshUser) {
-  const retry = !refreshUser || !checkedAccounts.has(refreshUser);
-  if (refreshUser)
-    checkedAccounts.add(refreshUser);
-  for (let attempt = 0;; attempt++) {
-    try {
-      await spindle.rpcPool.read(LUMICACHE_STATUS);
-      return true;
-    } catch (err) {
-      if (!describeError(err).includes('Shared RPC endpoint "lumicache.status" is not registered'))
-        throw err;
-      if (!retry || attempt === 3)
-        return false;
-      await new Promise((resolve) => setTimeout(resolve, 100));
-    }
-  }
-}
-async function bindingCount(chatId, userId) {
-  return (await listLmbEntries(chatId, userId, true)).filter((entry) => entry.meta.tier >= 2).length;
-}
-async function liveSummaryIds(chatId, userId) {
-  return (await listLmbEntries(chatId, userId, true)).filter((entry) => !entry.raw.disabled).map((entry) => entry.raw.id).join();
-}
-async function runSummaryWindow(chatId, profile, settings, userId) {
-  const before = await liveSummaryIds(chatId, userId);
-  try {
-    await maybeRunPipeline(chatId, profile, settings, userId);
-  } finally {
-    if (await liveSummaryIds(chatId, userId) !== before)
-      bumpCacheEpoch(chatId, userId);
-  }
-}
-async function runCacheFriendlyWindow(chatId, profile, settings, userId, onToast) {
-  const key = `${userId}::${chatId}`;
-  if (running.has(key))
-    return;
-  running.add(key);
-  try {
-    if (!profile.codexEnabled)
-      return await runSummaryWindow(chatId, profile, settings, userId);
-    await ensureForkAdoption(chatId, userId);
-    if (await forkShelfPending(chatId, userId) || await forkCodexPending(chatId, userId))
-      return;
-    await ensureCodexEntriesSynced(chatId, userId, profile);
-    await sweepStaleGhosts(chatId, userId);
-    await drainGhostBacklog(chatId, profile, settings, userId, true);
-    if (!await hasPromotableGhost(chatId, profile, userId))
-      return;
-    try {
-      await drainCodexForCacheWindow(chatId, userId, profile);
-    } catch (err) {
-      warn(`cache window codex run failed: ${describeError(err)}`);
-      reportCodexWindowFailure(userId, chatId, err);
-      onToast("warn", t("backend.cacheFriendly.codexMissedThisWindow"));
-    }
-    await promoteGhostChapters(chatId, profile, userId, true);
-    await syncCodexEntries(chatId, userId, profile.codexRelationsTable);
-    bumpCacheEpoch(chatId, userId);
-    const before = await bindingCount(chatId, userId);
-    await maybeRunArcCheck(chatId, profile, settings, userId, true);
-    if (await bindingCount(chatId, userId) !== before)
-      bumpCacheEpoch(chatId, userId);
-  } finally {
-    running.delete(key);
-  }
-}
-async function filedMessageChanged(chatId, messageId, userId, deleted) {
-  const cursor = await loadCursor(chatId, userId);
-  const consumed = cursor.consumedSigs.find((record) => record.id === messageId);
-  if (deleted) {
-    if (consumed)
-      return true;
-    const entries = await listLmbEntries(chatId, userId);
-    return entries.some((entry) => entry.meta.ghost !== true && entry.meta.msgIds.includes(messageId));
-  }
-  if (!consumed)
-    return false;
-  const live = (await spindle.chat.getMessages(chatId)).find((message) => message.id === messageId);
-  return !!live && msgSig(live.role, live.content || "") !== consumed.sig;
-}
-var LUMICACHE_STATUS = "lumicache.status", checkedAccounts, running;
-var init_cache_friendly = __esm(() => {
-  init_i18n();
-  init_codex();
-  init_sync();
-  init_store();
-  init_fork();
-  init_hooks();
-  init_pipeline();
-  init_runtime();
+  init_scope();
+  init_busy();
+  init_feedback();
+  init_ghosts();
+  init_storage();
   init_world_book();
-  checkedAccounts = new Set;
-  running = new Set;
-});
-
-// src/backend/codex/repair.ts
-async function saveChangedFiles(chatId, userId, before, after, changed, reason) {
-  await snapshotCodexForUndo(chatId, userId, reason, true);
-  const survivingRecords = new Set(renderCodexRecords(after, { includeRelations: true }).map((record) => record.record));
-  const removedRecords = renderCodexRecords(before, { includeRelations: true }).map((record) => record.record).filter((record) => !survivingRecords.has(record));
-  let discardedBefore;
-  if (removedRecords.length) {
-    await withCursorLock(chatId, userId, async () => {
-      const cursor = await loadCursor(chatId, userId);
-      discardedBefore = cursor.discardedRecords;
-      cursor.discardedRecords = [...new Set([...cursor.discardedRecords ?? [], ...removedRecords])];
-      await saveCursor(chatId, cursor, userId);
-    });
-  }
-  const attempted = [];
-  try {
-    for (const file of changed) {
-      attempted.push(file);
-      await saveCodexFile(chatId, file, after[file], userId);
-    }
-  } catch (error) {
-    for (const file of attempted.reverse()) {
-      try {
-        await saveCodexFile(chatId, file, before[file], userId);
-      } catch (rollbackError) {
-        warn(`Codex reference cleanup rollback failed for ${file}: ${describeError(rollbackError)}`);
+  settingsHandlers = {
+    async set_scope(msg, userId) {
+      const chat = await spindle.chats.get(msg.chatId, userId);
+      const id = msg.target === "chat" ? chat?.id : chat?.character_id;
+      if (!id || msg.mode && !SCOPE_MODES.includes(msg.mode))
+        return;
+      if (getBusy(userId).some((b) => msg.target === "character" || b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.waitForTheCurrentTaskToFinish"));
+        await pushState(userId, msg.chatId);
+        return;
       }
-    }
-    if (removedRecords.length) {
+      await mutateSettings(userId, (cur) => {
+        const scopes = { ...cur.scopes };
+        const key = msg.target + ":" + id;
+        if (msg.mode)
+          scopes[key] = msg.mode;
+        else
+          delete scopes[key];
+        return { ...cur, scopes };
+      });
+      await syncScopeVisibility(userId, msg.chatId);
+      await pushState(userId, msg.chatId);
+    },
+    async regex_scripts_page(msg, userId) {
       try {
-        await withCursorLock(chatId, userId, async () => {
-          const cursor = await loadCursor(chatId, userId);
-          if (discardedBefore)
-            cursor.discardedRecords = discardedBefore;
-          else
-            delete cursor.discardedRecords;
-          await saveCursor(chatId, cursor, userId);
+        const page = await listRegexScriptsPage(userId, msg.offset, msg.query, (progress) => send({ type: "regex_scripts_page", requestId: msg.requestId, progress }, userId), msg.refresh);
+        send({ type: "regex_scripts_page", requestId: msg.requestId, page }, userId);
+        if (msg.refresh || !msg.offset && !msg.query) {
+          const settings = await loadSettings(userId);
+          const selected = settings.profiles.flatMap((p) => [...p.regexIncomingScriptIds, ...p.regexOutgoingScriptIds]);
+          await missingScriptIds(userId, selected).then((ids) => forgetRegexScripts(userId, ids)).catch((err) => warn("Regex verification failed " + describeError(err)));
+        }
+      } catch (err) {
+        send({ type: "regex_scripts_page", requestId: msg.requestId, error: describeError(err) }, userId);
+      }
+    },
+    async cache_friendly_set(msg, userId) {
+      const current = await loadSettings(userId);
+      if (msg.enabled === current.cacheFriendly)
+        return;
+      const gated = msg.enabled && codexGated(await ensureLessons(userId));
+      const codexChoice = gated && (msg.codex === "off" || msg.codex === "force") ? msg.codex : null;
+      if (msg.enabled) {
+        if (gated && !codexChoice) {
+          await notify(userId, "warn", t("backend.cacheFriendly.finishCodexCourse"));
+          return;
+        }
+        if (!await lumiCacheAvailable()) {
+          await notify(userId, "error", t("backend.cacheFriendly.needsLumiCache"));
+          return;
+        }
+        if (codexChoice === "force")
+          await skipCourseSeal(userId, "codex");
+      }
+      await mutateSettings(userId, (cur) => msg.enabled ? { ...cur, cacheFriendly: true, cacheFriendlySummaryMode: cur.summaryActivationMode, profiles: cur.profiles.map((p) => enterCacheFriendly(codexChoice && p.id === cur.activeProfileId ? { ...p, codexEnabled: codexChoice === "force" } : p)) } : { ...cur, cacheFriendly: false, summaryActivationMode: cur.cacheFriendlySummaryMode ?? cur.summaryActivationMode, cacheFriendlySummaryMode: null, profiles: cur.profiles.map(leaveCacheFriendly) });
+      await pushState(userId, msg.chatId);
+      if (msg.enabled) {
+        const after = await loadSettings(userId);
+        const codexOn = after.profiles.find((p) => p.id === after.activeProfileId)?.codexEnabled;
+        await notify(userId, "info", codexOn ? t("backend.cacheFriendly.enabledCost") : t("backend.cacheFriendly.enabledNoCodex"));
+      }
+      await syncChatEntrySettings(userId, msg.chatId);
+      if (msg.chatId)
+        await cleanupGhostsIfModeOff(userId, msg.chatId, "cache-friendly-off");
+      await pushState(userId, msg.chatId);
+    },
+    async save_settings(msg, userId) {
+      await patchSettings(userId, msg.patch);
+      if ("enabled" in msg.patch && msg.chatId)
+        await syncScopeVisibility(userId, msg.chatId);
+      if ("profiles" in msg.patch || "activeProfileId" in msg.patch || "summaryActivationMode" in msg.patch) {
+        await syncChatEntrySettings(userId, msg.chatId);
+      }
+      if (msg.patch.followChatNames && msg.chatId) {
+        await followChatName(msg.chatId, userId).catch((err) => notify(userId, "warn", t("backend.index.messages.followChatNameFailed", { error: shortErrorText(err) })));
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async save_profile(msg, userId) {
+      const incoming = msg.profile;
+      const id = typeof incoming?.id === "string" && incoming.id.trim() ? incoming.id : null;
+      if (!id) {
+        send({ type: "error", text: t("backend.index.messages.invalidProfilePayload") }, userId);
+        return;
+      }
+      let prevHide = null;
+      let nextHide = null;
+      let prevExtra = null;
+      let nextExtra = null;
+      let activeBefore = null;
+      let missing = false;
+      const save = msg.save;
+      const ack = () => {
+        if (!save)
+          return;
+        const sessions = profileSaveAcks.get(userId) ?? new Map;
+        sessions.set(save.session, Math.max(sessions.get(save.session) ?? 0, save.seq));
+        profileSaveAcks.set(userId, sessions);
+      };
+      try {
+        await mutateSettings(userId, (cur) => {
+          activeBefore = cur.activeProfileId;
+          const existing = cur.profiles.find((p) => p.id === id);
+          if (!existing) {
+            missing = true;
+            return cur;
+          }
+          const merged = normalizeProfile({ ...mergeProfilePatch(existing, incoming), id });
+          if (!merged)
+            return cur;
+          prevHide = existing.hideCoveredMessages;
+          nextHide = merged.hideCoveredMessages;
+          prevExtra = extraContextActive(existing);
+          nextExtra = extraContextActive(merged);
+          return { ...cur, profiles: cur.profiles.map((p) => p.id === id ? merged : p) };
         });
-      } catch (rollbackError) {
-        warn(`Codex deletion intent rollback failed: ${describeError(rollbackError)}`);
+      } finally {
+        ack();
       }
-    }
-    throw error;
-  }
-}
-async function repairCodexReferences(chatId, userId, fallbackMode) {
-  const cursor = await loadCursor(chatId, userId);
-  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable: cursor.relationsTableMode ?? fallbackMode });
-  if (problems.length)
-    throw new Error(t("codexRepair.unreadable", { files: problems.map((p) => `${p.file}.json`).join(", ") }));
-  const before = structuredClone(bundle);
-  const changed = pruneDanglingReferences(bundle);
-  const remaining = checkIntegrity(bundle);
-  if (remaining.length)
-    throw new Error(remaining.join(`
-`));
-  if (!changed.length)
-    return [];
-  await saveChangedFiles(chatId, userId, before, bundle, changed, "repair references");
-  return changed;
-}
-async function saveCodexEdit(chatId, userId, file, value, relationsTable) {
-  const { bundle, problems } = await loadCodex(chatId, userId, { relationsTable });
-  if (file !== "characters" && file !== "locations" && file !== "things") {
-    if (!problems.length) {
-      const after = { ...bundle, [file]: value };
-      const surviving = new Set(renderCodexRecords(after, { includeRelations: true }).map((r) => r.record));
-      if (renderCodexRecords(bundle, { includeRelations: true }).some((r) => r.file === file && !surviving.has(r.record))) {
-        await saveChangedFiles(chatId, userId, bundle, after, [file], "delete record");
-        return [file];
+      if (missing) {
+        warn(`save_profile dropped: no profile with id "${id}"`);
+        send({ type: "error", text: t("backend.index.messages.profileNoLongerExists", { id }) }, userId);
+        return;
       }
-    }
-    await saveCodexFile(chatId, file, value, userId);
-    return [file];
-  }
-  const kept = new Set(value.entities.map((entity) => entity.id));
-  const removed = new Set(bundle[file].entities.filter((entity) => !kept.has(entity.id)).map((entity) => entity.id));
-  if (!removed.size) {
-    await saveCodexFile(chatId, file, value, userId);
-    return [file];
-  }
-  if (problems.length)
-    throw new Error(t("codexRepair.unreadable", { files: problems.map((p) => `${p.file}.json`).join(", ") }));
-  const before = structuredClone(bundle);
-  bundle[file] = value;
-  const changed = [...pruneDanglingReferences(bundle, removed), file];
-  await saveChangedFiles(chatId, userId, before, bundle, changed, "delete entity");
-  return changed;
-}
-var init_repair2 = __esm(() => {
-  init_i18n();
-  init_backup();
-  init_schema();
-  init_store();
-  init_runtime();
-  init_prompt();
-});
-
-// src/backend/agent-docs.ts
-var DOCS_SURFACE = "lumibooks_docs", DOCS_HINT = 'LumiBooks guide: list_external({surface_id:"lumibooks_docs"}), then read_external({surface_id:"lumibooks_docs",item_id:<topic>}). Fetch the relevant topic before advising or editing. Codex records: lumi_books.codex; inspect the target chat first; edited lorebook fields stay authoritative.', AGENT_DOCS;
-var init_agent_docs = __esm(() => {
-  AGENT_DOCS = [
-    { id: "overview", label: "Setup, navigation, lessons and scope", text: `LumiBooks preserves long chats with chronological summaries (Books) and structured story facts (Codex). Each chat has managed lorebooks; settings/profiles and lesson progress are per user. Home > Actions lets you select Books, Codex, both or off per chat or character. Chat overrides character, then profile. Global off and lesson gates still apply. Enable the extension, open a chat, choose a writing connection in Tuning > Connection, then configure Books/Codex. Summaries and Codex updates make additional model calls and consume tokens.
-Home: coverage/spine and token breakdown, last actual prompt or Simulate next prompt, readiness, manual filing, pending previews, failures, live output Watch/Hide and Abort. Click spine entries to inspect the shelf. Books: Shelf, manual compression, continuity/transfers and maintenance. Codex: records, relationship views and Manage. Tuning: profiles, Connection, Settings (Books/Codex), Prompts. About/Academy: guides, diagnostics and Memoria's interactive Books/Codex lessons, quizzes, replay/section reset and diploma. Lessons use practice data; the offered skip opens the gated feature but leaves a reminder. Codex runs remain gated until its course is completed or skipped.
-Guide topics are read-only and need no focused character/chat. Only Codex lorebook records are editable via this bridge; other actions below are UI workflows, not LumiAgent tools. Read agent for exact external calls. Never edit coverage IDs, managed metadata or storage paths to simulate a UI action.` },
-    { id: "summaries", label: "Automatic/manual filing, tiers and previews", text: `Books compresses oldest eligible raw history into Chapter; Chapters into Arc; then Volume, Series, Saga, Library, Universe. Higher tiers supersede their source summaries. Lag protects the newest messages/tokens; Window is one filing batch of older eligible content. Both readiness conditions must hold. Summary targets are a percentage of input or fixed output tokens, not guaranteed exact model output.
-Home File chapter files one eligible window; File all drains ready chapters; Bind arc/Bind all consolidate ready Chapters. Books manual picker selects source messages and Compress; arc/volume/higher pickers bind selected active lower-tier entries or ready batches. Automatic Books, Chapter, Arc and higher-tier switches/cadences are in Tuning > Settings > Books. Arcs trigger by chapter count, tokens or manual; higher tiers use entries/tokens, batch, lag and target. Excluded messages are skipped; source gaps/changes are validated at save.
-With memory previews enabled, generated summaries wait on Home: edit title/content then Save, or Discard. Until saved they do not replace history. Retry on a failure retries its original work; inspect whether generation or saving failed. Abort cancels current work; Watch shows output/thinking, not proof it was saved.
-Extra Codex context can prepare staged/ghost Chapters ahead of normal lag. They feed Codex but do not yet cover/hide history; automatic promotion waits for eligibility. File ghost now promotes just that draft early after checking its sources. Stale ghosts are rebuilt/dropped. Turning that mode off cleans up staging. Manual compression is still allowed with staging off.` },
-    { id: "shelf", label: "Injection, edit, regenerate, release and repair", text: `Saved active summaries replace their covered raw messages at their history position in the assembled prompt. Original messages are retained. Higher tiers replace lower tiers; superseded entries remain on the shelf. Root memories precede this chat's own history. The managed summary world-book entries are host-disabled intentionally: LumiBooks injects them itself; enabling them manually can duplicate content.
-Shelf: inspect tier, source range, title/comment, prose and token counts; edit title/content, regenerate from sources, delete, or Release. Release detaches an entry from LumiBooks and preserves it as an ordinary lorebook entry; it no longer counts as managed coverage. Deleting/releasing adjusts parent/source links and unhides newly uncovered messages. A ghost must be shelved before release. Do not delete lower tiers merely because they are superseded; they support hierarchy/recovery.
-Hide covered messages controls native context visibility; summary recall decides which filed memories enter the prompt. Turning recall to keyword/vector does not unfile or unhide source history, so a non-recalled summary can leave those facts absent. Exclude/include messages through the Books picker for material that should not be summarized.
-Maintenance: Re-hide covered reapplies exclusion flags; Resync visibility releases messages no longer covered. Wipe Books removes the managed shelf and restores uncovered history. Rebuild Books wipes then re-summarizes, costing model calls. Preserve an export before replacement operations. Disable LumiBooks through its own switch for normal visibility cleanup.` },
-    { id: "transfer", label: "Summary import/export, continuity and forks", text: `Books > summary export/import: export active summaries with source-message fingerprints as lorebook JSON; import into the intended chat. Matching raw history can restore coverage. On mismatch, Attempt matching or Let me specify; manual coverage asks how many messages from the start are covered (1-based count; 0 means inherited context only). Inspect source history and exported summary scope before choosing; a wrong endpoint hides unrelated messages. Hide collapses the progress panel, not the operation; reopen it to resolve prompts. Cancel import stops an unresolved import. Import does not invent missing raw history.
-Books > Advanced > Move to another installation exports settings, lessons, active summaries and Codex data for one or all chats. Import chats in Lumiverse first. Restore preferences separately, then select the matching source in each destination chat. Exact message content is required. Existing collections are skipped. Check connections and RegEx selections on the new device.
-Continuity: Rebase seeds an empty target shelf from another chat's active memories as inherited roots. Rebuild from replaces existing target memories with that source. Detach root removes inherited memories, not local summaries. These are copies, not continuously linked books; source changes do not update the target automatically.
-Native chat forks remap copied message identities and adopt compatible summary/Codex state; avoid editing managed IDs to force compatibility. Check coverage after changed/deleted/swiped history or importing unrelated chats. Codex uses separate Adopt/backup/restore controls (codex_manage), not summary import.
-Exports and diagnostics may contain story text. Summaries are lossy; exporting them is not a raw-chat backup.` },
-    { id: "codex", label: "Records, editing, file states and update modes", text: `Codex files: characters, locations, things (entities); relations; timeline; threads; world (lore); knowledge (secrets/who knows what). It records story developments; character/lore material is reference, not automatically an event that happened. UI provides entity cards, searchable records, relationship graph/table and editable structured files. Preserve entity IDs and typed links; deleting an entity removes structural references/invalid relations while retaining timeline events and knowledge facts. Lorebook text/activation edits stay authoritative across model updates; structured records still drive graph/indexing.
-Each category cycles On (update+inject), No inject (update only), Frozen (neither). Frozen files can become stale. Re-enable and Refresh to catch up missed context; merely clearing a stale marker acknowledges the gap. Entity cards can add/edit/delete records, exclude injection, lock an entire entity or individual fields, and edit typed extra fields (text/number/list/boolean); locks preserve values against model updates. Relations Table is optional; without it relations live on entity sheets.
-Automatic updates obey Codex lag/window (messages/tokens); message windows also trigger at the token breakpoint. Manual-only disables scheduled runs. The Home backlog includes lagged turns. Edits spanning multiple indexed windows pause automatic replay. Update to review changed story facts or choose Keep current Codex for cosmetic edits only. Optional Codex timeout applies per round, with zero for unlimited. Update now consumes backlog up to the newest available message. Slow processes regular windows; Fast/Ultra process larger catch-up batches with different context strategies; inspect the mode chooser and budget, since faster reading may lose detail. Tidy compresses existing records; it is not missed-story catch-up.
-Extra context supplies relevant character/lore and story-so-far summaries, with its own lore budget and summary count. Thorough mode requests extra verification. Structured tool calls are opt-in; strict JSON works without them. Batch/sequential changes requested delivery, not which records must be handled.` },
-    { id: "codex_manage", label: "Tidy, rebuild, repair, backup, restore and Undo", text: `Codex > Manage: Update now catches up; Refresh catches up re-enabled stale files; rebuild selected files re-reads story for those categories. Full Rebuild starts the Codex over from available history, while Wipe removes it. Clear stale flags acknowledges missed updates without recovering them. Choose slow/fast/ultra when offered; all model-backed actions cost calls.
-Tidy works on all or selected categories and targets a percentage reduction or fixed tokens; review the resolved target. It rewrites existing records, not the chat. Repair dangling references is deterministic: prune links to missing entities and invalid relationships without rebuilding facts or resetting the reading cursor; deleted entities are not recreated.
-Edit structured JSON through Codex's editor with schema validation; failed saves leave an error. Explicit deletion removes the mirror. Pruned hand-edited rows stay disabled for recovery while absent from Codex. If the graph and lorebook disagree, check user-owned lorebook overrides before rebuilding.
-Backup exports files and cursor/state; Restore validates and replaces the target Codex. Undo restores the single preceding saved Codex snapshot (check its reason/time), not an unlimited history or raw chat rollback. Adopt copies another chat's Codex into the target as inherited context; inspect target/source before replacing. Keep an external backup before destructive changes, as later actions replace the Undo slot.
-These operations do not repair a Books shelf or raw chat. Busy work is serialized per chat; wait or Abort before editing/rebuilding. A completed model response alone does not prove validation/save succeeded.` },
-    { id: "recall", label: "Summary/Codex recall, placement and token limits", text: `Summary recall is account-wide under Tuning > Settings > Books > Everywhere: Constant (default), Keywords, Vector + keywords. It selects active unsuperseded summaries for in-place injection; filing/coverage stays unchanged. Codex recall is per profile: Always, Keywords (default), Vector + keywords, Vector only. In ordinary Codex modes timeline/threads are constant; Vector only makes every enabled entry semantic-only, clearing constant and keyword paths.
-Vector recall needs a tested embedding connection and lorebook vectorization enabled in Lumiverse. Indexing is queued on mode changes/new edits; Vector + keywords retains keyword matching while vectors are unavailable. Vector only has no fallback. Disabled/no-inject/frozen records stay out. Lumiverse controls retrieval budgets; a token count on the Codex file is not the total activated prompt cost.
-Codex placement: lorebook before or after main, at history depth (0=newest edge), or after history. Summary placement remains at source history positions. Prefer specific keywords/aliases; participant names shared by many secrets over-activate them. User-edited content, keywords and activation fields survive sync; reset_overrides returns a record to generated fields.
-Each Codex category defaults to a 10,000-token injection limit (0=unlimited). Above 85% the update prompt asks for compression; above 100% least-updated/oldest eligible records are omitted from activation until it fits, protecting the six largest. Those six can keep a category over limit; this is not a guarantee of fitting the model context. Inspect the cut warning and reduce content/targets as needed.` },
-    { id: "profiles", label: "Connections, samplers, cadence and global settings", text: `Tuning profile picker: create, copy, rename, select or delete profiles; the active profile is user-wide, not a per-chat model preset. Connection pane has separate Books and Codex connections/sampler overrides. Default/blank connection choices follow the displayed resolved fallback; inspect it before starting expensive work. Controls cover temperature, top-p, top-k, output/input token budgets, frequency/presence penalties. Blank samplers use LumiBooks defaults, not necessarily connection defaults. Provider limits still apply.
-Books Settings: lag/window units+values, Chapter/Arc targets, arc trigger/batch/lag, Volume through Universe enable/batch/lag/targets; auto-filing switches; previous memories context; hide covered messages; preview-before-save; retries; first-token timeout; outgoing/incoming regex hooks. Automation needs a full eligible window outside lag; manual pickers are available for chosen ranges.
-Codex Settings: enable/manual-only, independent lag/window/token breakpoint, lore percentage/token cap (0 token cap=unlimited), story-so-far count, Relations Table, recall/placement/depth, Thorough, Extra context, tool-calling, batch/sequential delivery, per-category token limits. Cache Friendly locks coordinated settings; read cache.
-Everywhere: summary recall, managed lorebook names follow chat names, automation toasts, context relief, diagnostics logging. Turn name-following off before renaming managed books. Reset profile settings restores defaults; inspect scope before accepting. Language follows the extension/host locale; diagnostic and lesson controls are separate from story settings.` },
-    { id: "prompts", label: "Prompt presets, templates, regex and dry runs", text: `Tuning > Prompts has separate Chapter, Arc, Volume, Series, Saga, Library, Universe and Codex categories. Select a built-in or create/edit/save/delete a custom preset. Higher summary tiers without their own selection use Volume's preset. Import STMB preset JSON into Chapter/Arc. Prompt role can be system/user/assistant per category. Keep required placeholders and output schema; the target directive/output parser still constrains results.
-Codex presets hold directives plus per-template overrides for update/verify/tidy/refresh/rebuild/catch-up, schema, protocol and repair notes. Changing the preset swaps that prompt set; blank overrides use built-ins. Strict JSON is default; opt-in tools require a model/route that emits actual tool calls. If it narrates instead, use the offered JSON fallback; suppressing its hint does not add tool support.
-Books outgoing regex transforms Memoria's input before she reads; incoming regex transforms generated text before parsing/saving. Select existing Lumiverse regex scripts and preserve their intended order; bad transforms can break JSON or remove facts. These hooks are not the main chat's display regex.
-Dry run for Chapter/Arc/higher/Codex previews assembled messages and diagnostics without calling the writing model or saving a summary. Home Simulate instead previews the next chat prompt through the host. Neither proves a subsequent model response will validate. Memoria persona and short-comment rules can be customized; they affect narrator/comment behavior, not permission to invent story facts.` },
-    { id: "cache", label: "Cache Friendly coordination and context relief", text: `Home > Actions > Cache Friendly requires LumiCache available and the Codex lesson gate open. It coordinates Chapter promotion and Codex publication at summary windows, preserving your Summary lag/window and making Codex follow them. It forces auto Chapters, Codex+Extra context, no preview staging UI, constant summary/Codex recall and lorebook-before placement; Relations Table is off and timeline/threads frozen. Locked controls reflect these enforced values. Turning it off restores saved pre-mode settings (new profiles fall back to defaults for forced fields).
-Background ghost generation prepares context without injecting it. At a ready window, Codex catches up, Chapters promote, Codex entries sync and a cache epoch allows LumiCache to accept the intentional prefix change. If Codex fails, a warning can accompany Chapter promotion; do not claim both succeeded. Higher-tier binding can publish another epoch. Manual edits/filing/restore may intentionally break the cache and prompt for confirmation. Provider hits remain outside LumiBooks' control; use LumiCache evidence.
-Context relief (Everywhere) detects a prompt at 90% of known context or host history clipping after generation. Once per active profile it permanently reduces summary lags by 30%, summary output targets by 33% and Codex token limits by 33%, with floors; it does not compound each turn. It does not shrink fixed host instructions or guarantee fit. Disable the switch to prevent future automatic adjustment; review changed values manually if restoring them.` },
-    { id: "diagnostics", label: "Failures, recovery, counts and integration hooks", text: `No filing: verify enabled state, writing connection, automation, lag/window readiness, exclusions, busy work and lesson gates. No Codex: enable it, complete/skip its course, check manual-only and backlog. Bad tool output: choose JSON fallback. First-token timeout/retry settings handle provider failures; fix credentials/model/budgets before repeated expensive retries.
-"Summary sources changed": chat/swipe/entry coverage changed after selection/generation; refresh, inspect current sources, reselect and Compress. "Chat history wasn't found": an earlier prompt transform lost history metadata; preserve __isChatHistory/source IDs/indexes through that transform, then inspect the assembled prompt. Do not guess identities by array position. Visibility mismatch: Re-hide covered/Resync visibility. Missing/dangling Codex links: Repair references; a rebuild may overwrite unrelated generated facts.
-Home token breakdown uses the actual last fire when available or explicit simulation; shelf token counts describe saved prose, source tokens describe input, and Codex constant tokens omit conditionally activated entries. Approximate counts and empty/error data are not exact context measurements. Watch/Abort and Retry are on Home; About diagnostics can capture/export/clear local evidence, with debug/local logging switches. Review exports for story content before sharing.
-Extension hooks (not LumiAgent tools): lumi_books.codex.<chatId> parsed snapshot and .rendered text; codex_updated change event; latest_chapter/arc/volume summaries; cache_epoch.<chatId> for LumiCache. Endpoints may be absent until activity, wiped Codex publishes null, and consumers must respect noInject/frozen states. Missing bridge permissions: grant the host-reported characters/chats/world_books permissions on both extensions and refresh discovery.` },
-    { id: "agent", label: "Exact LumiAgent calls and editable fields", text: `Docs: list_external({surface_id:"lumibooks_docs"}); read_external({surface_id:"lumibooks_docs",item_id:<returned topic id>}); field omitted or "text". Fetch only relevant topics. Docs cannot be edited; there is no all-docs auto-injection.
-Codex: list_external({surface_id:"lumi_books.codex"}) returns record IDs with chatId/bookId in brief; select the intended chat explicitly from those results, since this is a global surface. read_external({surface_id:"lumi_books.codex",item_id:<record id>}) reads fields; add field to read just one. Read before edit_external (text replacement) or update_external (whole field value). Use exact discovered IDs, never infer record identity from a name alone.
-Writable fields: content/comment:string; key/keysecondary:string[]; constant/vectorized/disabled:boolean; position/depth:nonnegative integer; role:"system"|"user"|"assistant". Lorebook overrides survive model/profile sync, subject to enforced recall/file-state policy. Preserve story facts when refining text or activation. For vector-only recall set constant=false, vectorized=true, key=[], keysecondary=[]; this requires working host embeddings.
-Controls via update_external: field="repair_references",value=true on any record repairs that record's chat without rebuilding facts and records a Codex Undo snapshot; field="reset_overrides",value=true restores generated fields on that record. Read those control fields first if the tool requires it. Missing/deleted/out-of-book records fail; busy Codex must finish before writes.
-The bridge does not expose settings, summary filing, backups, arbitrary Codex JSON, deletion or a general action dispatcher. Use documented UI workflows for those; do not claim an action ran because its instructions were returned. Mutations follow LumiAgent's normal change-approval handling.` }
-  ];
-});
-
-// src/backend/codex/lumiagent.ts
-async function handleLumiAgentCodex(request, changed) {
-  if (request.op === "describe")
-    return manifest;
-  if (request.surfaceId === DOCS_SURFACE) {
-    if (request.op === "list_items")
-      return { items: AGENT_DOCS.map(({ id, label }) => ({ id, label })), total: AGENT_DOCS.length };
-    if (request.op === "read_item") {
-      if (request.field !== undefined && request.field !== "text")
-        throw new Error("Read a whole LumiBooks topic or field text");
-      const topic = AGENT_DOCS.find((topic) => topic.id === request.itemId);
-      if (!topic)
-        throw new Error("Unknown LumiBooks topic. List lumibooks_docs first");
-      return { value: topic.text };
-    }
-    if (request.op === "write_field")
-      return { ok: false, error: "LumiBooks documentation is read-only" };
-    throw new Error("Unknown LumiBooks documentation operation");
-  }
-  const userId = request.userId;
-  if (typeof userId !== "string" || !userId)
-    throw new Error("Missing userId");
-  if (request.op === "system_prompt")
-    return { text: DOCS_HINT };
-  if (request.op === "check_read" || request.op === "check_write")
-    return { ok: true };
-  if (request.surfaceId !== SURFACE)
-    throw new Error("Unknown Codex surface");
-  if (request.op === "list_items") {
-    const items = [];
-    for (const chatId of await listCodexChatIds(userId)) {
-      const chat = await spindle.chats.get(chatId, userId);
-      if (!chat || typeof request.characterId === "string" && chat.character_id !== request.characterId)
-        continue;
-      const bookId = await findCodexBookForChat(chatId, userId);
-      if (!bookId)
-        continue;
-      for (const entry of await listAllEntries(bookId, userId)) {
-        if (readEntryMeta(entry)?.chatId !== chatId)
-          continue;
-        items.push({ id: entry.id, label: `${chat.name || chatId} / ${entry.comment}`, brief: { chatId, bookId, key: entry.key, constant: entry.constant, vectorized: entry.vectorized, disabled: entry.disabled } });
+      if (prevHide !== null && nextHide !== null && prevHide !== nextHide && id === activeBefore && msg.chatId) {
+        try {
+          await syncScopeVisibility(userId, msg.chatId);
+        } catch (err) {
+          warn(`hideCoveredMessages re-sync failed: ${describeError(err)}`);
+        }
       }
+      if (id === activeBefore && ["codexActivationMode", "codexInjectionPosition", "codexInjectionDepth", "codexTokenLimits"].some((key) => key in incoming)) {
+        await pushState(userId, msg.chatId);
+        await syncChatEntrySettings(userId, msg.chatId);
+      }
+      if (prevExtra === true && nextExtra === false && id === activeBefore && msg.chatId) {
+        await cleanupGhostsIfModeOff(userId, msg.chatId, "mode-off");
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async save_samplers(msg, userId) {
+      await mutateSettings(userId, (cur) => {
+        const idx = cur.profiles.findIndex((p) => p.id === msg.profileId);
+        if (idx === -1)
+          return cur;
+        const current = cur.profiles[idx];
+        const profiles = cur.profiles.slice();
+        if (msg.target === "codex") {
+          profiles[idx] = { ...current, codexSamplers: { ...current.codexSamplers, ...msg.samplers } };
+        } else {
+          profiles[idx] = { ...current, samplers: { ...current.samplers, ...msg.samplers } };
+        }
+        return { ...cur, profiles };
+      });
+      await pushState(userId, msg.chatId);
+    },
+    async create_profile(msg, userId) {
+      let missing = false;
+      await mutateSettings(userId, (cur) => {
+        const id = `p_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
+        const name = (msg.name || t("backend.index.next.newProfile")).slice(0, 60);
+        const source = msg.copyFromId ? cur.profiles.find((p) => p.id === msg.copyFromId) : makeDefaultProfile(id, name);
+        if (!source) {
+          missing = true;
+          return cur;
+        }
+        const next = { ...structuredClone(source), id, name };
+        return { ...cur, profiles: [...cur.profiles, next], activeProfileId: id };
+      });
+      if (missing) {
+        send({ type: "error", text: t("backend.index.messages.profileNoLongerExists", { id: msg.copyFromId }) }, userId);
+        return;
+      }
+      await syncChatEntrySettings(userId, msg.chatId);
+      if (msg.chatId)
+        await cleanupGhostsIfModeOff(userId, msg.chatId, "profile-create");
+      await pushState(userId, msg.chatId);
+    },
+    async delete_profile(msg, userId) {
+      let warned = false;
+      await mutateSettings(userId, (cur) => {
+        if (cur.profiles.length <= 1) {
+          warned = true;
+          return cur;
+        }
+        const profiles = cur.profiles.filter((p) => p.id !== msg.profileId);
+        const activeProfileId = cur.activeProfileId === msg.profileId ? profiles[0].id : cur.activeProfileId;
+        return { ...cur, profiles, activeProfileId };
+      });
+      if (warned) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaKeepsAtLeastOneProfile"));
+      }
+      await syncChatEntrySettings(userId, msg.chatId);
+      if (msg.chatId) {
+        await cleanupGhostsIfModeOff(userId, msg.chatId, "profile-delete");
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async set_active_profile(msg, userId) {
+      await mutateSettings(userId, (cur) => {
+        if (!cur.profiles.some((p) => p.id === msg.profileId))
+          return cur;
+        return { ...cur, activeProfileId: msg.profileId };
+      });
+      await syncChatEntrySettings(userId, msg.chatId);
+      if (msg.chatId) {
+        await cleanupGhostsIfModeOff(userId, msg.chatId, "profile-switch");
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async set_summary_activation(msg, userId) {
+      await patchSettings(userId, { summaryActivationMode: msg.mode });
+      const { updated, failed } = msg.chatId ? await applySummaryActivation(msg.chatId, userId) : { updated: 0, failed: 0 };
+      await notify(userId, failed ? "warn" : "info", failed ? t("backend.index.messages.recallSettingSavedEntryOrBookUpdates", { failed }) : t("backend.index.messages.summaryRecallSavedEntriesUpdated", { updated }));
+      await pushState(userId, msg.chatId);
+    },
+    async import_preset(msg, userId) {
+      const parsed = parseStmbPresetExport(msg.raw, msg.category);
+      if (parsed.length === 0) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaFoundNoUsablePresetsInThat"));
+        return;
+      }
+      await mutateSettings(userId, (cur) => {
+        const merged = [...cur.customPresets];
+        for (const p of parsed) {
+          const existing = merged.findIndex((c) => c.key === p.key && c.category === msg.category);
+          const record = { ...p, category: msg.category, createdAt: Date.now() };
+          if (existing >= 0)
+            merged[existing] = record;
+          else
+            merged.push(record);
+        }
+        return { ...cur, customPresets: merged };
+      });
+      await notify(userId, "success", t("backend.index.messages.memoriaImportedPreset", { length: parsed.length }));
+      await pushState(userId, msg.chatId);
+    },
+    async save_custom_preset(msg, userId) {
+      const next = normalizeCustomPreset(msg.preset);
+      if (!next) {
+        send({ type: "error", text: t("backend.index.messages.invalidPresetPayload") }, userId);
+        return;
+      }
+      await mutateSettings(userId, (cur) => {
+        const idx = cur.customPresets.findIndex((p) => p.key === next.key && p.category === next.category);
+        const list = cur.customPresets.slice();
+        if (idx >= 0)
+          list[idx] = next;
+        else
+          list.push(next);
+        return { ...cur, customPresets: list };
+      });
+      await pushState(userId, msg.chatId);
+    },
+    async delete_custom_preset(msg, userId) {
+      const fallbackChapter = "summary";
+      const fallbackArc = "arc_default";
+      const fallbackVolume = "volume_default";
+      const fallbackCodex = "codex_default";
+      await mutateSettings(userId, (cur) => {
+        const list = cur.customPresets.filter((p) => !(p.key === msg.key && p.category === msg.category));
+        const profiles = cur.profiles.map((p) => {
+          if (msg.category === "chapter" && p.chapterPresetKey === msg.key) {
+            return { ...p, chapterPresetKey: fallbackChapter };
+          }
+          if (msg.category === "arc" && p.arcPresetKey === msg.key) {
+            return { ...p, arcPresetKey: fallbackArc };
+          }
+          if (msg.category === "volume" && p.volumePresetKey === msg.key) {
+            return { ...p, volumePresetKey: fallbackVolume };
+          }
+          if (msg.category === "codex" && p.codexPresetKey === msg.key) {
+            return { ...p, codexPresetKey: fallbackCodex };
+          }
+          if (isExtraCategory(msg.category) && presetKeyFor(p, msg.category) === msg.key) {
+            return { ...p, higherTierPresetKeys: { ...p.higherTierPresetKeys, ...presetKeyPatch(msg.category, "").higherTierPresetKeys } };
+          }
+          return p;
+        });
+        return { ...cur, customPresets: list, profiles };
+      });
+      await pushState(userId, msg.chatId);
     }
-    return { items, total: items.length };
-  }
-  if (typeof request.itemId !== "string")
-    throw new Error("Missing record ID");
-  const entry = await spindle.world_books.entries.get(request.itemId, userId);
-  const meta = entry && readEntryMeta(entry);
-  if (!entry || !meta || !await spindle.chats.get(meta.chatId, userId))
-    throw new Error("Codex record not found");
-  if (await findCodexBookForChat(meta.chatId, userId) !== entry.world_book_id)
-    throw new Error("Record is outside this chat's Codex book");
-  const field = request.field;
-  const controls = ["repair_references", "reset_overrides"];
-  if (request.op === "read_item") {
-    const value = { ...Object.fromEntries(EDITABLE_CODEX_FIELDS.map((key) => [key, entry[key]])), repair_references: false, reset_overrides: false };
-    if (field !== undefined && (typeof field !== "string" || !Object.hasOwn(value, field)))
-      throw new Error("Unknown Codex field");
-    return { value: typeof field === "string" ? value[field] : value, meta: { chatId: meta.chatId, file: meta.file, record: meta.record } };
-  }
-  if (request.op !== "write_field" || typeof field !== "string")
-    throw new Error("Unknown Codex operation");
-  if (!EDITABLE_CODEX_FIELDS.includes(field) && !controls.includes(field))
-    throw new Error("Unknown Codex field");
-  const value = request.value;
-  if (["key", "keysecondary"].includes(field)) {
-    if (!Array.isArray(value) || !value.every((v) => typeof v === "string"))
-      throw new Error("Keywords must be a string array");
-  } else if (["constant", "vectorized", "disabled", ...controls].includes(field)) {
-    if (typeof value !== "boolean")
-      throw new Error("Expected a boolean");
-  } else if (["position", "depth"].includes(field)) {
-    if (!Number.isInteger(value) || value < 0)
-      throw new Error("Expected a nonnegative integer");
-  } else if (typeof value !== "string")
-    throw new Error("Expected text");
-  if (field === "role" && !["system", "user", "assistant"].includes(value))
-    throw new Error("Invalid role");
-  if (!setBusy(userId, meta.chatId, "codex", t("codexLorebook.agentBusy")))
-    throw new Error("Codex is busy; retry after its current update");
-  try {
-    if (field === "repair_references") {
-      if (value)
-        await repairCodexReferences(meta.chatId, userId, true);
-    } else if (field === "reset_overrides") {
-      if (value)
-        await spindle.world_books.entries.update(entry.id, { extensions: { ...entry.extensions, [CODEX_ENTRY_EXTENSION_KEY]: {
-          ...meta,
-          overrides: {},
-          applied: Object.fromEntries(EDITABLE_CODEX_FIELDS.map((key) => [key, entry[key]]))
-        } } }, userId);
-    } else {
-      await spindle.world_books.entries.update(entry.id, { [field]: value }, userId);
-    }
-    await syncCodexEntries(meta.chatId, userId);
-    changed(userId, meta.chatId);
-    return { ok: true };
-  } finally {
-    clearBusy(userId, meta.chatId, "codex");
-  }
-}
-function registerLumiAgentCodex(changed, account) {
-  spindle.rpcPool.handle("lumi_books.phoneline", async (ctx) => {
-    if (ctx.requesterExtensionId !== "lumiagent")
-      throw new Error("Unauthorized Codex caller");
-    const request = await spindle.rpcPool.read("lumiagent.phoneline_request");
-    if (!request || typeof request !== "object")
-      throw new Error("Invalid Codex request");
-    if (request.op !== "describe" && request.userId !== account)
-      throw new Error("Codex request belongs to another account");
-    return handleLumiAgentCodex(request, changed);
-  }, { requires: ["characters", "chats", "world_books"] });
-}
-var SURFACE = "lumi_books.codex", manifest;
-var init_lumiagent = __esm(() => {
-  init_i18n();
-  init_shared();
-  init_pipeline();
-  init_world_book();
-  init_store();
-  init_sync();
-  init_repair2();
-  init_lorebook_edits();
-  init_agent_docs();
-  manifest = {
-    extension: { id: "lumi_books", name: "LumiBooks" },
-    surfaces: [
-      {
-        id: SURFACE,
-        label: "Codex lorebook records",
-        scope: "global",
-        description: "Editable Codex lorebook records grouped by chat. Read lumibooks_docs topic agent before editing; user-owned fields survive sync."
-      },
-      { id: DOCS_SURFACE, label: "LumiBooks guide", scope: "global", description: "Read-only LLM docs. list_external for topics; read_external by topic ID. Books, Codex, settings, prompts, cache, transfers and recovery." }
-    ]
   };
 });
 
-// src/backend/rebase.ts
+// src/backend/chat/rebase.ts
 function lockKey(userId, chatId) {
   return `${userId}::${chatId}`;
 }
@@ -19252,12 +21312,767 @@ var init_rebase = __esm(() => {
   init_i18n();
   init_world_book();
   init_book_copy();
-  init_summary_commit();
+  init_commit_lock();
   init_runtime();
   inFlight = new Set;
 });
 
-// src/backend/migration.ts
+// src/backend/shelf/actions.ts
+async function editSummaryEntry(chatId, entryId, patch, userId) {
+  return withCommitMutex(userId, chatId, async () => {
+    const entries = await listLmbEntries(chatId, userId, true);
+    if (!entries.some((entry) => entry.raw.id === entryId))
+      throw new Error(t("backend.shelfActions.editSummaryEntry.thisSummaryIsNoLongerAvailableTo"));
+    await updateEntry(entryId, patch, userId);
+    invalidateBookCache(userId, chatId);
+  });
+}
+async function clearSummaryShelf(chatId, userId) {
+  return withCommitMutex(userId, chatId, async () => {
+    const entries = await listLmbEntries(chatId, userId, true);
+    const failures = [];
+    let removed = 0;
+    for (const entry of entries) {
+      try {
+        await deleteEntry(entry.raw.id, userId);
+        removed++;
+      } catch (err) {
+        failures.push(err);
+      }
+    }
+    invalidateBookCache(userId, chatId);
+    if (failures.length)
+      throw new AggregateError(failures, t("backend.shelfActions.clearSummaryShelf.removedSummariesButCouldNotBeDeleted", { removed, length: failures.length }));
+    return removed;
+  });
+}
+async function removeSummaryEntry(chatId, entryId, userId, release = false) {
+  return withCommitMutex(userId, chatId, async () => {
+    const entries = await listLmbEntries(chatId, userId, true);
+    const entry = entries.find((e) => e.raw.id === entryId);
+    if (!entry)
+      return null;
+    if (release && entry.meta.ghost)
+      throw new Error(t("backend.shelfActions.removeSummaryEntry.aGhostChapterMustBeShelvedBefore"));
+    const before = await buildCoverage(chatId, userId, entries);
+    const parents = entries.filter((e) => e.meta.tier > entry.meta.tier && e.meta.sourceChapterEntryIds?.includes(entryId));
+    try {
+      for (const parent of parents) {
+        const patch = {
+          sourceChapterEntryIds: [...new Set([...parent.meta.sourceChapterEntryIds ?? [], ...entry.meta.sourceChapterEntryIds ?? []])],
+          msgIds: [...new Set([...parent.meta.msgIds, ...entry.meta.msgIds])]
+        };
+        await patchEntryMeta(parent, patch, userId);
+        parent.meta = { ...parent.meta, ...patch };
+      }
+      if (release)
+        await releaseEntry(entry, userId);
+      else
+        await deleteEntry(entryId, userId);
+      for (const parent of parents) {
+        await patchEntryMeta(parent, { sourceChapterEntryIds: parent.meta.sourceChapterEntryIds.filter((id) => id !== entryId) }, userId).catch((err) => warn(`removed summary reference cleanup failed: ${describeError(err)}`));
+      }
+      for (const source of entries) {
+        if (source.meta.supersededByEntryId !== entryId)
+          continue;
+        const parent = parents.find((p) => !p.raw.disabled);
+        await patchEntryMeta(source, { supersededByEntryId: parent?.raw.id ?? null }, userId).catch((err) => warn(`removed summary backlink cleanup failed: ${describeError(err)}`));
+      }
+    } finally {
+      invalidateBookCache(userId, chatId);
+    }
+    const after = await buildCoverage(chatId, userId);
+    const uncovered = [...before.coveredBy.keys()].filter((id) => !after.coveredBy.has(id));
+    await unhideCoveredMessages(chatId, uncovered, userId);
+    return entry;
+  });
+}
+var init_actions = __esm(() => {
+  init_i18n();
+  init_coverage();
+  init_visibility();
+  init_world_book();
+  init_commit_lock();
+  init_runtime();
+});
+
+// src/backend/shelf/accept.ts
+async function acceptPreview(chatId, draftId, profile, userId) {
+  const preview = findPendingPreview(userId, chatId, draftId);
+  if (!preview)
+    return null;
+  const guardKey = `${userId}::${chatId}::${draftId}`;
+  if (committingDrafts.has(guardKey))
+    return null;
+  committingDrafts.add(guardKey);
+  try {
+    if (preview.kind === "chapter") {
+      const messages = await readMessages(chatId);
+      const acceptEntries = preview.replacesEntryId ? (await listLmbEntries(chatId, userId, true)).filter((e) => e.raw.id !== preview.replacesEntryId) : await listLmbEntries(chatId, userId, true);
+      const coverage = await buildCoverage(chatId, userId, acceptEntries);
+      const intent = new Set(preview.sourceMessageIds);
+      const window = messages.filter((m) => intent.has(m.id) && !coverage.coveredBy.has(m.id) && !isExcluded(m));
+      const sources = previewSources.get(preview);
+      if (window.length !== preview.sourceMessageIds.length || !sources || window.some((m, i) => m.id !== preview.sourceMessageIds[i] || messageSource(m) !== sources[i])) {
+        cb?.onToast(userId, "warn", changedSources().message);
+        cb?.onStateChange(userId, chatId);
+        return null;
+      }
+      const firstIdx = window[0].index_in_chat;
+      const lastIdx = window[window.length - 1].index_in_chat;
+      const fakeResult = {
+        rawOutput: preview.content,
+        title: preview.title,
+        opener: "",
+        content: preview.content,
+        keywords: preview.keywords ?? [],
+        shortComment: preview.shortComment,
+        usagePromptTokens: preview.tokenCountInput,
+        usageCompletionTokens: preview.tokenCountOutput,
+        model: preview.model,
+        connectionId: preview.connectionId,
+        presetKey: preview.presetKey
+      };
+      copyReplacement(preview, fakeResult);
+      try {
+        const entryId = await commitChapter(chatId, profile, userId, window, fakeResult, firstIdx, lastIdx, messages, true, preview.replacesEntryId);
+        dropPendingPreview(userId, chatId, draftId);
+        clearLastFailure(userId, chatId);
+        nyaaToast(userId, "success", false);
+        cb?.onStateChange(userId, chatId);
+        return entryId;
+      } catch (err) {
+        recordFailure(userId, chatId, "chapter", 0, err, { sourceMessageIds: preview.sourceMessageIds, replacesEntryId: preview.replacesEntryId }, "save");
+        failToast(userId, "chapter", err);
+        cb?.onStateChange(userId, chatId);
+        return null;
+      }
+    }
+    const targetTier = TIER_KINDS.indexOf(preview.kind) + 1;
+    const isVolume = targetTier >= 3;
+    const entries = await listTimelineEntries(chatId, userId, true);
+    const groupSelectionEntries = preview.replacesEntryId ? entries.filter((e) => e.raw.id !== preview.replacesEntryId) : entries;
+    const coverage = await buildCoverage(chatId, userId, groupSelectionEntries);
+    const wanted = new Set(preview.sourceChapterEntryIds ?? []);
+    const sourceTier = targetTier - 1;
+    const activeById = new Map(coverage.activeEntries.filter((e) => e.meta.tier === sourceTier).map((e) => [e.raw.id, e]));
+    const selected = [...wanted].flatMap((id) => activeById.has(id) ? [activeById.get(id)] : []);
+    const sources = previewSources.get(preview);
+    if (selected.length !== wanted.size || !sources || selected.some((e, i) => entrySource(e) !== sources[i])) {
+      cb?.onToast(userId, "warn", changedSources().message);
+      cb?.onStateChange(userId, chatId);
+      return null;
+    }
+    const fakeResult = {
+      rawOutput: preview.content,
+      title: preview.title,
+      opener: "",
+      content: preview.content,
+      keywords: preview.keywords ?? [],
+      shortComment: preview.shortComment,
+      usagePromptTokens: preview.tokenCountInput,
+      usageCompletionTokens: preview.tokenCountOutput,
+      model: preview.model,
+      connectionId: preview.connectionId,
+      presetKey: preview.presetKey
+    };
+    copyReplacement(preview, fakeResult);
+    try {
+      const entryId = isVolume ? await commitVolume(chatId, userId, selected, fakeResult, preview.firstMsgIdx ?? 0, preview.lastMsgIdx ?? 0, preview.replacesEntryId, targetTier) : await commitArc(chatId, userId, selected, fakeResult, preview.firstMsgIdx ?? 0, preview.lastMsgIdx ?? 0, preview.replacesEntryId);
+      dropPendingPreview(userId, chatId, draftId);
+      clearLastFailure(userId, chatId);
+      nyaaToast(userId, isVolume ? "volume_success" : "arc_success", false);
+      cb?.onStateChange(userId, chatId);
+      return entryId;
+    } catch (err) {
+      recordFailure(userId, chatId, preview.kind, 0, err, {
+        sourceEntryIds: selected.map((e) => e.raw.id),
+        replacesEntryId: preview.replacesEntryId
+      }, "save");
+      failToast(userId, preview.kind, err);
+      cb?.onStateChange(userId, chatId);
+      return null;
+    }
+  } finally {
+    committingDrafts.delete(guardKey);
+  }
+}
+var committingDrafts;
+var init_accept = __esm(() => {
+  init_tiers();
+  init_coverage();
+  init_messages();
+  init_world_book();
+  init_bind();
+  init_chapter();
+  init_failures();
+  init_feedback();
+  init_previews();
+  init_sources();
+  committingDrafts = new Set;
+});
+
+// src/backend/shelf/dry-run.ts
+async function dryRunChapter(chatId, profile, settings, userId) {
+  const messages = await readMessages(chatId);
+  if (!messages || messages.length === 0)
+    throw new Error(t("backend.pipeline.dryRunChapter.chatHasNoMessages"));
+  const entries = await listLmbEntries(chatId, userId);
+  const coverage = await buildCoverage(chatId, userId, entries, extraContextActive(profile));
+  const window = selectUncoveredChapterWindow(messages, coverage, profile, true);
+  if (window.length === 0) {
+    throw new Error(t("backend.pipeline.dryRunChapter.noWindowAvailableLowerTheLagOr"));
+  }
+  const previousMemories = selectPreviousChapters(coverage, messages, window, profile.previousMemoriesCount);
+  const provisionalSceneNumber = await nextSceneNumber(chatId, 1, userId);
+  const opener = buildChapterHeader(provisionalSceneNumber, window.length);
+  return assembleChapterPrompt(profile, settings.customPresets, chatId, window, previousMemories, userId, opener);
+}
+async function dryRunArc(chatId, profile, settings, userId) {
+  const entries = await listTimelineEntries(chatId, userId);
+  const coverage = await buildCoverage(chatId, userId, entries);
+  const chapters = summaryRuns(coverage.activeEntries, 1)[0]?.entries ?? [];
+  if (chapters.length === 0)
+    throw new Error(t("backend.pipeline.dryRunArc.noChaptersToBindYet"));
+  const totalTurns = chapters.reduce((acc, c) => acc + c.meta.msgIds.length, 0);
+  const provisionalSceneNumber = await nextSceneNumber(chatId, 2, userId);
+  const opener = buildArcHeader(provisionalSceneNumber, chapters.length, totalTurns);
+  return assembleArcPrompt(profile, settings.customPresets, chatId, chapters, userId, opener);
+}
+async function dryRunVolume(chatId, profile, settings, userId, tier = 3) {
+  const entries = await listTimelineEntries(chatId, userId);
+  const coverage = await buildCoverage(chatId, userId, entries);
+  const arcs = summaryRuns(coverage.activeEntries, tier - 1)[0]?.entries ?? [];
+  if (arcs.length === 0)
+    throw new Error(tier === 3 ? t("backend.pipeline.dryRunVolume.noArcsToPressYet") : t("backend.pipeline.dryRunVolume.noSources", { name: TIER_NAMES[tier - 2] }));
+  const totalTurns = arcs.reduce((acc, a) => acc + a.meta.msgIds.length, 0);
+  const provisionalSceneNumber = await nextSceneNumber(chatId, tier, userId);
+  const opener = tierHeader(tier, provisionalSceneNumber, arcs.length, totalTurns);
+  if (tier > 3) {
+    const config = profile.higherTiers[tier];
+    profile = { ...profile, volumeTargetUnit: config.targetUnit, volumeTargetPercent: config.targetPercent, volumeTargetTokens: config.targetTokens };
+  }
+  return assembleVolumePrompt(profile, settings.customPresets, chatId, arcs, userId, opener, tier);
+}
+var init_dry_run = __esm(() => {
+  init_i18n();
+  init_tiers();
+  init_binding();
+  init_coverage();
+  init_window();
+  init_summarizer();
+  init_world_book();
+  init_chapter();
+  init_ghosts();
+  init_sources();
+});
+
+// src/backend/messages/shelf.ts
+async function wipeBooksEntries(chatId, userId) {
+  try {
+    return await clearSummaryShelf(chatId, userId);
+  } finally {
+    await resyncVisibility(chatId, userId, (await chatPolicy(userId, chatId)).hideCovered);
+  }
+}
+async function collectActiveChapterIds(chatId, userId) {
+  const entries = await listLmbEntries(chatId, userId);
+  const coverage = await buildCoverage(chatId, userId, entries);
+  return summaryRuns(coverage.activeEntries, 1)[0]?.entries.map((e) => e.raw.id) ?? [];
+}
+async function retryLastFailure(chatId, userId, profile, settings) {
+  const last = getLastFailure(userId, chatId);
+  if (last?.kind === "chapter" && last.sourceMessageIds) {
+    await createChapterFromRange(chatId, last.sourceMessageIds, profile, settings, userId, { replacesEntryId: last.replacesEntryId });
+    await maybeRunArcCheck(chatId, profile, settings, userId);
+    return;
+  }
+  if (last && TIER_KINDS.indexOf(last.kind) >= 2) {
+    const tier = TIER_KINDS.indexOf(last.kind) + 1;
+    const coverage = await buildCoverage(chatId, userId);
+    const ids = last.sourceEntryIds ?? summaryRuns(coverage.activeEntries, tier - 1)[0]?.entries.map((e) => e.raw.id) ?? [];
+    if (ids.length)
+      await createHigherFromEntries(tier, chatId, ids, profile, settings, userId, { replacesEntryId: last.replacesEntryId });
+    return;
+  }
+  if (last?.kind === "arc") {
+    const ids = last.sourceEntryIds ?? await collectActiveChapterIds(chatId, userId);
+    if (ids.length === 0) {
+      clearLastFailure(userId, chatId);
+      const msg = t("backend.index.msg.memoriaHasNoChaptersLeftToRetry");
+      await notify(userId, "warn", msg);
+      return;
+    }
+    await createArcFromChapters(chatId, ids, profile, settings, userId, { replacesEntryId: last.replacesEntryId });
+    return;
+  }
+  if (extraContextActive(profile)) {
+    const made = await drainGhostBacklog(chatId, profile, settings, userId);
+    if (made === 0) {
+      await notify(userId, "info", t("backend.index.retryLastFailure.nothingToRetryYetMemoriaWillCatch"));
+    }
+  } else {
+    await createChapterAuto(chatId, profile, settings, userId);
+  }
+  await maybeRunArcCheck(chatId, profile, settings, userId);
+}
+async function createHigher(msg, userId) {
+  if (!HIGHER_TIERS.includes(msg.tier))
+    return;
+  const cur = await loadSettings(userId);
+  const { profile } = await chatPolicy(userId, msg.chatId, cur);
+  if (!profile)
+    return;
+  if (msg.type === "create_higher_from")
+    await createHigherFromEntries(msg.tier, msg.chatId, msg.entryIds, profile, cur, userId);
+  else
+    await drainHigherBacklog(msg.tier, msg.chatId, profile, cur, userId);
+  await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+  await pushState(userId, msg.chatId);
+}
+async function removeEntry(msg, userId) {
+  const release = msg.type === "release_entry";
+  const entry = await removeSummaryEntry(msg.chatId, msg.entryId, userId, release);
+  if (!entry) {
+    await notify(userId, "warn", t("backend.index.messages.memoriaCanTFindThatEntry"));
+    return;
+  }
+  if (entry.meta.ghost && typeof entry.meta.sceneNumber === "number") {
+    recordFreedGhostNumber(userId, msg.chatId, entry.meta.msgIds, entry.meta.sceneNumber);
+  }
+  if (release)
+    await notify(userId, "success", t("backend.index.messages.memoriaReleasedTheEntryToYourLorebook"));
+  await pushState(userId, msg.chatId);
+}
+var shelfHandlers;
+var init_shelf = __esm(() => {
+  init_messages();
+  init_i18n();
+  init_tiers();
+  init_binding();
+  init_store();
+  init_coverage();
+  init_window();
+  init_visibility();
+  init_notify();
+  init_push();
+  init_rebase();
+  init_runtime();
+  init_scope();
+  init_actions();
+  init_accept();
+  init_bind();
+  init_busy();
+  init_chapter();
+  init_drain();
+  init_dry_run();
+  init_failures();
+  init_feedback();
+  init_ghosts();
+  init_previews();
+  init_storage();
+  init_world_book();
+  shelfHandlers = {
+    async create_chapter(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
+        return;
+      }
+      if (extraContextActive(profile) && await promoteGhostChapters(msg.chatId, profile, userId) > 0) {
+        await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+        await pushState(userId, msg.chatId);
+        return;
+      }
+      const chapterMessages = await readMessages(msg.chatId);
+      const chapterCoverage = await buildCoverage(msg.chatId, userId, undefined, extraContextActive(profile));
+      if (countCompressibleEligible(chapterMessages, chapterCoverage, profile) === 0) {
+        const staged = extraContextActive(profile) && countCompressibleEligible(chapterMessages, await buildCoverage(msg.chatId, userId), profile) > 0;
+        await notify(userId, "info", staged ? t("backend.pipeline.commitChapter.thoseMessagesAreAlreadyStagedAsA") : t("backend.index.messages.yourStoryNeedsMoreMessagesForMe"));
+        return;
+      }
+      await createChapterAuto(msg.chatId, profile, cur, userId, false, false, true);
+      await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async create_chapter_range(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
+        return;
+      }
+      const rangeMessages = await readMessages(msg.chatId);
+      const runs = selectedChapterRuns(rangeMessages, msg.messageIds);
+      for (const run of runs) {
+        await createChapterFromRange(msg.chatId, run, profile, cur, userId);
+      }
+      await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async create_all_chapters(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
+        return;
+      }
+      await drainChapterBacklog(msg.chatId, profile, cur, userId);
+      await maybeRunArcCheck(msg.chatId, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async create_arc(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "arc" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBindingAnArc"));
+        return;
+      }
+      const ids = await collectActiveChapterIds(msg.chatId, userId);
+      await createArcFromChapters(msg.chatId, ids, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async create_arc_from(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "arc" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBindingAnArc"));
+        return;
+      }
+      await createArcFromChapters(msg.chatId, msg.chapterEntryIds, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async create_all_arcs(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "arc" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBindingAnArc"));
+        return;
+      }
+      await drainArcBacklog(msg.chatId, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    create_higher_from: createHigher,
+    create_higher_auto: createHigher,
+    async create_volume_from(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      if (getBusy(userId).some((b) => b.kind === "volume" && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyPressingAVolume"));
+        return;
+      }
+      await createVolumeFromArcs(msg.chatId, msg.arcEntryIds, profile, cur, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async retry_last_failure(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      await retryLastFailure(msg.chatId, userId, profile, cur);
+      await pushState(userId, msg.chatId);
+    },
+    async promote_ghost(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!cur.enabled || !profile || !msg.entryId)
+        return;
+      if (!await promoteGhostChapters(msg.chatId, profile, userId, false, msg.entryId)) {
+        await notify(userId, "warn", t("updates.unpromotable"));
+      }
+      await pushState(userId, msg.chatId);
+    },
+    delete_entry: removeEntry,
+    release_entry: removeEntry,
+    async regenerate_entry(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      const entries = await listLmbEntries(msg.chatId, userId);
+      const entry = entries.find((e) => e.raw.id === msg.entryId);
+      if (!entry) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaCanTFindThatEntryTo"));
+        return;
+      }
+      const tier = entry.meta.tier;
+      const busyKind = TIER_KINDS[tier - 1];
+      if (getBusy(userId).some((b) => b.kind === busyKind && b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBusyWithA", { busyKind }));
+        return;
+      }
+      if (entry.meta.isRoot && tier === 1) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaCanTRegenerateInheritedChapters"));
+        return;
+      }
+      if (entry.meta.ghost) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaCanTRegenerateAGhostChapter"));
+        return;
+      }
+      const isArc = tier === 2;
+      const isVolume = tier >= 3;
+      const msgIds = entry.meta.msgIds.slice();
+      const sourceIds = Array.isArray(entry.meta.sourceChapterEntryIds) ? entry.meta.sourceChapterEntryIds.slice() : [];
+      if (isVolume && sourceIds.length === 0) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaHasNoArcSourcesToRegenerate"));
+        return;
+      }
+      if (isArc && sourceIds.length === 0) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaHasNoChapterSourcesToRegenerate"));
+        return;
+      }
+      if (!isArc && !isVolume && msgIds.length === 0) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaHasNoMessagesToRegenerateThis"));
+        return;
+      }
+      if (!isArc && !isVolume) {
+        const otherEntries = entries.filter((e) => e.raw.id !== msg.entryId);
+        const otherCoverage = await buildCoverage(msg.chatId, userId, otherEntries);
+        const blockingIds = entry.meta.msgIds.filter((id) => otherCoverage.coveredBy.has(id));
+        if (blockingIds.length > 0) {
+          const blockerEntryId = otherCoverage.coveredBy.get(blockingIds[0]);
+          const blocker = otherEntries.find((e) => e.raw.id === blockerEntryId);
+          const blockerLabel = blocker?.meta.tier === 3 ? t("backend.index.blockerLabel.aVolume") : blocker?.meta.tier === 2 ? t("backend.index.blockerLabel.anArc") : t("backend.index.blockerLabel.anotherEntry");
+          await notify(userId, "warn", t("backend.index.messages.theseMessagesAreBoundIntoReleaseOr", { blockerLabel }));
+          return;
+        }
+      }
+      if (isVolume) {
+        await createHigherFromEntries(tier, msg.chatId, sourceIds, profile, cur, userId, { replacesEntryId: msg.entryId });
+      } else if (isArc) {
+        await createArcFromChapters(msg.chatId, sourceIds, profile, cur, userId, { replacesEntryId: msg.entryId });
+      } else {
+        await createChapterFromRange(msg.chatId, msgIds, profile, cur, userId, { replacesEntryId: msg.entryId });
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async update_entry(msg, userId) {
+      await editSummaryEntry(msg.chatId, msg.entryId, msg.patch, userId);
+      invalidateBookCache(userId, msg.chatId);
+      await pushState(userId, msg.chatId);
+    },
+    async resync_hidden(msg, userId) {
+      const messages = await readMessages(msg.chatId);
+      const coverage = await buildCoverage(msg.chatId, userId);
+      await syncHiddenForCoveredMessages(msg.chatId, messages, coverage, userId, true);
+      await pushState(userId, msg.chatId);
+    },
+    async dry_run_chapter(msg, userId) {
+      const cur = await loadSettings(userId);
+      const { profile } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      try {
+        const result = await dryRunChapter(msg.chatId, profile, cur, userId);
+        send({ type: "dry_run_result", kind: "chapter", messages: result.messages, diagnostics: result.diagnostics }, userId);
+      } catch (err) {
+        const text = describeError(err);
+        warn(`dry_run_chapter failed: ${text}`);
+        await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
+      }
+    },
+    async dry_run_arc(msg, userId) {
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      try {
+        const result = await dryRunArc(msg.chatId, profile, cur, userId);
+        send({ type: "dry_run_result", kind: "arc", messages: result.messages, diagnostics: result.diagnostics }, userId);
+      } catch (err) {
+        const text = describeError(err);
+        warn(`dry_run_arc failed: ${text}`);
+        await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
+      }
+    },
+    async dry_run_volume(msg, userId) {
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      try {
+        const tier = msg.tier ?? 3;
+        if (!HIGHER_TIERS.includes(tier))
+          throw new Error("Invalid summary tier");
+        const result = await dryRunVolume(msg.chatId, profile, cur, userId, tier);
+        send({ type: "dry_run_result", kind: TIER_KINDS[tier - 1], messages: result.messages, diagnostics: result.diagnostics }, userId);
+      } catch (err) {
+        const text = describeError(err);
+        warn(`dry_run_volume failed: ${text}`);
+        await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
+      }
+    },
+    async resync_visibility(msg, userId) {
+      const { unhidden, hidden } = await resyncVisibility(msg.chatId, userId, (await chatPolicy(userId, msg.chatId)).hideCovered);
+      const total = unhidden + hidden;
+      const text = total === 0 ? t("backend.index.text.memoriaSShelfIsAlreadyAlignedNya") : t("backend.index.text.memoriaResyncedMessageHiddenUnhidden", { total, hidden, unhidden });
+      await notify(userId, "info", text);
+      await pushState(userId, msg.chatId);
+    },
+    async ensure_book(msg, userId) {
+      await ensureBookForChat(msg.chatId, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async accept_preview(msg, userId) {
+      const cur = await loadSettings(userId);
+      const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
+      if (!profile)
+        return;
+      const accepted = await acceptPreview(msg.chatId, msg.draftId, profile, userId);
+      if (accepted && cur.enabled)
+        await resumeSummaryBinding(msg.chatId, userId);
+      await pushState(userId, msg.chatId);
+    },
+    async discard_preview(msg, userId) {
+      dropPendingPreview(userId, msg.chatId, msg.draftId);
+      await pushState(userId, msg.chatId);
+    },
+    async edit_preview(msg, userId) {
+      patchPendingPreview(userId, msg.chatId, msg.draftId, msg.patch);
+    },
+    async rebase_root(msg, userId) {
+      if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
+        return;
+      }
+      const result = await rebaseRoot(msg.chatId, msg.sourceChatId, userId);
+      if (!result.ok) {
+        const text = result.reason === "has_own" ? t("backend.index.text.thisChatAlreadyHasMemoriesUseRebuild") : result.reason === "empty_source" ? t("backend.index.text.thatChatHasNoMemoriesToInherit") : result.reason === "busy" ? t("backend.index.text.memoriaIsAlreadyRebasingThisChat") : t("backend.index.text.memoriaCanTRebaseAChatOnto");
+        await notify(userId, "warn", text);
+      } else {
+        await notify(userId, "success", t("backend.index.messages.memoriaSeededInheritedMemorBeforeTheGreeting", { count: result.count }));
+        await resumeSummaryBinding(msg.chatId, userId);
+      }
+      await pushState(userId, msg.chatId);
+    },
+    async rebuild_root(msg, userId) {
+      if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
+        return;
+      }
+      const result = await rebuildRoot(msg.chatId, msg.sourceChatId, userId);
+      if (!result.ok) {
+        const text = result.reason === "empty_source" ? t("backend.index.text.thatChatHasNoMemoriesToInherit") : result.reason === "busy" ? t("backend.index.text.memoriaIsAlreadyRebuildingThisChat") : t("backend.index.text.memoriaCanTRebuildAChatOnto");
+        await notify(userId, "warn", text);
+        await pushState(userId, msg.chatId);
+        return;
+      }
+      await notify(userId, "success", t("backend.index.messages.memoriaRebuiltOntoInheritedMemorAndIs", { count: result.count }));
+      await pushState(userId, msg.chatId);
+      const cur = await loadSettings(userId);
+      const { profile, hideCovered } = await chatPolicy(userId, msg.chatId, cur);
+      if (profile) {
+        await drainChapterBacklog(msg.chatId, profile, cur, userId).catch((err) => warn(`rebuild re-summarize failed: ${describeError(err)}`));
+        await maybeRunArcCheck(msg.chatId, profile, cur, userId).catch(() => {});
+        await resyncVisibility(msg.chatId, userId, hideCovered).catch((err) => warn(`rebuild visibility resync failed: ${describeError(err)}`));
+        await pushState(userId, msg.chatId);
+      }
+    },
+    async set_message_excluded(msg, userId) {
+      const ids = Array.isArray(msg.messageIds) ? msg.messageIds.filter((x) => typeof x === "string") : [];
+      if (ids.length === 0)
+        return;
+      const messages = await readMessages(msg.chatId);
+      const byId = new Map(messages.map((m) => [m.id, m]));
+      const coveredNow = msg.excluded ? (await buildCoverage(msg.chatId, userId)).coveredBy : null;
+      const hideToUnhide = [];
+      let failed = 0;
+      for (const id of ids) {
+        const m = byId.get(id);
+        if (!m) {
+          failed++;
+          continue;
+        }
+        const cur = m.metadata;
+        const next = cur && typeof cur === "object" ? { ...cur } : {};
+        if (msg.excluded) {
+          next["lmb_excluded"] = true;
+          const hidden = isHidden(m);
+          if (hidden && coveredNow?.has(id))
+            hideToUnhide.push(id);
+        } else {
+          delete next["lmb_excluded"];
+        }
+        await spindle.chat.updateMessage(msg.chatId, id, { metadata: next, skipChunkRebuild: true }).then(() => {
+          m.metadata = next;
+        }).catch((err) => {
+          failed++;
+          warn(`set_message_excluded: updateMessage failed for ${id}: ${describeError(err)}`);
+        });
+      }
+      await refreshCodexExclusions(msg.chatId, userId, messages);
+      if (hideToUnhide.length > 0) {
+        await unhideCoveredMessages(msg.chatId, hideToUnhide, userId);
+      }
+      if (!msg.excluded) {
+        if ((await chatPolicy(userId, msg.chatId)).hideCovered) {
+          const fresh = await readMessages(msg.chatId);
+          const coverage = await buildCoverage(msg.chatId, userId);
+          const idSet = new Set(ids);
+          const reincluded = fresh.filter((m) => idSet.has(m.id) && coverage.coveredBy.has(m.id));
+          if (reincluded.length > 0) {
+            await syncHiddenForCoveredMessages(msg.chatId, reincluded, coverage, userId, true);
+          }
+        }
+      }
+      const changed = ids.length - failed;
+      if (failed)
+        await notify(userId, "error", t("backend.exclusion.failed", { count: failed }));
+      if (changed)
+        await notify(userId, "info", msg.excluded ? t("backend.index.messages.memoriaWillLeaveMessageUntouched", { length: changed }) : t("backend.index.messages.memoriaWillCompressMessageAgain", { length: changed }));
+      await pushState(userId, msg.chatId);
+    },
+    async wipe_books(msg, userId) {
+      if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
+        return;
+      }
+      const removed = await wipeBooksEntries(msg.chatId, userId);
+      await notify(userId, removed > 0 ? "success" : "info", removed > 0 ? t("backend.index.messages.memoriaClearedEntrFromTheShelf", { removed }) : t("backend.index.messages.theShelfIsAlreadyEmpty"));
+      await pushState(userId, msg.chatId);
+    },
+    async rebuild_books(msg, userId) {
+      if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
+        await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
+        return;
+      }
+      const cur = await loadSettings(userId);
+      const { profile, hideCovered } = await chatPolicy(userId, msg.chatId, cur);
+      if (!profile)
+        return;
+      const removed = await wipeBooksEntries(msg.chatId, userId);
+      await notify(userId, "info", t("backend.index.messages.memoriaClearedEntrAndIsReSummarizing", { removed }));
+      await pushState(userId, msg.chatId);
+      await drainChapterBacklog(msg.chatId, profile, cur, userId).catch((err) => warn(`rebuild books re-summarize failed: ${describeError(err)}`));
+      await maybeRunArcCheck(msg.chatId, profile, cur, userId).catch(() => {});
+      await resyncVisibility(msg.chatId, userId, hideCovered).catch((err) => notify(userId, "error", t("backend.filingCheck.failed", { error: shortErrorText(err) })));
+      await pushState(userId, msg.chatId);
+    },
+    async detach_root(msg, userId) {
+      const removed = await detachRoot(msg.chatId, userId);
+      const text = removed === 0 ? t("backend.index.text.thisChatHasNoInheritedMemoriesTo") : t("backend.index.text.memoriaDetachedInheritedMemor", { removed });
+      await notify(userId, "info", text);
+      await pushState(userId, msg.chatId);
+    }
+  };
+});
+
+// src/backend/chat/migration.ts
 async function historyHash(messages) {
   const hashes = await hashRawMessages(messages);
   return (await makeFingerprint(hashes.map((hash, index) => ({ hash, index })))).contentHash;
@@ -19285,7 +22100,7 @@ async function buildTransfer(userId, chatId, all) {
     const hasCodex = await codexHasAnyDataFile(id, userId);
     if (!hasBooks && !hasCodex)
       continue;
-    const messages = await spindle.chat.getMessages(id);
+    const messages = await readMessages(id);
     chats.push({
       id,
       name: chat.name || id,
@@ -19348,7 +22163,7 @@ async function importTransfer(userId, chatId, part, raw) {
     throw invalid();
   if (!await spindle.chats.get(chatId, userId))
     throw invalid();
-  const messages = await spindle.chat.getMessages(chatId);
+  const messages = await readMessages(chatId);
   if (messages.length !== c.ids.length || await historyHash(messages) !== c.hash)
     throw new Error(t("updates.wrongHistory"));
   await requireForkShelf(chatId, userId);
@@ -19367,7 +22182,7 @@ async function importTransfer(userId, chatId, part, raw) {
   const cursor = codex?.cursor && relocateCursor(codex.cursor, c.ids, messages);
   if (codex && (!cursor || c.codex?.chatId !== c.id))
     throw invalid();
-  const current = await spindle.chat.getMessages(chatId);
+  const current = await readMessages(chatId);
   if (current.length !== messages.length || current.some((m, i) => m.id !== messages[i].id || m.role !== messages[i].role || m.content !== messages[i].content))
     throw new Error(t("updates.wrongHistory"));
   let count = 0;
@@ -19399,13 +22214,14 @@ async function importTransfer(userId, chatId, part, raw) {
 }
 var init_migration = __esm(() => {
   init_i18n();
-  init_shared();
+  init_profile();
+  init_settings();
   init_storage();
-  init_lessons();
+  init_lessons2();
   init_coverage();
   init_world_book();
-  init_summary_backup();
-  init_summary_matching();
+  init_backup2();
+  init_matching();
   init_backup();
   init_store();
   init_sync();
@@ -19413,845 +22229,84 @@ var init_migration = __esm(() => {
   init_fork();
 });
 
-// src/backend/state.ts
-async function listCodexSources(chatId, userId) {
-  const cached = codexSourcesCache.get(userId);
-  const all = cached && Date.now() - cached.at < CODEX_SOURCES_TTL_MS ? cached.data : await (async () => {
-    const ids = await listCodexChatIds(userId);
-    const out = [];
-    for (const id of ids) {
-      const chat = await spindle.chats.get(id, userId).catch(() => null);
-      if (!chat)
-        continue;
-      out.push({ chatId: id, chatName: chat.name?.trim() || id.slice(0, 8), entryCount: 0 });
-    }
-    out.sort((a, b) => a.chatName.localeCompare(b.chatName));
-    if (codexSourcesCache.size > 200)
-      codexSourcesCache.clear();
-    codexSourcesCache.set(userId, { at: Date.now(), data: out });
-    return out;
-  })();
-  return all.filter((s) => s.chatId !== chatId);
-}
-async function buildState(userId, requestedChatId) {
-  const settings = await loadSettings(userId);
-  const activeProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? settings.profiles[0];
-  const lessons = await ensureLessons(userId);
-  let chat;
-  if (requestedChatId) {
-    chat = await spindle.chats.get(requestedChatId, userId).catch(() => null);
-  } else {
-    chat = await spindle.chats.getActive(userId).catch(() => null);
-  }
-  const scope = memoryScope(settings, chat?.id ?? "", chat?.character_id);
-  const codexProfile = effectiveProfile({ ...activeProfile, codexEnabled: scope.codex }, lessons);
-  const [connectionsRaw, rootCandidatesRaw] = await Promise.all([
-    listConnections(userId),
-    listRootCandidates(userId).catch(() => [])
-  ]);
-  const connections = connectionsRaw.map((c) => ({
-    id: c.id,
-    name: c.name,
-    provider: c.provider,
-    model: c.model,
-    isDefault: c.is_default,
-    hasApiKey: c.has_api_key
-  }));
-  const allRootCandidates = rootCandidatesRaw.map((c) => ({
-    chatId: c.chatId,
-    chatName: c.chatName,
-    entryCount: c.entryCount
-  }));
-  const resolved = await resolveConnection(activeProfile, userId).catch(() => null);
-  const lumiCache = await lumiCacheAvailable(userId).catch((err) => {
-    warn(`LumiCache status read failed: ${describeError(err)}`);
-    return false;
-  });
-  const baseState = {
-    userId,
-    activeChatId: null,
-    activeChatName: null,
-    activeCharacterId: null,
-    activeCharacterName: null,
-    settings,
-    activeProfile,
-    chapters: [],
-    arcs: [],
-    volumes: [],
-    higherBooks: [],
-    bookId: null,
-    bookName: null,
-    connections,
-    resolvedSidecarConnectionId: resolved?.id ?? null,
-    coverage: {
-      totalMessages: 0,
-      coveredMessages: 0,
-      uncoveredMessages: 0,
-      approxUncoveredTokens: 0,
-      lagSatisfied: false,
-      windowAvailable: false
-    },
-    busy: getBusy(userId),
-    lastFailure: null,
-    messages: [],
-    chapterPresets: BUILTIN_CHAPTER_PRESETS,
-    arcPresets: BUILTIN_ARC_PRESETS,
-    volumePresets: BUILTIN_VOLUME_PRESETS,
-    codexPresets: BUILTIN_CODEX_PRESETS,
-    customPresets: settings.customPresets,
-    pendingPreviews: [],
-    backlogChapters: 0,
-    backlogArcs: 0,
-    rootOrigin: null,
-    rootOriginName: null,
-    rootEntryCount: 0,
-    availableRoots: allRootCandidates,
-    codexExists: false,
-    codexBacklog: 0,
-    codexBacklogPasses: 0,
-    codexLastRunAt: null,
-    codexUndoAt: null,
-    codexUndoReason: null,
-    codexSources: [],
-    codexRootOrigin: null,
-    codexRootOriginName: null,
-    codexInjectedTokens: 0,
-    codexFileStates: {},
-    codexStaleFiles: [],
-    codexRefreshPending: [],
-    codexFileTokens: {},
-    codexTokensApproximate: true,
-    codexTokensError: null,
-    codexRevision: 0,
-    lessons,
-    lumiCacheAvailable: lumiCache
-  };
-  if (!chat)
-    return baseState;
-  if (settings.enabled) {
-    await ensureForkAdoption(chat.id, userId).catch(() => {});
-    await reassertChatBinding(chat.id, userId).catch(() => {});
-  }
-  const bookId = await findBookForChat(chat.id, userId);
-  const bookName = bookId !== null ? (await spindle.world_books.get(bookId, userId).catch(() => null))?.name ?? null : null;
-  let messages = [];
+// src/backend/messages/transfer.ts
+async function runMigration(msg, userId) {
+  if (getBusy(userId).length)
+    throw new Error(t("backend.index.messages.waitForTheCurrentTaskToFinish"));
+  const label = t("updates.transferBusy");
+  if (!setBusy(userId, msg.chatId, "chapter", label))
+    return;
   try {
-    messages = await spindle.chat.getMessages(chat.id);
-  } catch (err) {
-    warn(`failed to read messages for chat ${chat.id.slice(0, 8)}: ${describeError(err)}`);
-  }
-  const entries = withLiveMessageRanges(await listLmbEntries(chat.id, userId).catch(() => []), messages);
-  const coverage = await buildCoverage(chat.id, userId, entries);
-  const backlogCoverage = extraContextActive(activeProfile) ? await buildCoverage(chat.id, userId, entries, true) : coverage;
-  const fileable = computeCoverageStats(messages, extraContextActive(codexProfile) ? backlogCoverage : coverage, activeProfile);
-  const stats = { ...computeCoverageStats(messages, coverage, activeProfile), lagSatisfied: fileable.lagSatisfied, windowAvailable: fileable.windowAvailable };
-  const compressibleSize = countCompressibleEligible(messages, backlogCoverage, activeProfile);
-  const windowDenom = Math.max(1, activeProfile.windowValue);
-  const backlogChapters = Math.max(0, Math.floor(compressibleSize / windowDenom));
-  const backlogArcs = countBindingBacklog(coverage.activeEntries, 1, summaryBindingRule(activeProfile, 2));
-  const activeIds = new Set(coverage.activeEntries.map((e) => e.raw.id));
-  const chapters = [];
-  const arcs = [];
-  const volumes = [];
-  const higherBooks = [];
-  for (const e of entries) {
-    const view = {
-      entryId: e.raw.id,
-      bookId: e.raw.world_book_id,
-      comment: e.raw.comment || "",
-      content: e.raw.content || "",
-      meta: e.meta,
-      active: activeIds.has(e.raw.id),
-      contentTokens: approximateTokensFromChars((e.raw.content || "").length),
-      contentChars: (e.raw.content || "").length,
-      sourceTokensInput: e.meta.tokenCountInput || 0,
-      isRoot: !!e.meta.isRoot,
-      isGhost: e.meta.ghost === true
-    };
-    if (e.meta.tier > 3) {
-      higherBooks.push({ ...view, sourceChapterEntryIds: e.meta.sourceChapterEntryIds ?? [] });
-    } else if (e.meta.tier === 3) {
-      volumes.push({ ...view, sourceChapterEntryIds: e.meta.sourceChapterEntryIds ?? [] });
-    } else if (e.meta.tier === 2) {
-      arcs.push({ ...view, sourceChapterEntryIds: e.meta.sourceChapterEntryIds ?? [] });
-    } else {
-      chapters.push(view);
-    }
-  }
-  chapters.sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-  arcs.sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-  volumes.sort((a, b) => (a.meta.firstMsgIdx ?? 0) - (b.meta.firstMsgIdx ?? 0));
-  const stagedIds = new Set(backlogCoverage.activeEntries.filter((e) => e.meta.ghost && e.raw.disabled).flatMap((e) => e.meta.msgIds));
-  const messageStubs = messages.map((m) => {
-    const covered = coverage.coveredBy.get(m.id) ?? null;
-    const hidden = !!(m.extra && m.extra.hidden);
-    const excluded = !!(m.metadata?.["lmb_excluded"] === true);
-    const preview = (m.content || "").slice(0, 220).replace(/\s+/g, " ").trim();
-    const charCount = (m.content || "").length;
-    return {
-      id: m.id,
-      role: m.role,
-      preview,
-      charCount,
-      approxTokens: approximateTokensFromChars(charCount),
-      hidden,
-      covered: !!covered,
-      staged: stagedIds.has(m.id),
-      coveredByEntryId: covered,
-      indexInChat: m.index_in_chat,
-      excluded
-    };
-  });
-  let characterName = null;
-  if (chat.character_id) {
+    if (!setBusy(userId, msg.chatId, "codex", label))
+      return;
     try {
-      const character = await spindle.characters.get(chat.character_id, userId);
-      characterName = character?.name ?? null;
-    } catch (_) {}
-  }
-  const codexStatus = await getCodexStatus(chat.id, userId, codexProfile).catch((err) => {
-    warn(`codex status failed: ${describeError(err)}`);
-    return { exists: false, backlog: 0, lastRunAt: null, backlogPasses: 0, unavailable: true, replayPaused: false };
-  });
-  const codexPanel = await getCodexPanelState(chat.id, userId).catch(() => ({ fileStates: {}, staleFiles: [], refreshPending: [] }));
-  const undo = await codexUndoInfo(chat.id, userId).catch(() => null);
-  const codexSources = codexStatus.exists ? [] : await listCodexSources(chat.id, userId).catch(() => []);
-  const codexCursor = codexStatus.exists ? await loadCursor(chat.id, userId).catch(() => null) : null;
-  const codexRootOrigin = codexCursor?.rootOrigin ?? null;
-  const codexRootOriginName = codexRootOrigin ? (await spindle.chats.get(codexRootOrigin, userId).catch(() => null))?.name?.trim() || codexRootOrigin.slice(0, 8) : null;
-  let codexTokensError = null;
-  const codexCounts = await getCodexTokenCounts(chat.id, userId, codexProfile).catch((err) => {
-    codexTokensError = describeError(err);
-    warn(`codex token count failed for ${chat.id}: ${codexTokensError}`);
-    return { files: {}, constant: 0, approximate: true };
-  });
-  const codexFileTokens = codexCounts.files;
-  const codexInjectedTokens = settings.enabled && codexProfile.codexEnabled ? codexCounts.constant : 0;
-  const rootEntries = entries.filter((e) => e.meta.isRoot);
-  const rootOrigin = rootEntries.find((e) => e.meta.rootOrigin)?.meta.rootOrigin ?? null;
-  const rootOriginName = rootOrigin ? allRootCandidates.find((c) => c.chatId === rootOrigin)?.chatName ?? rootOrigin.slice(0, 8) : null;
-  return {
-    ...baseState,
-    activeChatId: chat.id,
-    activeChatName: chat.name,
-    activeCharacterId: chat.character_id,
-    activeCharacterName: characterName,
-    chapters,
-    arcs,
-    volumes,
-    higherBooks,
-    bookId,
-    bookName,
-    coverage: stats,
-    lastFailure: getLastFailure(userId, chat.id),
-    messages: messageStubs,
-    pendingPreviews: getPendingPreviews(userId, chat.id),
-    backlogChapters,
-    backlogArcs,
-    rootOrigin,
-    rootOriginName,
-    rootEntryCount: rootEntries.length,
-    availableRoots: allRootCandidates.filter((c) => c.chatId !== chat.id),
-    codexExists: codexStatus.exists,
-    codexBacklog: codexStatus.backlog,
-    codexReplayPaused: codexStatus.replayPaused,
-    codexEditVersion: "editVersion" in codexStatus ? codexStatus.editVersion : undefined,
-    codexStatusUnavailable: codexStatus.unavailable,
-    codexBacklogPasses: codexStatus.backlogPasses,
-    codexLastRunAt: codexStatus.lastRunAt,
-    codexUndoAt: undo?.savedAt ?? null,
-    codexUndoReason: undo?.reason ?? null,
-    codexSources,
-    codexRootOrigin,
-    codexRootOriginName,
-    codexInjectedTokens,
-    codexFileStates: codexPanel.fileStates,
-    codexStaleFiles: codexPanel.staleFiles,
-    codexRefreshPending: codexPanel.refreshPending,
-    codexFileTokens,
-    codexTokensApproximate: codexCounts.approximate,
-    codexTokensError,
-    codexRevision: getCodexRevision(chat.id)
-  };
-}
-var CODEX_SOURCES_TTL_MS = 8000, codexSourcesCache;
-var init_state = __esm(() => {
-  init_binding();
-  init_shared();
-  init_storage();
-  init_coverage();
-  init_shared();
-  init_world_book();
-  init_summarizer();
-  init_pipeline();
-  init_codex();
-  init_backup();
-  init_store();
-  init_lessons();
-  init_fork();
-  init_runtime();
-  init_cache_friendly();
-  init_presets();
-  codexSourcesCache = new Map;
-});
-
-// src/backend/index.ts
-import { AsyncLocalStorage as AsyncLocalStorage2 } from "async_hooks";
-async function notify(userId, tone, text, automation = false) {
-  try {
-    if (automation && tone !== "error") {
-      const settings = await loadSettings(userId).catch(() => null);
-      if (settings && !settings.showAutomationToasts)
-        return;
+      if (msg.type === "migration_export") {
+        const file = await buildTransfer(userId, msg.chatId, msg.all);
+        send({ type: "migration_data", filename: "lumibooks-transfer-" + Date.now() + ".json", content: JSON.stringify(file) }, userId);
+      } else {
+        const result = await importTransfer(userId, msg.chatId, msg.part, msg.raw);
+        invalidateCodexInjectionCache(msg.chatId);
+        await syncChatEntrySettings(userId, msg.chatId);
+        await notify(userId, "success", result);
+      }
+    } finally {
+      clearBusy(userId, msg.chatId, "codex");
     }
-    if (tone === "error")
-      error(`toast(error): ${text}`);
-    send({ type: "toast", tone, text }, userId);
-  } catch (err) {
-    warn(`toast delivery failed: ${describeError(err)}`);
-  }
-}
-async function doPushState(userId, chatId) {
-  const saveAcks = { boot: BOOT_ID, sessions: Object.fromEntries(profileSaveAcks.get(userId) ?? []) };
-  try {
-    if (chatId) {
-      const active = await spindle.chats.getActive(userId).catch(() => null);
-      if (active && active.id !== chatId)
-        return;
-    }
-    const state = await buildState(userId, chatId);
-    if (chatId) {
-      const active = await spindle.chats.getActive(userId).catch(() => null);
-      if (active && active.id !== chatId)
-        return;
-    }
-    send({ type: "state", state: { ...state, profileSaveAcks: saveAcks } }, userId);
-    if (state.activeChatId) {
-      const status = getSummaryTransfer(userId, state.activeChatId);
-      if (status)
-        send({ type: "summary_transfer_status", status }, userId);
-    }
-  } catch (err) {
-    error(`pushState failed: ${describeError(err)}`);
-    send({ type: "state_error", text: t("backend.index.doPushState.lumiBooksStateRefreshFailed", { describeError: describeError(err) }) }, userId);
-  }
-}
-function pushState(userId, chatId) {
-  pendingPushChatIds.set(userId, chatId ?? null);
-  const prev = pushTimers.get(userId);
-  if (prev)
-    clearTimeout(prev);
-  return new Promise((resolve) => {
-    const resolvers = pendingPushResolvers.get(userId) ?? [];
-    resolvers.push(resolve);
-    pendingPushResolvers.set(userId, resolvers);
-    const timer = setTimeout(() => {
-      pushTimers.delete(userId);
-      const finalChatId = pendingPushChatIds.get(userId) ?? null;
-      pendingPushChatIds.delete(userId);
-      const waiting = pendingPushResolvers.get(userId) ?? [];
-      pendingPushResolvers.delete(userId);
-      doPushState(userId, finalChatId).finally(() => {
-        for (const r of waiting) {
-          try {
-            r();
-          } catch (_) {}
-        }
-      });
-    }, PUSH_DEBOUNCE_MS);
-    pushTimers.set(userId, timer);
-  });
-}
-async function resumeActiveSummaryBinding(userId, chatId) {
-  const chat = chatId ? await spindle.chats.get(chatId, userId) : await spindle.chats.getActive(userId);
-  if (chat) {
-    const settings = await loadSettings(userId);
-    if (settings.scopes)
-      await syncScopeVisibility(userId, chat.id);
-    await resumeSummaryBinding(chat.id, userId);
-  }
-}
-async function warnIfFiledMessageChanged(chatId, messageId, userId, deleted) {
-  if (!messageId || !(await loadSettings(userId)).cacheFriendly)
-    return;
-  if (await filedMessageChanged(chatId, messageId, userId, deleted)) {
-    await notify(userId, "warn", t("backend.cacheFriendly.filedMessageChanged"));
-  }
-}
-function scheduleStatusRefresh(userId, chatId) {
-  clearTimeout(statusTimers.get(userId));
-  statusTimers.set(userId, setTimeout(() => {
-    statusTimers.delete(userId);
-    pushState(userId, chatId);
-  }, 750));
-}
-async function forgetRegexScripts(userId, ids) {
-  if (!ids.size)
-    return;
-  const keep = (id) => !ids.has(id);
-  await mutateSettings(userId, (cur) => ({ ...cur, profiles: cur.profiles.map((p) => ({
-    ...p,
-    regexOutgoingScriptIds: p.regexOutgoingScriptIds.filter(keep),
-    regexIncomingScriptIds: p.regexIncomingScriptIds.filter(keep)
-  })) }));
-  await pushState(userId);
-}
-async function handleExternalEntryDeletion(userId, bookId, isBookDeletion) {
-  const chatId = isBookDeletion ? findCachedChatIdForBook(userId, bookId) : await findChatIdForBook(userId, bookId).catch(() => null);
-  if (isBookDeletion)
-    invalidateAllBookCacheEntriesForBook(userId, bookId);
-  if (!chatId)
-    return;
-  if (!isBookDeletion)
-    invalidateBookCache(userId, chatId);
-  try {
-    const settings = await loadSettings(userId);
-    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    const desiredHidden = (await chatScope(userId, chatId, settings)).books && (profile ? profile.hideCoveredMessages : true);
-    const { unhidden } = await resyncVisibility(chatId, userId, desiredHidden);
-    if (unhidden > 0) {
-      await notify(userId, "info", t("backend.index.handleExternalEntryDeletion.memoriaUnhidMessageAfterAnExternalLorebook", { unhidden }));
-    }
-  } catch (err) {
-    warn(`external deletion resync failed: ${describeError(err)}`);
-  }
-  await pushState(userId, chatId);
-}
-async function wipeBooksEntries(chatId, userId) {
-  try {
-    return await clearSummaryShelf(chatId, userId);
   } finally {
-    const settings = await loadSettings(userId);
-    const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-    await resyncVisibility(chatId, userId, profile ? profile.hideCoveredMessages : true);
+    clearBusy(userId, msg.chatId, "chapter");
+    await pushState(userId, msg.chatId);
   }
 }
-async function cleanupGhostsIfModeOff(userId, chatId, context) {
-  const after = await loadSettings(userId);
-  const activeProfile = after.profiles.find((p) => p.id === after.activeProfileId);
-  if (!activeProfile || extraContextActive(activeProfile))
-    return;
-  await cleanupGhostsAfterModeOff(chatId, activeProfile, userId).catch((err) => warn(`${context} ghost cleanup failed: ${describeError(err)}`));
-}
-async function collectActiveChapterIds(chatId, userId) {
-  const entries = await listLmbEntries(chatId, userId);
-  const coverage = await buildCoverage(chatId, userId, entries);
-  return summaryRuns(coverage.activeEntries, 1)[0]?.entries.map((e) => e.raw.id) ?? [];
-}
-async function retryLastFailure(chatId, userId, profile, settings) {
-  const last = getLastFailure(userId, chatId);
-  if (last?.kind === "chapter" && last.sourceMessageIds) {
-    await createChapterFromRange(chatId, last.sourceMessageIds, profile, settings, userId, { replacesEntryId: last.replacesEntryId });
-    await maybeRunArcCheck(chatId, profile, settings, userId);
+async function runSummaryImport(msg, userId) {
+  if (msg.type === "summary_import_resolve" && msg.choice === "cancel") {
+    await runSummaryTransfer(userId, msg.chatId, { type: "resolve", id: msg.id, choice: msg.choice });
     return;
   }
-  if (last && TIER_KINDS.indexOf(last.kind) >= 2) {
-    const tier = TIER_KINDS.indexOf(last.kind) + 1;
-    const coverage = await buildCoverage(chatId, userId);
-    const ids = last.sourceEntryIds ?? summaryRuns(coverage.activeEntries, tier - 1)[0]?.entries.map((e) => e.raw.id) ?? [];
-    if (ids.length)
-      await createHigherFromEntries(tier, chatId, ids, profile, settings, userId, { replacesEntryId: last.replacesEntryId });
+  if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
+    send({ type: "summary_transfer_status", status: { id: msg.type === "summary_import_resolve" ? msg.id : "busy", chatId: msg.chatId, stage: "error", text: t("backend.index.messages.waitForTheCurrentTaskToFinish") } }, userId);
     return;
   }
-  if (last?.kind === "arc") {
-    const ids = last.sourceEntryIds ?? await collectActiveChapterIds(chatId, userId);
-    if (ids.length === 0) {
-      clearLastFailure(userId, chatId);
-      const msg = t("backend.index.msg.memoriaHasNoChaptersLeftToRetry");
-      await notify(userId, "warn", msg);
-      return;
-    }
-    await createArcFromChapters(chatId, ids, profile, settings, userId, { replacesEntryId: last.replacesEntryId });
-    return;
-  }
-  if (extraContextActive(profile)) {
-    const made = await drainGhostBacklog(chatId, profile, settings, userId);
-    if (made === 0) {
-      await notify(userId, "info", t("backend.index.retryLastFailure.nothingToRetryYetMemoriaWillCatch"));
-    }
-  } else {
-    await createChapterAuto(chatId, profile, settings, userId);
-  }
-  await maybeRunArcCheck(chatId, profile, settings, userId);
-}
-async function syncChatEntrySettings(userId, chatId) {
-  if (!chatId)
+  if (!setBusy(userId, msg.chatId, "chapter", t("backend.index.messages.importingSummaries")))
     return;
   try {
-    const { summaryFailed, codexError } = await ensureChatEntrySettings(userId, chatId);
-    if (summaryFailed)
-      await notify(userId, "warn", t("backend.entrySettings.summaryFailed", { failed: summaryFailed }));
-    if (codexError) {
-      warn(`Codex settings sync failed for ${chatId}: ${codexError}`);
-      await notify(userId, "warn", t("backend.entrySettings.codexFailed", { error: codexError }));
+    const imported = await runSummaryTransfer(userId, msg.chatId, msg.type === "summary_import" ? { type: "import", raw: msg.raw } : { type: "resolve", id: msg.id, choice: msg.choice, through: msg.through });
+    if (imported) {
+      const settings = await loadSettings(userId);
+      const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
+      if (profile?.hideCoveredMessages)
+        await syncScopeVisibility(userId, msg.chatId);
     }
-  } catch (err) {
-    warn(`entry settings sync failed for ${chatId}: ${describeError(err)}`);
-    await notify(userId, "error", t("backend.entrySettings.failed", { error: shortErrorText(err) }));
+  } finally {
+    clearBusy(userId, msg.chatId, "chapter");
   }
+  await pushState(userId, msg.chatId);
 }
-function activateRpc(account) {
-  if (!account || rpcAccounts.has(account))
-    return;
-  registerHookEndpoints(account);
-  registerLumiAgentCodex(AsyncLocalStorage2.bind((_userId, chatId) => {
-    invalidateCodexInjectionCache(chatId);
-    pushState(account, chatId);
-  }), account);
-  rpcAccounts.add(account);
-  loadSettings(account).catch((err) => warn(`cache mode initialization failed: ${describeError(err)}`));
-}
-var PUSH_DEBOUNCE_MS = 30, pushTimers, pendingPushChatIds, pendingPushResolvers, profileSaveAcks, BOOT_ID, warnOnNewCodexCuts, CODEX_GATE_TIMEOUT_MS = 9000, statusTimers, onHostEvent, rpcAccounts;
-var init_backend = __esm(() => {
+var transferHandlers;
+var init_transfer2 = __esm(() => {
   init_i18n();
-  init_shelf_actions();
-  init_prompt_breakdown2();
-  init_summary_transfer();
-  init_shared();
-  init_categories();
-  init_pipeline();
-  init_entry_settings();
-  init_context_relief();
-  init_coverage();
-  init_store();
-  init_profile_patch();
-  init_shared();
+  init_filing();
+  init_cache();
+  init_notify();
+  init_migration();
+  init_push();
   init_runtime();
   init_scope();
-  init_shared();
+  init_busy();
   init_storage();
-  init_lessons();
-  init_world_book();
-  init_injection();
-  init_pipeline();
-  init_pipeline();
-  init_coverage();
-  init_codex();
-  init_store();
-  init_backup();
-  init_sync();
-  init_cache_friendly();
-  init_hooks();
-  init_repair2();
-  init_lumiagent();
-  init_lessons();
-  init_pipeline();
-  init_schema();
-  init_fork();
-  init_diagnostics();
-  init_rebase();
-  init_summarizer();
-  init_regex();
-  init_hooks();
-  init_migration();
-  init_state();
-  init_binding();
-  init_presets();
-  if (!spindle.host?.capabilities["account-scoped-rpc-pool-v1"])
-    throw new Error("LumiBooks requires account-scoped Shared RPC. Update Lumiverse.");
-  pushTimers = new Map;
-  pendingPushChatIds = new Map;
-  pendingPushResolvers = new Map;
-  profileSaveAcks = new Map;
-  BOOT_ID = crypto.randomUUID();
-  registerPipelineCallbacks({
-    onBusyChange(userId, entries) {
-      send({ type: "busy", entries }, userId);
+  init_transfer();
+  transferHandlers = {
+    migration_export: runMigration,
+    migration_import: runMigration,
+    async summary_export(msg, userId) {
+      await runSummaryTransfer(userId, msg.chatId, { type: "export" });
     },
-    onToast(userId, tone, text, automation) {
-      notify(userId, tone, text, automation === true);
-    },
-    onStateChange(userId, chatId) {
-      pushState(userId, chatId);
-    },
-    onStreamText(userId, chatId, kind, snap) {
-      send({ type: "stream_text", chatId, kind, content: snap.content, thinking: snap.thinking, running: snap.running }, userId);
-    }
-  });
-  registerCodexCallbacks({
-    onToast(userId, tone, text, automation) {
-      notify(userId, tone, text, automation === true);
-    },
-    onStateChange(userId, chatId) {
-      pushState(userId, chatId);
-    },
-    onToolsHint(userId, chatId) {
-      (async () => {
-        const settings = await loadSettings(userId).catch(() => null);
-        if (settings?.suppressToolCallingPrompt)
-          return;
-        send({ type: "codex_tools_hint", chatId }, userId);
-      })();
-    }
-  });
-  warnOnNewCodexCuts = createCodexCutWarning((userId) => {
-    notify(userId, "warn", t("backend.cacheFriendly.codexPartiallyCut"));
-  });
-  registerCodexCutWarning(warnOnNewCodexCuts);
-  spindle.registerWorldInfoInterceptor(async (ctx) => {
-    const lmbIds = [];
-    const disabledIds = [];
-    const codexIds = [];
-    for (const entry of ctx.entries) {
-      const ext = entry.extensions;
-      if (!ext)
-        continue;
-      if (ext[EXTENSION_KEY]) {
-        lmbIds.push(entry.id);
-        disabledIds.push(entry.id);
-      } else if (ext[CODEX_ENTRY_EXTENSION_KEY]) {
-        if (readEntryMeta(entry)?.retired)
-          disabledIds.push(entry.id);
-        else
-          codexIds.push(entry.id);
-      }
-    }
-    if (codexIds.length > 0) {
-      const userId = ctx.userId;
-      activateRpc(userId);
-      if (userId) {
-        let gateTimer;
-        const gate = (async () => {
-          const settings = await loadSettings(userId);
-          const rawProfile = settings.profiles.find((p) => p.id === settings.activeProfileId) ?? null;
-          const scope = await chatScope(userId, ctx.chatId, settings);
-          const profile = rawProfile ? effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId)) : null;
-          if (!settings.enabled || !profile || !profile.codexEnabled)
-            return { off: true, cut: [] };
-          return { off: false, cut: codexActivationCuts(ctx.entries, ctx.messages, ctx.activationSettings?.globalScanDepth ?? null, profile) };
-        })();
-        gate.catch(() => {});
-        const deadline = new Promise((resolve) => {
-          gateTimer = setTimeout(() => resolve("timeout"), CODEX_GATE_TIMEOUT_MS);
-        });
-        try {
-          const off = await Promise.race([gate, deadline]);
-          if (off === "timeout") {
-            warn("world-info codex gate timed out, leaving codex entries active this turn");
-          } else if (off.off) {
-            disabledIds.push(...codexIds);
-          } else {
-            disabledIds.push(...off.cut);
-            if (off.cut.length) {
-              const cutIds = new Set(off.cut);
-              const records = ctx.entries.flatMap((entry) => {
-                const meta = cutIds.has(entry.id) ? readEntryMeta(entry) : null;
-                return meta ? [meta.record] : [];
-              });
-              warnOnNewCodexCuts(userId, ctx.chatId, records);
-            }
-          }
-        } catch (err) {
-          warn(`world-info codex gate failed, leaving codex entries active: ${describeError(err)}`);
-        } finally {
-          if (gateTimer)
-            clearTimeout(gateTimer);
-        }
-      }
-    }
-    if (disabledIds.length === 0)
-      return;
-    const contracts = spindle.contracts;
-    return {
-      disabled: disabledIds,
-      ...lmbIds.length > 0 && (contracts?.["worldInfoActivationCapture"] ?? 0) >= 1 ? { captured: lmbIds } : {}
-    };
-  }, 90);
-  spindle.registerInterceptor(async (messages, context) => {
-    try {
-      const interceptorContext = context && typeof context === "object" ? context : null;
-      const chatId = interceptorContext && typeof interceptorContext["chatId"] === "string" ? interceptorContext["chatId"] : null;
-      if (!chatId)
-        return messages;
-      const capturedValue = interceptorContext?.["capturedWorldInfo"];
-      const capturedWorldInfo = Array.isArray(capturedValue) ? capturedValue.flatMap((value) => value && typeof value === "object" && typeof value.id === "string" ? [{ id: value.id }] : []) : undefined;
-      const contracts = spindle.contracts;
-      const worldInfoActivationCapture = (contracts?.["worldInfoActivationCapture"] ?? 0) >= 1;
-      const userId = typeof interceptorContext?.userId === "string" ? interceptorContext.userId : undefined;
-      activateRpc(userId);
-      if (!userId)
-        return messages;
-      const settings = await loadSettings(userId);
-      if (!(await chatScope(userId, chatId, settings)).books)
-        return messages;
-      const result = await buildInjection(chatId, messages, userId, {
-        capturedWorldInfo,
-        worldInfoActivationCapture
-      });
-      if (!result)
-        return messages;
-      return { messages: result.messages, breakdown: result.breakdown };
-    } catch (err) {
-      warn(`interceptor failed: ${describeError(err)}`);
-      return messages;
-    }
-  }, 40);
-  statusTimers = new Map;
-  spindle.on("MESSAGE_SENT", async (payload, userId) => {
-    activateRpc(userId);
-    const p = payload;
-    if (!p?.chatId)
-      return;
-    if (!userId)
-      return;
-    recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "created" });
-    syncChatEntrySettings(userId, p.chatId);
-    scheduleStatusRefresh(userId, p.chatId);
-  });
-  onHostEvent = spindle.on;
-  onHostEvent("GENERATION_IN_PROGRESS", (payload) => {
-    const p = payload;
-    rememberContextStats(p?.generationId, p?.contextClipStats);
-  });
-  spindle.on("GENERATION_STOPPED", (payload) => {
-    takeContextStats(payload?.generationId);
-  });
-  spindle.on("GENERATION_ENDED", async (payload, userId) => {
-    activateRpc(userId);
-    const p = payload;
-    const contextStats = takeContextStats(p?.generationId);
-    if (!p?.chatId || p.error)
-      return;
-    if (!userId)
-      return;
-    await ensureUserFolders(userId).catch(() => {});
-    let settings = await loadSettings(userId).catch(() => null);
-    if (!settings?.enabled)
-      return;
-    try {
-      if (await releaseContextRelief(userId, contextStats?.maxContext))
-        settings = await loadSettings(userId);
-    } catch (err) {
-      warn(`context relief reset failed: ${describeError(err)}`);
-      notify(userId, "error", t("backend.contextRelief.failed", { error: shortErrorText(err) }));
-    }
-    if (contextIsFull(contextStats, p.usage?.prompt_tokens)) {
-      try {
-        const relieved = await relieveContext(userId, (text) => void notify(userId, "warn", text), contextStats?.maxContext ?? null);
-        if (relieved) {
-          settings = relieved;
-          await syncChatEntrySettings(userId, p.chatId);
-          await pushState(userId, p.chatId);
-        }
-      } catch (err) {
-        warn(`context relief failed: ${describeError(err)}`);
-        notify(userId, "error", t("backend.contextRelief.failed", { error: shortErrorText(err) }));
-      }
-    }
-    scheduleStatusRefresh(userId, p.chatId);
-    const activeSettings = settings;
-    const rawProfile = activeSettings.profiles.find((x) => x.id === activeSettings.activeProfileId);
-    if (!rawProfile)
-      return;
-    const scope = await chatScope(userId, p.chatId, settings);
-    const profile = effectiveProfile({ ...rawProfile, codexEnabled: scope.codex }, await ensureLessons(userId));
-    if (!scope.books) {
-      if (profile.codexEnabled)
-        await maybeRunCodex(p.chatId, profile, settings, userId);
-      return;
-    }
-    await reassertChatBinding(p.chatId, userId).catch(() => {});
-    await syncChatEntrySettings(userId, p.chatId);
-    if (settings.cacheFriendly) {
-      await runCacheFriendlyWindow(p.chatId, profile, settings, userId, (tone, text) => void notify(userId, tone, text)).catch((err) => {
-        warn(`cache friendly window failed: ${describeError(err)}`);
-        notify(userId, "error", t("backend.cacheFriendly.windowFailed", { error: shortErrorText(err) }));
-      });
-      return;
-    }
-    await maybeRunPipeline(p.chatId, profile, settings, userId).catch((err) => {
-      warn(`pipeline failed: ${describeError(err)}`);
-    });
-    await maybeRunCodex(p.chatId, profile, settings, userId).catch((err) => {
-      warn(`codex run failed: ${describeError(err)}`);
-    });
-  });
-  spindle.on("CHAT_SWITCHED", async (payload, userId) => {
-    activateRpc(userId);
-    const p = payload;
-    if (!userId)
-      return;
-    invalidateConnectionsCache(userId);
-    await pushState(userId, p?.chatId ?? null);
-    await syncChatEntrySettings(userId, p?.chatId);
-    await pushState(userId, p?.chatId ?? null);
-    await resumeActiveSummaryBinding(userId, p?.chatId).catch((err) => notify(userId, "error", t("backend.index.messages.summaryRepairFailed", { describeError: describeError(err) })));
-    await pushState(userId, p?.chatId ?? null);
-  });
-  spindle.on("CHAT_DELETED", async (payload, userId) => {
-    const p = payload;
-    if (!p?.id)
-      return;
-    if (!userId)
-      return;
-    forgetChatEntrySettings(userId, p.id);
-    try {
-      if (await codexPresence(p.id, userId) !== "absent")
-        await retireCodexChat(p.id, userId);
-    } catch (err) {
-      warn(`retiring deleted chat ${p.id} failed: ${describeError(err)}`);
-    }
-  });
-  spindle.on("MESSAGE_DELETED", async (payload, userId) => {
-    const p = payload;
-    if (!p?.chatId)
-      return;
-    if (!userId)
-      return;
-    recordDiagnostic(userId, { event: "message", chatId: p.chatId, entryId: p.messageId, outcome: "removed" });
-    invalidateBookCache(userId, p.chatId);
-    await warnIfFiledMessageChanged(p.chatId, p.messageId, userId, true).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
-    await pushState(userId, p.chatId);
-  });
-  spindle.on("MESSAGE_EDITED", async (payload, userId) => {
-    const p = payload;
-    if (!p?.chatId)
-      return;
-    if (!userId)
-      return;
-    scheduleStatusRefresh(userId, p.chatId);
-    await warnIfFiledMessageChanged(p.chatId, p.message?.id, userId, false).catch((err) => warn(`filed message check failed: ${describeError(err)}`));
-  });
-  spindle.on("WORLD_BOOK_ENTRY_DELETED", async (payload, hostUserId) => {
-    if (!hostUserId)
-      return;
-    const p = payload;
-    if (!p?.worldBookId)
-      return;
-    await handleExternalEntryDeletion(hostUserId, p.worldBookId, false);
-  });
-  spindle.on("WORLD_BOOK_DELETED", async (payload, hostUserId) => {
-    if (!hostUserId)
-      return;
-    const p = payload;
-    if (!p?.id)
-      return;
-    await handleExternalEntryDeletion(hostUserId, p.id, true);
-  });
-  spindle.on("REGEX_SCRIPT_CHANGED", (_payload, hostUserId) => {
-    if (hostUserId)
-      invalidateRegexCache(hostUserId);
-  });
-  spindle.on("REGEX_SCRIPT_DELETED", async (payload, hostUserId) => {
-    if (!hostUserId)
-      return;
-    invalidateRegexCache(hostUserId);
-    const id = payload?.id;
-    if (typeof id === "string")
-      await forgetRegexScripts(hostUserId, new Set([id])).catch((err) => warn("Regex cleanup failed " + describeError(err)));
-  });
-  spindle.on("CONNECTION_PROFILE_LOADED", (_payload, hostUserId) => {
-    if (hostUserId) {
-      invalidateConnectionsCache(hostUserId);
-      invalidateCodexTokenCounts(hostUserId);
-    }
-  });
-  spindle.on("MAIN_API_CHANGED", (_payload, hostUserId) => {
-    if (hostUserId) {
-      invalidateConnectionsCache(hostUserId);
-      invalidateCodexTokenCounts(hostUserId);
-    }
-  });
+    summary_import: runSummaryImport,
+    summary_import_resolve: runSummaryImport
+  };
+});
+
+// src/backend/messages/router.ts
+function registerMessages() {
   spindle.onFrontendMessage(async (raw, userId) => {
     if (!userId)
       return;
@@ -20276,1290 +22331,11 @@ var init_backend = __esm(() => {
           return;
         }
       }
-      switch (msg.type) {
-        case "set_scope": {
-          const chat = await spindle.chats.get(msg.chatId, userId);
-          const id = msg.target === "chat" ? chat?.id : chat?.character_id;
-          if (!id || msg.mode && !SCOPE_MODES.includes(msg.mode))
-            break;
-          if (getBusy(userId).some((b) => msg.target === "character" || b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.waitForTheCurrentTaskToFinish"));
-            await pushState(userId, msg.chatId);
-            break;
-          }
-          await mutateSettings(userId, (cur) => {
-            const scopes = { ...cur.scopes };
-            const key = msg.target + ":" + id;
-            if (msg.mode)
-              scopes[key] = msg.mode;
-            else
-              delete scopes[key];
-            return { ...cur, scopes };
-          });
-          await syncScopeVisibility(userId, msg.chatId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "lesson_delivery": {
-          const lessons = await applyLessonDelivery(userId, msg);
-          send({ type: "lesson_saved", id: msg.id, userId, lessons }, userId);
-          if (msg.message.type !== "lesson_patch")
-            await pushState(userId, msg.message.chatId);
-          break;
-        }
-        case "regex_scripts_page": {
-          try {
-            const page = await listRegexScriptsPage(userId, msg.offset, msg.query, (progress) => send({ type: "regex_scripts_page", requestId: msg.requestId, progress }, userId), msg.refresh);
-            send({ type: "regex_scripts_page", requestId: msg.requestId, page }, userId);
-            if (msg.refresh || !msg.offset && !msg.query) {
-              const settings = await loadSettings(userId);
-              const selected = settings.profiles.flatMap((p) => [...p.regexIncomingScriptIds, ...p.regexOutgoingScriptIds]);
-              await missingScriptIds(userId, selected).then((ids) => forgetRegexScripts(userId, ids)).catch((err) => warn("Regex verification failed " + describeError(err)));
-            }
-          } catch (err) {
-            send({ type: "regex_scripts_page", requestId: msg.requestId, error: describeError(err) }, userId);
-          }
-          break;
-        }
-        case "prompt_breakdown":
-          send({ type: "prompt_breakdown", requestId: msg.requestId, chatId: msg.chatId, result: await loadPromptBreakdown(msg, userId) }, userId);
-          break;
-        case "diagnostics_export": {
-          if (msg.chatId)
-            await captureDiagnosticSnapshot(userId, msg.chatId);
-          const content = await exportDiagnostics(userId);
-          send({ type: "diagnostics_export_data", filename: "lumibooks-diagnostics.json", content }, userId);
-          break;
-        }
-        case "diagnostics_clear":
-          await clearDiagnostics(userId);
-          await notify(userId, "success", t("backend.index.messages.savedDiagnosticsCleared"));
-          break;
-        case "ready":
-        case "refresh":
-          send({ type: "state_loading" }, userId);
-          await pushState(userId, msg.chatId);
-          await resumeActiveSummaryBinding(userId, msg.chatId);
-          await pushState(userId, msg.chatId);
-          break;
-        case "cache_friendly_set": {
-          const current = await loadSettings(userId);
-          if (msg.enabled === current.cacheFriendly)
-            break;
-          const gated = msg.enabled && codexGated(await ensureLessons(userId));
-          const codexChoice = gated && (msg.codex === "off" || msg.codex === "force") ? msg.codex : null;
-          if (msg.enabled) {
-            if (gated && !codexChoice) {
-              await notify(userId, "warn", t("backend.cacheFriendly.finishCodexCourse"));
-              break;
-            }
-            if (!await lumiCacheAvailable()) {
-              await notify(userId, "error", t("backend.cacheFriendly.needsLumiCache"));
-              break;
-            }
-            if (codexChoice === "force")
-              await skipCourseSeal(userId, "codex");
-          }
-          await mutateSettings(userId, (cur) => msg.enabled ? { ...cur, cacheFriendly: true, cacheFriendlySummaryMode: cur.summaryActivationMode, profiles: cur.profiles.map((p) => enterCacheFriendly(codexChoice && p.id === cur.activeProfileId ? { ...p, codexEnabled: codexChoice === "force" } : p)) } : { ...cur, cacheFriendly: false, summaryActivationMode: cur.cacheFriendlySummaryMode ?? cur.summaryActivationMode, cacheFriendlySummaryMode: null, profiles: cur.profiles.map(leaveCacheFriendly) });
-          await pushState(userId, msg.chatId);
-          if (msg.enabled) {
-            const after = await loadSettings(userId);
-            const codexOn = after.profiles.find((p) => p.id === after.activeProfileId)?.codexEnabled;
-            await notify(userId, "info", codexOn ? t("backend.cacheFriendly.enabledCost") : t("backend.cacheFriendly.enabledNoCodex"));
-          }
-          await syncChatEntrySettings(userId, msg.chatId);
-          if (msg.chatId)
-            await cleanupGhostsIfModeOff(userId, msg.chatId, "cache-friendly-off");
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "save_settings":
-          await patchSettings(userId, msg.patch);
-          if ("enabled" in msg.patch && msg.chatId)
-            await syncScopeVisibility(userId, msg.chatId);
-          if ("profiles" in msg.patch || "activeProfileId" in msg.patch || "summaryActivationMode" in msg.patch) {
-            await syncChatEntrySettings(userId, msg.chatId);
-          }
-          if (msg.patch.followChatNames && msg.chatId) {
-            await followChatName(msg.chatId, userId).catch((err) => notify(userId, "warn", t("backend.index.messages.followChatNameFailed", { error: shortErrorText(err) })));
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        case "save_profile": {
-          const incoming = msg.profile;
-          const id = typeof incoming?.id === "string" && incoming.id.trim() ? incoming.id : null;
-          if (!id) {
-            send({ type: "error", text: t("backend.index.messages.invalidProfilePayload") }, userId);
-            break;
-          }
-          let prevHide = null;
-          let nextHide = null;
-          let prevExtra = null;
-          let nextExtra = null;
-          let activeBefore = null;
-          let missing = false;
-          const save = msg.save;
-          const ack = () => {
-            if (!save)
-              return;
-            const sessions = profileSaveAcks.get(userId) ?? new Map;
-            sessions.set(save.session, Math.max(sessions.get(save.session) ?? 0, save.seq));
-            profileSaveAcks.set(userId, sessions);
-          };
-          try {
-            await mutateSettings(userId, (cur) => {
-              activeBefore = cur.activeProfileId;
-              const existing = cur.profiles.find((p) => p.id === id);
-              if (!existing) {
-                missing = true;
-                return cur;
-              }
-              const merged = normalizeProfile({ ...mergeProfilePatch(existing, incoming), id });
-              if (!merged)
-                return cur;
-              prevHide = existing.hideCoveredMessages;
-              nextHide = merged.hideCoveredMessages;
-              prevExtra = extraContextActive(existing);
-              nextExtra = extraContextActive(merged);
-              return { ...cur, profiles: cur.profiles.map((p) => p.id === id ? merged : p) };
-            });
-          } finally {
-            ack();
-          }
-          if (missing) {
-            warn(`save_profile dropped: no profile with id "${id}"`);
-            send({ type: "error", text: t("backend.index.messages.profileNoLongerExists", { id }) }, userId);
-            break;
-          }
-          if (prevHide !== null && nextHide !== null && prevHide !== nextHide && id === activeBefore && msg.chatId) {
-            try {
-              await syncScopeVisibility(userId, msg.chatId);
-            } catch (err) {
-              warn(`hideCoveredMessages re-sync failed: ${describeError(err)}`);
-            }
-          }
-          if (id === activeBefore && ["codexActivationMode", "codexInjectionPosition", "codexInjectionDepth", "codexTokenLimits"].some((key) => (key in incoming))) {
-            await pushState(userId, msg.chatId);
-            await syncChatEntrySettings(userId, msg.chatId);
-          }
-          if (prevExtra === true && nextExtra === false && id === activeBefore && msg.chatId) {
-            await cleanupGhostsIfModeOff(userId, msg.chatId, "mode-off");
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "save_samplers": {
-          await mutateSettings(userId, (cur) => {
-            const idx = cur.profiles.findIndex((p) => p.id === msg.profileId);
-            if (idx === -1)
-              return cur;
-            const current = cur.profiles[idx];
-            const profiles = cur.profiles.slice();
-            if (msg.target === "codex") {
-              profiles[idx] = { ...current, codexSamplers: { ...current.codexSamplers, ...msg.samplers } };
-            } else {
-              profiles[idx] = { ...current, samplers: { ...current.samplers, ...msg.samplers } };
-            }
-            return { ...cur, profiles };
-          });
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_profile": {
-          let missing = false;
-          await mutateSettings(userId, (cur) => {
-            const id = `p_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
-            const name = (msg.name || t("backend.index.next.newProfile")).slice(0, 60);
-            const source = msg.copyFromId ? cur.profiles.find((p) => p.id === msg.copyFromId) : makeDefaultProfile(id, name);
-            if (!source) {
-              missing = true;
-              return cur;
-            }
-            const next = { ...structuredClone(source), id, name };
-            return { ...cur, profiles: [...cur.profiles, next], activeProfileId: id };
-          });
-          if (missing) {
-            send({ type: "error", text: t("backend.index.messages.profileNoLongerExists", { id: msg.copyFromId }) }, userId);
-            break;
-          }
-          await syncChatEntrySettings(userId, msg.chatId);
-          if (msg.chatId)
-            await cleanupGhostsIfModeOff(userId, msg.chatId, "profile-create");
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "delete_profile": {
-          let warned = false;
-          await mutateSettings(userId, (cur) => {
-            if (cur.profiles.length <= 1) {
-              warned = true;
-              return cur;
-            }
-            const profiles = cur.profiles.filter((p) => p.id !== msg.profileId);
-            const activeProfileId = cur.activeProfileId === msg.profileId ? profiles[0].id : cur.activeProfileId;
-            return { ...cur, profiles, activeProfileId };
-          });
-          if (warned) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaKeepsAtLeastOneProfile"));
-          }
-          await syncChatEntrySettings(userId, msg.chatId);
-          if (msg.chatId) {
-            await cleanupGhostsIfModeOff(userId, msg.chatId, "profile-delete");
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "set_active_profile": {
-          await mutateSettings(userId, (cur) => {
-            if (!cur.profiles.some((p) => p.id === msg.profileId))
-              return cur;
-            return { ...cur, activeProfileId: msg.profileId };
-          });
-          await syncChatEntrySettings(userId, msg.chatId);
-          if (msg.chatId) {
-            await cleanupGhostsIfModeOff(userId, msg.chatId, "profile-switch");
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_chapter": {
-          const cur = await loadSettings(userId);
-          const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!rawProfile)
-            break;
-          const profile = effectiveProfile({ ...rawProfile, codexEnabled: (await chatScope(userId, msg.chatId, cur)).codex }, await ensureLessons(userId));
-          if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
-            break;
-          }
-          if (extraContextActive(profile) && await promoteGhostChapters(msg.chatId, profile, userId) > 0) {
-            await maybeRunArcCheck(msg.chatId, profile, cur, userId);
-            await pushState(userId, msg.chatId);
-            break;
-          }
-          const chapterMessages = await spindle.chat.getMessages(msg.chatId);
-          const chapterCoverage = await buildCoverage(msg.chatId, userId, undefined, extraContextActive(profile));
-          if (countCompressibleEligible(chapterMessages, chapterCoverage, profile) === 0) {
-            const staged = extraContextActive(profile) && countCompressibleEligible(chapterMessages, await buildCoverage(msg.chatId, userId), profile) > 0;
-            await notify(userId, "info", staged ? t("backend.pipeline.commitChapter.thoseMessagesAreAlreadyStagedAsA") : t("backend.index.messages.yourStoryNeedsMoreMessagesForMe"));
-            break;
-          }
-          await createChapterAuto(msg.chatId, profile, cur, userId, false, false, true);
-          await maybeRunArcCheck(msg.chatId, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_chapter_range": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
-            break;
-          }
-          const rangeMessages = await spindle.chat.getMessages(msg.chatId);
-          const runs = selectedChapterRuns(rangeMessages, msg.messageIds);
-          for (const run of runs) {
-            await createChapterFromRange(msg.chatId, run, profile, cur, userId);
-          }
-          await maybeRunArcCheck(msg.chatId, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_all_chapters": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (getBusy(userId).some((b) => b.kind === "chapter" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyFilingAChapter"));
-            break;
-          }
-          await drainChapterBacklog(msg.chatId, profile, cur, userId);
-          await maybeRunArcCheck(msg.chatId, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_arc": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (getBusy(userId).some((b) => b.kind === "arc" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBindingAnArc"));
-            break;
-          }
-          const ids = await collectActiveChapterIds(msg.chatId, userId);
-          await createArcFromChapters(msg.chatId, ids, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_arc_from": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (getBusy(userId).some((b) => b.kind === "arc" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBindingAnArc"));
-            break;
-          }
-          await createArcFromChapters(msg.chatId, msg.chapterEntryIds, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_all_arcs": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (getBusy(userId).some((b) => b.kind === "arc" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBindingAnArc"));
-            break;
-          }
-          await drainArcBacklog(msg.chatId, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_higher_from":
-        case "create_higher_auto": {
-          if (!HIGHER_TIERS.includes(msg.tier))
-            break;
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (msg.type === "create_higher_from")
-            await createHigherFromEntries(msg.tier, msg.chatId, msg.entryIds, profile, cur, userId);
-          else
-            await drainHigherBacklog(msg.tier, msg.chatId, profile, cur, userId);
-          await maybeRunArcCheck(msg.chatId, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "create_volume_from": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (getBusy(userId).some((b) => b.kind === "volume" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyPressingAVolume"));
-            break;
-          }
-          await createVolumeFromArcs(msg.chatId, msg.arcEntryIds, profile, cur, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "retry_last_failure": {
-          const cur = await loadSettings(userId);
-          const rawProfile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!rawProfile)
-            break;
-          const profile = effectiveProfile(rawProfile, await ensureLessons(userId));
-          await retryLastFailure(msg.chatId, userId, profile, cur);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "promote_ghost": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!cur.enabled || !profile || !msg.entryId)
-            break;
-          if (!await promoteGhostChapters(msg.chatId, profile, userId, false, msg.entryId)) {
-            await notify(userId, "warn", t("updates.unpromotable"));
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "delete_entry":
-        case "release_entry": {
-          const release = msg.type === "release_entry";
-          const entry = await removeSummaryEntry(msg.chatId, msg.entryId, userId, release);
-          if (!entry) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaCanTFindThatEntry"));
-            break;
-          }
-          if (entry.meta.ghost && typeof entry.meta.sceneNumber === "number") {
-            recordFreedGhostNumber(userId, msg.chatId, entry.meta.msgIds, entry.meta.sceneNumber);
-          }
-          if (release)
-            await notify(userId, "success", t("backend.index.messages.memoriaReleasedTheEntryToYourLorebook"));
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "regenerate_entry": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          const entries = await listLmbEntries(msg.chatId, userId);
-          const entry = entries.find((e) => e.raw.id === msg.entryId);
-          if (!entry) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaCanTFindThatEntryTo"));
-            break;
-          }
-          const tier = entry.meta.tier;
-          const busyKind = TIER_KINDS[tier - 1];
-          if (getBusy(userId).some((b) => b.kind === busyKind && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsAlreadyBusyWithA", { busyKind }));
-            break;
-          }
-          if (entry.meta.isRoot && tier === 1) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaCanTRegenerateInheritedChapters"));
-            break;
-          }
-          if (entry.meta.ghost) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaCanTRegenerateAGhostChapter"));
-            break;
-          }
-          const isArc = tier === 2;
-          const isVolume = tier >= 3;
-          const msgIds = entry.meta.msgIds.slice();
-          const sourceIds = Array.isArray(entry.meta.sourceChapterEntryIds) ? entry.meta.sourceChapterEntryIds.slice() : [];
-          if (isVolume && sourceIds.length === 0) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaHasNoArcSourcesToRegenerate"));
-            break;
-          }
-          if (isArc && sourceIds.length === 0) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaHasNoChapterSourcesToRegenerate"));
-            break;
-          }
-          if (!isArc && !isVolume && msgIds.length === 0) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaHasNoMessagesToRegenerateThis"));
-            break;
-          }
-          if (!isArc && !isVolume) {
-            const otherEntries = entries.filter((e) => e.raw.id !== msg.entryId);
-            const otherCoverage = await buildCoverage(msg.chatId, userId, otherEntries);
-            const blockingIds = entry.meta.msgIds.filter((id) => otherCoverage.coveredBy.has(id));
-            if (blockingIds.length > 0) {
-              const blockerEntryId = otherCoverage.coveredBy.get(blockingIds[0]);
-              const blocker = otherEntries.find((e) => e.raw.id === blockerEntryId);
-              const blockerLabel = blocker?.meta.tier === 3 ? t("backend.index.blockerLabel.aVolume") : blocker?.meta.tier === 2 ? t("backend.index.blockerLabel.anArc") : t("backend.index.blockerLabel.anotherEntry");
-              await notify(userId, "warn", t("backend.index.messages.theseMessagesAreBoundIntoReleaseOr", { blockerLabel }));
-              break;
-            }
-          }
-          if (isVolume) {
-            await createHigherFromEntries(tier, msg.chatId, sourceIds, profile, cur, userId, { replacesEntryId: msg.entryId });
-          } else if (isArc) {
-            await createArcFromChapters(msg.chatId, sourceIds, profile, cur, userId, { replacesEntryId: msg.entryId });
-          } else {
-            await createChapterFromRange(msg.chatId, msgIds, profile, cur, userId, { replacesEntryId: msg.entryId });
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "update_entry": {
-          await editSummaryEntry(msg.chatId, msg.entryId, msg.patch, userId);
-          invalidateBookCache(userId, msg.chatId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "resync_hidden": {
-          const messages = await spindle.chat.getMessages(msg.chatId);
-          const coverage = await buildCoverage(msg.chatId, userId);
-          await syncHiddenForCoveredMessages(msg.chatId, messages, coverage, userId, true);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "dry_run_chapter": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          try {
-            const result = await dryRunChapter(msg.chatId, profile, cur, userId);
-            send({ type: "dry_run_result", kind: "chapter", messages: result.messages, diagnostics: result.diagnostics }, userId);
-          } catch (err) {
-            const text = describeError(err);
-            warn(`dry_run_chapter failed: ${text}`);
-            await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
-          }
-          break;
-        }
-        case "dry_run_arc": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          try {
-            const result = await dryRunArc(msg.chatId, profile, cur, userId);
-            send({ type: "dry_run_result", kind: "arc", messages: result.messages, diagnostics: result.diagnostics }, userId);
-          } catch (err) {
-            const text = describeError(err);
-            warn(`dry_run_arc failed: ${text}`);
-            await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
-          }
-          break;
-        }
-        case "dry_run_volume": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          try {
-            const tier = msg.tier ?? 3;
-            if (!HIGHER_TIERS.includes(tier))
-              throw new Error("Invalid summary tier");
-            const result = await dryRunVolume(msg.chatId, profile, cur, userId, tier);
-            send({ type: "dry_run_result", kind: TIER_KINDS[tier - 1], messages: result.messages, diagnostics: result.diagnostics }, userId);
-          } catch (err) {
-            const text = describeError(err);
-            warn(`dry_run_volume failed: ${text}`);
-            await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
-          }
-          break;
-        }
-        case "dry_run_codex": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          try {
-            const result = await dryRunCodex(msg.chatId, profile, cur, userId);
-            send({ type: "dry_run_result", kind: "codex", messages: result.messages, diagnostics: result.diagnostics }, userId);
-          } catch (err) {
-            const text = describeError(err);
-            warn(`dry_run_codex failed: ${text}`);
-            await notify(userId, "error", t("backend.index.messages.dryRunFailed", { text }));
-          }
-          break;
-        }
-        case "abort_busy": {
-          const aborted = abortBusy(userId, msg.chatId, msg.kind);
-          if (!aborted) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsNotInTheMiddleOf"));
-          }
-          break;
-        }
-        case "watch_stream": {
-          setStreamWatcher(userId, msg.chatId, msg.kind, msg.on);
-          break;
-        }
-        case "set_summary_activation": {
-          await patchSettings(userId, { summaryActivationMode: msg.mode });
-          const { updated, failed } = msg.chatId ? await applySummaryActivation(msg.chatId, userId) : { updated: 0, failed: 0 };
-          await notify(userId, failed ? "warn" : "info", failed ? t("backend.index.messages.recallSettingSavedEntryOrBookUpdates", { failed }) : t("backend.index.messages.summaryRecallSavedEntriesUpdated", { updated }));
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "resync_visibility": {
-          const settings = await loadSettings(userId);
-          const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-          const desiredHidden = (await chatScope(userId, msg.chatId, settings)).books && (profile ? profile.hideCoveredMessages : true);
-          const { unhidden, hidden } = await resyncVisibility(msg.chatId, userId, desiredHidden);
-          const total = unhidden + hidden;
-          const text = total === 0 ? t("backend.index.text.memoriaSShelfIsAlreadyAlignedNya") : t("backend.index.text.memoriaResyncedMessageHiddenUnhidden", { total, hidden, unhidden });
-          await notify(userId, "info", text);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "migration_export":
-        case "migration_import": {
-          if (getBusy(userId).length)
-            throw new Error(t("backend.index.messages.waitForTheCurrentTaskToFinish"));
-          const label = t("updates.transferBusy");
-          if (!setBusy(userId, msg.chatId, "chapter", label))
-            break;
-          try {
-            if (!setBusy(userId, msg.chatId, "codex", label))
-              break;
-            try {
-              if (msg.type === "migration_export") {
-                const file = await buildTransfer(userId, msg.chatId, msg.all);
-                send({ type: "migration_data", filename: "lumibooks-transfer-" + Date.now() + ".json", content: JSON.stringify(file) }, userId);
-              } else {
-                const result = await importTransfer(userId, msg.chatId, msg.part, msg.raw);
-                invalidateCodexInjectionCache(msg.chatId);
-                await syncChatEntrySettings(userId, msg.chatId);
-                await notify(userId, "success", result);
-              }
-            } finally {
-              clearBusy(userId, msg.chatId, "codex");
-            }
-          } finally {
-            clearBusy(userId, msg.chatId, "chapter");
-            await pushState(userId, msg.chatId);
-          }
-          break;
-        }
-        case "summary_export": {
-          await runSummaryTransfer(userId, msg.chatId, { type: "export" });
-          break;
-        }
-        case "summary_import":
-        case "summary_import_resolve": {
-          if (msg.type === "summary_import_resolve" && msg.choice === "cancel") {
-            await runSummaryTransfer(userId, msg.chatId, { type: "resolve", id: msg.id, choice: msg.choice });
-            break;
-          }
-          if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
-            send({ type: "summary_transfer_status", status: { id: msg.type === "summary_import_resolve" ? msg.id : "busy", chatId: msg.chatId, stage: "error", text: t("backend.index.messages.waitForTheCurrentTaskToFinish") } }, userId);
-            break;
-          }
-          if (!setBusy(userId, msg.chatId, "chapter", t("backend.index.messages.importingSummaries")))
-            break;
-          try {
-            const imported = await runSummaryTransfer(userId, msg.chatId, msg.type === "summary_import" ? { type: "import", raw: msg.raw } : { type: "resolve", id: msg.id, choice: msg.choice, through: msg.through });
-            if (imported) {
-              const settings = await loadSettings(userId);
-              const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-              if (profile?.hideCoveredMessages)
-                await syncScopeVisibility(userId, msg.chatId);
-            }
-          } finally {
-            clearBusy(userId, msg.chatId, "chapter");
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "ensure_book": {
-          await ensureBookForChat(msg.chatId, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "import_preset": {
-          const parsed = parseStmbPresetExport(msg.raw, msg.category);
-          if (parsed.length === 0) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaFoundNoUsablePresetsInThat"));
-            break;
-          }
-          await mutateSettings(userId, (cur) => {
-            const merged = [...cur.customPresets];
-            for (const p of parsed) {
-              const existing = merged.findIndex((c) => c.key === p.key && c.category === msg.category);
-              const record = { ...p, category: msg.category, createdAt: Date.now() };
-              if (existing >= 0)
-                merged[existing] = record;
-              else
-                merged.push(record);
-            }
-            return { ...cur, customPresets: merged };
-          });
-          await notify(userId, "success", t("backend.index.messages.memoriaImportedPreset", { length: parsed.length }));
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "save_custom_preset": {
-          const next = normalizeCustomPreset(msg.preset);
-          if (!next) {
-            send({ type: "error", text: t("backend.index.messages.invalidPresetPayload") }, userId);
-            break;
-          }
-          await mutateSettings(userId, (cur) => {
-            const idx = cur.customPresets.findIndex((p) => p.key === next.key && p.category === next.category);
-            const list = cur.customPresets.slice();
-            if (idx >= 0)
-              list[idx] = next;
-            else
-              list.push(next);
-            return { ...cur, customPresets: list };
-          });
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "delete_custom_preset": {
-          const fallbackChapter = "summary";
-          const fallbackArc = "arc_default";
-          const fallbackVolume = "volume_default";
-          const fallbackCodex = "codex_default";
-          await mutateSettings(userId, (cur) => {
-            const list = cur.customPresets.filter((p) => !(p.key === msg.key && p.category === msg.category));
-            const profiles = cur.profiles.map((p) => {
-              if (msg.category === "chapter" && p.chapterPresetKey === msg.key) {
-                return { ...p, chapterPresetKey: fallbackChapter };
-              }
-              if (msg.category === "arc" && p.arcPresetKey === msg.key) {
-                return { ...p, arcPresetKey: fallbackArc };
-              }
-              if (msg.category === "volume" && p.volumePresetKey === msg.key) {
-                return { ...p, volumePresetKey: fallbackVolume };
-              }
-              if (msg.category === "codex" && p.codexPresetKey === msg.key) {
-                return { ...p, codexPresetKey: fallbackCodex };
-              }
-              if (isExtraCategory(msg.category) && presetKeyFor(p, msg.category) === msg.key) {
-                return { ...p, higherTierPresetKeys: { ...p.higherTierPresetKeys, ...presetKeyPatch(msg.category, "").higherTierPresetKeys } };
-              }
-              return p;
-            });
-            return { ...cur, customPresets: list, profiles };
-          });
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "accept_preview": {
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          const accepted = await acceptPreview(msg.chatId, msg.draftId, profile, userId);
-          if (accepted && cur.enabled)
-            await resumeSummaryBinding(msg.chatId, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "discard_preview": {
-          dropPendingPreview(userId, msg.chatId, msg.draftId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "edit_preview": {
-          patchPendingPreview(userId, msg.chatId, msg.draftId, msg.patch);
-          break;
-        }
-        case "rebase_root": {
-          if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
-            break;
-          }
-          const result = await rebaseRoot(msg.chatId, msg.sourceChatId, userId);
-          if (!result.ok) {
-            const text = result.reason === "has_own" ? t("backend.index.text.thisChatAlreadyHasMemoriesUseRebuild") : result.reason === "empty_source" ? t("backend.index.text.thatChatHasNoMemoriesToInherit") : result.reason === "busy" ? t("backend.index.text.memoriaIsAlreadyRebasingThisChat") : t("backend.index.text.memoriaCanTRebaseAChatOnto");
-            await notify(userId, "warn", text);
-          } else {
-            await notify(userId, "success", t("backend.index.messages.memoriaSeededInheritedMemorBeforeTheGreeting", { count: result.count }));
-            await resumeSummaryBinding(msg.chatId, userId);
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "rebuild_root": {
-          if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
-            break;
-          }
-          const result = await rebuildRoot(msg.chatId, msg.sourceChatId, userId);
-          if (!result.ok) {
-            const text = result.reason === "empty_source" ? t("backend.index.text.thatChatHasNoMemoriesToInherit") : result.reason === "busy" ? t("backend.index.text.memoriaIsAlreadyRebuildingThisChat") : t("backend.index.text.memoriaCanTRebuildAChatOnto");
-            await notify(userId, "warn", text);
-            await pushState(userId, msg.chatId);
-            break;
-          }
-          await notify(userId, "success", t("backend.index.messages.memoriaRebuiltOntoInheritedMemorAndIs", { count: result.count }));
-          await pushState(userId, msg.chatId);
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (profile) {
-            await drainChapterBacklog(msg.chatId, profile, cur, userId).catch((err) => warn(`rebuild re-summarize failed: ${describeError(err)}`));
-            await maybeRunArcCheck(msg.chatId, profile, cur, userId).catch(() => {});
-            await resyncVisibility(msg.chatId, userId, profile.hideCoveredMessages).catch((err) => warn(`rebuild visibility resync failed: ${describeError(err)}`));
-            await pushState(userId, msg.chatId);
-          }
-          break;
-        }
-        case "set_message_excluded": {
-          const ids = Array.isArray(msg.messageIds) ? msg.messageIds.filter((x) => typeof x === "string") : [];
-          if (ids.length === 0)
-            break;
-          const messages = await spindle.chat.getMessages(msg.chatId);
-          const byId = new Map(messages.map((m) => [m.id, m]));
-          const coveredNow = msg.excluded ? (await buildCoverage(msg.chatId, userId)).coveredBy : null;
-          const hideToUnhide = [];
-          for (const id of ids) {
-            const m = byId.get(id);
-            if (!m)
-              continue;
-            const cur = m.metadata;
-            const next = cur && typeof cur === "object" ? { ...cur } : {};
-            if (msg.excluded) {
-              next["lmb_excluded"] = true;
-              const hidden = !!(m.extra && m.extra.hidden);
-              if (hidden && coveredNow?.has(id))
-                hideToUnhide.push(id);
-            } else {
-              delete next["lmb_excluded"];
-            }
-            await spindle.chat.updateMessage(msg.chatId, id, { metadata: next, skipChunkRebuild: true }).then(() => {
-              m.metadata = next;
-            }).catch((err) => {
-              warn(`set_message_excluded: updateMessage failed for ${id}: ${describeError(err)}`);
-            });
-          }
-          await refreshCodexExclusions(msg.chatId, userId, messages);
-          if (hideToUnhide.length > 0) {
-            await unhideCoveredMessages(msg.chatId, hideToUnhide, userId).catch(() => {});
-          }
-          if (!msg.excluded) {
-            const cur = await loadSettings(userId);
-            const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-            if (profile?.hideCoveredMessages) {
-              const fresh = await spindle.chat.getMessages(msg.chatId);
-              const coverage = await buildCoverage(msg.chatId, userId);
-              const idSet = new Set(ids);
-              const reincluded = fresh.filter((m) => idSet.has(m.id) && coverage.coveredBy.has(m.id));
-              if (reincluded.length > 0) {
-                await syncHiddenForCoveredMessages(msg.chatId, reincluded, coverage, userId, true).catch(() => {});
-              }
-            }
-          }
-          await notify(userId, "info", msg.excluded ? t("backend.index.messages.memoriaWillLeaveMessageUntouched", { length: ids.length }) : t("backend.index.messages.memoriaWillCompressMessageAgain", { length: ids.length }));
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_accept_edits": {
-          if (!setBusy(userId, msg.chatId, "codex", t("updates.keep")))
-            break;
-          try {
-            await acceptHistoryEdits(msg.chatId, userId, msg.version);
-          } finally {
-            clearBusy(userId, msg.chatId, "codex");
-            await pushState(userId, msg.chatId);
-          }
-          break;
-        }
-        case "codex_update_now": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (!(await chatScope(userId, msg.chatId, cur)).codex) {
-            await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
-            break;
-          }
-          await snapshotCodexForUndo(msg.chatId, userId, "update");
-          const scope = await chatScope(userId, msg.chatId, cur);
-          await runCodexNow(msg.chatId, { ...profile, codexEnabled: true, autoCreate: profile.autoCreate && scope.books }, userId, msg.mode ?? "slow", cur);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_clear_stale": {
-          if (!setBusy(userId, msg.chatId, "codex", t("backend.index.messages.acceptingCurrentCodexRecords")))
-            break;
-          try {
-            await snapshotCodexForUndo(msg.chatId, userId, t("backend.index.messages.clearStaleTags"));
-            await clearCodexStaleFlags(msg.chatId, userId);
-          } finally {
-            clearBusy(userId, msg.chatId, "codex");
-          }
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_read": {
-          const files = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files, revision: getCodexRevision(msg.chatId) }, userId);
-          break;
-        }
-        case "codex_backup": {
-          const backup = await buildCodexBackup(msg.chatId, userId);
-          const stamp = new Date(backup.savedAt).toISOString().replace(/[:.]/g, "-").slice(0, 19);
-          send({
-            type: "codex_backup_data",
-            chatId: msg.chatId,
-            filename: `lumibooks-codex-${msg.chatId.slice(0, 8)}-${stamp}.json`,
-            content: JSON.stringify(backup, null, 2)
-          }, userId);
-          break;
-        }
-        case "codex_restore": {
-          if (getBusy(userId).some((b) => b.kind === "codex" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexRestoreAgain"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          const profileMode = profile ? profile.codexRelationsTable : true;
-          const cursor = await loadCursor(msg.chatId, userId);
-          const parsedBackup = parseCodexBackup(msg.raw, cursor.relationsTableMode ?? profileMode);
-          if ("error" in parsedBackup) {
-            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTRestoreThatBackup", { error: parsedBackup.error }));
-            break;
-          }
-          await applyCodexBackup(msg.chatId, userId, parsedBackup);
-          invalidateCodexInjectionCache(msg.chatId);
-          const restoredFiles = parsedBackup.values.map((v) => v.key);
-          if (profile)
-            await publishCodexPool(msg.chatId, userId, profile, restoredFiles, "edit");
-          try {
-            await syncCodexEntries(msg.chatId, userId, parsedBackup.relationsTableMode ?? profileMode);
-          } catch (err) {
-            warn(`codex_restore entry sync failed: ${describeError(err)}`);
-            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
-          }
-          await notify(userId, "success", t("backend.index.messages.memoriaRestoredCodexFile", { length: restoredFiles.length }));
-          const files = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_adopt": {
-          if (getBusy(userId).some((b) => b.kind === "codex" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
-            break;
-          }
-          const outcome = await adoptCodexFrom(msg.sourceChatId, msg.chatId, userId).catch((err) => {
-            warn(`codex adopt failed: ${describeError(err)}`);
-            return err instanceof Error ? err : new Error(String(err));
-          });
-          if (outcome instanceof Error) {
-            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTCarryThatCodexOver", { shortErrorText: shortErrorText(outcome) }));
-            break;
-          }
-          if (outcome !== "ok") {
-            const text = outcome === "has_own" ? t("backend.index.text.thisChatAlreadyHasACodexWipe") : outcome === "no_source" ? t("backend.index.text.thatChatHasNoCodexToCarry") : t("backend.index.text.memoriaCanTCarryACodexOnto");
-            await notify(userId, "warn", text);
-            break;
-          }
-          invalidateCodexInjectionCache(msg.chatId);
-          const adoptSettings = await loadSettings(userId);
-          const adoptProfile = adoptSettings.profiles.find((p) => p.id === adoptSettings.activeProfileId);
-          if (adoptProfile)
-            await publishCodexPool(msg.chatId, userId, adoptProfile, [...CODEX_FILE_KEYS], "edit");
-          try {
-            await syncCodexEntries(msg.chatId, userId, adoptProfile?.codexRelationsTable);
-          } catch (err) {
-            warn(`codex_adopt entry sync failed: ${describeError(err)}`);
-            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
-          }
-          await notify(userId, "success", t("backend.index.messages.memoriaCarriedTheCodexOverSheWill"));
-          const adopted = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files: adopted, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_undo": {
-          if (getBusy(userId).some((b) => b.kind === "codex" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
-            break;
-          }
-          const snap = await readCodexUndo(msg.chatId, userId);
-          if (!snap) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaHasNoCodexSnapshotToUndo"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          const profileMode = profile ? profile.codexRelationsTable : true;
-          const parsedSnap = parseCodexBackup(snap, profileMode);
-          if ("error" in parsedSnap) {
-            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTUndo", { error: parsedSnap.error }));
-            break;
-          }
-          await applyCodexBackup(msg.chatId, userId, parsedSnap, snap.cursor);
-          invalidateCodexInjectionCache(msg.chatId);
-          await clearCodexUndo(msg.chatId, userId);
-          const undoneFiles = parsedSnap.values.map((v) => v.key);
-          if (profile)
-            await publishCodexPool(msg.chatId, userId, profile, undoneFiles, "edit");
-          try {
-            await syncCodexEntries(msg.chatId, userId, parsedSnap.relationsTableMode ?? profileMode);
-          } catch (err) {
-            warn(`codex_undo entry sync failed: ${describeError(err)}`);
-            await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
-          }
-          await notify(userId, "success", t("backend.index.messages.memoriaRolledTheCodexBack"));
-          const undoneRaw = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files: undoneRaw, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_write_file": {
-          if (!isCodexFileKey(msg.file)) {
-            send({ type: "error", text: t("backend.index.messages.unknownCodexFile", { file: msg.file }) }, userId);
-            break;
-          }
-          if (!setBusy(userId, msg.chatId, "codex", t("codexRepair.saving"))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexSaveAgain"));
-            break;
-          }
-          let files;
-          try {
-            const cur = await loadSettings(userId);
-            const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-            const profileMode = profile ? profile.codexRelationsTable : true;
-            const cursor = await loadCursor(msg.chatId, userId);
-            const relationsTable = cursor.relationsTableMode ?? profileMode;
-            let parsed;
-            try {
-              parsed = JSON.parse(msg.content);
-            } catch (err) {
-              await notify(userId, "error", t("backend.index.messages.thatIsNotValidJson", { describeError: describeError(err) }));
-              break;
-            }
-            const result = validateCodexFile(msg.file, parsed, { relationsTable });
-            if (!result.ok) {
-              const extra = result.errors.length > 1 ? t("backend.index.extra.more", { length1: result.errors.length - 1 }) : "";
-              await notify(userId, "error", t("backend.index.messages.validationFailed", { errors0: result.errors[0], extra }));
-              break;
-            }
-            const changedFiles = await saveCodexEdit(msg.chatId, userId, msg.file, result.value, relationsTable);
-            invalidateCodexInjectionCache(msg.chatId);
-            await withCursorLock(msg.chatId, userId, async () => {
-              const cur = await loadCursor(msg.chatId, userId);
-              if (cur.relationsTableMode === null) {
-                cur.relationsTableMode = relationsTable;
-                await saveCursor(msg.chatId, cur, userId);
-              }
-            });
-            if (profile)
-              await publishCodexPool(msg.chatId, userId, profile, changedFiles, "edit");
-            try {
-              await syncCodexEntries(msg.chatId, userId, relationsTable);
-            } catch (err) {
-              warn(`codex_write_file entry sync failed: ${describeError(err)}`);
-              await notify(userId, "error", t("backend.index.messages.memoriaCouldnTSyncTheCodexTo", { shortErrorText: shortErrorText(err) }));
-            }
-            const { bundle, problems } = await loadCodex(msg.chatId, userId, { relationsTable });
-            if (problems.length > 0) {
-              const names = problems.map((p) => `${p.file}.json`).join(", ");
-              await notify(userId, "warn", t("backend.index.messages.savedButCouldNotBeReadSo", { names }));
-            } else {
-              const dangling = checkIntegrity(bundle);
-              if (dangling.length > 0) {
-                await notify(userId, "warn", t("backend.index.messages.savedWithDanglingReferenceToFixIn", { length: dangling.length }));
-              } else {
-                await notify(userId, "success", t("backend.index.messages.memoriaSavedJson", { file: msg.file }));
-              }
-            }
-            files = await readCodexFilesRaw(msg.chatId, userId);
-          } finally {
-            invalidateCodexInjectionCache(msg.chatId);
-            clearBusy(userId, msg.chatId, "codex");
-          }
-          send({ type: "codex_files", chatId: msg.chatId, files, savedFile: msg.file, savedSeq: msg.seq, revision: getCodexRevision(msg.chatId) }, userId);
-          if ((await loadSettings(userId)).cacheFriendly)
-            await notify(userId, "warn", t("backend.cacheFriendly.handEditBreaksCache"));
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_reset": {
-          if (!setBusy(userId, msg.chatId, "codex", t("backend.index.messages.memoriaIsClearingTheCodex"))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
-            break;
-          }
-          try {
-            await snapshotCodexForUndo(msg.chatId, userId, "wipe");
-            const failed = await deleteCodex(msg.chatId, userId);
-            invalidateCodexInjectionCache(msg.chatId);
-            if (failed.length > 0) {
-              await notify(userId, "error", t("backend.index.messages.memoriaCouldnTClearCodexFileTry", { length: failed.length }));
-            } else {
-              publishCodexWiped(msg.chatId, userId);
-              let entriesCleared = true;
-              try {
-                await wipeCodexEntries(msg.chatId, userId);
-              } catch (err) {
-                entriesCleared = false;
-                warn(`codex_reset entry wipe failed: ${describeError(err)}`);
-                await notify(userId, "error", t("backend.index.messages.memoriaCouldnTClearTheCodexLorebook", { shortErrorText: shortErrorText(err) }));
-              }
-              if (entriesCleared) {
-                await notify(userId, "info", t("backend.index.messages.memoriaClearedTheCodexForThisChat"));
-              }
-            }
-          } finally {
-            clearBusy(userId, msg.chatId, "codex");
-          }
-          const wiped = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files: wiped, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_rebuild": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (!(await chatScope(userId, msg.chatId, cur)).codex) {
-            await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
-            break;
-          }
-          if (getBusy(userId).some((b) => b.kind === "codex" && b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsUpdatingTheCodexAbortThat"));
-            break;
-          }
-          await snapshotCodexForUndo(msg.chatId, userId, "rebuild");
-          await rebuildCodex(msg.chatId, profile, userId, msg.mode ?? "slow", cur);
-          const rebuilt = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files: rebuilt, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_repair_references": {
-          if (!setBusy(userId, msg.chatId, "codex", t("codexRepair.busy")))
-            break;
-          try {
-            const settings = await loadSettings(userId);
-            const profile = settings.profiles.find((p) => p.id === settings.activeProfileId);
-            if (!profile)
-              break;
-            const changed = await repairCodexReferences(msg.chatId, userId, profile.codexRelationsTable);
-            if (changed.length) {
-              invalidateCodexInjectionCache(msg.chatId);
-              await publishCodexPool(msg.chatId, userId, profile, changed, "edit");
-              await syncCodexEntries(msg.chatId, userId, profile.codexRelationsTable);
-            }
-            await notify(userId, "success", changed.length ? t("codexRepair.success") : t("codexRepair.noChanges"));
-          } finally {
-            invalidateCodexInjectionCache(msg.chatId);
-            clearBusy(userId, msg.chatId, "codex");
-            const files = await readCodexFilesRaw(msg.chatId, userId);
-            send({ type: "codex_files", chatId: msg.chatId, files, revision: getCodexRevision(msg.chatId) }, userId);
-            await pushState(userId, msg.chatId);
-          }
-          break;
-        }
-        case "codex_tidy": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (!(await chatScope(userId, msg.chatId, cur)).codex) {
-            await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
-            break;
-          }
-          const files = Array.isArray(msg.files) ? msg.files.filter(isCodexFileKey) : undefined;
-          await runCodexTidy(msg.chatId, profile, userId, files && files.length ? files : undefined, msg.target);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_rebuild_files": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (!(await chatScope(userId, msg.chatId, cur)).codex) {
-            await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
-            break;
-          }
-          const files = Array.isArray(msg.files) ? msg.files.filter(isCodexFileKey) : [];
-          if (files.length === 0)
-            break;
-          await snapshotCodexForUndo(msg.chatId, userId, t("backend.index.messages.rebuildFiles"));
-          await rebuildCodexFiles(msg.chatId, profile, userId, files);
-          const rebuiltFiles = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files: rebuiltFiles, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_refresh": {
-          if (codexGated(await ensureLessons(userId))) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaTeachesTheCodexBeforeSheOpens"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          if (!profile.codexEnabled) {
-            await notify(userId, "warn", t("backend.index.messages.enableTheCodexInTuningFirst"));
-            break;
-          }
-          await snapshotCodexForUndo(msg.chatId, userId, "catch-up");
-          await refreshCodexFiles(msg.chatId, profile, userId);
-          const refreshed = await readCodexFilesRaw(msg.chatId, userId);
-          send({ type: "codex_files", chatId: msg.chatId, files: refreshed, revision: getCodexRevision(msg.chatId) }, userId);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "codex_set_file_state": {
-          if (!isCodexFileKey(msg.file)) {
-            send({ type: "error", text: t("backend.index.messages.unknownCodexFile", { file: msg.file }) }, userId);
-            break;
-          }
-          let profile = null;
-          try {
-            const cur = await loadSettings(userId);
-            if (cur.cacheFriendly && cacheFriendlyFileLocked(msg.file)) {
-              throw new Error(t("backend.cacheFriendly.fileLocked"));
-            }
-            profile = cur.profiles.find((p) => p.id === cur.activeProfileId) ?? null;
-            await setCodexFileState(msg.chatId, userId, msg.file, msg.state, profile?.codexRelationsTable);
-          } catch (err) {
-            if (msg.seq !== undefined)
-              send({ type: "codex_file_state_saved", chatId: msg.chatId, file: msg.file, state: msg.state, seq: msg.seq, error: describeError(err) }, userId);
-            throw err;
-          }
-          if (msg.seq !== undefined)
-            send({ type: "codex_file_state_saved", chatId: msg.chatId, file: msg.file, state: msg.state, seq: msg.seq }, userId);
-          if (profile)
-            await publishCodexPool(msg.chatId, userId, profile, [msg.file], "states");
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "wipe_books": {
-          if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
-            break;
-          }
-          const removed = await wipeBooksEntries(msg.chatId, userId);
-          await notify(userId, removed > 0 ? "success" : "info", removed > 0 ? t("backend.index.messages.memoriaClearedEntrFromTheShelf", { removed }) : t("backend.index.messages.theShelfIsAlreadyEmpty"));
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "rebuild_books": {
-          if (getBusy(userId).some((b) => b.chatId === msg.chatId)) {
-            await notify(userId, "warn", t("backend.index.messages.memoriaIsBusyWaitForHerTo"));
-            break;
-          }
-          const cur = await loadSettings(userId);
-          const profile = cur.profiles.find((p) => p.id === cur.activeProfileId);
-          if (!profile)
-            break;
-          const removed = await wipeBooksEntries(msg.chatId, userId);
-          await notify(userId, "info", t("backend.index.messages.memoriaClearedEntrAndIsReSummarizing", { removed }));
-          await pushState(userId, msg.chatId);
-          await drainChapterBacklog(msg.chatId, profile, cur, userId).catch((err) => warn(`rebuild books re-summarize failed: ${describeError(err)}`));
-          await maybeRunArcCheck(msg.chatId, profile, cur, userId).catch(() => {});
-          await resyncVisibility(msg.chatId, userId, profile.hideCoveredMessages).catch(() => {});
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "detach_root": {
-          const removed = await detachRoot(msg.chatId, userId);
-          const text = removed === 0 ? t("backend.index.text.thisChatHasNoInheritedMemoriesTo") : t("backend.index.text.memoriaDetachedInheritedMemor", { removed });
-          await notify(userId, "info", text);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "lesson_patch": {
-          if (msg.course !== "books" && msg.course !== "codex")
-            break;
-          await patchLessonCourse(userId, msg.course, msg.patch ?? {});
-          break;
-        }
-        case "lesson_complete": {
-          if (msg.course !== "books" && msg.course !== "codex")
-            break;
-          const grade = msg.grade === "gilded" || msg.grade === "silver" || msg.grade === "bronze" || msg.grade === "apprentice" ? msg.grade : "apprentice";
-          const wrong = typeof msg.wrong === "number" && Number.isFinite(msg.wrong) ? Math.max(0, Math.round(msg.wrong)) : 0;
-          const total = typeof msg.total === "number" && Number.isFinite(msg.total) ? Math.max(0, Math.round(msg.total)) : 0;
-          await completeLessonCourse(userId, msg.course, wrong, total, grade, msg.signedName ?? null, msg.answers);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "lesson_reset": {
-          if (msg.course !== "books" && msg.course !== "codex")
-            break;
-          await resetLessonCourse(userId, msg.course, msg.mode === "section" ? "section" : "course", msg.section, msg.answerIds);
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        case "lesson_seal_skip": {
-          await skipCourseSeal(userId, msg.course === "codex" ? "codex" : "books");
-          await pushState(userId, msg.chatId);
-          break;
-        }
-        default:
-          debug(userId, `unknown frontend msg type`, msg.type);
-      }
+      const handler = Object.hasOwn(handlers, msg.type) ? handlers[msg.type] : null;
+      if (handler)
+        await handler(msg, userId);
+      else
+        debug(userId, `unknown frontend msg type`, msg.type);
       if (CACHE_BREAKING_ACTIONS.has(msg.type) && "chatId" in msg && msg.chatId && (await loadSettings(userId)).cacheFriendly)
         bumpCacheEpoch(msg.chatId, userId);
       recordFrontendAction(userId, msg, "finished");
@@ -21578,6 +22354,82 @@ var init_backend = __esm(() => {
       send({ type: msg.type === "ready" || msg.type === "refresh" ? "state_error" : "error", text: description }, userId);
     }
   });
+}
+var handlers;
+var init_router = __esm(() => {
+  init_i18n();
+  init_cache_friendly();
+  init_accounts();
+  init_diagnostics();
+  init_hooks();
+  init_notify();
+  init_runtime();
+  init_scope();
+  init_storage();
+  init_transfer();
+  init_codex();
+  init_lessons3();
+  init_panel();
+  init_settings2();
+  init_shelf();
+  init_transfer2();
+  handlers = { ...panelHandlers, ...lessonHandlers, ...codexHandlers, ...transferHandlers, ...settingsHandlers, ...shelfHandlers };
+});
+
+// src/backend/main.ts
+var init_main = __esm(() => {
+  init_cut_notice();
+  init_callbacks();
+  init_sync();
+  init_chat();
+  init_connection();
+  init_generation();
+  init_lorebook();
+  init_fork();
+  init_notify();
+  init_injection();
+  init_prompt2();
+  init_world_info();
+  init_lessons2();
+  init_router();
+  init_push();
+  init_runtime();
+  init_feedback();
+  init_storage();
+  init_world_book();
+  if (!spindle.host?.capabilities["account-scoped-rpc-pool-v1"])
+    throw new Error("LumiBooks requires account-scoped Shared RPC. Update Lumiverse.");
+  registerPipelineCallbacks({
+    onBusyChange(userId, entries) {
+      send({ type: "busy", entries }, userId);
+    },
+    onToast(userId, tone, text, automation) {
+      notify(userId, tone, text, automation === true);
+    },
+    onStateChange(userId, chatId) {
+      pushState(userId, chatId);
+    },
+    onStreamText(userId, chatId, kind, chunk) {
+      send({ type: "stream_text", chatId, kind, ...chunk }, userId);
+    }
+  });
+  registerCodexCallbacks({
+    onToast(userId, tone, text, automation) {
+      notify(userId, tone, text, automation === true);
+    },
+    onStateChange(userId, chatId) {
+      pushState(userId, chatId);
+    },
+    onToolsHint(userId, chatId) {
+      (async () => {
+        const settings = await loadSettings(userId).catch(() => null);
+        if (settings?.suppressToolCallingPrompt)
+          return;
+        send({ type: "codex_tools_hint", chatId }, userId);
+      })();
+    }
+  });
+  registerCodexCutWarning(warnOnNewCodexCuts);
   registerBookAnomalyCallback((userId, tone, text) => {
     notify(userId, tone, text);
   });
@@ -21590,14 +22442,14 @@ var init_backend = __esm(() => {
   registerForkAnomalyCallback((userId, text) => {
     notify(userId, "error", text);
   });
-  rpcAccounts = new Set;
-  spindle.on("GENERATION_STARTED", (_, user) => activateRpc(user));
+  registerWorldInfo();
+  registerPrompt();
+  registerChatEvents();
+  registerGenerationEvents();
+  registerLorebookEvents();
+  registerConnectionEvents();
+  registerMessages();
   info("LumiBooks loaded.");
-});
-
-// src/backend.ts
-var init_backend2 = __esm(() => {
-  init_backend();
 });
 
 // src/host-backend.ts
@@ -21606,7 +22458,7 @@ var branch = null;
 var failure;
 if (supported) {
   try {
-    await Promise.resolve().then(() => (init_backend2(), {}));
+    await Promise.resolve().then(() => (init_main(), {}));
   } catch (error) {
     failure = (error instanceof Error ? error.message : String(error)).slice(0, 300);
     spindle.log.error("Error! The extension failed to start: " + (error instanceof Error && error.stack || failure));

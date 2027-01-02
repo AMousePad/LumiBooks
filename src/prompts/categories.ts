@@ -1,7 +1,8 @@
-import { EXTRA_PRESET_CATEGORIES, MODEL_TIER_NAMES, TIER_KINDS, TIER_NAMES, type CustomPreset, type ExtraPresetCategory, type HigherTier, type LMBProfile, type PresetCategory } from "../shared";
-import type { BuiltInPreset, FrontendState } from "../types";
+import { EXTRA_PRESET_CATEGORIES, type CustomPreset, type ExtraPresetCategory, type LMBProfile, type PresetCategory } from "../shared/profile";
+import { MODEL_TIER_NAMES, TIER_KINDS, TIER_NAMES, type HigherTier } from "../shared/tiers";
+import type { BuiltInPreset } from "../shared/wire";
 
-type PresetPools = Pick<FrontendState, "chapterPresets" | "arcPresets" | "volumePresets" | "codexPresets">;
+type PresetPools = Record<"chapterPresets" | "arcPresets" | "volumePresets" | "codexPresets", BuiltInPreset[]>;
 const KEY_FIELDS = { chapter: "chapterPresetKey", arc: "arcPresetKey", volume: "volumePresetKey", codex: "codexPresetKey" } as const;
 
 export function isExtraCategory(category: PresetCategory): category is ExtraPresetCategory {

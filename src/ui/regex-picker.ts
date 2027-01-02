@@ -1,6 +1,6 @@
 import { t as tr } from "../i18n";
-import type { LMBProfile } from "../shared";
-import type { FrontendToBackend, RegexScriptPage, RegexScriptsResponse } from "../types";
+import type { LMBProfile } from "../shared/profile";
+import type { FrontendToBackend, RegexScriptPage, RegexScriptsResponse } from "../shared/wire";
 import { field, makeButton, multiSelect, numberInput, searchField, section, textNode } from "./components";
 import { newId } from "./uuid";
 

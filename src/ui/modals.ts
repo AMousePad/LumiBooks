@@ -1,9 +1,11 @@
 import { t as tr } from "../i18n";
-import { memoryScope, CODEX_FILE_KEYS } from "../shared";
-import { resolveTidyTarget, type CodexTidyTarget } from "../codex-tidy";
-import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../shared";
+import { memoryScope } from "../shared/settings";
+import { CODEX_FILE_KEYS } from "../shared/codex-files";
+import { resolveTidyTarget, type CodexTidyTarget } from "../shared/codex-tidy";
+import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../shared/tiers";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { DryRunDiagnostic, DryRunMessage, FrontendState, FrontendToBackend } from "../types";
+import type { DryRunDiagnostic, DryRunMessage, FrontendState, FrontendToBackend } from "../shared/wire";
+import { sumRuns } from "../shared/message-runs";
 import { makeButton, textArea, textInput } from "./components";
 
 function codexCatchupWarnings(state: FrontendState): { booksWarning: string | null; autoBooks: boolean } {
@@ -13,7 +15,7 @@ function codexCatchupWarnings(state: FrontendState): { booksWarning: string | nu
     || state.volumes.some((v) => !v.isRoot)
     || state.higherBooks.some((v) => !v.isRoot);
   // Mirrors catchupCodex: preview-mode profiles skip the books phase.
-  const autoBooks = memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).books && state.activeProfile.autoCreate && !state.activeProfile.showMemoryPreviews;
+  const autoBooks = memoryScope(state.settings, state.activeChatId ?? "", state.activeCharacterId).books && state.activeProfile.autoCreate && state.activeProfile.autoCreateChapter && !state.activeProfile.showMemoryPreviews;
   const bigTailNoAuto = state.coverage.approxUncoveredTokens > 150000 && !autoBooks;
   const booksWarning = !hasBooks
     ? tr("ui.modals.booksWarning.thisChatHasNoFiledChaptersYet")
@@ -49,10 +51,10 @@ export function requestCodexRebuild(
   send: (msg: FrontendToBackend) => void,
 ): void {
   const prof = state.activeProfile;
-  const total = state.messages.length;
+  const { count: total, tokens } = sumRuns(state.messageRuns);
   const passes = prof.codexWindowUnit === "messages"
     ? Math.max(1, Math.ceil(total / Math.max(1, prof.codexWindowValue)))
-    : Math.max(1, Math.ceil(state.messages.reduce((a, m) => a + m.approxTokens, 0) / Math.max(1000, prof.codexWindowValue)));
+    : Math.max(1, Math.ceil(tokens / Math.max(1000, prof.codexWindowValue)));
   const { booksWarning, autoBooks } = codexCatchupWarnings(state);
   showCodexCatchupModal({
     title: tr("ui.modals.requestCodexRebuild.rebuildTheCodex"),

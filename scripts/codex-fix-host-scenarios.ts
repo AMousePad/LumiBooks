@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { makeDefaultProfile } from "../src/shared";
+import { makeDefaultProfile } from "../src/shared/profile";
 import { emptyCursor, msgSig } from "../src/backend/codex/store";
 
 export async function runCodexFixScenarios(h: {
@@ -41,6 +41,12 @@ export async function runCodexFixScenarios(h: {
   assert.equal(JSON.parse(repaired.files.relations).relations.length, 0);
   assert(JSON.parse(repaired.files.timeline).events.some((e: any) => e.event === "TIMELINE_FIX_MARKER"));
   pass("reference repair removes dangling links while keeping deleted entities absent and preserving timeline events");
+  const undoBefore = await action({ type: "refresh", chatId });
+  assert(undoBefore.codexUndoAt, "Repair must leave an undo snapshot");
+  await response({ type: "codex_update_now", chatId, mode: "slow" }, "toast");
+  const undoAfter = await action({ type: "refresh", chatId }, (s) => !s.busy.length);
+  assert.deepEqual([undoAfter.codexUndoAt, undoAfter.codexUndoReason], [undoBefore.codexUndoAt, undoBefore.codexUndoReason]);
+  pass("updating a Codex that is already caught up keeps the last undo snapshot");
   const bookId = (await api(`/api/v1/chats/${chatId}`)).metadata.lumibooks_codex_book_id;
   assert((await api(`/api/v1/world-books/${bookId}`)).name.includes("Synthetic integration character - Codex fixes"));
   pass("created Codex book title includes the actual character and chat names");
@@ -160,4 +166,12 @@ export async function runCodexFixScenarios(h: {
   await until("standalone fork adoption", async () => (await api(`/api/v1/chats/${standalone.id}`)).metadata,
     (md: any) => md.lumibooks_codex_fork_adopted === standalone.id);
   pass("a missing inheritance source settles in the host instead of permanently blocking a standalone chat");
+  const codexOnly = await api("/api/v1/chats", "POST", { character_id: characterId, name: "Codex only rebuild" });
+  for (let i = 0; i < 30; i++) await api(`/api/v1/chats/${codexOnly.id}/messages`, "POST", { name: "User", is_user: true, content: `Codex only turn ${i}` });
+  await action({ type: "set_scope", chatId: codexOnly.id, target: "chat", mode: "codex" });
+  await action({ type: "save_settings", chatId: codexOnly.id, patch: { profiles: [{ ...profile, autoCreate: true, autoCreateChapter: true, lagValue: 0, windowValue: 5, retryCount: 0 }] } });
+  await response({ type: "codex_rebuild", chatId: codexOnly.id, mode: "ultra" }, "codex_files");
+  const unfiled = await action({ type: "refresh", chatId: codexOnly.id }, (s) => s.activeChatId === codexOnly.id && !s.busy.length);
+  assert.equal(unfiled.chapters.length, 0);
+  pass("rebuilding the Codex files no chapters in a chat that only uses the Codex");
 }

@@ -465,9 +465,6 @@
         "memoriaIsThinkingT": "추론 중 (~{thinkTokens}t, {t})",
         "tWrittenTThought": "{writing} (출력 ~{tokens}t, 추론 ~{thinkTokens}t, {t})"
       },
-      "capStreamPart": {
-        "earlierOutputTrimmed": "[...앞부분 출력 생략...]\n{slice}"
-      },
       "noun": {
         "bindTheArc": "아크를 생성",
         "pressTheVolume": "볼륨을 생성",
@@ -772,7 +769,6 @@
       "codexPartiallyCut": "코덱스가 너무 커서 일부가 잘렸어요! 직접 다듬어 정리하거나 설정에서 코덱스 토큰 한도를 올려 주세요.",
       "filedMessageChanged": "이미 정리된 메시지라서, 이 변경은 이후 업데이트 때 캐시를 깨뜨려요.",
       "codexMissedThisWindow": "이번 윈도우에서 코덱스가 빠졌어요. 다음 윈도우에서 따라잡을 거예요.",
-      "windowFailed": "캐시 친화 업데이트에 실패했어요: {error}",
       "finishCodexCourse": "캐시 친화 모드를 켜기 전에 코덱스 레슨을 먼저 끝내 주세요.",
       "needsLumiCache": "캐시 친화 모드를 쓰려면 LumiCache 확장 프로그램이 켜져 있어야 해요.",
       "enabledCost": "캐시 친화 모드가 켜졌어요. 다음 업데이트에서 오래된 메시지도 따라잡고 관계를 개체로 옮길 수 있어요.",
@@ -1786,6 +1782,11 @@
         }
       },
       "booksTab": {
+        "loading": {
+          "summary": "요약을 불러오는 중입니다.",
+          "messages": "메시지를 불러오는 중입니다.",
+          "search": "요약을 검색하는 중입니다."
+        },
         "subtabs": {
           "shelf": "책장",
           "compose": "만들기",
@@ -2386,6 +2387,7 @@
         }
       },
       "homeTab": {
+        "streamTrimmed": "[...앞부분 출력 생략...]\n{slice}",
         "buildStreamPanel": {
           "liveFromMemoriaSDesk": "실시간 출력",
           "value": "✕",

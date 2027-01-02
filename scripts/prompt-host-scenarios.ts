@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { normalizeBreakdown } from "../src/prompt-breakdown";
+import { normalizeBreakdown } from "../src/shared/prompt-breakdown";
 
 export async function runPromptScenarios(h: {
   api(path: string, method?: string, body?: unknown): Promise<any>;

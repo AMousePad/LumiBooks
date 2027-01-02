@@ -7,7 +7,7 @@ import { t as tr } from "../../i18n";
  * as tool_result errors for self-correction.
  */
 
-import { CODEX_FILE_KEYS, type CodexFileKey } from "../../shared";
+import { CODEX_FILE_KEYS, type CodexFileKey } from "../../shared/codex-files";
 
 export { CODEX_FILE_KEYS, type CodexFileKey };
 

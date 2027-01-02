@@ -1,8 +1,8 @@
 import { t as tr } from "../../i18n";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { FrontendState, FrontendToBackend } from "../../types";
-import type { LessonAnswer, LessonCourseKey, LessonCourseState, LessonGrade } from "../../shared";
-import { lessonGradeForWrong } from "../../shared";
+import type { FrontendState, FrontendToBackend } from "../../shared/wire";
+import type { LessonAnswer, LessonCourseKey, LessonCourseState, LessonGrade } from "../../shared/lessons";
+import { lessonGradeForWrong } from "../../shared/lessons";
 import type { DoStep, LessonCourseDef, LessonSection, LessonStep, NavStep, QuizStep } from "./lesson-types";
 import { allQuestionIds, scoredQuestions } from "./lesson-types";
 import { COURSE_BOOKS } from "./content-books";
@@ -12,7 +12,8 @@ import { lessonMark, makeButton, showToast } from "../components";
 import { APP_TABS, type AppTabKey } from "../tab-meta";
 import { renderHomeTab, resetHomeTabLocal } from "../tabs/home-tab";
 import { renderBooksTab, resetBooksTabLocal } from "../tabs/books-tab";
-import { deliverCodexFiles, deliverCodexFileState, renderCodexTab, resetCodexTabLocal } from "../tabs/codex-tab";
+import { deliverCodexFiles, deliverCodexFileState, resetCodexTabLocal } from "../codex/store";
+import { renderCodexTab } from "../codex/tab";
 import { renderTuningTab, resetTuningTabLocal } from "../tabs/tuning-tab";
 import { setSamplerView } from "../tabs/profile-tab";
 import { setPromptsCategory } from "../tabs/prompts-tab";
@@ -527,14 +528,14 @@ export function createLessonEngine(deps: LessonEngineDeps): LessonEngine {
         return;
       }
       if (m.type === "codex_read") {
-        deliverCodexFiles(FIXTURE_CHAT_ID, active.codexFiles, 0);
+        deliverCodexFiles({ chatId: FIXTURE_CHAT_ID, files: active.codexFiles, rev: "lesson", revision: 0 });
         scheduleDemoRerender(step);
         return;
       }
       if (m.type === "codex_write_file") {
         // Free-play edits in the sandbox still land, so Save buttons work.
         active.codexFiles = { ...active.codexFiles, [m.file]: m.content };
-        deliverCodexFiles(FIXTURE_CHAT_ID, active.codexFiles, 0, m.file, m.seq);
+        deliverCodexFiles({ chatId: FIXTURE_CHAT_ID, files: active.codexFiles, rev: "lesson", revision: 0, savedFile: m.file, savedSeq: m.seq });
         showToast("success", tr("ui.lessons.engine.makeSandboxSend.memoriaSavedJson", { file: m.file }));
         scheduleDemoRerender(step);
         return;
@@ -573,7 +574,7 @@ export function createLessonEngine(deps: LessonEngineDeps): LessonEngine {
     }
     if (m.type === "codex_write_file") {
       active.codexFiles = { ...active.codexFiles, [m.file]: m.content };
-      deliverCodexFiles(FIXTURE_CHAT_ID, active.codexFiles, 0, m.file, m.seq);
+      deliverCodexFiles({ chatId: FIXTURE_CHAT_ID, files: active.codexFiles, rev: "lesson", revision: 0, savedFile: m.file, savedSeq: m.seq });
       showToast("success", tr("ui.lessons.engine.runDoScript.memoriaSavedJson", { file: m.file }));
       markDoDone(step);
       scheduleDemoRerender(step);

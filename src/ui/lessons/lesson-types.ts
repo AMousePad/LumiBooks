@@ -1,5 +1,5 @@
-import type { FrontendState } from "../../types";
-import type { LessonCourseKey } from "../../shared";
+import type { FrontendState } from "../../shared/wire";
+import type { LessonCourseKey } from "../../shared/lessons";
 import type { DiagramKind } from "./diagrams";
 
 export type LessonTab = "home" | "books" | "codex" | "tuning";

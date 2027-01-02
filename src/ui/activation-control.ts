@@ -1,5 +1,5 @@
 import { t as tr } from "../i18n";
-import type { ActivationMode } from "../activation";
+import type { ActivationMode } from "../shared/activation";
 import { textNode } from "./components";
 
 let nextGroup = 0;

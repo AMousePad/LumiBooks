@@ -1,10 +1,10 @@
 import type { CodexBundle, CodexEntity, CodexEntityFile, CodexFileKey, CodexRelation } from "./schema";
 import { CODEX_FILE_KEYS, LOCKED_FIELD_MASK } from "./schema";
-import type { CustomPreset, LMBProfile } from "../../shared";
+import type { CustomPreset, LMBProfile } from "../../shared/profile";
 import { fillPrompt } from "../../prompts/fill";
 import { codexTemplateText, type CodexTemplateKey } from "../../prompts/codex/registry";
-import type { ChatMessage } from "../coverage";
-import { findPresetText, renderTranscript } from "../summarizer";
+import type { ChatMessage } from "../rules/messages";
+import { findPresetText, renderTranscript } from "../shelf/summarizer";
 import type { CodexFullness } from "./limits";
 
 /**

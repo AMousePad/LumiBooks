@@ -1,8 +1,8 @@
 import { t as tr } from "../../i18n";
 import type { LessonCourseDef } from "./lesson-types";
-import { setCodexExpandedEntity, setCodexRelationsView, setCodexSubtab } from "../tabs/codex-tab";
+import { setCodexExpandedEntity, setCodexRelationsView, setCodexSubtab } from "../codex/store";
 import { setSettingsView, setTuningSubtab } from "../tabs/tuning-tab";
-import type { FrontendState } from "../../types";
+import type { FrontendState } from "../../shared/wire";
 
 const canUpdateCodex = (state: FrontendState) => !!state.activeChatId && state.activeProfile.codexEnabled;
 

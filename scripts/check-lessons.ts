@@ -5,7 +5,7 @@
  */
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { SAMPLER_DEFAULTS, makeDefaultProfile } from "../src/shared";
+import { SAMPLER_DEFAULTS, makeDefaultProfile } from "../src/shared/profile";
 import { COURSE_BOOKS } from "../src/ui/lessons/content-books";
 import { COURSE_CODEX } from "../src/ui/lessons/content-codex";
 import { FIXTURE_VARIANTS, buildFixture } from "../src/ui/lessons/fixture";

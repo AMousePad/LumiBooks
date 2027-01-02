@@ -1,7 +1,7 @@
 import { t as tr } from "../../i18n";
-import type { FrontendState, FrontendToBackend } from "../../types";
-import type { LessonCourseKey } from "../../shared";
-import { LESSON_GRADE_LABEL } from "../../shared";
+import type { FrontendState, FrontendToBackend } from "../../shared/wire";
+import type { LessonCourseKey } from "../../shared/lessons";
+import { LESSON_GRADE_LABEL } from "../../shared/lessons";
 import { checkbox, makeButton, section, textNode } from "../components";
 import { memoriaSprite, requestLesson } from "../lessons/seal";
 import { COURSE_BOOKS } from "../lessons/content-books";

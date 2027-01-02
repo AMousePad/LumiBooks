@@ -3,7 +3,7 @@ declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
 import type { CodexBundle, CodexFileKey, CodexFileValue, ValidateOptions } from "./schema";
 import { CODEX_FILE_KEYS, assignMissingRids, emptyBundle, emptyCodexFile, validateCodexFile } from "./schema";
-import { describeError, warn } from "../runtime";
+import { describeError, warn } from "../host/runtime";
 import type { CodexRecordStat } from "./limits";
 
 const CODEX_DIR = "codex" as const;

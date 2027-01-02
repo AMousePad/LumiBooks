@@ -1,4 +1,4 @@
-import { CODEX_FILE_KEYS, type CodexFileKey } from "../../shared";
+import { CODEX_FILE_KEYS, type CodexFileKey } from "../../shared/codex-files";
 
 export const CODEX_FULL_PERCENT = 85;
 const NEVER_CUT_LARGEST = 6;

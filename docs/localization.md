@@ -42,7 +42,7 @@ Language-pack files are not loaded automatically. When language preferences are 
 
 - `bun run check:locales` checks ICU syntax, catalog references, argument parity, and unused English entries.
 - `bun run check:lessons` checks lesson anchors and error exhibits against messages referenced by the live implementation.
-- `bun test src` covers formatting, fallback, literal macros, plurals, and the existing application regressions.
+- `bun run test` covers formatting, fallback, literal macros, plurals, and the existing application regressions.
 - `bun run build` runs both catalog checks, exports the guide, and bundles the extension.
 
 The checker verifies explicit catalog calls; it cannot prove that arbitrary new strings are user-facing. Route new application copy through the catalog during review. Keep operational IDs, model protocols, user text, and diagnostic event data out of it.

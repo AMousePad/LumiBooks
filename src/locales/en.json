@@ -537,13 +537,11 @@
         "memoriaIsThinkingT": "Reasoning (~{thinkTokens}t, {t})",
         "tWrittenTThought": "{writing} (~{tokens}t output, ~{thinkTokens}t reasoning, {t})"
       },
-      "capStreamPart": {
-        "earlierOutputTrimmed": "[...earlier output trimmed...]\n{slice}"
-      },
       "noun": {
         "bindTheArc": "create arc",
         "pressTheVolume": "create volume",
-        "fileTheChapter": "create chapter"
+        "fileTheChapter": "create chapter",
+        "createHigher": "create {tier}"
       },
       "failToast": {
         "memoriaCouldnT": "Couldn''t {noun}: {shortErrorText}"
@@ -841,7 +839,6 @@
       "codexPartiallyCut": "Codex is too big and was partially cut! Please manually trim, tidy, or raise codex token limit in settings.",
       "filedMessageChanged": "That message is already filed, so this change will break the cache on a later update.",
       "codexMissedThisWindow": "The Codex missed this window and will catch up on the next one.",
-      "windowFailed": "Cache Friendly update failed with {error}.",
       "finishCodexCourse": "Finish the Codex course before you turn on Cache Friendly mode.",
       "needsLumiCache": "Cache Friendly mode needs the LumiCache extension to be enabled.",
       "enabledCost": "Cache Friendly mode is on, and the next update may also catch up older messages and move relations into entities.",
@@ -853,6 +850,12 @@
       "applied": "Your prompt is using over 90% of your context, so I permanently lowered summary lag, summary size, and Codex limits on this profile.",
       "advice": "Your context window looks small, so consider turning off larger Codex features like timeline, lore, and relations to save context.",
       "failed": "I could not lower your settings for a full context window: {error}"
+    },
+    "exclusion": {
+      "failed": "I could not update {count, plural, one {# message} other {# messages}}."
+    },
+    "filingCheck": {
+      "failed": "I could not finish filing this chat automatically: {error}"
     },
     "entrySettings": {
       "summaryFailed": "{failed} summary entries in this chat could not switch to your recall setting and will retry next time you use the chat.",
@@ -1868,6 +1871,11 @@
         }
       },
       "booksTab": {
+        "loading": {
+          "summary": "Loading this summary.",
+          "messages": "Loading messages.",
+          "search": "Searching the summaries."
+        },
         "subtabs": {
           "shelf": "Shelf",
           "compose": "Compose",
@@ -2468,6 +2476,7 @@
         "threadStatus": "{status, select, open {open} stalled {stalled} resolved {resolved} abandoned {abandoned} other {{status}}}"
       },
       "homeTab": {
+        "streamTrimmed": "[...earlier output trimmed...]\n{slice}",
         "buildStreamPanel": {
           "liveFromMemoriaSDesk": "Live output",
           "value": "✕",

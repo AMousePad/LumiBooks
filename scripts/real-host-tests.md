@@ -16,7 +16,7 @@ to the first published Lumiverse version containing both API additions.
 
 The script installs the current `dist` bundles into a new directory under
 `local/real-host/<timestamp>/`, grants their declared permissions in that test
-instance, and boots Lumiverse. It uses ports 18760 (host) and 18761 (model fixture).
+instance, and boots Lumiverse. It uses ports 18760 (host) and 18761 (model fixture). Set `LMB_TEST_PORT` to run parts side by side.
 Existing host data and installed extensions are not modified. Do not run two
 instances of this script simultaneously.
 

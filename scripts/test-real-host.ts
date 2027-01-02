@@ -7,7 +7,9 @@ import { mkdirSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
-import { DEFAULT_SETTINGS, makeDefaultProfile } from "../src/shared";
+import { DEFAULT_SETTINGS } from "../src/shared/settings";
+import { makeDefaultProfile } from "../src/shared/profile";
+import { applyStatePatch } from "../src/shared/state-patch";
 import { embeddingFixture, embeddingResponse, runVectorScenarios } from "./vector-host-scenarios";
 import { runPromptScenarios } from "./prompt-host-scenarios";
 import { runGhostScenarios } from "./ghost-host-scenarios";
@@ -15,13 +17,15 @@ import { runCodexFixScenarios } from "./codex-fix-host-scenarios";
 
 const repo = resolve(import.meta.dir, "..");
 const host = resolve(process.argv[2] || "../Lumiverse");
-const runDir = join(repo, "local", "real-host", `${Date.now()}`);
+const runDir = join(repo, "local", "real-host", `${Date.now()}-${process.pid}`);
 mkdirSync(runDir, { recursive: true });
+const hostPort = Number(process.env.LMB_TEST_PORT || 18760), providerPort = hostPort + 1;
+const origin = `http://localhost:${hostPort}`;
 process.chdir(runDir);
 Object.assign(process.env, {
-  DATA_DIR: join(runDir, "data"), PORT: "18760", FRONTEND_DIR: join(host, "frontend", "dist"),
+  DATA_DIR: join(runDir, "data"), PORT: String(hostPort), FRONTEND_DIR: join(host, "frontend", "dist"),
   OWNER_USERNAME: "lumibooks_test", OWNER_PASSWORD: "", AUTH_SECRET: "",
-  ENCRYPTION_KEY: "", TRUSTED_ORIGINS: "http://localhost:18760",
+  ENCRYPTION_KEY: "", TRUSTED_ORIGINS: origin,
   BUN_RUNTIME_TRANSPILER_CACHE_PATH: join(runDir, "cache"),
   LUMIVERSE_FORCE_BUN_WORKERS: "1", LUMIVERSE_LANCEDB_STARTUP_MAINTENANCE: "off",
 });
@@ -33,6 +37,10 @@ const startedAt = Date.now();
 let cookie = "", extensionId = "", socket: WebSocket;
 const inbox: any[] = [];
 let inboxSequence = 0;
+let panel: { state: any; rev: string } | null = null;
+const wire = { full: 0, patch: 0, fullBytes: 0, patchBytes: 0, lastBytes: 0, openingBytes: 0 };
+let opensRows = true;
+let codexFiles: { rev: string; files: Record<string, string> } | null = null;
 const memoryPressure: Array<{ level: string; rss: number; heapUsed: number }> = [];
 process.on("memoryPressure" as any, (level: string) => {
   const { rss, heapUsed } = process.memoryUsage();
@@ -40,12 +48,16 @@ process.on("memoryPressure" as any, (level: string) => {
 });
 let providerMode = "normal";
 let releaseProvider: (() => void) | undefined;
-const provider = Bun.serve({ hostname: "127.0.0.1", port: 18761, async fetch(req) {
+const provider = Bun.serve({ hostname: "127.0.0.1", port: providerPort, async fetch(req) {
   if (req.method === "GET") return Response.json({ data: [{ id: "integration-test" }] });
   const body = await req.json();
   if (new URL(req.url).pathname.endsWith("/embeddings")) return embeddingResponse(body);
   requests.push(body);
   if (providerMode === "pause") await new Promise<void>((r) => { releaseProvider = r; });
+  if (providerMode === "fail-once") {
+    providerMode = "normal";
+    return new Response("Synthetic provider failure", { status: 503 });
+  }
   if (providerMode === "fail") return new Response("Synthetic provider failure", { status: 503 });
   const content = JSON.stringify({ title: `TEST_SUMMARY_${requests.length}`, content: `SAVED_SUMMARY_${requests.length}`, keywords: ["synthetic"], short_comment: "Test summary." });
   const frames = [
@@ -55,9 +67,9 @@ const provider = Bun.serve({ hostname: "127.0.0.1", port: 18761, async fetch(req
   return new Response(frames.map((f) => `data: ${JSON.stringify(f)}\n\n`).join("") + "data: [DONE]\n\n", { headers: { "Content-Type": "text/event-stream" } });
 } });
 async function api(path: string, method = "GET", body?: unknown): Promise<any> {
-  const response = await fetch(`http://localhost:18760${path}`, {
+  const response = await fetch(`${origin}${path}`, {
     signal: AbortSignal.timeout(15000),
-    method, headers: { "Content-Type": "application/json", Origin: "http://localhost:18760", ...(cookie ? { Cookie: cookie } : {}) },
+    method, headers: { "Content-Type": "application/json", Origin: origin, ...(cookie ? { Cookie: cookie } : {}) },
     ...(body === undefined ? {} : { body: JSON.stringify(body) }),
   });
   if (response.headers.has("set-cookie")) cookie = response.headers.getSetCookie().map((s) => s.split(";")[0]).join("; ");
@@ -79,6 +91,16 @@ async function action(payload: any, predicate: (state: any) => boolean = () => t
   const start = inboxSequence;
   send(payload);
   return until(payload.type, () => inbox.filter((m) => m.testSequence > start && m.type === "state").map((m) => m.state).find((s) => predicate(s)), Boolean);
+}
+/** Message ids saved on each summary, read from the lorebook because the panel only gets their count. */
+async function savedSources(bookId: string): Promise<(entry: any) => string[]> {
+  const ids = new Map<string, string[]>();
+  for (let offset = 0, total = 1; offset < total; offset += 100) {
+    const page = await api(`/api/v1/world-books/${bookId}/entries?limit=100&offset=${offset}`);
+    total = page.total;
+    for (const entry of page.data) ids.set(entry.id, entry.extensions.lumibooks?.msgIds);
+  }
+  return (entry) => ids.get(entry.entryId)!;
 }
 function pass(name: string) { results.push(name); console.log(`HOST PASS: ${name}`); }
 async function response(payload: any, type: string) {
@@ -106,18 +128,40 @@ try {
   manager.enable("lumi_books");
   await fromHost("main.ts");
   await api("/api/auth/sign-in/username", "POST", { username: "lumibooks_test", password });
-  socket = new WebSocket("ws://localhost:18760/api/ws", { headers: { Cookie: cookie, Origin: "http://localhost:18760" } });
+  socket = new WebSocket(`ws://localhost:${hostPort}/api/ws`, { headers: { Cookie: cookie, Origin: origin } });
   socket.addEventListener("message", (event) => {
     const msg = JSON.parse(String(event.data));
     if (msg.event === "SPINDLE_FRONTEND_MSG") {
-      inbox.push({ ...msg.payload.data, testSequence: ++inboxSequence });
+      let data = msg.payload.data;
+      if (data.type === "state" || data.type === "state_patch") {
+        const kind = data.type === "state" ? "full" : "patch";
+        wire[kind]++;
+        wire.lastBytes = JSON.stringify(data).length;
+        wire[`${kind}Bytes`] += wire.lastBytes;
+      }
+      if (data.type === "state_patch") {
+        assert.equal(data.base, panel?.rev, "A state patch must follow the state the panel holds");
+        data = { type: "state", state: applyStatePatch(panel!.state, data.patch), rev: data.rev };
+      }
+      if (data.type === "state") {
+        panel = { state: data.state, rev: data.rev };
+        if (data.state.activeChatId && data.state.messageRows === "none") wire.openingBytes = wire.lastBytes;
+        // Scenarios read whole rows, so open everything the way the Shelf and Compose do.
+        const s = data.state, entries = [s.chapters, s.arcs, s.volumes, s.higherBooks].flat().filter((e: any) => e.content === undefined).map((e: any) => e.entryId);
+        if (opensRows && s.activeChatId && (s.messageRows !== "all" || entries.length)) return send({ type: "load", chatId: s.activeChatId, messages: "all", entries });
+      }
+      if (data.type === "codex_files") {
+        if (data.base) { assert.equal(data.base, codexFiles?.rev, "Codex files must follow the ones the panel holds"); data = { ...data, files: { ...codexFiles!.files, ...data.files } }; }
+        codexFiles = { rev: data.rev, files: data.files };
+      }
+      inbox.push({ ...data, testSequence: ++inboxSequence });
       // Do not turn the harness into a leak by retaining every full UI state.
       if (inbox.length > 32) inbox.splice(0, inbox.length - 32);
     }
   });
   await until("WebSocket open", () => socket.readyState, (s) => s === WebSocket.OPEN);
   await until("worker boot", () => api("/api/v1/spindle"), (v) => v.extensions.some((e: any) => e.id === extensionId && e.status === "running"));
-  const connection = await api("/api/v1/connections", "POST", { name: "Synthetic local provider", provider: "custom", api_url: "http://127.0.0.1:18761/v1", model: "integration-test", is_default: true });
+  const connection = await api("/api/v1/connections", "POST", { name: "Synthetic local provider", provider: "custom", api_url: `http://127.0.0.1:${providerPort}/v1`, model: "integration-test", is_default: true });
   const character = await api("/api/v1/characters", "POST", { name: "Synthetic integration character", first_mes: "" });
   const chat = await api("/api/v1/chats", "POST", { character_id: character.id, name: "LumiBooks integration" });
   const chatId = chat.id;
@@ -155,7 +199,7 @@ try {
   state = await action({ type: "create_chapter", chatId }, (s) => s.chapters.length === 1);
   assert.equal(state.chapters[0].meta.firstMsgIdx, 5);
   assert.equal(state.chapters[0].meta.lastMsgIdx, 16);
-  assert.deepEqual(state.chapters[0].meta.msgIds, messages.slice(5, 17).map((m) => m.id));
+  assert.deepEqual((await savedSources(state.bookId))(state.chapters[0]), messages.slice(5, 17).map((m) => m.id));
   assert.equal(state.messages.filter((m: any) => m.hidden).length, 12);
   pass("filing through worker RPC saves correct ranges and hides exactly its sources");
   assert.deepEqual(markerNumbers(requests.at(-1)), Array.from({ length: 12 }, (_, i) => i + 5));
@@ -192,7 +236,8 @@ try {
   assert.equal(forkState.coverage.coveredMessages, 36);
   assert.notEqual(forkState.bookId, state.bookId);
   const forkIds = new Set(forkState.messages.map((m: any) => m.id));
-  assert(forkState.chapters.every((c: any) => c.meta.msgIds.every((id: string) => forkIds.has(id))));
+  const forkSources = await savedSources(forkState.bookId);
+  assert(forkState.chapters.every((c: any) => forkSources(c).every((id: string) => forkIds.has(id))));
   pass("host-created fork inherits only pre-fork summaries and remaps IDs across index gaps");
 
   const chapterIds = state.chapters.map((c: any) => c.entryId);
@@ -276,13 +321,54 @@ try {
   const autoState = await until("generation-ended automatic filing", () => action({ type: "refresh", chatId: automated.id }), (s) => s.chapters.length === 2 && !s.busy.length);
   assert.equal(autoState.messages.length, 26);
   assert.equal(autoState.coverage.coveredMessages, 24);
-  assert.deepEqual(autoState.chapters.flatMap((c: any) => c.meta.msgIds), autoMessages.slice(0, 24).map((m) => m.id));
+  assert.deepEqual(autoState.chapters.flatMap(await savedSources(autoState.bookId)), autoMessages.slice(0, 24).map((m) => m.id));
   assert(autoState.messages.slice(-2).every((m: any) => !m.hidden && !m.covered));
   pass("real chat generation triggers automatic filing and preserves the configured lag tail");
+  const log = async (id: string) => JSON.parse((await response({ type: "diagnostics_export", chatId: id }, "diagnostics_export_data")).content).events as any[];
+  // Checks started by the seeded messages must finish first, or one of them files the chapter instead.
+  const checksIdle = async (id: string) => {
+    let last = -1;
+    await until("earlier filing checks finish", async () => {
+      const checks = (await log(id)).filter((e) => e.event === "automation" && !e.step);
+      const open = checks.filter((e) => e.outcome === "started").length - checks.filter((e) => e.outcome === "finished").length;
+      const idle = open === 0 && checks.at(-1)?.seq === last;
+      last = checks.at(-1)?.seq ?? -1;
+      if (!idle) await Bun.sleep(300);
+      return idle;
+    }, Boolean);
+  };
+  for (const ending of ["failed", "stopped", "missed"] as const) {
+    await action({ type: "save_settings", chatId: automated.id, patch: { profiles: [{ ...autoProfile, autoCreate: false }] } });
+    const pending = await api("/api/v1/chats", "POST", { character_id: character.id, name: `Filing after a ${ending} reply` });
+    for (let i = 0; i < 14; i++) await api(`/api/v1/chats/${pending.id}/messages`, "POST", { name: "User", is_user: true, content: `ENDING_SOURCE_${i}_END` });
+    await checksIdle(pending.id);
+    const pendingState = await action({ type: "save_settings", chatId: pending.id, patch: { profiles: [autoProfile] } });
+    await checksIdle(pending.id);
+    assert.equal(pendingState.chapters.length, 0);
+    const mark = (await log(pending.id)).at(-1).seq;
+    if (ending === "missed") await api(`/api/v1/chats/${pending.id}/messages`, "POST", { name: "User", is_user: true, content: "ENDING_NEXT_MESSAGE" });
+    else {
+      releaseProvider = undefined;
+      providerMode = ending === "failed" ? "fail-once" : "pause";
+      const { generationId } = await api("/api/v1/generate", "POST", { chat_id: pending.id, connection_id: connection.id });
+      if (ending === "stopped") {
+        await until("reply held", () => releaseProvider, Boolean);
+        providerMode = "normal";
+        await api("/api/v1/generate/stop", "POST", { generation_id: generationId });
+        releaseProvider!();
+      }
+    }
+    const filed = await until(`filing after a ${ending} reply`, () => action({ type: "refresh", chatId: pending.id }), (s) => s.chapters.length === 1 && !s.busy.length);
+    assert.equal(filed.coverage.coveredMessages, 12);
+    const since = (await log(pending.id)).filter((e) => e.seq > mark);
+    const trigger = since.slice(0, since.findIndex((e) => e.event === "automation" && e.outcome === "started")).filter((e) => ["generation", "message"].includes(e.event)).at(-1);
+    assert.deepEqual([trigger?.event, trigger?.outcome], ending === "missed" ? ["message", "created"] : ["generation", ending]);
+    pass(ending === "missed" ? "the next user message files a chapter that no generation event triggered" : `automatic filing still runs after a ${ending} reply`);
+  }
   await action({ type: "save_settings", chatId: automated.id, patch: { profiles: [{ ...profile, windowValue: 7 }] } });
   const resized = await action({ type: "create_chapter", chatId: automated.id }, (s) => s.chapters.length === 3);
   assert.equal(resized.coverage.coveredMessages, 26);
-  assert.equal(resized.chapters[2].meta.msgIds.length, 2);
+  assert.equal(resized.chapters[2].messageCount, 2);
   pass("changing lag and window after automation files the remaining tail without overlaps");
   await action({ type: "save_settings", chatId, patch: { profiles: [profile], localLogsDisabled: true } });
   const disabledBefore = JSON.parse((await response({ type: "diagnostics_export", chatId }, "diagnostics_export_data")).content);
@@ -343,18 +429,31 @@ try {
   await action({ type: "save_settings", chatId: longChat.id, patch: { profiles: [{ ...autoProfile, lagValue: 13, windowValue: 11 }] } });
   await api("/api/v1/generate", "POST", { chat_id: longChat.id, connection_id: connection.id });
   longState = await until("long-history automation drain", () => action({ type: "refresh", chatId: longChat.id }), (s) => s.coverage.coveredMessages === 1423 && !s.busy.length, 60000);
-  const longIds = longState.chapters.flatMap((c: any) => c.meta.msgIds);
+  const longSources = await savedSources(longState.bookId);
+  const longIds = longState.chapters.flatMap(longSources);
   assert.equal(new Set(longIds).size, longIds.length);
   assert.deepEqual(longIds, longMessages.slice(5, 1428).map((m) => m.id));
   for (const chapter of longState.chapters) {
-    const first = longMessages.findIndex((m) => m.id === chapter.meta.msgIds[0]);
-    const last = longMessages.findIndex((m) => m.id === chapter.meta.msgIds.at(-1));
+    const first = longMessages.findIndex((m) => m.id === longSources(chapter)[0]);
+    const last = longMessages.findIndex((m) => m.id === longSources(chapter).at(-1));
     assert.equal(chapter.meta.firstMsgIdx, first);
     assert.equal(chapter.meta.lastMsgIdx, last);
   }
   const sourceNumbers = requests.slice(longStart).filter((r) => promptText(r).includes("SCENE TO SUMMARIZE")).flatMap((r) => [...promptText(r).matchAll(/LONG_SOURCE_(\d+)_END/g)].map((m) => Number(m[1])));
   assert.deepEqual(sourceNumbers, Array.from({ length: 1423 }, (_, i) => i + 5));
   pass("1,445-message history: 92 manual chapters then 29 automatic chapters have exact model inputs, ranges and no skipped or repeated sources");
+  longState = await action({ type: "refresh", chatId: longChat.id });
+  const fullBytes = wire.lastBytes, patches = wire.patch;
+  await api(`/api/v1/chats/${longChat.id}/messages`, "POST", { name: "User", is_user: true, content: "LONG_NEXT_MESSAGE" });
+  const patched = await until("patched long chat", () => wire.patch > patches && panel!.state, (s: any) => s && s.messages.length === longState.messages.length + 1);
+  const patchBytes = wire.lastBytes;
+  assert(patchBytes < 5000 && patchBytes * 50 < fullBytes, `patch ${patchBytes} of ${fullBytes} bytes`);
+  assert.deepEqual(patched, (await action({ type: "refresh", chatId: longChat.id })));
+  wire.openingBytes = 0;
+  await action({ type: "ready", chatId: longChat.id });
+  assert(wire.openingBytes > 0 && wire.openingBytes < 110_000, `opening the panel sent ${wire.openingBytes} bytes`);
+  console.log(`HOST WIRE: opening ${wire.openingBytes} bytes, everything loaded ${fullBytes} bytes, one new message ${patchBytes} bytes`);
+  pass("opening a long chat sends the overview, a new message sends only its changes, and the panel copy matches a full refresh");
   await action({ type: "save_settings", chatId: longChat.id, patch: { profiles: [profile] } });
   const longFork = await api(`/api/v1/chats/${longChat.id}/branch`, "POST", { message_id: longMessages[1427].id, name: "Long history fork" });
   const longForkState = await action({ type: "refresh", chatId: longFork.id }, (s) => s.activeChatId === longFork.id && s.chapters.length === 121);
@@ -398,7 +497,7 @@ try {
   await Bun.write(join(runDir, "checkpoint.json"), JSON.stringify({ chatId, connectionId: connection.id, characterId: character.id, extensionId, results }, null, 2));
   const revision = (directory: string) => Bun.spawnSync(["git", "-C", directory, "rev-parse", "HEAD"]).stdout.toString().trim();
   await Bun.write(join(runDir, "report.json"), JSON.stringify({
-    results, elapsedMs: Date.now() - startedAt, requests: requests.length, memoryPressure,
+    results, wire, elapsedMs: Date.now() - startedAt, requests: requests.length, memoryPressure,
     hostRevision: revision(host), extensionRevision: revision(repo),
     backendSha256: new Bun.CryptoHasher("sha256").update(await Bun.file(join(repo, "dist/backend.js")).arrayBuffer()).digest("hex"),
     frontendSha256: new Bun.CryptoHasher("sha256").update(await Bun.file(join(repo, "dist/frontend.js")).arrayBuffer()).digest("hex"),
@@ -407,8 +506,9 @@ try {
   }, null, 2));
   console.log(`HOST REPORT: ${runDir}`);
   if (process.argv.includes("--keep-open")) {
+    opensRows = false;
     await Bun.write(join(repo, "local", "real-host-browser.json"), JSON.stringify({ password, runDir, chatId, extensionId }));
-    console.log("HOST READY FOR BROWSER: http://localhost:18760");
+    console.log(`HOST READY FOR BROWSER: ${origin}`);
     while (!existsSync(join(runDir, "stop"))) await Bun.sleep(250);
   }
 } catch (error) {

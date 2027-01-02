@@ -1,5 +1,5 @@
 import { t as tr } from "../../i18n";
-import type { FrontendState, FrontendToBackend } from "../../types";
+import type { FrontendState, FrontendToBackend } from "../../shared/wire";
 import { makeButton } from "../components";
 import { MEMORIA_AVATAR } from "./avatar";
 

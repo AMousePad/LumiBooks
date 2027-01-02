@@ -2,7 +2,7 @@ import { t as tr } from "../../i18n";
 import { snapshotCodexForUndo } from "./backup";
 import { checkIntegrity, pruneDanglingReferences, type CodexBundle, type CodexEntityFile, type CodexFileKey, type CodexFileValue } from "./schema";
 import { loadCodex, loadCursor, saveCodexFile, saveCursor, withCursorLock } from "./store";
-import { describeError, warn } from "../runtime";
+import { describeError, warn } from "../host/runtime";
 import { renderCodexRecords } from "./prompt";
 
 async function saveChangedFiles(chatId: string, userId: string, before: CodexBundle, after: CodexBundle, changed: CodexFileKey[], reason: string): Promise<void> {

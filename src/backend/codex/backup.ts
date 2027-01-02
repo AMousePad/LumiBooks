@@ -1,8 +1,8 @@
 import { t as tr } from "../../i18n";
 declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
-import { CODEX_FILE_KEYS, type CodexFileKey } from "../../shared";
-import { describeError, warn } from "../runtime";
+import { CODEX_FILE_KEYS, type CodexFileKey } from "../../shared/codex-files";
+import { describeError, warn } from "../host/runtime";
 import { isCodexFileKey, validateCodexFile, type CodexFileValue } from "./schema";
 import { loadCursor, normalizeCursor, readCodexFilesRaw, saveCodexFile, saveCursor, withCursorLock } from "./store";
 import type { CodexCursor, CodexFileState } from "./store";

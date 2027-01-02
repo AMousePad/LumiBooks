@@ -1,8 +1,8 @@
 import { t as tr } from "../../i18n";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { FrontendState, FrontendToBackend, ProfilePatch } from "../../types";
-import type { LMBProfile } from "../../shared";
-import { codexLessonGated } from "../../shared";
+import type { FrontendState, FrontendToBackend, ProfilePatch } from "../../shared/wire";
+import type { LMBProfile } from "../../shared/profile";
+import { codexLessonGated } from "../../shared/lessons";
 import { applyCacheLocks, cacheLocked, checkbox, lessonMark, makeSubtabs, scrollPaneTop, section } from "../components";
 import { renderCodexPaneLock } from "../lessons/seal";
 import {

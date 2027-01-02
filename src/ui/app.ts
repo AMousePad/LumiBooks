@@ -2,18 +2,21 @@ import { t as tr } from "../i18n";
 import { LessonOutbox } from "./lesson-outbox";
 import { bindHostUuid, newId } from "./uuid";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { BackendToFrontend, FrontendState, FrontendToBackend, ProfilePatch } from "../types";
-import type { LMBProfile } from "../shared";
-import { mergeProfilePatch } from "../profile-patch";
+import type { BackendToFrontend, FrontendState, FrontendToBackend, ProfilePatch } from "../shared/wire";
+import { applyStatePatch } from "../shared/state-patch";
+import type { LMBProfile } from "../shared/profile";
+import { mergeProfilePatch } from "../shared/profile-patch";
 import { ICON_SVG, STYLES } from "./styles";
 import { makeButton, preserveScroll, scrollPaneTop, showToast } from "./components";
 import { closeCodexCatchupModal, confirmCacheBreak, showCodexToolsHintModal, showDryRunModal } from "./modals";
-import { CACHE_BREAKING_ACTIONS } from "../shared";
+import { CACHE_BREAKING_ACTIONS } from "../shared/cache-friendly";
 import { deliverStreamText, renderHomeTab, resetHomeTabLocal, tryUpdateBusyLabelsInPlace } from "./tabs/home-tab";
 import { deliverPromptBreakdown } from "./prompt-breakdown";
 import { deliverRegexScriptsPage, resetRegexPicker } from "./regex-picker";
-import { focusShelfEntry, renderBooksTab } from "./tabs/books-tab";
-import { codexWantsRefresh, deliverCodexFiles, deliverCodexFileState, downloadCodexBackup, renderCodexTab } from "./tabs/codex-tab";
+import { deliverShelfMatches, focusShelfEntry, renderBooksTab } from "./tabs/books-tab";
+import { cache as codexCache, codexWantsRefresh, deliverCodexFiles, deliverCodexFileState } from "./codex/store";
+import { downloadCodexBackup } from "./codex/overview";
+import { renderCodexTab } from "./codex/tab";
 import { renderTuningTab } from "./tabs/tuning-tab";
 import { renderAboutTab } from "./tabs/about-tab";
 import { createLessonEngine } from "./lessons/engine";
@@ -21,9 +24,9 @@ import type { LessonRequestDetail } from "./lessons/seal";
 import { clearSealBusy, renderSealPanel, updateSealBusy } from "./lessons/seal";
 import { APP_TABS, type AppTabKey } from "./tab-meta";
 import { createSummaryTransferPanel } from "./summary-transfer";
-import type { SummaryTransferStatus } from "../summary-transfer";
+import type { SummaryTransferStatus } from "../shared/summary-transfer";
 import { createUiDiagnostics, observeUiDiagnostics, setUiDiagnostics, uiErrorCode, type UiDiagnostics } from "./diagnostics";
-import type { UiDiagnostic } from "../frontend-diagnostics";
+import type { UiDiagnostic } from "../shared/frontend-diagnostics";
 
 type TabKey = AppTabKey;
 
@@ -175,6 +178,10 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
     loadNotice.append(document.createTextNode(text));
     if (!loading) loadNotice.appendChild(makeButton(tr("ui.app.showLoadNotice.retry"), () => requestState("refresh")));
   };
+  // The state as the backend sent it, before local overlays, because patches apply to that copy.
+  let serverState: FrontendState | null = null;
+  let serverRev: string | undefined;
+  let resyncAt = 0;
   const requestState = (type: "ready" | "refresh") => {
     if (disposed) return;
     clearLoadTimer();
@@ -187,7 +194,7 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
       if (handshakeRetries++ < 2) requestState("ready");
       else showLoadNotice(tr("ui.app.requestState.lumiBooksHasnTRespondedYouCanRetry"));
     }, 5000);
-    try { send({ type, chatId: null }); }
+    try { send(type === "refresh" ? { type, chatId: null, have: serverRev } : { type, chatId: null }); }
     catch (err) { clearLoadTimer(); showLoadNotice(tr("ui.app.requestState.couldNotLoadLumiBooks", { string: String(err) })); }
   };
 
@@ -361,9 +368,24 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
   refreshTabStyles();
 
   const unsub = ctx.onBackendMessage((raw) => {
-    const msg = raw as BackendToFrontend;
+    let msg = raw as BackendToFrontend;
     try {
+    if (msg.type === "state_patch") {
+      diagnostics.record("receive", { op: "state_patch" });
+      if (!serverState || msg.base !== serverRev) {
+        serverRev = undefined;
+        if (Date.now() - resyncAt > 5000) {
+          resyncAt = Date.now();
+          requestState("refresh");
+        }
+        return;
+      }
+      msg = { type: "state", state: applyStatePatch(serverState, msg.patch), rev: msg.rev };
+    }
     if (msg.type === "state") {
+      serverState = msg.state;
+      serverRev = msg.rev;
+      resyncAt = 0;
       diagnostics.setEnabled(!msg.state.settings.localLogsDisabled);
       setContext({ chatId: msg.state.activeChatId, view: activeTab });
     }
@@ -436,7 +458,7 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
             }
           }
           for (const chatId of finishedCodexChats) {
-            if (codexWantsRefresh(chatId)) send({ type: "codex_read", chatId });
+            if (codexWantsRefresh(chatId)) send({ type: "codex_read", chatId, have: codexCache.held?.rev });
           }
           const mode = viewMode();
           if (mode === "lesson") {
@@ -470,7 +492,7 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
         showDryRunModal(msg.kind, msg.messages, msg.diagnostics);
         break;
       case "codex_files":
-        deliverCodexFiles(msg.chatId, msg.files, msg.revision, msg.savedFile, msg.savedSeq);
+        if (!deliverCodexFiles(msg)) send({ type: "codex_read", chatId: msg.chatId });
         if (viewMode() === "tabs" && activeTab === "codex" && lastState) renderActive();
         // A real-mode lesson pane showing the codex needs the fresh files too.
         else if (viewMode() === "lesson") engine.onHostState();
@@ -483,8 +505,11 @@ function setupApp(ctx: SpindleFrontendContext, diagnostics: UiDiagnostics,
         }
         break;
       }
+      case "shelf_matches":
+        deliverShelfMatches(msg);
+        break;
       case "stream_text":
-        deliverStreamText(msg);
+        deliverStreamText(msg, send);
         break;
       case "summary_transfer_status":
         transferPanel.deliver(msg.status);

@@ -1,8 +1,9 @@
 import { t as tr } from "../../i18n";
-import { HIGHER_TIERS, TIER_KINDS, TIER_NAMES, type SummaryKind } from "../../shared";
+import { HIGHER_TIERS, TIER_KINDS, TIER_NAMES, type SummaryKind } from "../../shared/tiers";
 import { reportLocalSummaryTransfer } from "../summary-transfer";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { ArcView, ChapterView, FrontendState, FrontendToBackend, MessageStub } from "../../types";
+import { newId } from "../uuid";
+import type { ChapterView, FrontendState, FrontendToBackend, MessageRows, MessageStub } from "../../shared/wire";
 import {
   HIDDEN_ICON,
   checkbox,
@@ -60,6 +61,47 @@ const LONG_PRESS_MOVE_PX = 10;
  * first Books render for this chat, which clears expandedEntries. */
 let pendingFocusEntry: string | null = null;
 
+/** Rows and texts stay with the backend until a pane needs them. Each new state may ask once. */
+const asked = { state: null as FrontendState | null, keys: new Set<string>() };
+function load(state: FrontendState, send: (msg: FrontendToBackend) => void, want: { messages?: MessageRows; entries?: string[] }): void {
+  if (asked.state !== state) { asked.state = state; asked.keys.clear(); }
+  const key = JSON.stringify(want);
+  if (!state.activeChatId || asked.keys.has(key)) return;
+  asked.keys.add(key);
+  send({ type: "load", chatId: state.activeChatId, ...want });
+}
+
+const SEARCH_DELAY_MS = 250;
+/** Titles match here at once. The backend answers for the summary texts it holds. */
+const textSearch = {
+  state: null as FrontendState | null,
+  query: "",
+  ids: new Set<string>(),
+  pending: null as string | null,
+  timer: undefined as ReturnType<typeof setTimeout> | undefined,
+  repaint: null as (() => void) | null,
+};
+
+function searchTexts(state: FrontendState, send: (msg: FrontendToBackend) => void, delay: number): void {
+  const query = localState.shelfQuery;
+  if (textSearch.state === state && textSearch.query === query) return;
+  clearTimeout(textSearch.timer);
+  if (textSearch.query !== query || textSearch.state?.activeChatId !== state.activeChatId) textSearch.ids = new Set();
+  Object.assign(textSearch, { state, query, pending: null });
+  const chatId = state.activeChatId;
+  const entries = [state.chapters, state.arcs, state.volumes, state.higherBooks].flat();
+  if (!query || !chatId || entries.every((e) => e.content !== undefined)) return;
+  const requestId = textSearch.pending = newId();
+  textSearch.timer = setTimeout(() => send({ type: "shelf_search", chatId, requestId, query }), delay);
+}
+
+export function deliverShelfMatches(msg: { requestId: string; entryIds: string[] }): void {
+  if (msg.requestId !== textSearch.pending) return;
+  textSearch.pending = null;
+  textSearch.ids = new Set(msg.entryIds);
+  textSearch.repaint?.();
+}
+
 /** Open the Shelf with one entry expanded - the Home coverage spine jumps
  * here. The caller re-renders the tab afterwards. */
 export function focusShelfEntry(entryId: string): void {
@@ -90,6 +132,9 @@ export function resetBooksTabLocal(): void {
   localState.rebaseSourceId = "";
   localState.lastChatId = null;
   pendingFocusEntry = null;
+  clearTimeout(textSearch.timer);
+  Object.assign(textSearch, { state: null, query: "", ids: new Set(), pending: null, repaint: null });
+  asked.state = null;
 }
 
 export function renderBooksTab(
@@ -169,6 +214,7 @@ function renderShelf(
     placeholder: tr("ui.tabs.booksTab.search.searchTitlesAndSummaries"),
     onChange: (v) => {
       localState.shelfQuery = v.toLowerCase();
+      searchTexts(state, send, SEARCH_DELAY_MS);
       buildGroups();
     },
   });
@@ -179,20 +225,21 @@ function renderShelf(
   listHost.classList.add("lmb-has-higher"); listHost.tabIndex = 0;
   sec.body.appendChild(listHost);
 
-  const groups: { key: ShelfGroup; title: string; kind: SummaryKind; items: (ChapterView | ArcView)[] }[] = [
+  const groups: { key: ShelfGroup; title: string; kind: SummaryKind; items: ChapterView[] }[] = [
     ...HIGHER_TIERS.filter((t) => t > 3).reverse().map((t) => ({ key: TIER_KINDS[t - 1]!, title: TIER_NAMES[t - 1]!, kind: TIER_KINDS[t - 1]!, items: state.higherBooks.filter((e) => e.meta.tier === t) })),
     { key: "volumes", title: tr("ui.tabs.booksTab.groups.volumes"), kind: "volume", items: volumes },
     { key: "arcs", title: tr("ui.tabs.booksTab.groups.arcs"), kind: "arc", items: arcs },
     { key: "chapters", title: tr("ui.tabs.booksTab.groups.chapters"), kind: "chapter", items: chapters },
   ];
 
-  const matchesShelf = (v: ChapterView | ArcView): boolean => {
+  const matchesShelf = (v: ChapterView): boolean => {
     const q = localState.shelfQuery;
     if (!q) return true;
     return (v.comment || "").toLowerCase().includes(q)
       || (v.meta.title || "").toLowerCase().includes(q)
       || (v.meta.shortComment || "").toLowerCase().includes(q)
-      || (v.content || "").toLowerCase().includes(q);
+      || (v.content ?? "").toLowerCase().includes(q)
+      || textSearch.ids.has(v.entryId);
   };
 
   const buildGroups = (): void => {
@@ -219,7 +266,7 @@ function renderShelf(
       groupHost.appendChild(sub);
 
       if (searching && filtered.length === 0) {
-        groupHost.appendChild(textNode(tr("ui.tabs.booksTab.buildGroups.noMatch"), "lmb-empty"));
+        groupHost.appendChild(textNode(textSearch.pending ? tr("ui.tabs.booksTab.loading.search") : tr("ui.tabs.booksTab.buildGroups.noMatch"), "lmb-empty"));
         continue;
       }
 
@@ -248,12 +295,14 @@ function renderShelf(
       groupHost.appendChild(list);
     }
   };
+  textSearch.repaint = buildGroups;
+  searchTexts(state, send, 0);
   buildGroups();
   host.appendChild(sec.wrap);
 }
 
 function renderEntryRow(
-  view: ChapterView | ArcView,
+  view: ChapterView,
   kind: SummaryKind,
   state: FrontendState,
   ctx: SpindleFrontendContext,
@@ -280,7 +329,7 @@ function renderEntryRow(
   const range =
     view.meta.firstMsgIdx !== undefined && view.meta.lastMsgIdx !== undefined
       ? `${view.meta.firstMsgIdx}–${view.meta.lastMsgIdx}`
-      : tr("ui.common.messageCount", { count: view.meta.msgIds.length });
+      : tr("ui.common.messageCount", { count: view.messageCount });
   right.textContent = tr("ui.tabs.booksTab.renderEntryRow.t", { range: range, contentTokens: formatTokens(view.contentTokens) });
   const chevron = document.createElement("span");
   chevron.className = `lmb-chevron${expanded ? " open" : ""}`;
@@ -299,7 +348,7 @@ function renderEntryRow(
 }
 
 function renderEntryDetail(
-  view: ChapterView | ArcView,
+  view: ChapterView,
   kind: SummaryKind,
   state: FrontendState,
   ctx: SpindleFrontendContext,
@@ -329,7 +378,9 @@ function renderEntryDetail(
 
   const preview = document.createElement("div");
   preview.className = "lmb-entry-preview";
-  preview.textContent = view.content;
+  const content = view.content;
+  if (content === undefined) load(state, send, { entries: [view.entryId] });
+  preview.textContent = content ?? tr("ui.tabs.booksTab.loading.summary");
   detail.appendChild(preview);
 
   const chatId = state.activeChatId;
@@ -338,22 +389,23 @@ function renderEntryDetail(
   lessonMark(actions, "books.entry.actions");
   actions.append(
     makeButton(tr("ui.tabs.booksTab.renderEntryDetail.edit"), () => {
+      if (content === undefined) return;
       openEditModal(ctx, tr("ui.tabs.booksTab.renderEntryDetail.edit2", { kind: kind }), {
         comment: view.comment,
-        content: view.content,
+        content,
       }, (next) => {
         if (!chatId) return;
         const patch: { comment?: string; content?: string } = {};
         if (typeof next.comment === "string" && next.comment !== view.comment) {
           patch.comment = next.comment;
         }
-        if (typeof next.content === "string" && next.content !== view.content) {
+        if (typeof next.content === "string" && next.content !== content) {
           patch.content = next.content;
         }
         if (Object.keys(patch).length === 0) return;
         send({ type: "update_entry", chatId, entryId: view.entryId, patch });
       });
-    }, { small: true, title: tr("ui.tabs.booksTab.renderEntryDetail.editThisEntrySLabelAndContent") }),
+    }, { small: true, disabled: content === undefined, title: tr("ui.tabs.booksTab.renderEntryDetail.editThisEntrySLabelAndContent") }),
   );
   // Regenerating a ghost would commit a real chapter (and hide its messages)
   // ahead of the injection lag, and releasing one orphans a disabled entry.
@@ -456,13 +508,16 @@ function renderChapterPicker(
     onChange: (v) => {
       localState.messageQuery = v.toLowerCase();
       localState.pickerShown = PICKER_PAGE;
-      listEl.replaceChildren(...buildRows(state, syncControls, redraw));
+      listEl.replaceChildren(...rows());
       listEl.scrollTop = listEl.scrollHeight;
       syncControls();
     },
   });
   filterRow.append(filterSel, query.wrap);
   sec.body.appendChild(filterRow);
+
+  const ready = state.messageRows === "all" || (state.messageRows === "open" && localState.messageFilter === "uncovered");
+  if (!ready) load(state, send, { messages: localState.messageFilter === "uncovered" ? "open" : "all" });
 
   const counts = document.createElement("div");
   counts.className = "lmb-help";
@@ -493,6 +548,7 @@ function renderChapterPicker(
     send({ type: "set_message_excluded", chatId, messageIds: ids, excluded: !allSelectedExcluded() });
   }, { title: tr("ui.tabs.booksTab.excludeBtn.toggleExclusionForTheSelectedMessagesExcluded") }), "books.compose.exclude");
 
+  const rows = (): HTMLElement[] => ready ? buildRows(state, syncControls, redraw) : [textNode(tr("ui.tabs.booksTab.loading.messages"), "lmb-empty")];
   const syncControls = (): void => {
     const tokens = sumSelectedTokens(state);
     counts.textContent = tr("ui.tabs.booksTab.syncControls.selectedTokensBefore", { size: localState.selectedMessages.size, formatTokens: formatTokens(tokens) });
@@ -505,7 +561,7 @@ function renderChapterPicker(
   const listEl = document.createElement("div");
   listEl.className = "lmb-message-list";
   lessonMark(listEl, "books.compose.list");
-  listEl.replaceChildren(...buildRows(state, syncControls, redraw));
+  listEl.replaceChildren(...rows());
   sec.body.appendChild(listEl);
   syncControls();
   const hintRow = document.createElement("div");

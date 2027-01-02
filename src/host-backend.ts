@@ -7,7 +7,7 @@ let failure: string | undefined;
 if (supported) {
   // The host reports a crashed worker as running, so the frontend has to be told.
   try {
-    await import("./backend");
+    await import("./backend/main");
   } catch (error) {
     failure = (error instanceof Error ? error.message : String(error)).slice(0, 300);
     spindle.log.error("Error! The extension failed to start: " + (error instanceof Error && error.stack || failure));

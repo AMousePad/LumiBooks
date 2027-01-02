@@ -1,14 +1,15 @@
 import { t as tr } from "../../i18n";
 import { readCodexLorebookEdits } from "./sync";
-import { diagnosticErrorReason, recordDiagnostic } from "../diagnostics";
+import { diagnosticErrorReason, recordDiagnostic } from "../host/diagnostics";
 declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
 
 import type { ConnectionProfileDTO, LlmMessageDTO, ToolCallDTO, ToolSchemaDTO } from "lumiverse-spindle-types";
 
 type LlmMessagePartDTO = Exclude<LlmMessageDTO["content"], string>[number];
-import type { LMBProfile } from "../../shared";
-import { CODEX_SAMPLER_DEFAULTS, approximateTokensFromChars, promptRoleFor } from "../../shared";
-import type { ChatMessage } from "../coverage";
+import type { LMBProfile } from "../../shared/profile";
+import { CODEX_SAMPLER_DEFAULTS, promptRoleFor } from "../../shared/profile";
+import { approximateTokensFromChars } from "../../shared/numbers";
+import type { ChatMessage } from "../rules/messages";
 import type { CodexBundle, CodexFileKey, CodexFileValue, CodexThread, ValidateOptions } from "./schema";
 import {
   CODEX_FILE_KEYS,
@@ -37,8 +38,8 @@ import {
   parseLooseJsonObjects,
   resolveConnection,
   resolveSystemMacros,
-} from "../summarizer";
-import { describeError, warn } from "../runtime";
+} from "../shelf/summarizer";
+import { describeError, warn } from "../host/runtime";
 
 /** Tool-call transport failure: the model replied in prose with zero
  * structured calls. Callers surface the JSON-fallback hint on this one. */

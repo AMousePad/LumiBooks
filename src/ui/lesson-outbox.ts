@@ -1,5 +1,5 @@
-import type { FrontendToBackend, LessonMutation } from "../types";
-import type { LessonsState } from "../shared";
+import type { FrontendToBackend, LessonMutation } from "../shared/wire";
+import type { LessonsState } from "../shared/lessons";
 import { newId } from "./uuid";
 
 type Delivery = Extract<FrontendToBackend, { type: "lesson_delivery" }>;

@@ -1,6 +1,6 @@
 import { t as tr } from "../../i18n";
 declare const spindle: import("lumiverse-spindle-types").SpindleAPI;
-import { approximateTokensFromChars } from "../../shared";
+import { approximateTokensFromChars } from "../../shared/numbers";
 import { CODEX_FILE_KEYS, type CodexBundle, type CodexFileKey } from "./schema";
 import { renderCodexFileSections, renderCodexRecords } from "./prompt";
 import type { CodexFileState } from "./store";

@@ -1,4 +1,4 @@
-import { CACHE_FRIENDLY_FROZEN_FILES, type CodexFileKey } from "../../shared";
+import { CACHE_FRIENDLY_FROZEN_FILES, type CodexFileKey } from "../../shared/codex-files";
 import { applyCodexFileState, loadCursor, saveCursor, withCursorLock, type CodexFileState } from "./store";
 
 // An inline migration must still read relations, so the mode unfreezes that file.

@@ -1,10 +1,12 @@
 import { t as tr } from "../../i18n";
-import type { HostBreakdown, HostBreakdownEntry } from "../../prompt-breakdown";
+import type { HostBreakdown, HostBreakdownEntry } from "../../shared/prompt-breakdown";
 import { requestPromptBreakdown, clearPromptRequests } from "../prompt-breakdown";
-import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../../shared";
+import { TIER_NAMES, TIER_KINDS, type SummaryKind } from "../../shared/tiers";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { ArcView, ChapterView, FrontendState, FrontendToBackend, PendingPreview } from "../../types";
-import { memoryScope, LESSON_CHAT_PREFIX, codexLessonGated } from "../../shared";
+import { sumRuns } from "../../shared/message-runs";
+import type { ChapterView, FrontendState, FrontendToBackend, PendingPreview, StreamChunk } from "../../shared/wire";
+import { memoryScope } from "../../shared/settings";
+import { LESSON_CHAT_PREFIX, codexLessonGated } from "../../shared/lessons";
 import {
   checkbox, select, labelled,
   field,
@@ -34,7 +36,8 @@ function busyTrackKey(kind: string, chatId: string): string {
 type StreamKind = SummaryKind | "codex";
 
 let streamWatch: { chatId: string; kind: StreamKind } | null = null;
-let streamData = { content: "", thinking: "", running: false };
+const emptyStream = (running: boolean) => ({ content: "", thinking: "", running, end: { content: 0, thinking: 0 } });
+let streamData = emptyStream(false);
 let streamEls: {
   panel: HTMLElement;
   body: HTMLElement;
@@ -44,9 +47,16 @@ let streamEls: {
   status: HTMLElement;
 } | null = null;
 
-export function deliverStreamText(msg: { chatId: string; kind: string; content: string; thinking: string; running: boolean }): void {
+export function deliverStreamText(msg: { chatId: string; kind: string } & StreamChunk, send: (msg: FrontendToBackend) => void): void {
   if (!streamWatch || streamWatch.chatId !== msg.chatId || streamWatch.kind !== msg.kind) return;
-  streamData = { content: msg.content, thinking: msg.thinking, running: msg.running };
+  if (!msg.reset && (msg.at.content !== streamData.end.content || msg.at.thinking !== streamData.end.thinking)) {
+    send({ type: "watch_stream", chatId: streamWatch.chatId, kind: streamWatch.kind, on: true });
+    return;
+  }
+  const join = (part: "content" | "thinking"): string => !msg.reset ? streamData[part] + msg[part]
+    : msg.at[part] > 0 ? tr("ui.tabs.homeTab.streamTrimmed", { slice: msg[part] }) : msg[part];
+  streamData = { content: join("content"), thinking: join("thinking"), running: msg.running,
+    end: { content: msg.at.content + msg.content.length, thinking: msg.at.thinking + msg.thinking.length } };
   patchStreamPanel();
 }
 
@@ -295,7 +305,7 @@ function renderPromptPanel(host: HTMLElement, state: FrontendState, send: (msg: 
     return;
   }
 
-  const newestMsgId = state.messages.length ? state.messages[state.messages.length - 1]!.id : null;
+  const newestMsgId = state.newestMessageId;
   const chatChanged = promptCache.chatId !== chatId;
   const newFire = !chatChanged && promptCache.newestMsgId !== newestMsgId;
   if (chatChanged || newFire) {
@@ -322,7 +332,7 @@ function renderPromptPanel(host: HTMLElement, state: FrontendState, send: (msg: 
     promptCache.error = null;
     redraw();
     const revision = ++promptRevision;
-    requestPromptBreakdown(send, { chatId, messageIds: state.messages.slice(-15).map(m => m.id), mode })
+    requestPromptBreakdown(send, { chatId, mode })
       .then(({ d, source }) => {
         if (revision !== promptRevision) return;
         promptCache.data = d;
@@ -548,17 +558,17 @@ interface EntryInfo {
 }
 
 /** Prompt cost comes from saved text. Provider usage may include reasoning. */
-function injectedTokens(v: ChapterView | ArcView): number {
+function injectedTokens(v: ChapterView): number {
   return v.contentTokens;
 }
 
 function collectEntryInfo(state: FrontendState): Map<string, EntryInfo> {
   const info = new Map<string, EntryInfo>();
-  const put = (v: ChapterView | ArcView, kind: SpineKind): void => {
+  const put = (v: ChapterView, kind: SpineKind): void => {
     info.set(v.entryId, {
       kind,
       tokens: injectedTokens(v),
-      msgCount: Math.max(1, v.meta.msgIds.length),
+      msgCount: Math.max(1, v.messageCount),
       label: v.comment || v.meta.title || "",
     });
   };
@@ -574,25 +584,10 @@ function collectEntryInfo(state: FrontendState): Map<string, EntryInfo> {
  * tokens. Compression becomes visible instead of being hidden by message
  * counts. */
 function buildSpine(state: FrontendState, info: Map<string, EntryInfo>): SpineSeg[] {
-  const segs: SpineSeg[] = [];
-  state.messages.forEach((m, i) => {
-    const entryId = m.covered && !m.excluded ? m.coveredByEntryId : null;
-    const kind: SpineKind = m.excluded
-      ? "excluded"
-      : entryId
-        ? info.get(entryId)?.kind ?? "chapter"
-        : "free";
-    const last = segs[segs.length - 1];
-    // Runs split per entry, not just per kind, so each chapter/arc/volume is
-    // its own clickable segment.
-    if (last && last.kind === kind && last.entryId === entryId) {
-      last.count++;
-      last.to = i;
-      if (!entryId) last.tokens += m.approxTokens;
-    } else {
-      segs.push({ kind, count: 1, from: i, to: i, entryId, tokens: entryId ? 0 : m.approxTokens });
-    }
-  });
+  const segs = state.messageRuns.map(({ from, count, entryId, excluded, tokens }): SpineSeg => ({
+    kind: excluded ? "excluded" : entryId ? info.get(entryId)?.kind ?? "chapter" : "free",
+    count, from, to: from + count - 1, entryId, tokens: entryId ? 0 : tokens,
+  }));
   // Covered runs get their entry's summary tokens, apportioned when an entry
   // is split across several runs (rare, after deletions).
   for (const s of segs) {
@@ -607,7 +602,7 @@ function buildSpine(state: FrontendState, info: Map<string, EntryInfo>): SpineSe
 function renderSpine(body: HTMLElement, state: FrontendState): void {
   // ?? 0 guards the window where an older backend hasn't sent this field yet.
   const codexTokens = state.codexInjectedTokens ?? 0;
-  if (state.messages.length === 0 && codexTokens === 0) return;
+  if (state.messageRuns.length === 0 && codexTokens === 0) return;
   const info = collectEntryInfo(state);
   const segs = buildSpine(state, info);
   // Constant codex entries (timeline + threads); keyword-retrieved records
@@ -665,23 +660,12 @@ function renderBreakdown(state: FrontendState): HTMLElement {
   const activeVolumes = [...state.volumes, ...state.higherBooks].filter((v) => v.active);
   const activeArcs = state.arcs.filter((a) => a.active);
   const activeChapters = state.chapters.filter((c) => c.active && !c.isGhost);
-  const sum = (list: (ChapterView | ArcView)[]): number => list.reduce((acc, v) => acc + injectedTokens(v), 0);
+  const sum = (list: ChapterView[]): number => list.reduce((acc, v) => acc + injectedTokens(v), 0);
   const volTokens = sum(activeVolumes);
   const arcTokens = sum(activeArcs);
   const chapTokens = sum(activeChapters);
-  let tailTokens = 0;
-  let tailCount = 0;
-  let excludedTokens = 0;
-  let excludedCount = 0;
-  for (const m of state.messages) {
-    if (m.excluded) {
-      excludedTokens += m.approxTokens;
-      excludedCount++;
-    } else if (!m.covered) {
-      tailTokens += m.approxTokens;
-      tailCount++;
-    }
-  }
+  const { tokens: tailTokens, count: tailCount } = sumRuns(state.messageRuns, (run) => !run.excluded && !run.entryId);
+  const { tokens: excludedTokens, count: excludedCount } = sumRuns(state.messageRuns, (run) => run.excluded);
 
   if (state.codexTokensError) wrap.appendChild(row("codex", tr("ui.tabs.homeTab.renderBreakdown.knowledgeCodexConstantPart"), NaN, false));
   else if (codexTokens > 0) wrap.appendChild(row("codex", tr("ui.tabs.homeTab.renderBreakdown.knowledgeCodexConstantPart"), codexTokens, state.codexTokensApproximate));
@@ -778,7 +762,7 @@ function renderOverview(host: HTMLElement, state: FrontendState, send: (m: Front
       }
       closeStreamWatch(send);
       streamWatch = { chatId: b.chatId, kind: b.kind };
-      streamData = { content: "", thinking: "", running: true };
+      streamData = emptyStream(true);
       send({ type: "watch_stream", chatId: b.chatId, kind: b.kind, on: true });
       row.insertAdjacentElement("afterend", buildStreamPanel(send));
       watchBtn.textContent = tr("ui.tabs.homeTab.watchBtn.hide");
@@ -1088,7 +1072,7 @@ export function resetHomeTabLocal(): void {
   inflightBusyLabels.clear();
   streamWatch = null;
   streamEls = null;
-  streamData = { content: "", thinking: "", running: false };
+  streamData = emptyStream(false);
   promptCache.chatId = null;
   promptCache.newestMsgId = null;
   promptCache.data = null;

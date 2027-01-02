@@ -1,8 +1,9 @@
 import { t as tr } from "../../i18n";
-import { HIGHER_TIERS, TIER_NAMES, type HigherTierSettings } from "../../shared";
-import type { FrontendState, FrontendToBackend, ProfilePatch } from "../../types";
-import type { LMBProfile, SamplerSet } from "../../shared";
-import { CODEX_FILE_KEYS, CODEX_SAMPLER_DEFAULTS, CODEX_TOKEN_LIMIT_DEFAULTS, SAMPLER_DEFAULTS, makeDefaultProfile } from "../../shared";
+import { HIGHER_TIERS, TIER_NAMES, type HigherTierSettings } from "../../shared/tiers";
+import type { FrontendState, FrontendToBackend, ProfilePatch } from "../../shared/wire";
+import type { LMBProfile, SamplerSet } from "../../shared/profile";
+import { CODEX_FILE_KEYS, CODEX_TOKEN_LIMIT_DEFAULTS } from "../../shared/codex-files";
+import { CODEX_SAMPLER_DEFAULTS, SAMPLER_DEFAULTS, makeDefaultProfile } from "../../shared/profile";
 
 const PROFILE_DEFAULTS = makeDefaultProfile("__defaults__", tr("ui.tabs.profileTab.profileDefaults.defaults"));
 // Token-mode blank-field fallbacks for the codex cadence: the shared defaults

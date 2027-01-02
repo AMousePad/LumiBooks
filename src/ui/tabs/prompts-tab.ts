@@ -1,7 +1,9 @@
 import { t as tr } from "../../i18n";
 import type { SpindleFrontendContext } from "lumiverse-spindle-types";
-import type { FrontendState, FrontendToBackend } from "../../types";
-import { TIER_KINDS, TIER_NAMES, promptRoleFor, type CustomPreset, type LMBProfile, type PresetCategory, type HigherTier, type PromptRole, type SummaryKind } from "../../shared";
+import type { FrontendState, FrontendToBackend } from "../../shared/wire";
+import { TIER_KINDS, TIER_NAMES, type HigherTier, type SummaryKind } from "../../shared/tiers";
+import { promptRoleFor, type CustomPreset, type LMBProfile, type PresetCategory, type PromptRole } from "../../shared/profile";
+import { BUILTIN_PRESET_POOLS } from "../../prompts/presets";
 import { builtInPresetsFor, isExtraCategory, presetKeyFor, presetKeyPatch, resolvePresetText } from "../../prompts/categories";
 import { fillPrompt } from "../../prompts/fill";
 import blankTemplateTxt from "../../prompts/books/blank-template.txt";
@@ -400,7 +402,7 @@ function renderCategory(
   roleRow.append(role);
   sec.body.append(roleRow, textNode(tr("ui.tabs.promptsTab.sendAs.help"), "lmb-field-hint"));
 
-  const builtIns = builtInPresetsFor(state, category);
+  const builtIns = builtInPresetsFor(BUILTIN_PRESET_POOLS, category);
   const customs = state.customPresets.filter((p) => p.category === category);
   const opts = [
     ...(isExtraCategory(category) ? [{ value: "", label: tr("ui.tabs.promptsTab.opts.useVolume") }] : []),
@@ -424,7 +426,7 @@ function renderCategory(
   sec.body.appendChild(textNode(tr("ui.tabs.promptsTab.renderCategory.presetScope"), "lmb-field-hint"));
 
   const isUserPreset = customs.some((c) => c.key === selectedKey);
-  const selectedText = resolvePresetText(state.activeProfile, state.customPresets, state, category);
+  const selectedText = resolvePresetText(state.activeProfile, state.customPresets, BUILTIN_PRESET_POOLS, category);
 
   const buttonsRow = document.createElement("div");
   buttonsRow.className = "lmb-actions";

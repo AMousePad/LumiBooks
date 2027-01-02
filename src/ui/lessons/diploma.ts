@@ -1,6 +1,6 @@
 import { t as tr } from "../../i18n";
-import type { LessonGrade } from "../../shared";
-import { LESSON_GRADE_LABEL } from "../../shared";
+import type { LessonGrade } from "../../shared/lessons";
+import { LESSON_GRADE_LABEL } from "../../shared/lessons";
 import { makeButton, textInput } from "../components";
 import { MEMORIA_AVATAR } from "./avatar";
 import { memoriaSprite } from "./seal";

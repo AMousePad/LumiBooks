@@ -1,6 +1,6 @@
 import { t as tr } from "../i18n";
-import type { FrontendToBackend } from "../types";
-import type { SummaryImportChoice, SummaryTransferStatus } from "../summary-transfer";
+import type { FrontendToBackend } from "../shared/wire";
+import type { SummaryImportChoice, SummaryTransferStatus } from "../shared/summary-transfer";
 import { makeButton } from "./components";
 
 /** File reading starts in Books, before a backend request exists. */

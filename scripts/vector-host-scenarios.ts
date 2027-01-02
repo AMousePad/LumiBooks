@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { join } from "node:path";
-import { makeDefaultProfile } from "../src/shared";
+import { makeDefaultProfile } from "../src/shared/profile";
 
 // Only the embedding provider is simulated. Lumiverse indexes these vectors,
 // searches its real store, merges keyword hits and assembles the actual prompt.
@@ -68,7 +68,7 @@ export async function runVectorScenarios(h: {
   assert.notEqual((await api(`/api/v1/world-books/${bookId}`)).name, "Independent Codex name");
   pass("Codex-only chats preserve custom names and resume following chat names when re-enabled");
 
-  await api("/api/v1/embeddings/config", "PUT", { enabled: true, provider: "openai-compatible", api_url: "http://127.0.0.1:18761/v1",
+  await api("/api/v1/embeddings/config", "PUT", { enabled: true, provider: "openai-compatible", api_url: `http://127.0.0.1:${Number(process.env.LMB_TEST_PORT || 18760) + 1}/v1`,
     api_key: "synthetic-key", model: "integration-embedding", vectorize_world_books: true,
     vectorize_chat_messages: false, vectorize_chat_documents: false, retrieval_top_k: 1,
     similarity_threshold: 0.8, rerank_cutoff: 0, request_timeout: 2 });

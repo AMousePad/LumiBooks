@@ -1,5 +1,5 @@
-import { projectUiDiagnostic, UI_BATCH_LIMIT, type UiDiagnostic, type UiDiagnosticRow } from "../frontend-diagnostics";
-import type { FrontendToBackend } from "../types";
+import { projectUiDiagnostic, UI_BATCH_LIMIT, type UiDiagnostic, type UiDiagnosticRow } from "../shared/frontend-diagnostics";
+import type { FrontendToBackend } from "../shared/wire";
 
 type Details = Partial<Omit<UiDiagnostic, "kind" | "view" | "count" | "first" | "last">>;
 let current: UiDiagnostics | null = null;
